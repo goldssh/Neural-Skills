@@ -69,7 +69,33 @@ When asked for short replies, the rivals catch up on right answers. **The advant
 | Everyday questions do not wake a skill | 0 of 100 did | ✅ |
 | 30 skills installed, none named | found the right one 87.1% of the time (minimum 80), but declined only **72.5%** of the questions with no answer (minimum 75) | ❌ |
 
-**Name the skill with `--skill NAME` whenever you know which one you want.** Without it, a question with generic words may never reach the skill, and the plain model answers on its own. In the bike shop example, "Does the shop take credit cards?" without `--skill` did exactly that.
+These results are from the version before the routing fix below. The first three criteria name the skill, so the fix does not touch them.
+
+### Asking without naming the skill
+
+The test above exposed a flaw: short questions in common words, such as "Does the shop take credit cards?", were taken for small talk and answered by the plain model. In the bike shop example this happened to 4 of 6 questions. **It now happens to none of the 6.**
+
+The fix was measured once on 10 new short texts, in English and Portuguese, with rules and minimums fixed in advance:
+
+| no skill named | before | after | minimum |
+|---|---|---|---|
+| 10 skills installed: finds the right one | 81.7% | **86.7%** | 80% |
+| 10 skills installed: a skill declines when there is no answer | 3.3% | **93.3%** | 75% |
+| 1 skill installed: reaches it when the answer exists | 86.7% | **96.7%** | 80% |
+| 1 skill installed: declines when there is no answer | 3.3% | **96.7%** | 75% |
+| everyday questions that wake a skill, 10 installed | 0% | 2.5% | at most 5% |
+
+60 questions with an answer, 60 without, 80 everyday ones. "Before" is the old rule applied to the same measurements, and so are the rows with 1 skill.
+
+What got worse, or is still bad:
+
+- **With several similar skills installed, the wrong one may answer.** "What do I pay if I miss my visit?" was meant for the dentist and got the pet shop's price. Of the 60 questions with an answer, 6 went to the wrong skill and 2 to the plain model.
+- **A customer-style question goes to the nearest skill, even if you meant another business.** With one unrelated skill installed, this happened to 78% of such questions in development, against 1% before. The skill usually declines.
+- Questions about unrelated documents: with only the bike shop installed, it took 5.4% of 240, against 3.8% before.
+- Before the run, the author of the fix had seen 30 of the 60 questions with an answer and 5 of the everyday ones. On the unseen ones alone: 93.3% right skill, 2.7% everyday. None of the 60 without an answer had been seen.
+- The 30-skill test above was spent, so it was not repeated as a test. Replaying an earlier 30-document set, also used for tuning, gives 88.8% right skill, 76.2% declined and 4.7% everyday.
+
+**Name the skill with `--skill NAME` whenever you know which one you want.** It is still the safest way.
 
 ## How it works
 
@@ -115,7 +141,7 @@ python -m nskills ask bike-shop.nskill --skill bike-shop -q "How much does a ful
 | command | what it does |
 |---|---|
 | `compile TEXT OUTPUT --name NAME` | builds the package |
-| `ask PACKAGE... --skill NAME -q "QUESTION"` | asks a question; without `--skill`, it picks a package by itself or uses none |
+| `ask PACKAGE... --skill NAME -q "QUESTION"` | asks a question; without `--skill`, it picks a package by itself or uses none (see [above](#asking-without-naming-the-skill)) |
 | `verify PACKAGE` | checks that the package is intact |
 | `inspect PACKAGE` | shows the package's data |
 | `validate PACKAGE` | runs the full self-test |

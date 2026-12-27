@@ -86,22 +86,26 @@ class Runtime:
         self.states, self.detector = context.Store(self.model, self.tok), detector.load(self.model, self.tok, self.base_id)
         self.gate = None if self.detector else context.load_probe(self.base_id, self.device)  # the probe only stands in where there is no detector
         if self.detector:
-            self.selector.check, self.everyday = self._holder, selector.everyday_filter()
+            self.selector.check, self.everyday, self.visitor = self._holder, selector.everyday_filter(), selector.visitor_reader()
 
     def _holder(self, q, picks):
         """Routing for compiled documents: of the nearest ones, the first the detector accepts. If it accepts none, the nearest of the selector's own picks stays,
         so that a question about a document that does not answer it meets a denial instead of the bare model. An everyday question needs a sure detector and has no such fallback.
+        A visitor's question ("Do you take cards?") names no subject, so no selector picks it: it goes to the nearest document.
         shortcut: one compiled document per question, split two needs into two questions; upgrade when mixed questions are measured."""
         pool = {n: s for n, s in self.skills.items() if s["docs"].get("mode") == "compiled" and s["index"]}
         if not pool:
             return picks
         x = self.selector.embedder()([q])[0]
-        near, everyday = sorted(pool, key=lambda n: -float((pool[n]["index"].x @ x).max())), self.everyday(x)
+        sim = {n: float((s["index"].x @ x).max()) for n, s in pool.items()}
+        near = sorted(pool, key=lambda n: -sim[n])
+        visitor = self.visitor(x, sim[near[0]])
+        everyday = self.everyday(x) and not visitor
         for n in near[:context.SHORTLIST]:
             if not self._denied(q, n) and not (everyday and self.detector.last > -context.SURE):
                 self.accepted = (n, q)
                 return [p for p in picks if p not in pool] + [n]
-        return [p for p in picks if p not in pool] + [n for n in near if n in picks and not everyday][:1]
+        return [p for p in picks if p not in pool] + [n for n in near if visitor or (n in picks and not everyday)][:1]
 
     def _denied(self, q, name):
         self.deactivate()  # the kept state belongs to the base weights

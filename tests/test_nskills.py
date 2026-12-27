@@ -428,8 +428,8 @@ def test_router_lets_the_detector_read_before_a_pick_counts():
     e = WordEmbedder()
     make = lambda *s: {"docs": {"mode": "compiled", "statements": list(s)}, "index": runtime.SemanticIndex(e, list(s))}
     skills = {"pump": make("The pump runs at 40 bar."), "valve": make("The valve of the pump is red."), "tax": make("Pay before May."), "rules": {"docs": {}, "index": None}}
-    holds, small = {("pump", "What bar does the pump run at?")}, [False]
-    rt = SimpleNamespace(skills=skills, selector=SimpleNamespace(embedder=lambda: e), accepted=None, _denied=lambda q, n: (n, q) not in holds, everyday=lambda x: small[0], detector=SimpleNamespace(last=-1.0))
+    holds, small = {("pump", "What bar does the pump run at?")}, [False, False]
+    rt = SimpleNamespace(skills=skills, selector=SimpleNamespace(embedder=lambda: e), accepted=None, _denied=lambda q, n: (n, q) not in holds, everyday=lambda x: small[0], visitor=lambda x, near: small[1], detector=SimpleNamespace(last=-1.0))
     route = lambda q, picks: runtime.Runtime._holder(rt, q, picks)
     assert route("What bar does the pump run at?", ["valve"]) == ["pump"] and rt.accepted == ("pump", "What bar does the pump run at?")  # a wrong pick is corrected
     assert route("What does the pump cost?", ["tax", "pump"]) == ["pump"]  # nobody holds it: one denial by the nearest pick, not the bare model
@@ -439,6 +439,24 @@ def test_router_lets_the_detector_read_before_a_pick_counts():
     assert route("What does the pump cost?", ["tax", "pump"]) == [] and route("What bar does the pump run at?", ["rules"]) == ["rules"]  # no fallback, and an unsure yes is not enough
     rt.detector.last = -4.0
     assert route("What bar does the pump run at?", []) == ["pump"]
+    small[1] = True  # a visitor's question: the nearest document takes it although no selector picked it and the everyday filter objects
+    assert route("How many bar at night?", []) == ["pump"]
+
+
+def test_a_visitors_question_reaches_the_only_shop_and_others_do_not():
+    """The reported fault: with the bike shop installed and not named, "Does the shop take credit cards?" went to the bare model. The detector counts as refusing here."""
+    if not os.path.isdir(selector.EMBEDDERS["multilingual-e5-small"]["path"]):
+        pytest.skip("the search model is not on this disk")
+    from types import SimpleNamespace
+    e = selector.Embedder()
+    _, paras, _ = source.read(open(os.path.join(ROOT, "examples", "bike-shop.txt"), encoding="utf-8").read())
+    shop = {"docs": {"mode": "compiled"}, "index": runtime.SemanticIndex(e, [s for p in paras for s in p])}
+    rt = SimpleNamespace(skills={"shop": shop}, selector=SimpleNamespace(embedder=lambda: e), accepted=None, _denied=lambda q, n: True, everyday=selector.everyday_filter(), visitor=selector.visitor_reader(), detector=SimpleNamespace(last=9.0))
+    route = lambda q: runtime.Runtime._holder(rt, q, [])
+    for q in ("Does the shop take credit cards?", "Does the shop sell new bikes?", "Who owns the shop?"):
+        assert route(q) == ["shop"], q
+    for q in ("What is the capital of France?", "Tell me a joke about cows.", "How many minutes are in an hour?", "Quanto é 7 vezes 8?", "Which command line option sets the cache folder?", "How do I revoke a GnuPG key?"):
+        assert route(q) == [], q
 
 
 def test_everyday_filter_knows_both_languages():

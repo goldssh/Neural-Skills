@@ -69,7 +69,33 @@ Com resposta curta, os rivais empatam nos acertos. **A vantagem está em saber q
 | Perguntas do dia a dia não ativam uma skill | 0 de 100 ativaram | ✅ |
 | 30 skills instaladas, sem dizer qual usar | achou a certa em 87,1 % (mínimo 80), mas negou só **72,5 %** das perguntas sem resposta (mínimo 75) | ❌ |
 
-**Use `--skill NOME` sempre que souber qual skill quer.** Sem isso, uma pergunta com palavras genéricas pode nem chegar à skill, e o modelo puro responde por conta própria. Foi o que aconteceu no exemplo em inglês, com a pergunta sobre cartão de crédito.
+Esses resultados são da versão anterior ao conserto abaixo. Os três primeiros critérios dizem qual skill usar, então o conserto não mexe neles.
+
+### Perguntar sem dizer qual skill
+
+A prova acima mostrou um defeito: perguntas curtas com palavras comuns, como "Aceita cartão?", eram tratadas como conversa e respondidas pelo modelo puro. No exemplo em inglês isso aconteceu em 4 de 6 perguntas. **Agora não acontece em nenhuma das 6.**
+
+O conserto foi medido uma única vez em 10 textos curtos novos, em inglês e português, com regras e limites fixados antes:
+
+| sem dizer a skill | antes | depois | limite |
+|---|---|---|---|
+| 10 skills instaladas: acha a certa | 81,7 % | **86,7 %** | mínimo 80 % |
+| 10 skills instaladas: uma skill nega quando não há resposta | 3,3 % | **93,3 %** | mínimo 75 % |
+| 1 skill instalada: chega a ela quando há resposta | 86,7 % | **96,7 %** | mínimo 80 % |
+| 1 skill instalada: nega quando não há resposta | 3,3 % | **96,7 %** | mínimo 75 % |
+| perguntas do dia a dia que ativam uma skill, 10 instaladas | 0 % | 2,5 % | máximo 5 % |
+
+60 perguntas com resposta, 60 sem e 80 do dia a dia. O "antes" é a regra antiga aplicada às mesmas medições, assim como as linhas com 1 skill.
+
+O que piorou ou continua ruim:
+
+- **Com várias skills parecidas instaladas, a errada pode responder.** "What do I pay if I miss my visit?" era para o dentista e recebeu o preço do pet shop. Das 60 perguntas com resposta, 6 foram para a skill errada e 2 para o modelo puro.
+- **Uma pergunta de cliente vai para a skill mais próxima, mesmo que você pensasse em outro negócio.** Com uma só skill, de outro assunto, isso aconteceu em 78 % dessas perguntas em desenvolvimento, contra 1 % antes. Em geral a skill nega.
+- Perguntas sobre outros documentos: só com a loja de bicicletas instalada, ela pegou 5,4 % de 240, contra 3,8 % antes.
+- Antes da medição, o autor do conserto tinha visto 30 das 60 perguntas com resposta e 5 das do dia a dia. Só nas não vistas: 93,3 % na skill certa e 2,7 % do dia a dia. Nenhuma das 60 sem resposta tinha sido vista.
+- A prova com 30 skills já estava gasta e não foi repetida como prova. Reaplicando a regra a um conjunto anterior de 30 documentos, também usado no ajuste, dá 88,8 % na skill certa, 76,2 % negadas e 4,7 % do dia a dia.
+
+**Use `--skill NOME` sempre que souber qual skill quer.** Continua sendo o jeito mais seguro.
 
 ## Como funciona
 
@@ -115,7 +141,7 @@ python -m nskills ask oficina.nskill --skill oficina -q "Quanto custa a revisão
 | comando | o que faz |
 |---|---|
 | `compile TEXTO SAIDA --name NOME` | cria o pacote |
-| `ask PACOTE... --skill NOME -q "PERGUNTA"` | pergunta; sem `--skill`, escolhe um pacote sozinho ou não usa nenhum |
+| `ask PACOTE... --skill NOME -q "PERGUNTA"` | pergunta; sem `--skill`, escolhe um pacote sozinho ou não usa nenhum (veja [acima](#perguntar-sem-dizer-qual-skill)) |
 | `verify PACOTE` | confere se o pacote está íntegro |
 | `inspect PACOTE` | mostra os dados do pacote |
 | `validate PACOTE` | roda o autoteste completo |

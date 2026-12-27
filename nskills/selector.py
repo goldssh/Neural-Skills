@@ -36,6 +36,13 @@ def everyday_filter():
     return lambda x: float(np.dot(f["coef"], x)) + f["intercept"] < f["threshold"]
 
 
+def visitor_reader():
+    """-> f(embedding of a question, similarity of the nearest statement) = True for the question of a visitor or customer who names no subject ("Do you take cards?").
+    To the everyday filter it looks like small talk; it belongs to the nearest skill. Fitted by src/r16_every.py."""
+    f = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "visitor.json"), encoding="utf-8"))
+    return lambda x, near: float(np.dot(f["coef"], x)) + f["near"] * near + f["intercept"] >= f["threshold"]
+
+
 def _word(t, q):
     return re.search(rf"\b{re.escape(t)}\b", q, re.I) is not None
 
