@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 462" width="900" height="462" role="img" aria-label="Neural Skills 87,5; RAG com a frase 78,8; documento com a frase 76,9; LoRA com RAG e a frase 74,4; LoRA com documento e a frase 70,0; LoRA com RAG 68,5; Agent Skill 62,9; RAG 62,5; documento 61,0; modelo sozinho 18,8." font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect width="900" height="462" rx="8" fill="#ffffff"/>
+<text x="24" y="36" font-size="19" font-weight="600" fill="#191919">Contra todos os rivais, incluindo LoRA</text>
+<text x="24" y="60" font-size="14" fill="#666666">Prova da rodada 14, com outros 30 documentos. Média entre acertar e negar, em %.</text>
+<text x="24" y="109" font-size="14" font-weight="600" fill="#191919">Neural Skills (versão anterior)</text>
+<text x="24" y="141" font-size="14" font-weight="400" fill="#191919">RAG + “diga se não consta”</text>
+<text x="24" y="173" font-size="14" font-weight="400" fill="#191919">Documento + “diga se não consta”</text>
+<text x="24" y="205" font-size="14" font-weight="400" fill="#191919">LoRA com RAG + “diga se não consta”</text>
+<text x="24" y="237" font-size="14" font-weight="400" fill="#191919">LoRA com documento + “diga se não consta”</text>
+<text x="24" y="269" font-size="14" font-weight="400" fill="#191919">LoRA com RAG</text>
+<text x="24" y="301" font-size="14" font-weight="400" fill="#191919">Agent Skill</text>
+<text x="24" y="333" font-size="14" font-weight="400" fill="#191919">RAG</text>
+<text x="24" y="365" font-size="14" font-weight="400" fill="#191919">Documento inteiro</text>
+<text x="24" y="397" font-size="14" font-weight="400" fill="#191919">Modelo sozinho</text>
+<line x1="314.0" y1="84" x2="314.0" y2="404" stroke="#e4e4e4" stroke-width="1"/><text x="314.0" y="422" font-size="12" text-anchor="middle" fill="#666666">0</text>
+<line x1="584.0" y1="84" x2="584.0" y2="404" stroke="#e4e4e4" stroke-width="1"/><text x="584.0" y="422" font-size="12" text-anchor="middle" fill="#666666">50</text>
+<line x1="854.0" y1="84" x2="854.0" y2="404" stroke="#e4e4e4" stroke-width="1"/><text x="854.0" y="422" font-size="12" text-anchor="middle" fill="#666666">100</text>
+<path d="M314.0 94h468.5a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-468.5z" fill="#257de0"/>
+<text x="793.5" y="109" font-size="14" font-weight="600" fill="#191919" stroke="#ffffff" stroke-width="4" paint-order="stroke">87,5</text>
+<path d="M314.0 126h421.5a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-421.5z" fill="#a9adb3"/>
+<text x="746.5" y="141" font-size="14" font-weight="400" fill="#191919" stroke="#ffffff" stroke-width="4" paint-order="stroke">78,8</text>
+<path d="M314.0 158h411.3a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-411.3z" fill="#a9adb3"/>
+<text x="736.3" y="173" font-size="14" font-weight="400" fill="#191919" stroke="#ffffff" stroke-width="4" paint-order="stroke">76,9</text>
+<path d="M314.0 190h397.8a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-397.8z" fill="#a9adb3"/>
+<text x="722.8" y="205" font-size="14" font-weight="400" fill="#191919" stroke="#ffffff" stroke-width="4" paint-order="stroke">74,4</text>
+<path d="M314.0 222h374.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-374.0z" fill="#a9adb3"/>
+<text x="699.0" y="237" font-size="14" font-weight="400" fill="#191919" stroke="#ffffff" stroke-width="4" paint-order="stroke">70,0</text>
+<path d="M314.0 254h365.9a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-365.9z" fill="#a9adb3"/>
+<text x="690.9" y="269" font-size="14" font-weight="400" fill="#191919" stroke="#ffffff" stroke-width="4" paint-order="stroke">68,5</text>
+<path d="M314.0 286h335.7a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-335.7z" fill="#a9adb3"/>
+<text x="660.7" y="301" font-size="14" font-weight="400" fill="#191919" stroke="#ffffff" stroke-width="4" paint-order="stroke">62,9</text>
+<path d="M314.0 318h333.5a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-333.5z" fill="#a9adb3"/>
+<text x="658.5" y="333" font-size="14" font-weight="400" fill="#191919" stroke="#ffffff" stroke-width="4" paint-order="stroke">62,5</text>
+<path d="M314.0 350h325.4a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-325.4z" fill="#a9adb3"/>
+<text x="650.4" y="365" font-size="14" font-weight="400" fill="#191919" stroke="#ffffff" stroke-width="4" paint-order="stroke">61,0</text>
+<path d="M314.0 382h97.5a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-97.5z" fill="#a9adb3"/>
+<text x="422.5" y="397" font-size="14" font-weight="400" fill="#191919" stroke="#ffffff" stroke-width="4" paint-order="stroke">18,8</text>
+<text x="24" y="448" font-size="12" fill="#666666">As notas das duas provas não se comparam entre si: os documentos são outros. Compare só dentro de cada gráfico.</text></svg>

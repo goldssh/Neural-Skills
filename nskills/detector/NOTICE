@@ -1,0 +1,4 @@
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+
+Built with Qwen. detector.safetensors holds low-rank weights trained on top of Qwen/Qwen2.5-3B-Instruct
+(revision aa8e72537993ba99e69dfaafa59ed015b17504d1). It is a modified, derived work, for non-commercial use only.

@@ -1,0 +1,172 @@
+"""Which installed skills does a query need? CPU only, no LLM call. Each skill ships its own selector, so installing one never retrains another.
+
+Evidence per skill (rule R11, PILOT10): strong = a distinctive term of the skill or a code-like use of any term -> active; weak = a namespace word, two
+ordinary terms or one ambiguous term -> active if the skill's classifier over a sentence embedding reaches `lo`; none -> active only above `hi`.
+
+selector/selector.json: {"strong": [], "weak": [], "namespace": [], "ambiguous": [], "coef": [...], "intercept": b, "hi": x, "lo": y, "embedder": {...}}
+"""
+import json, os, re
+import numpy as np
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+EMBEDDERS = {"multilingual-e5-small": {"path": os.path.join(ROOT, "models", "emb", "e5s"), "prefix": "query: "}}
+_CLAUSE = re.compile(r"(?<=[.?!;])\s+|,?\s+(?:and|also|then|e|também|depois)\s+(?=\S)", re.I)
+
+_EDGE = re.compile(r"^(?:[\s,]*\b(?:and|also|then|e|também|depois)\b)*[\s,]+|^(?:(?:and|also|then|e|também|depois)\b[\s,]*)+|(?:[\s,]*\b(?:and|also|then|e|também|depois)\b)*[\s,]*$", re.I)
+
+_OPENS = re.compile(r"\s*(?:also|then|and|second|next|another|e|também|depois|segunda|outra)\b", re.I)
+MARGIN = 0.06
+
+
+class Embedder:
+    def __init__(self, name="multilingual-e5-small"):
+        from sentence_transformers import SentenceTransformer
+        e = EMBEDDERS[name]
+        self.name, self.prefix = name, e["prefix"]
+        self.model = SentenceTransformer(e["path"], device="cpu", trust_remote_code=False)
+
+    def __call__(self, texts):
+        return self.model.encode([self.prefix + t for t in texts], normalize_embeddings=True, batch_size=64, show_progress_bar=False)
+
+
+
+def everyday_filter():
+    """-> f(embedding of a question) = True for small talk and general knowledge. One filter for all skills, fitted on questions about public documents against
+    everyday ones in English and Portuguese (src/r15_every.py); a skill's own classifier has seen too few Portuguese ones to tell."""
+    f = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "everyday.json"), encoding="utf-8"))
+    return lambda x: float(np.dot(f["coef"], x)) + f["intercept"] < f["threshold"]
+
+
+def _word(t, q):
+    return re.search(rf"\b{re.escape(t)}\b", q, re.I) is not None
+
+
+def _code(t, q):
+    t = re.escape(t)
+    return re.search(rf"\b{t}\(|`{t}`|\w\.{t}\b", q, re.I) is not None
+
+
+def evidence(sel, q):
+    """2 strong, 1 weak, 0 none."""
+    terms = sel["strong"] + sel["weak"] + sel["namespace"] + sel["ambiguous"]
+    if any(_word(t, q) for t in sel["strong"]) or any(_code(t, q) for t in terms):
+        return 2
+    if any(_word(t, q) for t in sel["namespace"] + sel["ambiguous"]) or sum(_word(t, q) for t in sel["weak"]) >= 2:
+        return 1
+    return 0
+
+
+def legacy(terms):
+    """Selector for v1 packages, which carry only a word list: whole-word matching, ordinary words never decide alone."""
+    strong = [t for t in terms if not t.islower()]
+    return {"strong": strong, "weak": [t for t in terms if t.islower()], "namespace": [], "ambiguous": [], "coef": None}
+
+
+class Selector:
+    """skills: {name: selector dict}. embed: callable(list of str) -> array; needed only when a skill ships a classifier.
+    check: callable(query, names picked here) -> names; the runtime lets the detector read the nearest documents before a pick counts."""
+
+    def __init__(self, embed=None, check=None):
+        self.skills, self.embed, self.check = {}, embed, check
+
+    def add(self, name, sel):
+        self.skills[name] = sel
+
+    def embedder(self):
+        self.embed = self.embed or Embedder()
+        return self.embed
+
+    def _probs(self, q):
+        sem = {n: s for n, s in self.skills.items() if s.get("coef") is not None}
+        if not sem:
+            return {}
+        x = self.embedder()([q])[0]
+        return {n: float(1 / (1 + np.exp(-(np.dot(s["coef"], x) + s["intercept"])))) for n, s in sem.items()}
+
+    def scores(self, q):
+        """{skill: (evidence, probability or None)}"""
+        p = self._probs(q)
+        return {n: (evidence(s, q), p.get(n)) for n, s in self.skills.items()}
+
+    def __call__(self, q):
+        """Names of the skills the query needs, strongest evidence first."""
+        hit = []
+        for n, (e, p) in self.scores(q).items():
+            s = self.skills[n]
+            if e == 2 or (p is None and e == 1) or (p is not None and (p >= s["hi"] or (e == 1 and p >= s["lo"]))):
+                hit.append((-e, -(p or 0.0), n))
+        names = [n for _, _, n in sorted(hit)]
+        return self.check(q, names) if self.check else names
+
+    def _adopt(self, clauses):
+        """Give every clause without a skill the skill of a neighbour. Between two skills there is one boundary: before a clause that opens a new question ("Also, ...",
+        "Second question: ...", a new line); else a question completes the statement before it; else the closer meaning decides, in doubt the clause before."""
+        known = [i for i, (_, n) in enumerate(clauses) if n]
+        for i in range(known[0]):
+            clauses[i][1] = clauses[known[0]][1]
+        for u, v in zip(known, known[1:] + [None]):
+            gap = range(u + 1, len(clauses) if v is None else v)
+            cut = gap.stop  # clauses before the cut go to u, the others to v
+            if v is not None and clauses[u][1] != clauses[v][1]:
+                cut = next((i for i in gap if _OPENS.match(clauses[i][0]) or clauses[i - 1][0].endswith("\n")), None)
+                if cut is None:
+                    cut = gap.stop
+                    for i in gap:
+                        if "?" in clauses[i][0] and "?" not in "".join(t for t, _ in clauses[u:i]):
+                            continue
+                        if self.embed is not None:
+                            x, a, b = self.embed([clauses[k][0] for k in (i, u, v)])
+                            if x @ b > x @ a + MARGIN:
+                                cut = i
+                                break
+            for i in gap:
+                clauses[i][1] = clauses[u if i < cut else v][1]
+
+    def plan(self, q):
+        """[(sub-question, skill or None)]. A query that needs one skill, or none, stays whole. Otherwise it is cut at sentence ends and conjunctions, a
+        clause without evidence of its own goes to one of its neighbours, and neighbours that need the same skill are joined again."""
+        asks = [t.strip() for t in re.findall(r"[^?]*\?+|[^?]+$", q) if t.strip()]
+        if len(asks) > 1:  # several questions in a row: each is routed by itself, one that needs no skill stays with the question before it
+            hits = [self(t) for t in asks]
+            if len({h[0] for h in hits if h}) > 1:
+                parts = []
+                for t, h in zip(asks, hits):
+                    if parts and (not h or set(h) & set(parts[-1][1])):
+                        parts[-1] = [f"{parts[-1][0]} {t}", [n for n in parts[-1][1] if n in h] or parts[-1][1]]
+                    else:
+                        parts.append([t, h])
+                return [(_EDGE.sub("", t), n) for t, h in parts for n in (h or [None])]
+        names = self(q)
+        if len(names) < 2:
+            return [(q, names[0] if names else None)]
+        cuts = [0] + [m.end() for m in _CLAUSE.finditer(q)] + [len(q)]
+        clauses = []  # [text, skill or None]
+        for a, b in zip(cuts, cuts[1:]):
+            e = {n: evidence(self.skills[n], q[a:b]) for n in names}
+            top = max(e.values())
+            own = [n for n in names if e[n] == top] if top else []
+            clauses.append([q[a:b], own[0] if len(own) == 1 else None])
+        if all(n is None for _, n in clauses):
+            return [(q, n) for n in names]
+        self._adopt(clauses)
+        parts = []
+        for text, skill in clauses:
+            if parts and parts[-1][1] == skill:
+                parts[-1][0] += text
+            else:
+                parts.append([text, skill])
+        if {p[1] for p in parts} != set(names):
+            return [(q, n) for n in names]  # not separable: every needed skill sees the whole query
+        return [(_EDGE.sub("", t), n) for t, n in parts]
+
+
+def fit(embed, positives, negatives, dev, terms, C=100.0):
+    """One-vs-rest classifier of one skill. dev: [(text, is_positive)], used only for the thresholds: `hi` lies above 99.5 % of the dev negatives (min 0.5), `lo` at
+    the 2nd percentile of dev positives that carry lexical evidence. terms: dict with strong/weak/namespace/ambiguous."""
+    from sklearn.linear_model import LogisticRegression
+    m = LogisticRegression(C=C, max_iter=2000, class_weight="balanced").fit(embed(positives + negatives), [1] * len(positives) + [0] * len(negatives))
+    p = m.predict_proba(embed([t for t, _ in dev]))[:, 1]
+    no = [x for x, (_, y) in zip(p, dev) if not y]
+    hi = max(0.5, float(np.quantile(no, .995))) if no else 0.5
+    lex = [x for x, (t, y) in zip(p, dev) if y and evidence(terms, t)]
+    lo = min(float(np.percentile(lex, 2)), hi) if lex else hi
+    return dict(terms, coef=[float(x) for x in m.coef_[0]], intercept=float(m.intercept_[0]), hi=hi, lo=lo, embedder={"name": "multilingual-e5-small"})

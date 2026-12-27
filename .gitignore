@@ -1,0 +1,8 @@
+models/
+__pycache__/
+.pytest_cache/
+.venv/
+*.nskill
+*.work/
+*.validation.json
+runsD/
