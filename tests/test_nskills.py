@@ -5,7 +5,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.environ.setdefault("HF_HOME", os.path.join(ROOT, "models", "hf"))
 os.environ["HF_HUB_OFFLINE"] = "1"
 sys.path.insert(0, ROOT)
-from nskills import compiler, context, coverage, decode, nformat, runtime, selector, source, validator
+from nskills import compiler, context, coverage, decode, limits, nformat, runtime, selector, source, validator
 
 VOCAB = 64
 
@@ -133,7 +133,7 @@ def make_skill(path, model, tmp, name, seed, words, base="tiny"):
 def two(tmp_path, tok):
     model = tiny(vocab=len(tok), dtype=torch.bfloat16)
     before = {k: v.clone() for k, v in model.state_dict().items()}
-    rt = runtime.Runtime("tiny", cache=str(tmp_path / "cache"), tok=tok, model=model)
+    rt = runtime.Runtime("tiny", tok=tok, model=model)
     refs = {}
     for name, seed, w in (("one", 1, ["Zorblat"]), ("two", 2, ["Quimbly"])):
         refs[name] = make_skill(str(tmp_path / f"{name}.nskill"), model, tmp_path, name, seed, w)
@@ -145,16 +145,50 @@ def same(model, before):
     return all(torch.equal(v, before[k]) for k, v in model.state_dict().items())
 
 
-def test_activation_equals_peft_merge_and_restores_bits(two):
-    import copy
+def test_activation_equals_peft_and_never_writes_a_weight(two):
     rt, before, refs, _ = two
-    merged = {n: copy.deepcopy(r).merge_and_unload().state_dict() for n, r in refs.items()}
+    ids = torch.arange(5, 25)[None]
+    look = lambda m: m(input_ids=ids).logits.float()
+    plain = look(rt.model)
     for _ in range(3):
         for n in ("one", "two"):
             rt.activate(n)
-            assert same(rt.model, merged[n]) and not same(rt.model, before)
+            assert torch.allclose(look(rt.model), look(refs[n]), atol=.2) and not torch.allclose(look(rt.model), plain, atol=.2)
+            assert same(rt.model, before)
         rt.deactivate()
-        assert same(rt.model, before)
+        assert torch.equal(look(rt.model), plain) and not rt.hooks
+
+
+def test_a_failure_leaves_no_adapter_behind_and_a_refused_package_changes_nothing(two, monkeypatch):
+    rt, before, _, tmp = two
+    look = lambda: rt.model(input_ids=torch.arange(5, 25)[None]).logits
+    plain, real = look(), rt.model.get_submodule
+    calls = []
+    monkeypatch.setattr(rt.model, "get_submodule", lambda n: real(n) if calls.append(n) or len(calls) < 3 else 1 / 0)
+    with pytest.raises(ZeroDivisionError):
+        rt.activate("one")
+    monkeypatch.undo()
+    assert rt.hooks
+    rt.deactivate()
+    assert torch.equal(look(), plain)
+    # same name, broken contents: the installed skill stays as it was
+    old, p = rt.skills["one"], str(tmp / "one.nskill")
+    files = nformat.read_files(p)
+    for bad in ({"adapter/adapter_model.safetensors": b"x" * 40}, {"adapter/adapter_config.json": b'{"peft_type": "LORA", "use_dora": true}'}, {"adapter/adapter_config.json": b"{}"}, {"selector/selector.json": b"{}"}):
+        q = str(tmp / "bad.nskill")
+        nformat.pack(q, nformat.read_manifest(p), {**files, **bad})
+        with pytest.raises(runtime.Incompatible):
+            rt.install(q)
+        assert rt.skills["one"] is old and rt.selector("What is Zorblat?") == ["one"], list(bad)
+
+
+def test_questions_from_several_threads_get_the_answers_they_get_alone(two):
+    from concurrent.futures import ThreadPoolExecutor
+    rt, _, _, _ = two
+    qs = ["What is Zorblat?", "How old is Quimbly?", "What is the capital of France?"] * 4
+    alone = [rt.answer(q, max_new=3)["out"] for q in qs]
+    with ThreadPoolExecutor(4) as pool:
+        assert list(pool.map(lambda q: rt.answer(q, max_new=3)["out"], qs)) == alone
 
 
 def test_general_questions_run_on_the_untouched_base(two):
@@ -287,11 +321,11 @@ def test_txt_to_validated_package(tmp_path, tok, monkeypatch):
     before = {k: v.clone() for k, v in model.state_dict().items()}
     compiler.compile_txt(str(src), out, "zorblat", steps=3, base="qwen", tok=tok, model=model, embed=WordEmbedder(), plane="weights")
     assert list(model.state_dict()) == list(before) and same(model, before)  # compiling leaves the base untouched
-    rt = runtime.Runtime("qwen", cache=str(tmp_path / "cache"), tok=tok, model=model, embed=WordEmbedder())
+    rt = runtime.Runtime("qwen", tok=tok, model=model, embed=WordEmbedder())
     rep = validator.validate(out, rt, cycles=2)
     g = rep["gates"]
     assert g["source_exact"] and g["intact"] and g["damage_refused"] and g["other_base_refused"] and g["base_restored"] and same(model, before)
-    assert not g["selfcheck_ge_80pct"] and not rep["pass"]  # a random model knows nothing, and the validator says so
+    assert not g["answers"] and not rep["pass"]  # a random model knows nothing, and the validator says so
     assert not os.path.exists(out + ".check") and rt.selector("How heavy is Zorblat?") == ["zorblat"]
     assert "Zorblat weighs 14 kilos." in rt.user_text("zorblat", "What does Zorblat weigh?")
 
@@ -382,7 +416,7 @@ def test_context_skill_end_to_end(tmp_path, tok, monkeypatch):
     before = {k: v.clone() for k, v in model.state_dict().items()}
     compiler.compile_txt(str(src), out, "zorblat", base="qwen", tok=tok, model=model, embed=WordEmbedder())
     assert os.path.getsize(out) < 100_000
-    rt = runtime.Runtime("qwen", cache=str(tmp_path / "cache"), tok=tok, model=model, embed=WordEmbedder())
+    rt = runtime.Runtime("qwen", tok=tok, model=model, embed=WordEmbedder())
     rt.gate = rt.detector = None  # both belong to the real model
     rep = validator.validate(out, rt, cycles=2)
     assert rep["gates"]["source_exact"] and rep["gates"]["base_restored"] and rep["gates"]["damage_refused"] and same(model, before)
@@ -410,8 +444,8 @@ def test_skills_that_cannot_answer_stay_silent():
     say = {("q", "a"): None, ("q", "b"): context.NO_ANSWER, ("r", "a"): context.NO_ANSWER, ("r", "b"): context.NO_ANSWER}
     one = lambda q, n, *_: {"q": q, "skill": n, "why": say[q, n], "out": n if say[q, n] is None else "The source does not say."}
     rt = SimpleNamespace(answer_one=one, selector=SimpleNamespace(plan=lambda q: [(q, "b"), (q, "a")]))
-    assert runtime.Runtime.answer(rt, "q")["out"] == "a"
-    assert runtime.Runtime.answer(rt, "r")["out"] == "The source does not say."
+    assert runtime.Runtime._answer(rt, "q", True, 9, None)["out"] == "a"
+    assert runtime.Runtime._answer(rt, "r", True, 9, None)["out"] == "The source does not say."
 
 
 def test_questions_in_a_row_are_routed_one_by_one():
@@ -429,9 +463,11 @@ def test_router_lets_the_detector_read_before_a_pick_counts():
     make = lambda *s, lang="en": {"manifest": {"language": lang}, "docs": {"mode": "compiled", "statements": list(s)}, "index": runtime.SemanticIndex(e, list(s))}
     skills = {"pump": make("The pump runs at 40 bar."), "valve": make("The valve of the pump is red."), "tax": make("Pay before May."), "rules": {"docs": {}, "index": None}}
     holds, small = {("pump", "What bar does the pump run at?")}, [False, False]
-    rt = SimpleNamespace(skills=skills, selector=SimpleNamespace(embedder=lambda: e), accepted=None, _denied=lambda q, n: (n, q) not in holds, everyday=lambda x: small[0], visitor=lambda x, near: small[1], detector=SimpleNamespace(last=-1.0))
-    route = lambda q, picks: runtime.Runtime._holder(rt, q, picks)
-    assert route("What bar does the pump run at?", ["valve"]) == ["pump"] and rt.accepted == ("pump", "What bar does the pump run at?")  # a wrong pick is corrected
+    rt = SimpleNamespace(skills=skills, selector=SimpleNamespace(embedder=lambda: e), accepted={}, _denied=lambda q, n: (n, q) not in holds, everyday=lambda x: small[0], visitor=lambda x, near, slack=0: small[1], detector=SimpleNamespace(last=-1.0))
+    def route(q, picks):
+        rt.accepted = {}
+        return runtime.Runtime._holder(rt, q, picks)
+    assert route("What bar does the pump run at?", ["valve"]) == ["pump"] and list(rt.accepted) == [("pump", "What bar does the pump run at?")]  # a wrong pick is corrected
     assert route("What does the pump cost?", ["tax", "pump"]) == ["pump"]  # nobody holds it: one denial by the nearest pick, not the bare model
     assert route("Hello there", []) == []  # everyday question: the bare model
     assert route("What bar does the pump run at?", ["rules", "valve"]) == ["rules", "pump"]  # skills without a compiled document are not touched
@@ -446,6 +482,67 @@ def test_router_lets_the_detector_read_before_a_pick_counts():
     assert route("Quantos bar para a bomba?", []) == ["bomba"]
     del skills["pump"], skills["valve"], skills["tax"]
     assert route("How many bar at night?", []) == ["bomba"]  # a preference, not a wall
+
+
+def test_every_shop_that_holds_the_answer_gives_it():
+    from types import SimpleNamespace
+    e = WordEmbedder()
+    make = lambda t, lang="en": {"manifest": {"language": lang}, "docs": {"mode": "compiled"}, "index": runtime.SemanticIndex(e, [t])}
+    skills = {"barber": make("A cut takes 40 minutes."), "pets": make("A bath takes two hours."), "tax": make("Pay before May."), "pt": make("It takes um dia.", "pt")}
+    rt = SimpleNamespace(skills=skills, selector=SimpleNamespace(embedder=lambda: e), accepted={}, _denied=lambda q, n: n == "tax", everyday=lambda x: False, visitor=lambda x, near, slack=0: True, detector=SimpleNamespace(last=-5.0))
+    assert set(runtime.Runtime._holder(rt, "How long does it take?", [])) == {"barber", "pets"}  # not the one that holds nothing, nor the one in another language
+    rt = SimpleNamespace(accepted={}, selector=SimpleNamespace(), answer_one=lambda q, n, *_: {"q": q, "skill": n, "why": None, "out": n.upper()})
+    rt.selector.plan = lambda q: rt.accepted.update({("barber", q): -1, ("pets", q): -1}) or [(q, "barber")]
+    assert runtime.Runtime._answer(rt, "How long does it take?", True, 9, None)["out"] == "barber: BARBER\npets: PETS"
+    assert runtime.Runtime._answer(rt, "How long does it take?", True, 9, "pets")["out"] == "PETS"
+
+
+def test_shares_word():
+    boats = ["Lake hire", "Rowing boats cost 12 euros an hour."]
+    assert selector.shares_word("How deep is the lake?", boats) and selector.shares_word("Can six people share a rowing boat?", boats)
+    assert not selector.shares_word("How long does it take to boil an egg?", boats) and not selector.shares_word("What does it cost?", boats)
+
+
+def test_language_of_a_short_text():
+    assert compiler.language("Ateliê da Rosa. A barra custa 20 reais e a entrega é às 17h. Quem paga antes tem desconto.") == "pt"
+    assert compiler.language("The shop opens at 9 am. A repair takes 3 days.") == "en"
+
+
+def test_limits_reads_and_compares_values():
+    v = lambda q: (limits.value(q) or (None, None))[:2]
+    assert [v(q) for q in ("Is it open at 7 pm?", "Abre às 20h30?", "Can I come at noon?", "Can a 12 year old go in?", "Posso trocar depois de 2 semanas?", "Can I get it tomorrow?")] == [("clock", 19), ("clock", 20.5), ("clock", 12), ("time", 12 * 8760), ("time", 336), ("time", 24)]
+    assert [v(q)[0] for q in ("How much are 3 tickets?", "Is it open on Sunday?", "Quanto custa?", "Is it open from 7 pm to 9 pm?", "Can I bring one cake?")] == [None] * 5
+    c = lambda q, r, l="en": limits.compare(q, r, l)
+    shop = "The shop is open from Tuesday to Saturday, from 9 am to 6 pm. On Thursdays it stays open until 8 pm."
+    assert [c(f"Is it open on {t}?", shop)[1] for t in ("Thursday at 7 pm", "Friday at 7 pm", "Friday at 5 pm", "Monday at 10 am", "Thursday at 9 pm")] == [True, False, True, False, False]
+    loja = "A loja abre de terça a sábado, das 9h às 18h. Na quinta fecha às 20h."
+    assert [c(f"Está aberta {t}?", loja, "pt")[1] for t in ("na quinta às 19h", "na sexta às 19h", "na segunda às 10h")] == [True, False, False]
+    assert [c(f"Is the office open on {d} at 11 am?", "The office is open on weekdays from 9 am to 5 pm.")[1] for d in ("Friday", "Saturday")] == [True, False]
+    hours = ["We are open from Monday to Saturday, 10 am to 7 pm.", "On Saturdays we close at 4 pm."]
+    assert [limits.reply(f"Are you open on Saturday at {h}?", hours[1], hours, None, None, "en")[:2] for h in ("2 pm", "5 pm", "9 am")] == ["Ye", "No", "No"]
+    assert [c(f"Tem aula na {d} às 19h30?", "As aulas são na terça e na quinta, das 19h às 20h30.", "pt")[1] for d in ("terça", "quarta")] == [True, False]
+    assert [c(f"Está aberta na {d} às 10h?", "A padaria fecha às 20h e não abre na segunda-feira.", "pt")[1] for d in ("segunda", "terça")] == [False, True]
+    # one bound, worded in the text: the code decides; turned around by the question or not worded: the model does
+    for q, rule, l, yes in (("Can I cancel 8 days before?", "You can cancel up to 5 days before the course.", "en", True), ("Can I cancel 2 days before?", "You can cancel up to 5 days before the course.", "en", False),
+                            ("Can an 18 year old drive?", "Drivers must be at least 16 years old.", "en", True), ("Is it valid after 30 months?", "Vouchers are valid for 24 months.", "en", False),
+                            ("Posso trancar por 5 meses?", "Pode trancar por até 3 meses.", "pt", False), ("Posso entrar às 16h?", "A última entrada é às 15h.", "pt", False),
+                            ("Can a 16 year old train without a coach?", "Children under 14 may only train with a coach.", "en", None), ("Do I have to pay for 3 bags?", "You can bring up to 2 bags.", "en", None)):
+        assert c(q, rule, l)[1] is yes, q
+    for q, rule in (("Can I get a 10 percent discount?", "You get a 10 percent discount up to 5 days before."), ("Do 5 ladders get a discount?", "The deposit is 40% of the price.")):
+        assert limits.reply(q, rule, ["You can cancel for free up to 5 days before.", "The deposit is 40% of the price."], None, None, "en") is None
+    pap = ["Abrimos de segunda a sábado, das 8h às 18h.", "No sábado fechamos às 13h."]
+    assert [limits.reply(f"Está aberta {d} às {h}h?", pap[0], pap, None, None, "pt")[:3] for d, h in (("no sábado", 11), ("no sábado", 15), ("na sexta", 15))] == ["Sim", "Não", "Sim"]
+    sab = ["O ateliê abre de segunda a sexta, das 8h às 17h.", "No sábado fecha às 12h."]
+    assert [limits.reply(f"Está aberto no sábado às {h}h?", sab[0], sab, None, None, "pt")[:3] for h in (11, 14)] == ["Sim", "Não"]
+    # the model may copy only the sentence of that day: the opening hour then comes from the statement before it
+    assert limits.reply("Is it open on Thursday at 7 pm?", "On Thursdays it stays open until 8 pm.", shop.replace(". On", ".|On").split("|"), None, None, "en") == 'Yes. The text says: "On Thursdays it stays open until 8 pm."'
+    assert c("Do quiet hours apply at 6 am?", "Quiet hours are from 10 pm to 7 am.") == ("06:00 is inside 22:00 to 07:00.", True)
+    assert [c(q, "Laptops are not allowed between noon and 2 pm.")[1] for q in ("Can I use my laptop at 1 pm?", "Can I use my laptop at 3 pm?")] == [False, True]
+    assert c("Can a 16 year old go in?", "Children under 14 may only go in with a parent.") == ("16 years is more than 14 years.", None)
+    assert c("Is it covered after 90 days?", "All work has a 60-day warranty.") == ("90 days is more than 60 days.", None)
+    assert c("Can I bring 12 people?", "A ticket costs 9 dollars.")[0] == ""  # nothing to compare with
+    assert limits.source("The shop closes at 6 pm.", ["Bikes cost 9 dollars.", "The shop closes at 6 pm on Mondays."]) == "The shop closes at 6 pm on Mondays."
+    assert limits.source("Dragons sleep at noon.", ["Bikes cost 9 dollars."]) is None
 
 
 def test_question_language():
@@ -469,7 +566,7 @@ def test_a_visitors_question_reaches_the_only_shop_and_others_do_not():
     e = selector.Embedder()
     _, paras, _ = source.read(open(os.path.join(ROOT, "examples", "bike-shop.txt"), encoding="utf-8").read())
     shop = {"manifest": {"language": "en"}, "docs": {"mode": "compiled"}, "index": runtime.SemanticIndex(e, [s for p in paras for s in p])}
-    rt = SimpleNamespace(skills={"shop": shop}, selector=SimpleNamespace(embedder=lambda: e), accepted=None, _denied=lambda q, n: True, everyday=selector.everyday_filter(), visitor=selector.visitor_reader(), detector=SimpleNamespace(last=9.0))
+    rt = SimpleNamespace(skills={"shop": shop}, selector=SimpleNamespace(embedder=lambda: e), accepted={}, _denied=lambda q, n: True, everyday=selector.everyday_filter(), visitor=selector.visitor_reader(), detector=SimpleNamespace(last=9.0))
     route = lambda q: runtime.Runtime._holder(rt, q, [])
     for q in ("Does the shop take credit cards?", "Does the shop sell new bikes?", "Who owns the shop?"):
         assert route(q) == ["shop"], q
@@ -514,3 +611,21 @@ def test_detector_leaves_the_base_alone(tmp_path, tok):
             w.copy_(clean + 0.5 * b[i] @ a[i])
             score += float(m.model(input_ids=torch.cat([full, ids], 1), output_hidden_states=True).hidden_states[1][0, -1] @ head[i])
     assert abs(score - d.last) < 1e-3 and verdict == (d.last > 0)
+
+
+def test_banned_tokens_are_never_written(tok):
+    model = tiny(vocab=len(tok))
+    ids = torch.arange(5, 25)[None]
+    free, _ = decode.generate(model, ids, [-5], 8)
+    out, _ = decode.generate(model, ids, [-5], 8, ban=torch.tensor(sorted(set(free))))
+    assert len(out) == 8 and not set(out) & set(free)
+    rt = runtime.Runtime("tiny", tok=tok, model=model)
+    ban = set(rt._foreign().tolist())
+    enc = lambda t: set(tok(t, add_special_tokens=False)["input_ids"])
+    assert enc("们的书籍") <= ban and not enc("Vocês entregam só no centro, às 13h: não custa R$ 5!") & ban
+
+
+def test_validator_tells_bad_luck_from_a_bad_package():
+    ok = validator.plausible
+    assert ok(16, 20) and ok(13, 20) and not ok(12, 20) and not ok(0, 2)
+    assert ok(0, 0)  # nothing was asked, so nothing speaks against it

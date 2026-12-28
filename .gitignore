@@ -6,3 +6,4 @@ __pycache__/
 *.work/
 *.validation.json
 runsD/
+benchmark/work*/

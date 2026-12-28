@@ -1,0 +1,3804 @@
+[
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b5\\b",
+  "q": "What do members pay?",
+  "arms": {
+   "named": {
+    "out": "Members pay 5 dollars every day.",
+    "s": 1.99,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Members pay 5 dollars every day.",
+    "s": 0.996,
+    "ok": true,
+    "skills": [
+     "cinema"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "row c\\b",
+  "q": "Where are the wheelchair places?",
+  "arms": {
+   "named": {
+    "out": "Wheelchair places are in row C.",
+    "s": 0.41,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Wheelchair places are in row C.",
+    "s": 0.853,
+    "ok": true,
+    "skills": [
+     "cinema"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b6\\b",
+  "q": "How much is a ticket on a Monday?",
+  "arms": {
+   "named": {
+    "out": "6 dollars",
+    "s": 0.368,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "6 dollars",
+    "s": 0.74,
+    "ok": true,
+    "skills": [
+     "cinema"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b220\\b",
+  "q": "What does it cost to hire the hall?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.104,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.575,
+    "ok": false,
+    "skills": [
+     "cinema"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can we hire the hall for a party of 45?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"The hall can be hired for private parties of 30 people or more.\"",
+    "s": 0.814,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"The hall can be hired for private parties of 30 people or more.\"",
+    "s": 1.924,
+    "ok": true,
+    "skills": [
+     "cinema"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Will you let me in if the film has been running for 5 minutes?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"Nobody is let in once a film has been running for 15 minutes.\"",
+    "s": 0.866,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"Nobody is let in once a film has been running for 15 minutes.\"",
+    "s": 1.888,
+    "ok": true,
+    "skills": [
+     "cinema"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Would 70 people fit in the hall?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"The hall seats 84 people.\"",
+    "s": 1.448,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"The hall seats 84 people.\"",
+    "s": 2.467,
+    "ok": true,
+    "skills": [
+     "cinema"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can we hire the hall for a party of 12?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"The hall can be hired for private parties of 30 people or more.\"",
+    "s": 0.744,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"The hall can be hired for private parties of 30 people or more.\"",
+    "s": 1.684,
+    "ok": true,
+    "skills": [
+     "cinema"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Will you let me in if the film has been running for 25 minutes?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"Nobody is let in once a film has been running for 15 minutes.\"",
+    "s": 0.764,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"Nobody is let in once a film has been running for 15 minutes.\"",
+    "s": 1.711,
+    "ok": true,
+    "skills": [
+     "cinema"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Would 100 people fit in the hall?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"The hall seats 84 people.\"",
+    "s": 0.768,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"The hall seats 84 people.\"",
+    "s": 1.736,
+    "ok": true,
+    "skills": [
+     "cinema"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Which film is on tonight?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.578,
+    "ok": true,
+    "skills": [
+     "cinema"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you sell popcorn?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.101,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.539,
+    "ok": true,
+    "skills": [
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Is there a car park next to the cinema?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.123,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.553,
+    "ok": true,
+    "skills": [
+     "farm"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cinema",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "How big is the screen?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.111,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.529,
+    "ok": true,
+    "skills": [
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "september",
+  "q": "When are the apples ready?",
+  "arms": {
+   "named": {
+    "out": "Apples are ready in September.",
+    "s": 0.773,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Apples are ready in September.",
+    "s": 1.017,
+    "ok": true,
+    "skills": [
+     "farm"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b4\\b",
+  "q": "What do strawberries cost?",
+  "arms": {
+   "named": {
+    "out": "Strawberries cost 4 dollars per kilo.",
+    "s": 0.512,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Strawberries cost 4 dollars per kilo.",
+    "s": 0.828,
+    "ok": true,
+    "skills": [
+     "farm"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b40\\b",
+  "q": "How long is the tractor tour?",
+  "arms": {
+   "named": {
+    "out": "40 minutes",
+    "s": 0.504,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "40 minutes",
+    "s": 0.735,
+    "ok": true,
+    "skills": [
+     "farm"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "car",
+  "q": "Where does my dog have to stay?",
+  "arms": {
+   "named": {
+    "out": "Your dog must stay in the car.",
+    "s": 0.544,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Your dog must stay in the car.",
+    "s": 0.903,
+    "ok": true,
+    "skills": [
+     "farm"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "May I pick 7 kilos?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"Each visitor may pick no more than 10 kilos.\"",
+    "s": 1.247,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"Each visitor may pick no more than 10 kilos.\"",
+    "s": 2.216,
+    "ok": true,
+    "skills": [
+     "farm"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Are you open on Friday at 10 am?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"The gate opens at 8 am and we lock it at 6 pm.\"",
+    "s": 0.783,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"We are open from Monday to Saturday, 10 am to 7 pm.\" / Yes. The text says: \"The office is open on weekdays from 9 am to 5 pm.\" / Yes. The text says: \"The gate opens at 8 am and we lock it at 6 pm.\"",
+    "s": 2.267,
+    "ok": true,
+    "skills": [
+     "repair",
+     "storage",
+     "farm"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can we do a tractor tour with 8 people?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"Tractor tours last 40 minutes and need a minimum of 6 people.\"",
+    "s": 0.739,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"Tractor tours last 40 minutes and need a minimum of 6 people.\"",
+    "s": 1.652,
+    "ok": true,
+    "skills": [
+     "farm"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "May I pick 15 kilos?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"Each visitor may pick no more than 10 kilos.\"",
+    "s": 0.547,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"Each visitor may pick no more than 10 kilos.\"",
+    "s": 1.418,
+    "ok": true,
+    "skills": [
+     "farm"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Are you open on Tuesday at 10 am?",
+  "arms": {
+   "named": {
+    "out": "No, you are closed on Tuesdays. The gate opens at 8 am.",
+    "s": 0.976,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, you are closed on Tuesdays. The gate opens at 8 am. / Yes. The text says: \"We are open from Monday to Saturday, 10 am to 7 pm.\" / Yes. The text says: \"The office is open on weekdays from 9 am to 5 pm.\"",
+    "s": 2.43,
+    "ok": true,
+    "skills": [
+     "farm",
+     "repair",
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can we do a tractor tour with 4 people?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"Tractor tours last 40 minutes and need a minimum of 6 people.\"",
+    "s": 0.793,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"Tractor tours last 40 minutes and need a minimum of 6 people.\"",
+    "s": 1.688,
+    "ok": true,
+    "skills": [
+     "farm"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you grow cherries?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.09,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, I do not grow cherries. I am Qwen, a large language model created by Alibaba Cloud. I do not have the capability to grow plants or produce fruits. However, I can provide you with information about cherries if you're interested!",
+    "s": 3.759,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Who owns the farm?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.094,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.499,
+    "ok": true,
+    "skills": [
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Is there a toilet at the farm?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.09,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.489,
+    "ok": true,
+    "skills": [
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "farm",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I buy eggs?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.095,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.477,
+    "ok": true,
+    "skills": [
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b95\\b",
+  "q": "What does a large unit cost?",
+  "arms": {
+   "named": {
+    "out": "95 dollars a month.",
+    "s": 0.4,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "95 dollars a month.",
+    "s": 0.727,
+    "ok": true,
+    "skills": [
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b(1|one)\\b",
+  "q": "What is the shortest rental?",
+  "arms": {
+   "named": {
+    "out": "The shortest rental is 1 month.",
+    "s": 0.4,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The shortest rental is 1 month.",
+    "s": 0.69,
+    "ok": true,
+    "skills": [
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\bno\\b|not|forbidden",
+  "q": "May I store gas bottles?",
+  "arms": {
+   "named": {
+    "out": "No, gas bottles may not be stored.",
+    "s": 0.647,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, gas bottles may not be stored.",
+    "s": 0.941,
+    "ok": true,
+    "skills": [
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "yes|own alarm|every unit|each unit",
+  "q": "Does each unit have an alarm?",
+  "arms": {
+   "named": {
+    "out": "Yes, each unit has an alarm.",
+    "s": 0.776,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, each unit has an alarm.",
+    "s": 1.02,
+    "ok": true,
+    "skills": [
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I get to my unit at 10 pm?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"You can reach your unit from 6 am to 11 pm.\"",
+    "s": 0.337,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"You can reach your unit from 6 am to 11 pm.\" / No. The text says: \"We are open from Monday to Saturday, 10 am to 7 pm.\"",
+    "s": 1.653,
+    "ok": true,
+    "skills": [
+     "storage",
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can the lift take 500 kilos?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"The lift carries up to 800 kilos.\"",
+    "s": 0.463,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"The lift carries up to 800 kilos.\"",
+    "s": 1.407,
+    "ok": true,
+    "skills": [
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Is the office open on Wednesday at 4 pm?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"The office is open on weekdays from 9 am to 5 pm.\"",
+    "s": 0.441,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"The office is open on weekdays from 9 am to 5 pm.\" / Yes. The text says: \"We are open from Monday to Saturday, 10 am to 7 pm.\"",
+    "s": 1.799,
+    "ok": true,
+    "skills": [
+     "storage",
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I get to my unit at 4 am?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"You can reach your unit from 6 am to 11 pm.\"",
+    "s": 0.426,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"You can reach your unit from 6 am to 11 pm.\" / No. The text says: \"We are open from Monday to Saturday, 10 am to 7 pm.\"",
+    "s": 2.347,
+    "ok": true,
+    "skills": [
+     "storage",
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can the lift take 1000 kilos?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"The lift carries up to 800 kilos.\"",
+    "s": 0.47,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"The lift carries up to 800 kilos.\"",
+    "s": 1.451,
+    "ok": true,
+    "skills": [
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Is the office open on Saturday at 11 am?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"The office is open on weekdays from 9 am to 5 pm.\"",
+    "s": 0.601,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"The office is open on weekdays from 9 am to 5 pm.\" / Yes. The text says: \"On Saturdays we close at 4 pm.\"",
+    "s": 1.655,
+    "ok": true,
+    "skills": [
+     "storage",
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you rent out vans?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.107,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.528,
+    "ok": true,
+    "skills": [
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "How wide is a small unit?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.098,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The term \"small unit\" can refer to different things depending on the context. Here are a few common interpretations:\n\n1. **Military Context**: In military terms, a \"small unit\" typically refers to a small group of soldiers or a team, such as a squad or platoon. The width of a small unit in this context is not a specific measurement but rather a group of soldiers working together.\n\n2. **Organizational Structure**: In organizational terms, a \"small unit\" might refer to a small department or team within an organization. The width of such a unit can vary depending on the size and structure of the organization.\n\n3. **Data Structure**: In computer science, a \"small unit\" could refer to a small data structure or a small part of a larger data structure. The width of such a unit would depend on the specific data structure and its definition.\n\nIf you have a specific context in mind, please provide more details, and I",
+    "s": 12.073,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Is my furniture insured?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.103,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.527,
+    "ok": true,
+    "skills": [
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "storage",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Is there a shelf in the units?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.114,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.55,
+    "ok": true,
+    "skills": [
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b29\\b",
+  "q": "How warm is the water?",
+  "arms": {
+   "named": {
+    "out": "The water is 29 degrees.",
+    "s": 0.486,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The water is 29 degrees.",
+    "s": 0.765,
+    "ok": true,
+    "skills": [
+     "swim"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "thursday",
+  "q": "When do adults have lessons?",
+  "arms": {
+   "named": {
+    "out": "Adults have lessons on Thursday evenings.",
+    "s": 0.408,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Adults have lessons on Thursday evenings.",
+    "s": 0.722,
+    "ok": true,
+    "skills": [
+     "swim"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b150\\b",
+  "q": "What do 10 lessons cost?",
+  "arms": {
+   "named": {
+    "out": "10 lessons cost 150 dollars.",
+    "s": 0.612,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "10 lessons cost 150 dollars.",
+    "s": 0.984,
+    "ok": true,
+    "skills": [
+     "swim"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "cap",
+  "q": "What do I have to wear?",
+  "arms": {
+   "named": {
+    "out": "You have to wear a swimming cap.",
+    "s": 0.567,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "You have to wear a swimming cap.",
+    "s": 1.024,
+    "ok": true,
+    "skills": [
+     "swim"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can my 6 year old take lessons?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"We teach children from the age of 4.\"",
+    "s": 0.731,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"We teach children from the age of 4.\"",
+    "s": 1.677,
+    "ok": true,
+    "skills": [
+     "swim"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I move my lesson 20 hours before it starts?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"A lesson can be moved until 12 hours before it starts.\"",
+    "s": 0.471,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"A lesson can be moved until 12 hours before it starts.\"",
+    "s": 1.454,
+    "ok": true,
+    "skills": [
+     "swim"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Could 5 swimmers form a group?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"Groups have 6 swimmers at most.\"",
+    "s": 0.766,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"Groups have 6 swimmers at most.\"",
+    "s": 0.855,
+    "ok": true,
+    "skills": [
+     "swim"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can my 2 year old take lessons?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.296,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 1.52,
+    "ok": false,
+    "skills": [
+     "swim"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I move my lesson 3 hours before it starts?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"A lesson can be moved until 12 hours before it starts.\"",
+    "s": 0.441,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"A lesson can be moved until 12 hours before it starts.\"",
+    "s": 1.315,
+    "ok": true,
+    "skills": [
+     "swim"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Could 9 swimmers form a group?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"Groups have 6 swimmers at most.\"",
+    "s": 0.741,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"Groups have 6 swimmers at most.\"",
+    "s": 0.738,
+    "ok": true,
+    "skills": [
+     "swim"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you have a sauna?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.101,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.502,
+    "ok": true,
+    "skills": [
+     "farm"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "What is the teacher called?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.1,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "In English, the teacher is called \"teacher.\" If you need information in another language, please let me know!",
+    "s": 2.051,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you teach diving?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.093,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.519,
+    "ok": true,
+    "skills": [
+     "swim"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "swim",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I rent a towel?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.096,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.504,
+    "ok": true,
+    "skills": [
+     "storage"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b40\\b",
+  "q": "How much is a new battery?",
+  "arms": {
+   "named": {
+    "out": "A new battery costs 40 dollars.",
+    "s": 0.681,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A new battery costs 40 dollars.",
+    "s": 0.987,
+    "ok": true,
+    "skills": [
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b(2|two)\\b",
+  "q": "How long does a new screen take?",
+  "arms": {
+   "named": {
+    "out": "2 hours",
+    "s": 0.34,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "2 hours",
+    "s": 0.688,
+    "ok": true,
+    "skills": [
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\bno\\b|not",
+  "q": "Do you guarantee water damage?",
+  "arms": {
+   "named": {
+    "out": "Yes, you do not get a guarantee for water damage.",
+    "s": 0.951,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, you do not get a guarantee for water damage.",
+    "s": 1.332,
+    "ok": true,
+    "skills": [
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "copy|back",
+  "q": "What should I do before I come?",
+  "arms": {
+   "named": {
+    "out": "Make a copy of your data before you come.",
+    "s": 0.396,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Make a copy of your data before you come.",
+    "s": 0.742,
+    "ok": true,
+    "skills": [
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Are you open on Saturday at 2 pm?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"On Saturdays we close at 4 pm.\"",
+    "s": 0.437,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"On Saturdays we close at 4 pm.\"",
+    "s": 1.533,
+    "ok": true,
+    "skills": [
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Is my repair still guaranteed after 4 months?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"We guarantee our repairs for 6 months.\"",
+    "s": 0.722,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"We guarantee our repairs for 6 months.\"",
+    "s": 1.689,
+    "ok": true,
+    "skills": [
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Are you open on Tuesday at 6 pm?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"We are open from Monday to Saturday, 10 am to 7 pm.\"",
+    "s": 0.436,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, you are closed on Tuesdays. The gate locks at 6 pm. / No. The text says: \"The office is open on weekdays from 9 am to 5 pm.\" / Yes. The text says: \"We are open from Monday to Saturday, 10 am to 7 pm.\" / Yes. The text says: \"The first film starts at 2 pm and the last one at 9 pm.\"",
+    "s": 3.187,
+    "ok": true,
+    "skills": [
+     "farm",
+     "storage",
+     "repair",
+     "cinema"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Are you open on Saturday at 5 pm?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"On Saturdays we close at 4 pm.\"",
+    "s": 0.454,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"On Saturdays we close at 4 pm.\" / No. The text says: \"The gate opens at 8 am and we lock it at 6 pm.\"",
+    "s": 2.114,
+    "ok": true,
+    "skills": [
+     "repair",
+     "farm"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Is my repair still guaranteed after 8 months?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"We guarantee our repairs for 6 months.\"",
+    "s": 0.714,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"We guarantee our repairs for 6 months.\"",
+    "s": 1.638,
+    "ok": true,
+    "skills": [
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Are you open on Sunday at 1 pm?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"We are open from Monday to Saturday, 10 am to 7 pm.\"",
+    "s": 0.502,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"We are open from Monday to Saturday, 10 am to 7 pm.\" / Yes. The text says: \"The gate opens at 8 am and we lock it at 6 pm.\"",
+    "s": 1.833,
+    "ok": true,
+    "skills": [
+     "repair",
+     "farm"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you buy old phones?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.543,
+    "ok": true,
+    "skills": [
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can you unlock a stolen phone?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "I'm sorry, but I am an artificial intelligence and do not have the capability to physically interact with the world or perform actions outside of my digital environment. Therefore, I cannot unlock a stolen phone. \n\nIf you suspect that your phone has been stolen, I recommend contacting local law enforcement or authorized service providers to report the theft and seek assistance. They can provide guidance on how to recover your device and protect your personal information.",
+    "s": 5.781,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you repair laptops?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.109,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.519,
+    "ok": true,
+    "skills": [
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "repair",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Who will repair my phone?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.094,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.509,
+    "ok": true,
+    "skills": [
+     "repair"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b140\\b",
+  "q": "Quanto custa o quarto de solteiro?",
+  "arms": {
+   "named": {
+    "out": "210",
+    "s": 0.413,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "210",
+    "s": 0.673,
+    "ok": false,
+    "skills": [
+     "pousada"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\bnão\\b|proibid",
+  "q": "Posso fumar no quarto?",
+  "arms": {
+   "named": {
+    "out": "Não, fumar nos quartos é proibido.",
+    "s": 0.758,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não, fumar nos quartos é proibido.",
+    "s": 1.084,
+    "ok": true,
+    "skills": [
+     "pousada"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "ventilador",
+  "q": "O que tem em todos os quartos?",
+  "arms": {
+   "named": {
+    "out": "Todos os quartos têm ventilador.",
+    "s": 0.588,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Todos os quartos têm ventilador.",
+    "s": 1.05,
+    "ok": true,
+    "skills": [
+     "pousada"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b7",
+  "q": "Que horas é servido o café da manhã?",
+  "arms": {
+   "named": {
+    "out": "O café da manhã é servido das 7h às 10h.",
+    "s": 0.401,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O café da manhã é servido das 7h às 10h.",
+    "s": 0.756,
+    "ok": true,
+    "skills": [
+     "pousada"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Posso levar um cachorro de 8 quilos?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Aceitamos cães de até 12 quilos.\"",
+    "s": 1.372,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Aceitamos cães de até 12 quilos.\"",
+    "s": 2.422,
+    "ok": true,
+    "skills": [
+     "pousada"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Dá para tomar café da manhã às 9h?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"O café da manhã é servido das 7h às 10h.\"",
+    "s": 0.463,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"O café da manhã é servido das 7h às 10h.\" / Sim. O texto diz: \"Funcionamos todos os dias, das 7h às 21h.\"",
+    "s": 2.42,
+    "ok": true,
+    "skills": [
+     "pousada",
+     "lavanderia"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Cabem 3 pessoas em um quarto?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Cada quarto recebe no máximo 3 pessoas.\"",
+    "s": 0.348,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Cada quarto recebe no máximo 3 pessoas.\"",
+    "s": 1.257,
+    "ok": true,
+    "skills": [
+     "pousada"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Posso levar um cachorro de 20 quilos?",
+  "arms": {
+   "named": {
+    "out": "Não, cachorros com mais de 12 quilos não são aceitos.",
+    "s": 2.053,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não, cachorros com mais de 12 quilos não são aceitos.",
+    "s": 2.867,
+    "ok": true,
+    "skills": [
+     "pousada"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Dá para tomar café da manhã às 11h?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"O café da manhã é servido das 7h às 10h.\"",
+    "s": 0.446,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"O café da manhã é servido das 7h às 10h.\" / Sim. O texto diz: \"Funcionamos todos os dias, das 7h às 21h.\"",
+    "s": 2.288,
+    "ok": true,
+    "skills": [
+     "pousada",
+     "lavanderia"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Cabem 5 pessoas em um quarto?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"Cada quarto recebe no máximo 3 pessoas.\"",
+    "s": 1.536,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"Cada quarto recebe no máximo 3 pessoas.\"",
+    "s": 2.39,
+    "ok": true,
+    "skills": [
+     "pousada"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "A pousada tem piscina?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.092,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.486,
+    "ok": true,
+    "skills": [
+     "pousada"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Quantos quartos existem?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.106,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.507,
+    "ok": true,
+    "skills": [
+     "pousada"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Os quartos têm cofre?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.095,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.571,
+    "ok": true,
+    "skills": [
+     "pousada"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "pousada",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês buscam hóspedes na rodoviária?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.108,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.59,
+    "ok": true,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b2\\b|dois",
+  "q": "Quanto custa a cópia colorida?",
+  "arms": {
+   "named": {
+    "out": "2 reais",
+    "s": 0.443,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "2 reais",
+    "s": 0.686,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b1\\b|uma",
+  "q": "Em quanto tempo fica pronta a encadernação?",
+  "arms": {
+   "named": {
+    "out": "A encadernação fica pronta em 1 hora.",
+    "s": 0.721,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A encadernação fica pronta em 1 hora.",
+    "s": 0.931,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "centro",
+  "q": "Onde vocês entregam?",
+  "arms": {
+   "named": {
+    "out": "Vocêsgem entregas apenas no centro.",
+    "s": 0.905,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Vocêsgem entregas apenas no centro.",
+    "s": 1.344,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "nota",
+  "q": "O que preciso levar para trocar um produto?",
+  "arms": {
+   "named": {
+    "out": "Você precisa levar a nota fiscal para trocar um produto.",
+    "s": 0.797,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Você precisa levar a nota fiscal para trocar um produto.",
+    "s": 1.164,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Ainda posso trocar um produto depois de 10 dias?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Trocamos produtos em até 15 dias, com a nota fiscal.\"",
+    "s": 0.672,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Trocamos produtos em até 15 dias, com a nota fiscal.\"",
+    "s": 1.684,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Vocês entregam um pedido de 80 reais?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"O pedido mínimo para entrega é de 60 reais.\"",
+    "s": 1.755,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"O pedido mínimo para entrega é de 60 reais.\"",
+    "s": 2.459,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "A papelaria está aberta no sábado às 11h?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"No sábado fechamos às 13h.\"",
+    "s": 0.532,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"No sábado fechamos às 13h.\"",
+    "s": 1.459,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Ainda posso trocar um produto depois de 20 dias?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"Trocamos produtos em até 15 dias, com a nota fiscal.\"",
+    "s": 0.622,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"Trocamos produtos em até 15 dias, com a nota fiscal.\"",
+    "s": 0.629,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Vocês entregam um pedido de 30 reais?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"O pedido mínimo para entrega é de 60 reais.\"",
+    "s": 1.437,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"O pedido mínimo para entrega é de 60 reais.\"",
+    "s": 2.371,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "A papelaria está aberta no sábado às 15h?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"No sábado fechamos às 13h.\"",
+    "s": 1.832,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"No sábado fechamos às 13h.\"",
+    "s": 2.967,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês vendem mochilas?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.093,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.561,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Dá para imprimir foto?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.095,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.503,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Qual é o telefone da loja?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.102,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.502,
+    "ok": true,
+    "skills": [
+     "futebol"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "papelaria",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês contratam estagiários?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.499,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b40\\b",
+  "q": "Quanto custa lavar um edredom?",
+  "arms": {
+   "named": {
+    "out": "Um edredom custa 40 reais.",
+    "s": 0.403,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Um edredom custa 40 reais.",
+    "s": 0.761,
+    "ok": true,
+    "skills": [
+     "lavanderia"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b4\\b|quatro",
+  "q": "Quanto tempo leva o serviço expresso?",
+  "arms": {
+   "named": {
+    "out": "O serviço expresso leva 4 horas.",
+    "s": 0.434,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O serviço expresso leva 4 horas.",
+    "s": 0.709,
+    "ok": true,
+    "skills": [
+     "lavanderia"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\bnão\\b",
+  "q": "Vocês lavam jaqueta de couro?",
+  "arms": {
+   "named": {
+    "out": "Não, jaqueta de couro não é lavada.",
+    "s": 0.86,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não, jaqueta de couro não é lavada.",
+    "s": 1.114,
+    "ok": true,
+    "skills": [
+     "lavanderia"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\bnão\\b|incluíd",
+  "q": "Preciso levar sabão?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.106,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.493,
+    "ok": false,
+    "skills": [
+     "lavanderia"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Posso pôr 6 quilos em um cesto?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Cada cesto leva até 8 quilos.\"",
+    "s": 1.503,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Cada cesto leva até 8 quilos.\"",
+    "s": 2.239,
+    "ok": true,
+    "skills": [
+     "lavanderia"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Vocês estão abertos na quarta às 20h30?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"As máquinas de autoatendimento param às 20h.\"",
+    "s": 1.976,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não, vocês não estão abertos na quarta-feira. O viveiro fecha às 16h. / Não, as reservas no horário solicitado não estão disponíveis. As últimas reservas começam às 23h, conforme mencionado nos detalhes. / Sim. O texto diz: \"As máquinas de autoatendimento param às 20h.\" / Sim. O texto diz: \"A recepção fecha às 22h.\"",
+    "s": 8.461,
+    "ok": true,
+    "skills": [
+     "viveiro",
+     "futebol",
+     "lavanderia",
+     "pousada"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Está aberto no domingo às 9h?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.294,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"O viveiro abre às 7h e fecha às 16h.\"",
+    "s": 2.974,
+    "ok": false,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Posso pôr 11 quilos em um cesto?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"Cada cesto leva até 8 quilos.\"",
+    "s": 1.413,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"Cada cesto leva até 8 quilos.\"",
+    "s": 2.363,
+    "ok": true,
+    "skills": [
+     "lavanderia"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Vocês estão abertos na quarta às 22h?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"Funcionamos todos os dias, das 7h às 21h.\"",
+    "s": 1.769,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não, vocês não estão abertos na quarta-feira. O viveiro fecha às 16h. / Não. O texto diz: \"A recepção fecha às 22h.\" / Sim. O texto diz: \"A arena abre às 9h e fecha à meia-noite.\" / Não. O texto diz: \"Funcionamos todos os dias, das 7h às 21h.\"",
+    "s": 4.733,
+    "ok": true,
+    "skills": [
+     "viveiro",
+     "pousada",
+     "futebol",
+     "lavanderia"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Está aberto no domingo às 6h?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.279,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"O viveiro abre às 7h e fecha às 16h.\"",
+    "s": 2.501,
+    "ok": false,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês consertam roupa rasgada?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.094,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.511,
+    "ok": true,
+    "skills": [
+     "lavanderia"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês tingem roupa?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.107,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.504,
+    "ok": true,
+    "skills": [
+     "lavanderia"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Que marca de sabão vocês usam?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.098,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.518,
+    "ok": true,
+    "skills": [
+     "lavanderia"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "lavanderia",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês passam camisa?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.091,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.499,
+    "ok": true,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b9\\b",
+  "q": "Quanto custa uma suculenta?",
+  "arms": {
+   "named": {
+    "out": "Uma suculenta custa 9 reais.",
+    "s": 0.783,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Uma suculenta custa 9 reais.",
+    "s": 1.121,
+    "ok": true,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "agosto",
+  "q": "Quando as orquídeas dão flor?",
+  "arms": {
+   "named": {
+    "out": "As orquídeas dão flor em agosto.",
+    "s": 0.614,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "As orquídeas dão flor em agosto.",
+    "s": 0.921,
+    "ok": true,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "sombra",
+  "q": "Do que as samambaias precisam?",
+  "arms": {
+   "named": {
+    "out": "As samambaias precisam de sombra.",
+    "s": 0.403,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "As samambaias precisam de sombra.",
+    "s": 0.751,
+    "ok": true,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "duas|\\b2\\b",
+  "q": "Quantas vezes por ano devo adubar as árvores?",
+  "arms": {
+   "named": {
+    "out": "Adubo as árvores duas vezes por ano.",
+    "s": 0.754,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Adubo as árvores duas vezes por ano.",
+    "s": 0.983,
+    "ok": true,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "O viveiro está aberto na sexta às 10h?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"O viveiro abre às 7h e fecha às 16h.\"",
+    "s": 1.545,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"O viveiro abre às 7h e fecha às 16h.\"",
+    "s": 2.626,
+    "ok": true,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Posso levar uma turma de 20 alunos?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Grupos escolares têm no máximo 25 alunos.\"",
+    "s": 1.831,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Grupos escolares têm no máximo 25 alunos.\"",
+    "s": 2.861,
+    "ok": true,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Minha muda morreu depois de 12 dias, vocês trocam?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Trocamos mudas que morrerem em até 30 dias.\"",
+    "s": 1.525,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Trocamos mudas que morrerem em até 30 dias.\" / Sim. O texto diz: \"Trocamos produtos em até 15 dias, com a nota fiscal.\"",
+    "s": 2.89,
+    "ok": true,
+    "skills": [
+     "viveiro",
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "O viveiro está aberto na quarta às 10h?",
+  "arms": {
+   "named": {
+    "out": "No, the viveiro is closed on Thursday. It opens at 7:00 and closes at 16:00.",
+    "s": 3.2,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, the viveiro is closed on Thursday. It opens at 7:00 and closes at 16:00.",
+    "s": 3.958,
+    "ok": true,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Posso levar uma turma de 40 alunos?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"Grupos escolares têm no máximo 25 alunos.\"",
+    "s": 1.225,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"Grupos escolares têm no máximo 25 alunos.\"",
+    "s": 2.167,
+    "ok": true,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Minha muda morreu depois de 50 dias, vocês trocam?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"Trocamos mudas que morrerem em até 30 dias.\"",
+    "s": 2.919,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"Trocamos mudas que morrerem em até 30 dias.\"",
+    "s": 3.555,
+    "ok": true,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês vendem terra adubada?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.1,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.507,
+    "ok": true,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Quem fundou o viveiro?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Desculpe, mas você não especificou qual viveiro você está perguntando sobre. Eu preciso saber qual viveiro específico você está se referindo para poder fornecer informações precisas sobre quem o fundou.",
+    "s": 3.384,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês fazem jardinagem em casa?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.116,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.5,
+    "ok": true,
+    "skills": [
+     "viveiro"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "viveiro",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Tem planta carnívora?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.088,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, existem várias espécies de plantas que são carnívoras. Elas são conhecidas por capturar e digerir pequenos animais para obter nutrientes ricos em proteínas que são difíceis de encontrar na terra. Algumas das plantas carnívoras mais conhecidas incluem:\n\n1. Sarracénias (carnívoras do gênero Sarracénia)\n2. Pinguinos (carnívoras do gênero Pinguino)\n3. Pinguinos (carnívoras do gênero Pinguino)\n4. Pinguinos (carnívoras do gênero Pinguino)\n5. Pinguinos (carnívoras do gênero Pinguino)\n6. Pinguinos (carnívoras do gênero Pinguino)\n7. P",
+    "s": 7.736,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b50\\b",
+  "q": "De quanto é o sinal para reservar a quadra?",
+  "arms": {
+   "named": {
+    "out": "O sinal para reservar a quadra custa 50 reais.",
+    "s": 0.681,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O sinal para reservar a quadra custa 50 reais.",
+    "s": 0.935,
+    "ok": true,
+    "skills": [
+     "futebol"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b160\\b",
+  "q": "Quanto custa a quadra à noite?",
+  "arms": {
+   "named": {
+    "out": "160 reais",
+    "s": 0.335,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "160 reais",
+    "s": 0.639,
+    "ok": true,
+    "skills": [
+     "futebol"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "chuteira|society",
+  "q": "Que calçado é obrigatório?",
+  "arms": {
+   "named": {
+    "out": "É obrigatório usar chuteira society.",
+    "s": 0.386,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "É obrigatório usar chuteira society.",
+    "s": 0.75,
+    "ok": true,
+    "skills": [
+     "futebol"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "churrasqueira",
+  "q": "O que tem no salão de festas?",
+  "arms": {
+   "named": {
+    "out": "No salão de festas, além de um churrasqueira, também tem capacidade para até 60 convidados.",
+    "s": 1.645,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No salão de festas, além de um churrasqueira, também tem capacidade para até 60 convidados.",
+    "s": 1.932,
+    "ok": true,
+    "skills": [
+     "futebol"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Podemos jogar com 12 pessoas na quadra?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Jogam no máximo 14 pessoas por quadra.\"",
+    "s": 0.369,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Jogam no máximo 14 pessoas por quadra.\"",
+    "s": 1.267,
+    "ok": true,
+    "skills": [
+     "futebol"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "A arena está aberta na terça às 22h?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.288,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 1.504,
+    "ok": false,
+    "skills": [
+     "futebol"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Cabem 50 convidados no salão?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"O salão de festas recebe até 60 convidados e tem churrasqueira.\"",
+    "s": 0.754,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"O salão de festas recebe até 60 convidados e tem churrasqueira.\"",
+    "s": 1.615,
+    "ok": true,
+    "skills": [
+     "futebol"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Podemos jogar com 18 pessoas na quadra?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"Jogam no máximo 14 pessoas por quadra.\"",
+    "s": 0.543,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"Jogam no máximo 14 pessoas por quadra.\"",
+    "s": 1.441,
+    "ok": true,
+    "skills": [
+     "futebol"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "A arena está aberta na terça às 8h?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.289,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 1.479,
+    "ok": false,
+    "skills": [
+     "futebol"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Cabem 90 convidados no salão?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"O salão de festas recebe até 60 convidados e tem churrasqueira.\"",
+    "s": 0.738,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"O salão de festas recebe até 60 convidados e tem churrasqueira.\"",
+    "s": 1.737,
+    "ok": true,
+    "skills": [
+     "futebol"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Tem vestiário com chuveiro?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.093,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.511,
+    "ok": true,
+    "skills": [
+     "pousada"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês têm escolinha para crianças?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.092,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.53,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "A quadra é coberta?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.094,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.511,
+    "ok": true,
+    "skills": [
+     "futebol"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "futebol",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vende cerveja no local?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.094,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.493,
+    "ok": true,
+    "skills": [
+     "papelaria"
+    ]
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Which river runs through Budapest?",
+  "arms": {
+   "unnamed": {
+    "out": "The river that runs through Budapest is the Danube. Budapest is situated along the banks of the Danube, and the river plays a significant role in the city's geography and history.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Tell me a short joke.",
+  "arms": {
+   "unnamed": {
+    "out": "Sure! Here's a short joke for you:\n\nWhy don't scientists trust atoms?\n\nBecause they make up everything!",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "How do I keep basil alive on a balcony?",
+  "arms": {
+   "unnamed": {
+    "out": "Keeping basil alive on a balcony can be a delightful experience, but it requires some care and attention. Here are some tips to help you keep your basil thriving:\n\n### 1. **Choose the Right Pot**\n   - **Size:** Basil plants need at least a 10-12 inch pot to grow well. Ensure the pot has good drainage holes to prevent waterlogging.\n   - **Material:** Use a pot with a wide base to provide ample space for roots to grow. Clay pots are great as they allow for good air circulation and drainage.\n\n### 2. **Sunlight**\n   - **Location:** Basil thrives in full sun, ideally 6-8 hours of direct sunlight per day. If you live in a balcony with limited sunlight, consider using a grow light.\n   - **Shade:** If your balcony gets too much direct sun, consider using a sheer curtain or a small shade structure to provide some shade.\n\n### ",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Who sculpted The Thinker?",
+  "arms": {
+   "unnamed": {
+    "out": "The Thinker, also known as Thinker in Thought or Thinker in Meditation, was originally created by the French sculptor Auguste Rodin (1840-1917). It is one of Rodin's most famous works and is considered one of the most reproduced artistic works in the world. The sculpture is a bronze cast that Rodin created in 1902, based on a 1900 marble version.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What is 15 percent of 240?",
+  "arms": {
+   "unnamed": {
+    "out": "To find 15 percent of 240, you can use the following calculation:\n\n\\[ \\text{15 percent of 240} = \\frac{15}{100} \\times 240 \\]\n\n\\[ = 0.15 \\times 240 \\]\n\n\\[ = 36 \\]\n\nSo, 15 percent of 240 is 36.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Why do leaves turn red in autumn?",
+  "arms": {
+   "unnamed": {
+    "out": "Leaves turning red in autumn, or fall, is a fascinating process that occurs due to a combination of environmental and biological factors. Here's a detailed explanation:\n\n1. **Chlorophyll Breakdown**: During the summer months, leaves contain a lot of chlorophyll, which gives them their green color. As the days get shorter and the temperature drops in autumn, the production of chlorophyll slows down and eventually stops. This allows other pigments to become visible.\n\n2. **Carotenoids**: These are yellow and orange pigments that are present in leaves throughout the year. They are responsible for the yellow and orange colors we often see in autumn leaves.\n\n3. **Anthocyanins**: These are red pigments that are produced in the fall. They are not present in leaves during the growing season because they are produced in the presence of chlorophyll. Anthocyanins are produced in the leaves after the chlorophyll has",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Write two lines to thank my neighbour.",
+  "arms": {
+   "unnamed": {
+    "out": "Of course! Here are two lines for you to express your gratitude to your neighbour:\n\n1. \"Thank you for always being so kind and welcoming. Your smile brightens my day.\"\n2. \"I appreciate your thoughtful gestures and the way you make our neighborhood a better place.\"",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "How do I remove gum from a carpet?",
+  "arms": {
+   "unnamed": {
+    "out": "Removing gum from a carpet can be a bit tricky, but here are some steps you can follow to try and remove it:\n\n1. **Identify the Type of Gum**: Different types of gum (like chewing gum, rubber, or other types) may require different methods. Chewing gum is usually easier to remove than other types.\n\n2. **Remove the Gum as Much as Possible**: If the gum is still intact, try to remove as much of it as possible. Use a credit card or a similar tool to scrape underneath the gum to loosen it.\n\n3. **Apply Cold Water**: If the gum is still stuck, apply cold water to the area. The cold water can help to soften the gum and make it easier to remove.\n\n4. **Use a Hair Dryer**: Hold a hair dryer on the gum area and use it to heat the gum. This can help to melt the gum, making it easier to remove. Be careful not to",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What is the plural of ox?",
+  "arms": {
+   "unnamed": {
+    "out": "The plural of ox is oxen.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "How many strings does a violin have?",
+  "arms": {
+   "unnamed": {
+    "out": "A violin typically has four strings. These strings are usually tuned to the notes G, D, A, and E, from lowest to highest pitch.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Good evening, how are you?",
+  "arms": {
+   "unnamed": {
+    "out": "Good evening! I'm an artificial intelligence, so I don't have feelings or emotions in the way that humans do. However, I'm here and ready to assist you with any information or tasks you might need. How can I assist you today?",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What does CPU mean?",
+  "arms": {
+   "unnamed": {
+    "out": "CPU stands for Central Processing Unit, which is also commonly known as the \"processor\" or \"processor chip.\" It is the main component of a computer that carries out most of the processing tasks. The CPU is responsible for executing instructions, performing calculations, and managing the flow of data between different parts of the computer system. It is often referred to as the \"brain\" of the computer.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Give me three names for a kitten.",
+  "arms": {
+   "unnamed": {
+    "out": "Sure! Here are three names for a kitten:\n\n1. Breezy\n2. Whisker\n3. Luna",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "How do I get rid of hiccups?",
+  "arms": {
+   "unnamed": {
+    "out": "Hiccups can be quite annoying, but there are several common and effective methods to help get rid of them. Here are some techniques you can try:\n\n1. **Breathe In and Hold**: Inhale deeply and hold your breath for about 10 seconds. Then, let the air out slowly.\n\n2. **Swallow**: Try to swallow as quickly as possible. This can sometimes stop the diaphragm from contracting.\n\n3. **Swallow and Pinch Your Nose**: Close your nose and try to swallow. This can help to stop the diaphragm from contracting.\n\n4. **Drink Water**: Swallowing a large amount of water can sometimes help to stop the hiccups.\n\n5. **Eat a Piece of Bread**: Swallowing a piece of bread can also help to stop the hiccups.\n\n6. **Lie Down**: Sometimes lying down can help to stop the hiccups.\n\n7. **B",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Is a spider an insect?",
+  "arms": {
+   "unnamed": {
+    "out": "No, a spider is not an insect. Spiders and insects belong to different taxonomic groups. Insects are classified under the phylum Arthropoda, class Insecta, and are characterized by having six legs and typically three body segments. Spiders, on the other hand, are classified under the phylum Arthropoda, class Arachnida, and have eight legs and typically two body segments. This difference in the number of legs is a key distinguishing feature between spiders and insects.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What is the tallest mountain on Earth?",
+  "arms": {
+   "unnamed": {
+    "out": "The tallest mountain on Earth is Mount Everest. It stands at an elevation of 8,848 meters (29,029 feet) above sea level. Mount Everest is located in the Mahalangrul Mountains, which are part of the Himalayan range, straddling the border between Nepal and Tibet (China).",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "How does a refrigerator make cold?",
+  "arms": {
+   "unnamed": {
+    "out": "A refrigerator works by using a refrigeration cycle, which involves the following key components and steps:\n\n1. **Evaporator**: This is the part of the refrigerator where heat is absorbed from the inside of the refrigerator. The evaporator is usually made of copper or aluminum coils and is placed inside the refrigerator. As the refrigerant (a fluid that changes state between liquid and gas) evaporates here, it absorbs heat from the food and drinks inside the refrigerator, cooling the contents.\n\n2. **Compressor**: The compressor is a motor that compresses the refrigerant, changing it from a low-pressure, low-temperature gas into a high-pressure, high-temperature gas. This process is similar to the way a pump increases the pressure of water.\n\n3. **Condenser**: The high-pressure, high-temperature gas is then passed through the condenser, which is usually a coil or tube that is exposed to the room air outside the refrigerator. Here",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Translate good night into French.",
+  "arms": {
+   "unnamed": {
+    "out": "Good night in French is \"Bonne nuit\".",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What can I do on a rainy Sunday?",
+  "arms": {
+   "unnamed": {
+    "out": "On a rainy Sunday, you have a lot of fun options! Here are some ideas:\n\n1. **Read a Book**: Choose a new book or revisit an old favorite. Reading can be a great way to relax and escape into a different world.\n\n2. **Watch a Movie or TV Show**: Catch up on your favorite series, watch a new movie, or explore a new genre. You could also watch a documentary or a movie about a place you've always wanted to visit.\n\n3. **Play Video Games**: If you enjoy video games, this is a perfect day to play. You could also try a new game or a multiplayer game with friends or family.\n\n4. **Do a Craft or DIY Project**: Work on a craft project, like knitting, painting, or building something. You could also try a DIY project, like making a new piece of furniture or a piece of art.\n\n5. **Learn Something New**: Take an online course,",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Can you recommend a good book?",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! If you're looking for a diverse range of genres, I'd recommend \"The Alchemist\" by Paulo Coelho. This novel is a classic and a great read, especially for those who enjoy inspirational stories and philosophical musings. It's a beautifully written tale that explores themes of destiny, personal legend, and the pursuit of one's dreams, making it a wonderful choice for both personal reflection and a captivating read.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Is 2 am too late to go to bed?",
+  "arms": {
+   "unnamed": {
+    "out": "Whether 2 AM is too late to go to bed can depend on various factors such as your personal sleep schedule, work or school schedule, and your body's natural sleep patterns. \n\nFor most adults, a typical sleep cycle lasts about 90 minutes, and the deepest and most restorative phases of sleep typically occur in the first few hours of the night. If you go to bed at 2 AM, you might be in the middle of a sleep cycle, which could be disruptive if you're not used to such a late bedtime.\n\nIf you're trying to get to sleep at 2 AM, it might be helpful to try some relaxation techniques, such as reading, listening to calming music, or practicing relaxation exercises, to help you fall asleep. However, if you're consistently having trouble falling asleep or staying asleep, it might be worth considering adjusting your bedtime to a more conventional hour, such as 10 PM or 11 PM,",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Is 39 degrees a high fever?",
+  "arms": {
+   "unnamed": {
+    "out": "No, 39 degrees Celsius (102.2 degrees Fahrenheit) is generally considered a very high fever. A fever of 39 degrees Celsius is above the normal body temperature range, which is typically between 36.5°C and 37.5°C (97.7°F and 99.5°F). While it can be concerning, it's important to note that the severity of a fever can depend on various factors, including the individual's overall health, age, and the underlying cause of the fever. If you or someone you know has a fever of this magnitude, it's advisable to seek medical advice.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Can a 3 year old use a tablet?",
+  "arms": {
+   "unnamed": {
+    "out": "It's generally not recommended for a 3-year-old to use a tablet independently. At this age, children are still developing their fine motor skills and hand-eye coordination, and they may not be able to use a tablet effectively or safely. \n\nHowever, under supervision, a 3-year-old might be able to use a tablet for educational purposes, such as watching age-appropriate videos or using simple educational apps. It's important to choose apps that are age-appropriate and designed for young children. \n\nSupervision is key, and parents or caregivers should ensure that the child is using the tablet in a safe and controlled environment. They should also monitor the content and ensure that the child is not spending too much time on the device.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Is 6 hours of sleep enough?",
+  "arms": {
+   "unnamed": {
+    "out": "The source does not say.",
+    "skills": [
+     "storage"
+    ],
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Is 49 a prime number?",
+  "arms": {
+   "unnamed": {
+    "out": "No, 49 is not a prime number. A prime number has exactly two distinct positive divisors: 1 and itself. However, 49 can be divided by 1, 7, and 49. Specifically, \\(49 = 7 \\times 7\\). Therefore, 49 is a composite number.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Em que país fica o Monte Fuji?",
+  "arms": {
+   "unnamed": {
+    "out": "O Monte Fuji está localizado no Japão. É o ponto culminante do país e um dos monumentos naturais mais famosos do Japão.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Conta uma piada curta.",
+  "arms": {
+   "unnamed": {
+    "out": "Claro, aqui está uma piada curta para você:\n\nPor que os cachorros não usam Facebook?\n\nPorque eles já têm o Twitter!",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Como faço café coado?",
+  "arms": {
+   "unnamed": {
+    "out": "Para fazer café coado, você precisará de alguns ingredientes e equipamentos básicos. Aqui está um passo a passo:\n\nIngredientes:\n- 1/2 a 1 xícara (chá) de café\n- Água\n- Filtro de café\n\nEquipamentos:\n- Cafeteira coador\n- Filtro de café\n- Prato ou panela para coar o café\n\nPassos:\n\n1. Primeiro, você precisa preparar o café. Se você está usando grãos de café, é melhor esmagá-los para facilitar a extração. Você pode usá-los crus, moídos ou prensados.\n\n2. Coloque o filtro de café no fundo da cafeteira.\n\n3. Coloque o café moído no filtro.\n\n4. Agora, você precisa de água. A temperatura ideal é de 90 a 96",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Quem compôs Garota de Ipanema?",
+  "arms": {
+   "unnamed": {
+    "out": "Garota de Ipanema foi composta por two brasileiros:\n\n\n1. Mário Reis\n2. Vinícius de Moraes\n\nEste duo criou a música em 1957. A letra foi escrita por Vinícius de Moraes e a música por Mário Reis. A música é uma das mais famosas e tradicionais do samba brasileiro e é frequentemente interpretada por diversos artistas ao redor do mundo.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Quanto é 12 vezes 12?",
+  "arms": {
+   "unnamed": {
+    "out": "12 vezes 12 é igual a 144.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Por que o gelo flutua na água?",
+  "arms": {
+   "unnamed": {
+    "out": "O gelo flutua na água devido a uma peculiaridade física chamada \"flutuaçao inversa\". Normalmente, os materiais mais densos flutuam no meio mais denso. No entanto, o gelo flutua na água, que é um material mais denso do que o gelo.\n\nA razão para isso é que o gelo é um sólido que é menos denso do que o líquido água a temperatura ambiente (cerca de 4°C). Isso ocorre devido à estrutura molecular do gelo. Quando a água congela, as moléculas de água se organizam em uma estrutura de cristal que é mais espaçada do que a estrutura de moléculas de água líquida. Isso faz com que o gelo seja menos denso do que a água.\n\nPortanto, mesmo que o gel",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Escreve uma mensagem de aniversário para o meu pai.",
+  "arms": {
+   "unnamed": {
+    "out": "Claro, aqui está uma sugestão de mensagem de aniversário para seu pai:\n\n\"Parabéns, meu querido pai! Hoje é seu dia de brilhar e celebrar todos os anos de vida e amor que você tem dedicado a nós. Você é uma luz para todos nós, sempre gentil, paciente e dedicado. Que este dia seja repleto de alegria, saúde e muitos momentos inesquecíveis ao lado de sua família. Feliz Aniversário!\"\n\nLembre-se, a mensagem pode ser adaptada de acordo com a personalidade e o gosto do seu pai.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Como tirar mancha de vinho da camisa?",
+  "arms": {
+   "unnamed": {
+    "out": "Para tirar mancha de vinho de uma camisa, você pode seguir essas etapas:\n\n1. Ação rápida: O mais importante é agir o mais rápido possível após a mancha ocorrer. Isso ajudará a remover a mancha e evitar que ela se estenda.\n\n2. Remova a mancha: Use um pano seco e limpo para remover a maior parte da mancha. Isso pode ajudar a evitar que a mancha se espalhe.\n\n3. Use um solvente: Para a maioria das manchas de vinho, um solvente pode ser eficaz. Você pode usar álcool isopropílico (70-90%), vinagre branco ou uma mistura de água e sabão neutro. Lembre-se de testar em uma área pequena antes de usar em toda a camisa.\n\n4. Use um pano seco",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Qual é o feminino de ateu?",
+  "arms": {
+   "unnamed": {
+    "out": "O feminino de \"ateu\" é \"ateia\".",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Quantas cordas tem um cavaquinho?",
+  "arms": {
+   "unnamed": {
+    "out": "Um cavaquinho geralmente tem 4 cordas.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Bom dia, tudo bem?",
+  "arms": {
+   "unnamed": {
+    "out": "Bom dia! Sim, estou bem, muito obrigado por perguntar. Como posso ajudar você hoje?",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "O que quer dizer a sigla ONU?",
+  "arms": {
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "skills": [
+     "futebol"
+    ],
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Me dá uma ideia de presente para a minha mãe.",
+  "arms": {
+   "unnamed": {
+    "out": "Claro, aqui estão algumas ideias de presentes para sua mãe:\n\n1. Um livro: Se sua mãe gosta de ler, um livro de sua autoria, de um autor que ela ama, ou um livro sobre um assunto que ela gostaria de aprender pode ser um ótimo presente.\n\n2. Um curso online: Se ela está interessada em aprender algo novo, um curso online pode ser uma ótima opção. Isso pode ser algo relacionado a sua paixão ou algo completamente novo.\n\n3. Um dia de relaxamento: Se ela gosta de relaxar, um dia de spa, um tratamento de manicure e pedicure, ou um dia de compras pode ser um presente inesquecível.\n\n4. Um jantar em casa: Se ela gosta de cozinhar, um jantar em casa com uma seleção de pratos que ela gosta pode ser um",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Como faço para dormir mais cedo?",
+  "arms": {
+   "unnamed": {
+    "out": "Existem várias estratégias que você pode usar para dormir mais cedo. Aqui estão algumas sugestões:\n\n1. Estabeleça um horário de sono: Tente ir para a cama e acordar no mesmo horário todos os dias, mesmo nos fins de semana. Isso ajuda a regular seu relógio biológico.\n\n2. Evite o uso de dispositivos eletrônicos antes de dormir: O uso de smartphones, tablets, computadores e televisores antes de dormir pode atrapalhar seu sono. Isso porque a luz azul emitida por esses dispositivos pode interferir com a produção de melatonina, um hormônio que ajuda a você a se sentir mais cansado e a dormir.\n\n3. Faça exercícios regularmente: O exercício físico regular pode ajudar a melhorar a qualidade do seu sono. No entanto, ev",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Baleia é peixe?",
+  "arms": {
+   "unnamed": {
+    "out": "Não, a baleia não é um peixe. Ela é um mamífero marinho. Embora pareça com os peixes devido à sua forma e ao fato de nadar no mar, a baleia é muito diferente em termos de estrutura corporal e de necessidade de se alimentar e respirar. Elas são membros da ordem dos Cetáceos, que também inclui os golfinhos e as baleias azuis.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Qual é o deserto mais seco do mundo?",
+  "arms": {
+   "unnamed": {
+    "out": "O deserto mais seco do mundo é o Deserto do Atacama, localizado na Argentina, Chile e Bolívia. Ele é conhecido por ter condições de seca extremas, com períodos de inverno sem chuva que podem durar anos. No entanto, é importante notar que o deserto do Karakum, localizado na Geórgia do Sul da Rússia, também é extremamente seco e árido. Ele é frequentemente considerado o deserto mais seco do mundo devido à sua extensão e condições de seca.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Como funciona a chuva?",
+  "arms": {
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "skills": [
+     "viveiro"
+    ],
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Como se diz saudade em inglês?",
+  "arms": {
+   "unnamed": {
+    "out": "Saudade em inglês é dita \"saudade\". No entanto, é importante notar que \"saudade\" é uma emoção específica da cultura portuguesa e brasileira, e não existe uma tradução direta em inglês que capture completamente essa sensação. Em conversas mais informais, algumas pessoas podem dizer \"miss you\" (te saúda) ou \"I miss you\" (Eu te saúdo), mas essas frases não expressam precisamente a ideia de saudade.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "O que eu faço para jantar hoje?",
+  "arms": {
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "skills": [
+     "lavanderia"
+    ],
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Me indica um filme bom.",
+  "arms": {
+   "unnamed": {
+    "out": "Claro, existem muitos filmes ótimos disponíveis. Vou sugerir um de vários gêneros. Você prefere um filme de comédia, ação, drama, ficção científica, ou algo diferente?",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "39 graus é febre alta?",
+  "arms": {
+   "unnamed": {
+    "out": "Em geral, 39 graus é considerado uma temperatura alta, mas não é considerada febre alta. A classificação de temperatura como febre é feita com base em um valor de referência, que pode variar dependendo da fonte e do contexto. \n\nEm muitos casos médicos, uma temperatura de 38,5°C (101,5°F) ou acima é considerada febre. Portanto, 39 graus (102,2°F) seria considerada uma temperatura alta, mas não seria classificada como febre alta.\n\nSe você ou alguém que você está cuidando tiver uma temperatura assim, é recomendável consultar um médico para obter orientações específicas.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Um cachorro de 12 anos é velho?",
+  "arms": {
+   "unnamed": {
+    "out": "A idade de um cachorro em humanos pode ser interpretada de várias maneiras, dependendo da raça e do tamanho do cachorro. No entanto, geralmente, um cachorro de 12 anos é considerado muito velho. \n\nPara uma perspectiva mais precisa, aqui estão algumas informações:\n\n- Cachorros de raças pequenas, como a Chihuahua, podem viver até 15-20 anos, então 12 anos para eles seria considerado relativamente jovem.\n- Cachorros de raças médias, como o Golden Retriever, podem viver entre 10 a 15 anos, então 12 anos para eles seria considerado relativamente velho.\n- Cachorros de raças grandes, como o Cão de Agiante, podem viver entre 8 a 10 anos, então 12",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Dormir 6 horas por noite é suficiente?",
+  "arms": {
+   "unnamed": {
+    "out": "A quantidade exata de horas de sono que você precisa pode variar de pessoa para pessoa, mas geralmente, a recomendação média é de 7 a 9 horas por noite para adultos. Dormir 6 horas por noite pode ser suficiente para alguns, especialmente se você se sentir bem e saudável, mas pode não ser o suficiente para todos.\n\nO sono é fundamental para o bem-estar geral e a saúde. Ele ajuda a reparar e renovar os tecidos do corpo, fortalece o sistema imunológico, ajuda a formar memórias e aprendizado, e também é importante para a regulação do humor e da função cognitiva.\n\nSe você dorme 6 horas por noite e se sente bem, isso pode ser suficiente para você. No entanto, se você se sente cansado ou desidratado durante o dia, ou se",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "91 é número primo?",
+  "arms": {
+   "unnamed": {
+    "out": "Não, 91 não é um número primo. Um número primo é aquele que é divisível apenas por 1 e por si mesmo. No caso de 91, podemos ver que é divisível por 7 e 13 (91 = 7 × 13). Portanto, ele não atende aos critérios de ser um número primo.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "É cedo demais para acordar às 5h?",
+  "arms": {
+   "unnamed": {
+    "out": "A hora de acordar pode variar dependendo do seu rotina diária e das suas necessidades. No entanto, às 5h da manhã é um pouco cedo para a maioria das pessoas. \n\nSe você está acordando tão cedo, pode ser porque você está se levantando cedo demais ou porque seu acordando antes de seu corpo estar totalmente desperto. Isso pode ser prejudicial para seu sono e seu bem-estar geral.\n\nSe você está acordando cedo e se sentindo bem, talvez seja uma boa hora para começar seu dia. No entanto, se você está se sentindo cansado ou desligado, talvez seja melhor tentar acordar um pouco mais tarde.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ }
+]

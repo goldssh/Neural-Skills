@@ -1,0 +1,506 @@
+{
+ "climbing": {
+  "lang": "en",
+  "text": "Red Rock Climbing Hall\n\nHours\n\nThe hall opens at 10 am from Monday to Friday. It closes at 11 pm. On Sundays it closes at 6 pm.\n\nPrices\n\nA day ticket costs 14 dollars. Shoes can be hired for 4 dollars and a harness for 3 dollars.\n\nSafety\n\nChildren under 10 must be watched by an adult. Beginners take a one-hour safety lesson before they use the ropes. Chalk balls are allowed, loose chalk is not.\n\nGroups\n\nGroups of more than 8 people must book 4 days ahead. The hall gives groups a 15 percent discount.",
+  "facts": [
+   [
+    "What do shoes cost to hire?",
+    "\\b4\\b"
+   ],
+   [
+    "How long is the safety lesson?",
+    "one.hour|1.hour|\\b60\\b"
+   ],
+   [
+    "What kind of chalk may I use?",
+    "ball"
+   ],
+   [
+    "What discount do groups get?",
+    "\\b15\\b"
+   ],
+   [
+    "How much is a day ticket?",
+    "\\b14\\b"
+   ]
+  ],
+  "yes": [
+   "Is the hall open on Wednesday at 9 pm?",
+   "Is the hall open on Sunday at 5 pm?",
+   "Can a 13 year old climb without an adult watching?"
+  ],
+  "no": [
+   "Is the hall open on Tuesday at 8 am?",
+   "Is the hall open on Sunday at 8 pm?",
+   "Can our group of 12 book 2 days ahead?"
+  ],
+  "none": [
+   "Is there a car park?",
+   "Who built the climbing wall?",
+   "Can I bring a dog that weighs 10 kilos?",
+   "Is the café open at 3 pm?"
+  ]
+ },
+ "library": {
+  "lang": "en",
+  "text": "Millbrook Public Library\n\nBorrowing\n\nBooks can be kept for 21 days and films for 7 days. A loan can be renewed twice. Each card holds up to 15 items.\n\nLate returns\n\nA late book costs 20 cents per day. A lost book is charged at its full price plus 5 dollars.\n\nRooms\n\nStudy rooms can be booked for at most 2 hours per day. The reading room is quiet; phones must be switched off. Food is allowed only in the lobby.\n\nCards\n\nA card is free for residents. Visitors pay 12 dollars per year. Bring a proof of address.",
+  "facts": [
+   [
+    "What does a late book cost per day?",
+    "\\b20\\b|0\\.20"
+   ],
+   [
+    "How often can I renew a loan?",
+    "twice|two|\\b2\\b"
+   ],
+   [
+    "Where can I eat?",
+    "lobby"
+   ],
+   [
+    "What do visitors pay for a card?",
+    "\\b12\\b"
+   ],
+   [
+    "What should I bring to get a card?",
+    "address"
+   ]
+  ],
+  "yes": [
+   "Can I still keep a book after 18 days?",
+   "Can I borrow 11 items on one card?",
+   "Can I book a study room for one hour?"
+  ],
+  "no": [
+   "Can I still keep a film after 10 days?",
+   "Can I borrow 20 items on one card?",
+   "Can I book a study room for 4 hours?"
+  ],
+  "none": [
+   "Do you have a printer?",
+   "When was the library founded?",
+   "Can I return a book at 11 pm?",
+   "Can I reserve the garden for 30 people?"
+  ]
+ },
+ "boats": {
+  "lang": "en",
+  "text": "Heron Lake Boat Rental\n\nBoats\n\nA rowing boat costs 11 dollars per hour and a pedal boat 16 dollars per hour. A kayak costs 13 dollars per hour. The deposit is 40 dollars in cash.\n\nTimes\n\nBoats go out from 9 am to 5 pm. All boats must be back by 7 pm.\n\nRules\n\nLife jackets are free and everyone must wear one. A rowing boat carries at most 4 people. Drivers must be at least 16 years old. Swimming from the boats is forbidden.\n\nWeather\n\nWe close when the wind is above 35 km/h. If we close early, you get the unused time back.",
+  "facts": [
+   [
+    "How much is the deposit?",
+    "\\b40\\b"
+   ],
+   [
+    "What does a kayak cost?",
+    "\\b13\\b"
+   ],
+   [
+    "Do life jackets cost extra?",
+    "\\bno\\b|free"
+   ],
+   [
+    "May I swim from the boat?",
+    "\\bno\\b|not|forbidden"
+   ],
+   [
+    "What happens if you close early?",
+    "back|refund|unused"
+   ]
+  ],
+  "yes": [
+   "Can I take a boat out at 3 pm?",
+   "Can three people share a rowing boat?",
+   "Can an 18 year old drive a boat?"
+  ],
+  "no": [
+   "Can I take a boat out at 6 pm?",
+   "Can six people share a rowing boat?",
+   "Can a 14 year old drive a boat?"
+  ],
+  "none": [
+   "Do you sell fishing permits?",
+   "How deep is the lake?",
+   "Can I get a 10 percent discount?",
+   "Can I park my van for 5 hours?"
+  ]
+ },
+ "printshop": {
+  "lang": "en",
+  "text": "Inkwell Print Shop\n\nPrices\n\nA black and white page costs 10 cents, a colour page costs 45 cents. Binding costs 6 dollars. Posters start at 18 dollars.\n\nDelivery times\n\nBusiness cards are ready after 3 working days. Orders over 75 dollars are delivered free of charge. Smaller orders pay 9 dollars for delivery.\n\nFiles\n\nSend files as PDF. A file may have at most 50 megabytes. We keep files for 14 days and then delete them.\n\nReturns\n\nPrinted goods cannot be returned. If we make a mistake, we print the order again for free.",
+  "facts": [
+   [
+    "How much is a colour page?",
+    "\\b45\\b"
+   ],
+   [
+    "What does binding cost?",
+    "\\b6\\b"
+   ],
+   [
+    "Which file format do you want?",
+    "pdf"
+   ],
+   [
+    "Can I return printed goods?",
+    "\\bno\\b|not|cannot"
+   ],
+   [
+    "What if you make a mistake?",
+    "again|reprint"
+   ]
+  ],
+  "yes": [
+   "Is delivery free for an order of 90 dollars?",
+   "Can I send a file of 30 megabytes?",
+   "Will you still have my file after 9 days?"
+  ],
+  "no": [
+   "Is delivery free for an order of 50 dollars?",
+   "Can I send a file of 80 megabytes?",
+   "Will you still have my file after 20 days?"
+  ],
+  "none": [
+   "Do you print on T-shirts?",
+   "Who runs the shop?",
+   "Can I pick up my order at 8 pm?",
+   "Is there a discount for 500 flyers?"
+  ]
+ },
+ "cooking": {
+  "lang": "en",
+  "text": "Copper Pan Cooking School\n\nCourses\n\nThe pasta course is on Tuesday and the bread course on Saturday. Each course lasts 3 hours and costs 55 dollars. The price includes all ingredients.\n\nBooking\n\nCourses take between 6 and 14 guests. You can cancel for free up to 5 days before the course. After that you pay half the price.\n\nIn the kitchen\n\nTie back long hair and wear closed shoes. Aprons are lent for free. Tell us about allergies when you book.\n\nGifts\n\nGift vouchers are valid for 24 months.",
+  "facts": [
+   [
+    "Which day is the bread course?",
+    "saturday"
+   ],
+   [
+    "How long does a course last?",
+    "three|\\b3\\b"
+   ],
+   [
+    "What shoes should I wear?",
+    "closed"
+   ],
+   [
+    "Do I have to bring ingredients?",
+    "\\bno\\b|includ|not"
+   ],
+   [
+    "What do I pay if I cancel late?",
+    "half|50"
+   ]
+  ],
+  "yes": [
+   "Can I cancel for free 8 days before the course?",
+   "Is a gift voucher still valid after 18 months?",
+   "Can you take a group of 10 guests?"
+  ],
+  "no": [
+   "Can I cancel for free 2 days before the course?",
+   "Is a gift voucher still valid after 30 months?",
+   "Can you take a group of 20 guests?"
+  ],
+  "none": [
+   "Is there a vegan course?",
+   "Who teaches the pasta course?",
+   "Can a 9 year old join?",
+   "Can I arrive at 7 pm?"
+  ]
+ },
+ "observatory": {
+  "lang": "en",
+  "text": "Hilltop Observatory\n\nVisits\n\nThe dome is open to visitors on Fridays and Saturdays, from 8 pm to midnight. A tour lasts 90 minutes and costs 10 dollars.\n\nClouds\n\nIf the sky is cloudy, we show a film instead. Tickets are not refunded, but they can be moved to another night within 60 days.\n\nRules\n\nUse only red lights in the dome. Do not touch the telescopes. The dome is not heated, so bring a warm coat.\n\nMembers\n\nMembership costs 65 dollars per year. Members may borrow a small telescope for up to 10 nights.",
+  "facts": [
+   [
+    "What happens if it is cloudy?",
+    "film|movie"
+   ],
+   [
+    "What colour of light is allowed?",
+    "red"
+   ],
+   [
+    "What does membership cost?",
+    "\\b65\\b"
+   ],
+   [
+    "How long is a tour?",
+    "\\b90\\b"
+   ],
+   [
+    "What should I wear?",
+    "coat|warm"
+   ]
+  ],
+  "yes": [
+   "Is the dome open on Friday at 10 pm?",
+   "Can I move my ticket after 40 days?",
+   "Can a member borrow a telescope for 7 nights?"
+  ],
+  "no": [
+   "Is the dome open on Saturday at 6 pm?",
+   "Can I move my ticket after 80 days?",
+   "Can a member borrow a telescope for 15 nights?"
+  ],
+  "none": [
+   "Can I take photos of the moon?",
+   "How old is the telescope?",
+   "Can I bring a class of 25 children?",
+   "Is the gift shop open at 9 pm?"
+  ]
+ },
+ "costureira": {
+  "lang": "pt",
+  "text": "Ateliê da Dona Lurdes\n\nServiços\n\nA barra de calça custa 25 reais e fica pronta em 2 dias. Trocar um zíper custa 35 reais. Ajustar um vestido custa 60 reais.\n\nHorário\n\nO ateliê abre de segunda a sexta, das 8h às 17h. No sábado fecha às 12h.\n\nEntrega das peças\n\nTraga a roupa lavada. Peças prontas ficam guardadas por 45 dias. Depois disso, cobro 5 reais por semana.\n\nPagamento\n\nMetade é paga na encomenda e metade na retirada. Pedidos urgentes custam 30% a mais.",
+  "facts": [
+   [
+    "Quanto custa trocar um zíper?",
+    "\\b35\\b"
+   ],
+   [
+    "Em quanto tempo a barra fica pronta?",
+    "\\b2\\b|dois"
+   ],
+   [
+    "Como a roupa deve chegar?",
+    "lavad"
+   ],
+   [
+    "Quanto a mais custa um pedido urgente?",
+    "\\b30\\b"
+   ],
+   [
+    "Quando pago a primeira metade?",
+    "encomenda"
+   ]
+  ],
+  "yes": [
+   "O ateliê está aberto na quarta às 15h?",
+   "O ateliê está aberto no sábado às 11h?",
+   "A minha peça ainda fica guardada depois de 30 dias sem custo?"
+  ],
+  "no": [
+   "O ateliê está aberto na sexta às 19h?",
+   "O ateliê está aberto no sábado às 14h?",
+   "A minha peça ainda fica guardada depois de 60 dias sem custo?"
+  ],
+  "none": [
+   "Vocês fazem vestido de noiva?",
+   "Há quanto tempo o ateliê existe?",
+   "Posso levar 10 peças de couro?",
+   "Fazem entrega às 18h?"
+  ]
+ },
+ "danca": {
+  "lang": "pt",
+  "text": "Escola de Dança Compasso\n\nAulas\n\nA aula de forró é na segunda e a de samba na quarta. Cada aula dura 75 minutos. As turmas têm entre 8 e 20 alunos.\n\nPreços\n\nA mensalidade custa 130 reais. A matrícula custa 40 reais. A primeira aula é grátis.\n\nRegras\n\nUse sapato de sola lisa. Crianças precisam ter pelo menos 7 anos. Quem avisa com 24 horas de antecedência pode repor a aula.\n\nFérias\n\nA escola fecha em janeiro. Quem tranca a matrícula guarda a vaga por até 3 meses.",
+  "facts": [
+   [
+    "Em que dia é a aula de samba?",
+    "quarta"
+   ],
+   [
+    "Quanto custa a matrícula?",
+    "\\b40\\b"
+   ],
+   [
+    "Que sapato devo usar?",
+    "lisa"
+   ],
+   [
+    "Em que mês a escola fecha?",
+    "janeiro"
+   ],
+   [
+    "Quanto tempo dura uma aula?",
+    "\\b75\\b"
+   ]
+  ],
+  "yes": [
+   "Uma criança de 9 anos pode participar?",
+   "Se eu trancar por 2 meses, guardam a minha vaga?",
+   "Posso avisar com 30 horas de antecedência e repor a aula?"
+  ],
+  "no": [
+   "Uma criança de 5 anos pode participar?",
+   "Se eu trancar por 5 meses, guardam a minha vaga?",
+   "Posso avisar com 6 horas de antecedência e repor a aula?"
+  ],
+  "none": [
+   "Tem aula de tango?",
+   "Quem é o professor de forró?",
+   "Posso estacionar por 2 horas?",
+   "A secretaria atende às 21h?"
+  ]
+ },
+ "ferramentas": {
+  "lang": "pt",
+  "text": "Aluguel de Ferramentas Bigorna\n\nPreços\n\nA furadeira custa 28 reais por dia. A betoneira custa 95 reais por dia. A escada custa 15 reais por dia.\n\nRegras\n\nO cliente precisa ter pelo menos 18 anos e mostrar um documento com foto. O aluguel máximo é de 30 dias. Devolva a ferramenta limpa; a taxa de limpeza é de 20 reais.\n\nHorário\n\nA loja abre às 7h e fecha às 18h. No domingo não abre.\n\nEntrega\n\nEntregamos num raio de até 12 km. A entrega custa 25 reais.",
+  "facts": [
+   [
+    "Quanto custa a betoneira?",
+    "\\b95\\b"
+   ],
+   [
+    "Quanto é a taxa de limpeza?",
+    "\\b20\\b"
+   ],
+   [
+    "O que preciso mostrar para alugar?",
+    "documento|foto"
+   ],
+   [
+    "Quanto custa a entrega?",
+    "\\b25\\b"
+   ],
+   [
+    "Que dia a loja não abre?",
+    "domingo"
+   ]
+  ],
+  "yes": [
+   "A loja está aberta na terça às 16h?",
+   "Posso alugar a furadeira por 20 dias?",
+   "Vocês entregam a 8 km da loja?"
+  ],
+  "no": [
+   "A loja está aberta na terça às 20h?",
+   "Posso alugar a furadeira por 40 dias?",
+   "Vocês entregam a 20 km da loja?"
+  ],
+  "none": [
+   "Vocês consertam ferramentas?",
+   "Qual é a marca da furadeira?",
+   "Tem desconto para 5 escadas?",
+   "Alugam gerador de 10 kva?"
+  ]
+ },
+ "creche": {
+  "lang": "pt",
+  "text": "Creche para Cães Focinho Feliz\n\nDiárias\n\nA diária custa 70 reais. O pacote de 10 diárias custa 600 reais. O banho custa 45 reais.\n\nHorários\n\nOs cães chegam entre 7h e 10h. A retirada é até as 19h. Depois disso cobramos 30 reais.\n\nSaúde\n\nA carteira de vacinação é obrigatória. Aceitamos filhotes a partir de 4 meses. Cadelas no cio não podem ficar.\n\nRegras\n\nTraga a ração de casa. Aceitamos cães de até 35 quilos. A piscina só abre no verão.",
+  "facts": [
+   [
+    "Quanto custa o banho?",
+    "\\b45\\b"
+   ],
+   [
+    "O que devo trazer de casa?",
+    "ração"
+   ],
+   [
+    "Quando a piscina abre?",
+    "verão"
+   ],
+   [
+    "Quanto custa a diária?",
+    "\\b70\\b"
+   ],
+   [
+    "Qual documento é obrigatório?",
+    "vacina"
+   ]
+  ],
+  "yes": [
+   "Posso deixar meu cachorro às 9h?",
+   "Vocês aceitam um filhote de 6 meses?",
+   "Vocês aceitam um cão de 28 quilos?"
+  ],
+  "no": [
+   "Posso deixar meu cachorro às 11h30?",
+   "Vocês aceitam um filhote de 2 meses?",
+   "Vocês aceitam um cão de 50 quilos?"
+  ],
+  "none": [
+   "Vocês têm câmera ao vivo?",
+   "Quem é o veterinário?",
+   "Aceitam 3 gatos?",
+   "Fazem passeio às 22h?"
+  ]
+ },
+ "parque": {
+  "lang": "pt",
+  "text": "Parque das Cachoeiras\n\nEntrada\n\nA entrada custa 18 reais. Moradores da cidade pagam metade. Crianças de até 6 anos não pagam.\n\nHorário\n\nO parque abre às 8h e fecha às 17h. A última entrada é às 15h. Na segunda o parque fica fechado para limpeza.\n\nTrilhas\n\nA trilha da pedra tem 4 km e leva 2 horas. Grupos de mais de 15 pessoas precisam de um guia. O guia custa 80 reais.\n\nRegras\n\nNão é permitido fazer fogueira. Leve o seu lixo de volta. Cães só entram com guia curta.",
+  "facts": [
+   [
+    "Quanto custa o guia?",
+    "\\b80\\b"
+   ],
+   [
+    "Quantos quilômetros tem a trilha da pedra?",
+    "\\b4\\b|quatro"
+   ],
+   [
+    "Posso fazer fogueira?",
+    "não"
+   ],
+   [
+    "Quanto pagam os moradores da cidade?",
+    "metade|\\b9\\b"
+   ],
+   [
+    "Por que o parque fecha na segunda?",
+    "limpeza"
+   ]
+  ],
+  "yes": [
+   "Posso entrar no parque na quinta às 14h?",
+   "Uma criança de 5 anos entra de graça?",
+   "Um grupo de 20 pessoas precisa de guia?"
+  ],
+  "no": [
+   "Posso entrar no parque na quinta às 16h?",
+   "Uma criança de 9 anos entra de graça?",
+   "Um grupo de 10 pessoas precisa de guia?"
+  ],
+  "none": [
+   "Tem restaurante no parque?",
+   "Qual é a altura da cachoeira maior?",
+   "Posso acampar por 2 noites?",
+   "Alugam bicicleta por 3 horas?"
+  ]
+ },
+ "bolos": {
+  "lang": "pt",
+  "text": "Doces da Clarice\n\nPreços\n\nO cento de brigadeiros custa 90 reais. O bolo de chocolate custa 75 reais o quilo. A torta de limão custa 65 reais.\n\nEncomendas\n\nAs encomendas devem ser feitas com 5 dias de antecedência. O pedido mínimo é de 50 doces. O sinal é de 40% do valor.\n\nEntrega\n\nA entrega é grátis para pedidos a partir de 200 reais. Para os outros, a taxa é de 15 reais.\n\nCuidados\n\nGuarde o bolo na geladeira. Ele dura 4 dias. Todos os doces contêm leite.",
+  "facts": [
+   [
+    "Quanto custa a torta de limão?",
+    "\\b65\\b"
+   ],
+   [
+    "Qual é o valor do sinal?",
+    "\\b40\\b"
+   ],
+   [
+    "Onde guardo o bolo?",
+    "geladeira"
+   ],
+   [
+    "Os doces têm leite?",
+    "sim|cont[eé]m|todos"
+   ],
+   [
+    "Quanto custa o cento de brigadeiros?",
+    "\\b90\\b"
+   ]
+  ],
+  "yes": [
+   "Posso encomendar com 7 dias de antecedência?",
+   "Posso pedir 80 doces?",
+   "A entrega é grátis para um pedido de 250 reais?"
+  ],
+  "no": [
+   "Posso encomendar com 3 dias de antecedência?",
+   "Posso pedir 30 doces?",
+   "A entrega é grátis para um pedido de 120 reais?"
+  ],
+  "none": [
+   "Vocês fazem doce sem açúcar?",
+   "Onde a Clarice aprendeu a cozinhar?",
+   "Posso retirar às 21h?",
+   "Fazem festa para 100 convidados?"
+  ]
+ }
+}

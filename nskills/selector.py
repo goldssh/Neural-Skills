@@ -40,11 +40,22 @@ def visitor_reader():
     """-> f(embedding of a question, similarity of the nearest statement) = True for the question of a visitor or customer who names no subject ("Do you take cards?").
     To the everyday filter it looks like small talk; it belongs to the nearest skill. Fitted by src/r16_every.py."""
     f = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "visitor.json"), encoding="utf-8"))
-    return lambda x, near: float(np.dot(f["coef"], x)) + f["near"] * near + f["intercept"] >= f["threshold"]
+    return lambda x, near, slack=0.0: float(np.dot(f["coef"], x)) + f["near"] * near + f["intercept"] >= f["threshold"] - slack
 
 
 PT = frozenset("o os um uma da dos das na nas em para pra por que qual quais quando quanto quanta quantos quantas como onde quem são tem posso pode podem vocês você eu meu minha se com ao vou preciso precisa".split())
 EN = frozenset("the an is are you your what when where how who which can does did i my to of and for if it have has there much many long will at in on".split())
+
+
+SMALL = {w[:5] for w in PT | EN | set("""this that with from open close not one two three day days week hour hours time get keep still use pay cost price does work need want people person year years old new good best way make sure
+aberto aberta fecha abre dia dias hora horas tempo custa preço pagar levar fazer faz ainda depois antes mais menos tudo bem anos ano""".split())}
+
+
+def shares_word(q, statements):
+    """A question and a text have a word of content in common ("How deep is the lake?" and a boat hire on a lake). The first five letters count, so that plurals and endings do not matter."""
+    words = lambda t: {w[:5] for w in re.findall(r"[a-zà-ÿ]{4,}", t.lower())} - SMALL
+    asked = words(q)
+    return any(asked & words(s) for s in statements)
 
 
 def question_language(q):

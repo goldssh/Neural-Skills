@@ -26,8 +26,7 @@ READ = "Text from '{title}':\n{text}\n\nQuestion: {q}\nAnswer with a few words t
 
 
 def language(txt):
-    w = collections.Counter(re.findall(r"[a-zà-ÿ]+", txt.lower()))
-    return "pt" if sum(w[x] for x in ("de", "que", "não", "uma", "os", "é", "para")) > sum(w[x] for x in ("the", "of", "and", "is", "to", "a", "in")) else "en"
+    return selector.question_language(txt) or "en"
 
 
 def _norm(s):

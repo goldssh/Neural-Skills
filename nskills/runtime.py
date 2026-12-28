@@ -1,13 +1,13 @@
 """Neural Skills runtime: install and verify .nskill packages, pick the skills a query needs (no model call), answer from the precise plane when a
 declarative rule applies, otherwise from the model with the skill active.
 
-Activation writes W0 + B·A·scale into the base weights and keeps W0 in host memory. An active skill therefore costs nothing per token (an unmerged LoRA costs
-about 2.5x on this GPU) and deactivation restores the base bit for bit, which adding and subtracting a delta in bf16 does not.
+Activation adds B·A·x·scale to the outputs of the adapted layers through hooks. No weight of the base is ever written, so there is nothing to restore and an
+adapter also fits a 4-bit base. The price: one token takes 1.94 times as long on the 4-bit base.
 """
-import collections, json, math, os, re, time
+import collections, json, math, os, re, threading, time
 import torch
-from safetensors.torch import load_file
-from nskills import context, coverage, decode, detector, nformat, selector
+import safetensors.torch
+from nskills import context, coverage, decode, detector, nformat, selector, limits
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASES = {"qwen": ("Qwen/Qwen2.5-1.5B-Instruct", "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"), "qwen3b": ("Qwen/Qwen2.5-3B-Instruct", "aa8e72537993ba99e69dfaafa59ed015b17504d1"), "smol": ("HuggingFaceTB/SmolLM2-1.7B-Instruct", "31b70e2e869a7173562077fd711b654946d38674")}
 
@@ -16,11 +16,14 @@ class Incompatible(Exception):
     pass
 
 
-FOUR_BIT = {"qwen3b"}  # does not fit into 8 GB otherwise; a weights-plane skill cannot be added to 4-bit weights, the context plane does not touch them
+FOUR_BIT = {"qwen3b"}  # does not fit into 8 GB otherwise
 
 
 def load_base(key, device="cuda"):
     from transformers import AutoModelForCausalLM, AutoTokenizer
+    native = getattr(torch.backends, "python_native", None)
+    if native and "triton" in native.available_dsls:
+        native.triton.enabled = False  # on Linux it builds C code at the first question and fails without a compiler
     mid, rev = BASES[key]
     tok = AutoTokenizer.from_pretrained(mid, revision=rev, padding_side="left")
     if key in FOUR_BIT:
@@ -58,31 +61,33 @@ def reference_text(docs, retrieved, facts, q):
     return "Reference:\n" + "\n".join(docs["rules"] + retrieved + facts) + demos + f"\n\nQuestion: {q}"
 
 
-def lora_pairs(adapter_dir):
-    """{module path: (A, B)} and the scale of a plain LoRA adapter; anything that a weight delta cannot express is refused."""
-    cfg = json.load(open(os.path.join(adapter_dir, "adapter_config.json"), encoding="utf-8"))
+def lora_pairs(files):
+    """{module path: (A, B)} and the scale of a plain LoRA adapter; anything that two matrices per layer cannot express is refused."""
+    cfg = json.loads(files["adapter/adapter_config.json"])
     odd = [k for k in ("use_dora", "fan_in_fan_out", "modules_to_save", "rank_pattern", "alpha_pattern", "use_rslora", "lora_bias") if cfg.get(k)]
     if cfg.get("peft_type") != "LORA" or cfg.get("bias", "none") != "none" or odd:
         raise Incompatible(f"unsupported adapter: {cfg.get('peft_type')} {odd}")
-    t, pairs = load_file(os.path.join(adapter_dir, "adapter_model.safetensors")), {}
+    t, pairs = safetensors.torch.load(files["adapter/adapter_model.safetensors"]), {}
     for k, a in t.items():
         if k.endswith("lora_A.weight"):
             pairs[k[:-len(".lora_A.weight")].removeprefix("base_model.model.")] = (a, t[k.replace("lora_A", "lora_B")])
     if 2 * len(pairs) != len(t):
         raise Incompatible("adapter holds tensors other than LoRA A/B pairs")
+    if not all(torch.isfinite(x).all() for x in t.values()):
+        raise Incompatible("adapter holds values that are not finite")
     return pairs, cfg["lora_alpha"] / cfg["r"]
 
 
 class Runtime:
-    def __init__(self, base="qwen3b", cache=None, tok=None, model=None, embed=None):
+    def __init__(self, base="qwen3b", tok=None, model=None, embed=None):
         self.base_id = BASES.get(base, (base, None))
         self.tok, self.model = (tok, model) if model is not None else load_base(base)
         self.device = next(self.model.parameters()).device
         eos = self.model.generation_config.eos_token_id
         self.eos = eos if isinstance(eos, list) else [eos]
-        self.cache = cache or os.path.join(ROOT, "runsD", "nskill_cache")
-        self.skills, self.active, self.w0 = {}, None, {}
-        self.selector, self.accepted = selector.Selector(embed), None  # accepted: (skill, question) the router has just checked
+        self.skills, self.active, self.hooks, self.foreign = {}, None, [], None
+        self.lock = threading.RLock()  # one question at a time: detector, kept states and adapters all act on the one model
+        self.selector, self.accepted = selector.Selector(embed), {}  # accepted: (skill, question) the router has just checked -> detector score
         self.states, self.detector = context.Store(self.model, self.tok), detector.load(self.model, self.tok, self.base_id)
         self.gate = None if self.detector else context.load_probe(self.base_id, self.device)  # the probe only stands in where there is no detector
         if self.detector:
@@ -91,6 +96,7 @@ class Runtime:
     def _holder(self, q, picks):
         """Routing for compiled documents: of the nearest ones, the first the detector accepts. If it accepts none, the nearest of the selector's own picks stays,
         so that a question about a document that does not answer it meets a denial instead of the bare model. An everyday question needs a sure detector and has no such fallback.
+        A visitor's question "How long does it take?" may be answered by several shops: all of the nearest that hold an answer give theirs.
         A visitor's question ("Do you take cards?") names no subject, so no selector picks it: it goes to the nearest document,
         those in the language of the question first: two shops may say the same in two languages.
         shortcut: one compiled document per question, split two needs into two questions; upgrade when mixed questions are measured."""
@@ -100,52 +106,83 @@ class Runtime:
         x = self.selector.embedder()([q])[0]
         sim = {n: float((s["index"].x @ x).max()) for n, s in pool.items()}
         near = sorted(pool, key=lambda n: -sim[n])
-        visitor = self.visitor(x, sim[near[0]])
+        visitor = self.visitor(x, sim[near[0]]) or self.visitor(x, sim[near[0]], 1.0) and any(selector.shares_word(q, [pool[n]["docs"].get("title") or "", *pool[n]["docs"]["statements"]]) for n in near[:context.SHORTLIST])
         everyday = self.everyday(x) and not visitor
-        if visitor and (lang := selector.question_language(q)):
+        lang = selector.question_language(q) if visitor else None
+        if lang:
             near.sort(key=lambda n: pool[n]["manifest"].get("language", "en") != lang)
         for n in near[:context.SHORTLIST]:
+            if visitor and self.accepted and lang and pool[n]["manifest"].get("language", "en") != lang:
+                break
             if not self._denied(q, n) and not (everyday and self.detector.last > -context.SURE):
-                self.accepted = (n, q)
-                return [p for p in picks if p not in pool] + [n]
+                self.accepted[n, q] = self.detector.last
+                if not visitor:
+                    break
+        if held := [n for n, p in self.accepted if p == q]:
+            return [p for p in picks if p not in pool] + held
         return [p for p in picks if p not in pool] + [n for n in near if visitor or (n in picks and not everyday)][:1]
 
     def _denied(self, q, name):
+        """Does the detector find no answer in this document? A question about a limit is read in several wordings, the surest one counts and stays in detector.last."""
         self.deactivate()  # the kept state belongs to the base weights
-        before, after = context.parts(self.tok, self.skills[name]["docs"], self.skills[name]["index"], q)
-        return self.detector(name, before, self.tok([after], return_tensors="pt", add_special_tokens=False)["input_ids"].to(self.device))
+        s, best = self.skills[name], float("inf")
+        for w in limits.wordings(q, s["manifest"].get("language", "en")) if limits.value(q) else [q]:
+            before, after = context.parts(self.tok, s["docs"], s["index"], w)
+            self.detector(name, before, self._ids(after))
+            best = min(best, self.detector.last)
+            if best <= -context.SURE:
+                break
+        self.detector.last = best
+        return best > (limits.SLACK if limits.value(q) else 0)
+
+    def _foreign(self):
+        """Tokens with Chinese, Japanese or Korean characters. The base slips into Chinese on some Portuguese words ("Vocês"); a skill in English or Portuguese never needs them."""
+        if self.foreign is None:
+            texts = self.tok.batch_decode([[i] for i in range(len(self.tok))])
+            self.foreign = torch.tensor([i for i, t in enumerate(texts) if re.search("[\u2e80-\u9fff\uac00-\ud7af\uf900-\ufaff\uff00-\uffef]", t)], dtype=torch.long, device=self.device)
+        return self.foreign
+
+    def _ids(self, text):
+        return self.tok([text], return_tensors="pt", add_special_tokens=False)["input_ids"].to(self.device)
 
     # ---- packages
     def install(self, path):
-        problems = nformat.verify(path)
+        """Reads and checks the whole package before anything changes: a refused package leaves the runtime as it was."""
+        m, files, problems = nformat.read_package(path)
         if problems:
             raise Incompatible("integrity: " + "; ".join(problems))
-        m = nformat.read_manifest(path)
-        bm = (m["base_model"]["id"], m["base_model"]["revision"])
+        bm = (m["base_model"]["id"], m["base_model"].get("revision"))
         if bm != self.base_id:
             raise Incompatible(f"skill compiled for {bm[0]}@{bm[1]}, runtime base is {self.base_id[0]}@{self.base_id[1]}")
-        d = os.path.join(self.cache, f"{m['name']}-{m['version']}-{m['digest'][:16]}")
-        files = nformat.read_files(path)
-        for k, v in files.items():
-            p = os.path.join(d, k)
-            os.makedirs(os.path.dirname(p), exist_ok=True)
-            with open(p, "wb") as f:
-                f.write(v)
+        try:
+            skill, sel = self._build(m, files)
+        except Incompatible:
+            raise
+        except Exception as e:  # contents of a form nobody foresaw
+            raise Incompatible(f"malformed skill: {type(e).__name__}: {e}") from e
+        with self.lock:
+            if m["name"] in self.skills:
+                self.uninstall(m["name"])
+            self.selector.add(m["name"], sel)
+            self.skills[m["name"]] = skill
+            self.accepted = {}
+        return m["name"]
+
+    def _build(self, m, files):
         J = lambda k, default: json.loads(files[k]) if k in files else default
-        pairs, scale = lora_pairs(os.path.join(d, "adapter")) if any(k.startswith("adapter/") for k in files) else ({}, 0.0)
+        pairs, scale = lora_pairs(files) if any(k.startswith("adapter/") for k in files) else ({}, 0.0)
         for name, (a, b) in pairs.items():
-            w = self.model.get_submodule(name).weight
-            if w.shape != (b.shape[0], a.shape[1]):
+            try:
+                layer = self.model.get_submodule(name)
+            except AttributeError:
+                raise Incompatible(f"the base has no layer {name}") from None
+            if not isinstance(layer, torch.nn.Linear) or (layer.out_features, layer.in_features) != (b.shape[0], a.shape[1]) or a.shape[0] != b.shape[1]:
                 raise Incompatible(f"adapter shape does not fit {name}")
-        if self.active == m["name"]:
-            self.deactivate()
         store = decode.NgramIndex(self.tok(t, add_special_tokens=False)["input_ids"] for t in J("context/drafts.json", []))
         docs = J("context/docs.json", {})
         index = SemanticIndex(self.selector.embedder(), docs["statements"]) if docs.get("retrieval") == "semantic" else None
-        self.skills[m["name"]] = {"manifest": m, "docs": docs, "index": index, "rules": J("precise/rules.json", []), "lookup": J("precise/lookup.json", []), "lora": pairs, "scale": scale, "store": store, "coverage": coverage.Coverage(docs.get("statements", []), J("context/coverage.json", {}).get("practice"), index)}
-        self.accepted = None
-        self.selector.add(m["name"], J("selector/selector.json", None) or selector.legacy(m["selector"]["terms"]))
-        return m["name"]
+        return ({"manifest": m, "docs": docs, "index": index, "rules": J("precise/rules.json", []), "lookup": J("precise/lookup.json", []), "lora": pairs, "scale": scale, "store": store,
+                 "coverage": coverage.Coverage(docs.get("statements", []), J("context/coverage.json", {}).get("practice"), index)}, J("selector/selector.json", None) or selector.legacy(m["selector"]["terms"]))
 
     def uninstall(self, name):
         if self.active == name:
@@ -155,8 +192,7 @@ class Runtime:
             self.detector.states.drop(name)
         del self.skills[name], self.selector.skills[name]
 
-    # ---- activation
-    @torch.no_grad()
+    # ---- activation: the adapter is added to the layer outputs, no weight of the model is ever written; so it also fits 4-bit weights
     def activate(self, name):
         """Returns the seconds spent; 0 when the skill is already active."""
         if self.active == name:
@@ -164,21 +200,16 @@ class Runtime:
         t = self._now()
         s = self.skills[name]
         self.deactivate()
-        self.active = name  # set first: a failure half way still restores every touched weight on deactivate()
+        self.active = name  # set first: after a failure half way deactivate() still removes every hook
         for mod, (a, b) in s["lora"].items():
-            w = self.model.get_submodule(mod).weight
-            if mod not in self.w0:
-                self.w0[mod] = w.detach().to("cpu", copy=True)
-            w.copy_(w + (b.to(self.device).float() @ a.to(self.device).float()) * s["scale"])
+            a, b = a.to(self.device), b.to(self.device)
+            self.hooks.append(self.model.get_submodule(mod).register_forward_hook(lambda _, i, o, a=a, b=b, k=s["scale"]: (o + i[0].to(a.dtype) @ a.T @ b.T * k).to(o.dtype)))
         return self._now() - t
 
-    @torch.no_grad()
     def deactivate(self):
-        if self.active is not None:
-            for mod in self.skills[self.active]["lora"]:
-                if mod in self.w0:
-                    self.model.get_submodule(mod).weight.copy_(self.w0[mod])
-            self.active = None
+        for h in self.hooks:
+            h.remove()
+        self.hooks, self.active = [], None
 
     def _now(self):
         if self.device.type == "cuda":
@@ -229,24 +260,41 @@ class Runtime:
     def _from_compiled(self, q, name, t0, max_new):
         s = self.skills[name]
         self.deactivate()  # the kept state and the probe belong to the base weights
-        before, after = context.parts(self.tok, s["docs"], s["index"], q)
-        ids = self.tok([after], return_tensors="pt", add_special_tokens=False)["input_ids"].to(self.device)
-        if self.detector and self.accepted != (name, q) and self.detector(name, before, ids):
-            out, passes = [], 1
-        else:
-            out, passes = decode.generate(self.model, ids, self.eos, max_new, store=s["store"], prefix=self.states.get(name, context.brief(before) if self.detector else before), gate=self.gate)
-        text = self.tok.decode(out, skip_special_tokens=True) if out else context.DENIAL[s["manifest"].get("language", "en")]
-        return {"q": q, "skill": name, "plane": "context", "why": None if out else context.NO_ANSWER, "out": text, "s": self._now() - t0, "tokens": len(out), "passes": passes}
+        lang, out, passes, text = s["manifest"].get("language", "en"), [], 1, None
+        sure = True
+        if self.detector:
+            score = self.accepted[name, q] if (name, q) in self.accepted else float("inf") if self._denied(q, name) else self.detector.last
+            sure = score <= 0  # else a limit question that only counts when a rule of the text decides it
+        if sure or score < float("inf"):
+            before, after = context.parts(self.tok, s["docs"], s["index"], q)
+            ban = None if re.search("[\u2e80-\u9fff\uac00-\ud7af]", s["docs"]["text"] + q) else self._foreign()
+            if self.detector and limits.value(q):
+                rule, _ = decode.generate(self.model, self._ids(after.replace(f"Question: {q}", limits.pick(q, lang)) + limits.PICK[lang][1] + ":"), self.eos, 60, store=s["store"], prefix=self.states.get(name, context.brief(before)))
+                text = limits.reply(q, self.tok.decode(rule, skip_special_tokens=True).strip().split("\n")[0], s["docs"]["statements"], self.tok, self.model, lang)
+                out = rule if text else []
+            if text is None and sure:
+                out, passes = decode.generate(self.model, self._ids(after), self.eos, max_new, store=s["store"], prefix=self.states.get(name, context.brief(before) if self.detector else before), gate=self.gate, ban=ban)
+                text = self.tok.decode(out, skip_special_tokens=True) if out else None
+        return {"q": q, "skill": name, "plane": "context", "why": None if text else context.NO_ANSWER, "out": text or context.DENIAL[lang], "s": self._now() - t0, "tokens": len(out), "passes": passes}
 
     def answer(self, q, use_precise=True, max_new=192, skill=None):
         """Routes the query, answers every part with the skill it needs, and returns {"out": text, "parts": [...]}. skill: the user names it, no routing."""
-        self.accepted = None
-        parts = [self.answer_one(p, n, use_precise, max_new) for p, n in ([(q, skill)] if skill else self.selector.plan(q))]
-        self.accepted = None
+        with self.lock:
+            return self._answer(q, use_precise, max_new, skill)
+
+    def _answer(self, q, use_precise, max_new, skill):
+        self.accepted = {}
+        plan = [(q, skill)] if skill else self.selector.plan(q)
+        several = [n for n, p in self.accepted if p == q]
+        if len(several) > 1:
+            plan = [(q, n) for n in several]
+        parts = [self.answer_one(p, n, use_precise, max_new) for p, n in plan]
+        self.accepted = {}
         # several skills may be asked the same thing, strongest first: those whose document does not answer are silent when another one does, and one denial is enough
         answered, kept = {p["q"] for p in parts if p.get("why") != context.NO_ANSWER}, []
         for p in parts:
             if p.get("why") != context.NO_ANSWER or not (p["q"] in answered or any(k["q"] == p["q"] for k in kept)):
                 kept.append(p)
         parts = kept
-        return {"out": "\n".join(p["out"].strip() for p in parts), "parts": parts}
+        named = len(several) > 1 and len(parts) > 1  # one question, several documents: the reader must see whose answer is whose
+        return {"out": "\n".join((f"{p['skill']}: " if named else "") + p["out"].strip() for p in parts), "parts": parts}

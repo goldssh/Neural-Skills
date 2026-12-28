@@ -47,11 +47,12 @@ def _penalize(logits, seen, draft, penalty):
 
 
 @torch.no_grad()
-def generate(model, input_ids, eos_ids, max_new=192, k=32, store=None, penalty=1.0, prefix=None, gate=None):
+def generate(model, input_ids, eos_ids, max_new=192, k=32, store=None, penalty=1.0, prefix=None, gate=None, ban=None):
     """Returns (new token ids including the final eos, number of forward passes). input_ids: 1 x L tensor.
     penalty: repetition penalty with HF semantics. HF generate() silently takes it from generation_config (1.1 for Qwen2.5) even when greedy; here it is off
     unless asked for.
     prefix: (token ids, [(keys, values)]) that came before input_ids and is already computed; it is copied, never changed.
+    ban: 1-d tensor of token ids that are never written.
     gate: called with the hidden states of the last prompt token (one per layer, embedding first, the last one normed); when it returns True nothing is generated and the result is ([], 1)."""
     from transformers import DynamicCache
     if input_ids.shape[0] != 1:
@@ -76,6 +77,8 @@ def generate(model, input_ids, eos_ids, max_new=192, k=32, store=None, penalty=1
                 seen = torch.zeros(logits.shape[-1], dtype=torch.bool, device=dev)
                 seen[torch.tensor(ctx, device=dev)] = True
             logits = _penalize(logits, seen, draft, penalty)
+        if ban is not None:
+            logits[:, ban] = -float("inf")
         pred = logits.argmax(-1).tolist()
         n = 0
         while n < len(draft) and draft[n] == pred[n]:

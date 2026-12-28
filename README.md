@@ -20,12 +20,52 @@ Real answers from the [example](examples/bike-shop.txt) in this repository. The 
 
 ## Results
 
+### Newest test: small businesses
+
+10 invented businesses, 5 in English and 5 in Portuguese, with 140 questions. Texts, questions, raw results and the script are [in this repository](benchmark), so **you can run this test yourself**. After the [installation](#installation), it takes about half an hour:
+
+```
+python benchmark/run.py result.json --set shops2.json --everyday everyday2.json --work work-shops2
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/shops-dark.svg">
+  <img src="docs/shops-light.svg" alt="Limits: Neural Skills 87, previous version 28, document 68, RAG 65, Agent Skill 68. Facts: 90, 90, 90, 88, 75. Declines: 100, 100, 75, 80, 92" width="100%">
+</picture>
+
+A **limit** is a question such as "Can I cancel 2 days before?" when the text says "up to 5 days before". The model finds the rule in the text and ordinary code compares the numbers, days and hours. The reply quotes the rule:
+
+```console
+> python -m nskills ask bike-shop.nskill --skill bike-shop -q "Is the shop open on Thursday at 7 pm?"
+Yes. The text says: "On Thursdays it stays open until 8 pm."
+```
+
+With all 10 businesses installed and **none named**:
+
+| | previous version | now |
+|---|---|---|
+| limits: the right business gives the right answer | 21.7% | **86.7%** |
+| facts: the right business gives the right answer | 82.5% | **90.0%** |
+| no answer in the text: a skill declines | 77.5% | **85.0%** |
+| everyday questions that wake a skill | 3 of 50 | 4 of 50 |
+
+It passed 5 of 6 [criteria fixed in advance](benchmark/PROTOCOL.md). **It failed the last one:** at most 5% of everyday questions may wake a skill, and 8% did.
+
+What you should know about this test:
+
+- **It is the second try.** On a first set of 12 businesses the version of that moment failed 3 of 5 criteria. Its mistakes were fixed and a new set was run once. That set was written about 40 minutes before the fixes were finished, by the same author, so the rules may fit it better than they fit a stranger's questions.
+- The same AI wrote the code, the texts and the questions. It is not an independent evaluation.
+- The chart is generous to everyone: a reply without a clear yes or no counts as right. Counting only a clear yes or no, the limits are 87 for Neural Skills, 67 for the document, 62 for RAG and 23 for the Agent Skill.
+- Three faults this test found were fixed afterwards, with unit tests: "we close at" was not understood, weekday hours were applied to Saturdays, and one Portuguese question was answered in Chinese. The numbers above are from before those fixes.
+
+### Longer documents by other authors
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/round-15-dark.svg">
   <img src="docs/round-15-light.svg" alt="Average: Neural Skills 88.5, RAG 79.4, document 76.2, Agent Skill 61.2" width="100%">
 </picture>
 
-The lead over the best rival is **+9.2 points** (90% interval: +5.0 to +13.3). Every question was asked twice: with the answer present in the text, and with it cut out. The rules were fixed in advance and the test was run once.
+The lead over the best rival is **+9.2 points** (90% interval: +5.0 to +13.3). Every question was asked twice: with the answer present in the text, and with it cut out. 30 documents, 240 questions. The rules were fixed in advance and the test was run once.
 
 - **RAG:** the model gets the 8 sentences closest to the question.
 - **Document:** the model gets the whole text.
@@ -40,7 +80,7 @@ The lead over the best rival is **+9.2 points** (90% interval: +5.0 to +13.3). E
 The LoRA was trained per document with fixed settings, with no search for the best ones.
 
 <details>
-<summary><b>Full table of the latest test, with times</b></summary>
+<summary><b>Full table of this test, with times</b></summary>
 
 | | right when the answer exists | declines when it doesn't | average | time when the answer exists |
 |---|---|---|---|---|
@@ -69,33 +109,26 @@ When asked for short replies, the rivals catch up on right answers. **The advant
 | Everyday questions do not wake a skill | 0 of 100 did | ✅ |
 | 30 skills installed, none named | found the right one 87.1% of the time (minimum 80), but declined only **72.5%** of the questions with no answer (minimum 75) | ❌ |
 
-These results are from the version before the routing fix below. The first three criteria name the skill, so the fix does not touch them.
+These results are from the first version. Routing without a name has changed since; see below.
 
 ### Asking without naming the skill
 
-The test above exposed a flaw: short questions in common words, such as "Does the shop take credit cards?", were taken for small talk and answered by the plain model. In the bike shop example this happened to 4 of 6 questions. **It now happens to none of the 6.**
+If you do not say which skill you want, the runtime reads the 4 closest ones and answers with the one that holds the answer. **If several do, each gives its own**, with its name in front:
 
-The fix was measured once on 10 new short texts, in English and Portuguese, with rules and minimums fixed in advance:
+```console
+> python -m nskills ask barbearia.nskill petshop.nskill -q "Quanto tempo leva?"
+petshop: O banho leva 1 hora.
+barbearia: 30 minutos
+```
 
-| no skill named | before | after | minimum |
-|---|---|---|---|
-| 10 skills installed: finds the right one | 81.7% | **86.7%** | 80% |
-| 10 skills installed: a skill declines when there is no answer | 3.3% | **93.3%** | 75% |
-| 1 skill installed: reaches it when the answer exists | 86.7% | **96.7%** | 80% |
-| 1 skill installed: declines when there is no answer | 3.3% | **96.7%** | 75% |
-| everyday questions that wake a skill, 10 installed | 0% | 2.5% | at most 5% |
+(The question is "How long does it take?". The pet shop says a bath takes 1 hour; the barber shop says 30 minutes.)
 
-60 questions with an answer, 60 without, 80 everyday ones. "Before" is the old rule applied to the same measurements, and so are the rows with 1 skill.
+What is still weak:
 
-**One more change came after that test:** a customer-style question now goes first to the skills written in its own language. On the same 10 texts, which were already known by then, so this is not an independent test: right skill 86.7% → **91.7%**, declined 93.3% → **95.0%**, everyday questions 2.5% → 2.5%. The table and the list below are from before this change, except where noted.
-
-What got worse, or is still bad:
-
-- **With several similar skills installed, the wrong one may answer.** "Quanto tempo leva?" (how long does it take?) was meant for the barbershop and got the pet shop's time. With the language change, of the 60 questions with an answer, 3 still go to the wrong skill (6 before it) and 2 to the plain model.
-- **A customer-style question goes to the nearest skill, even if you meant another business.** With one unrelated skill installed, this happened to 78% of such questions in development, against 1% before. The skill usually declines.
-- Questions about unrelated documents: with only the bike shop installed, it took 5.4% of 240, against 3.8% before.
-- Before the run, the author of the fix had seen 30 of the 60 questions with an answer and 5 of the everyday ones. On the unseen ones alone: 93.3% right skill, 2.7% everyday. None of the 60 without an answer had been seen.
-- The 30-skill test above was spent, so it was not repeated as a test. Replaying an earlier 30-document set, also used for tuning, gives 88.8% right skill, 76.2% declined and 4.7% everyday.
+- **Not every business that could answer does.** In the English version of the example above, only the barber answered.
+- **Everyday questions with a number are the hardest.** "Is 5 pm too late for a coffee?" woke a skill, which declined. In development this happened to 6 of 24 such questions, and to 5 of 150 ordinary ones.
+- Some questions with no answer in the text still go to the plain model, which may invent one: 6 of 40 in the newest test.
+- A customer-style question goes to the nearest skill, even if you meant a business that is not installed. The skill usually declines.
 
 **Name the skill with `--skill NAME` whenever you know which one you want.** It is still the safest way.
 
@@ -115,11 +148,12 @@ flowchart LR
 - **Compiler:** reads the text, separates its statements, and builds a selector and a self-test. No weights are trained per document.
 - **Prepared context:** the document is kept as a precomputed attention state, together with the 8 sentences closest to the question. This is where the facts come from.
 - **Neural detector:** a 23 MB adapter, shared by all skills, decides whether the text answers the question.
-- **Clean removal:** after a skill is uninstalled, the model's weights are identical, bit for bit.
+- **The model is never changed:** skills are added beside it while they work, and nothing is written into its weights.
+- **Safe packages:** a `.nskill` holds data only, no code. Size, contents and checksums are checked before anything is installed. Checksums reveal damage, not forgery; a signature shows which key made the package.
 
 ## Installation
 
-You need Python 3.12 and an NVIDIA card with 8 GB. Tested on Windows 11 only.
+You need Python 3.12 or newer and an NVIDIA card with 8 GB. Tested on Windows 11 (Python 3.12) and on Ubuntu under WSL 2 (Python 3.14), both on the same computer.
 
 ```
 git clone https://github.com/goldssh/Neural-Skills.git
@@ -130,6 +164,8 @@ pip install torch==2.14.0 --index-url https://download.pytorch.org/whl/cu126
 pip install -r requirements.txt
 python download_models.py
 ```
+
+On Linux, activate with `source .venv/bin/activate` and skip the `pip install torch` line: the regular package already supports the card.
 
 The last command downloads about 7 GB into the `models` folder.
 
@@ -143,15 +179,16 @@ python -m nskills ask bike-shop.nskill --skill bike-shop -q "How much does a ful
 | command | what it does |
 |---|---|
 | `compile TEXT OUTPUT --name NAME` | builds the package |
-| `ask PACKAGE... --skill NAME -q "QUESTION"` | asks a question; without `--skill`, it picks a package by itself or uses none (see [above](#asking-without-naming-the-skill)) |
-| `verify PACKAGE` | checks that the package is intact |
+| `ask PACKAGE... --skill NAME -q "QUESTION"` | asks a question; without `--skill`, it picks by itself (see [above](#asking-without-naming-the-skill)); without `-q`, the model stays loaded and answers one question per line |
+| `verify PACKAGE` | checks that the package is intact and says who signed it, if anyone |
+| `key FILE`, `sign PACKAGE FILE` | optional: make a private key and sign a package with it (needs `pip install cryptography`) |
 | `inspect PACKAGE` | shows the package's data |
 | `validate PACKAGE` | runs the full self-test |
 
 - **Compiling** takes about 2 minutes per document (median 128 s, maximum 213 s), plus loading the model.
-- **`compile`, `ask` and `validate` load the model on every command**, which took from 17 seconds to 1 minute here.
+- **Every command loads the model**, which took from 17 seconds to 1 minute here. For several questions, use `ask` without `-q`.
 
-Tests, after downloading the models (they do not use the graphics card and take about 5 minutes):
+Tests, after downloading the models (they do not use the graphics card and take about 5 to 10 minutes):
 
 ```
 python -m pytest tests -q
@@ -159,15 +196,15 @@ python -m pytest tests -q
 
 ## Limitations
 
-- The facts come from the **context**, not from learning in the weights. The neural part is the detector.
+- The facts come from the **context**, not from learning in the weights. The neural part is the detector. Teaching the facts to the weights is still research. In development, on 3 documents, a trained adapter without the text answered 71% of 42 new questions, against 17% for the plain model. But it declined only 14% of the questions with no answer, and it made replies worse when the text was there. So it is off.
 - Tested for use with **Qwen2.5-3B-Instruct** only, on one 8 GB card, with one seed. It does not work with just any model.
 - The test questions and the scoring rules were written by the same AI that helped build the project. There has been no independent evaluation.
 - The 30 documents are unseen, but some come from public collections that had already appeared during development.
-- The test texts belong to third parties and the research scripts are not included. So **the numbers cannot be reproduced from this repository alone**.
+- The longer documents belong to third parties and are not included, so **those two older tests cannot be reproduced from this repository**. The newest one can.
 - Documents of up to 3,500 tokens were evaluated. Above 6,000 tokens the code takes another path, which was never evaluated.
 - The detector sometimes denies a fact that is in the text.
-- The small model can still reason badly. In the bike shop example it said the shop is closed on Thursday at 7 pm, although it is open until 8 pm.
-- The self-test (`validate`) rejects many good packages: this version passed only 24 of 60 in development. The previous one passed 36 of 60.
+- The small model can still reason badly. Hours, days, simple maximums and minimums are now compared by code. Anything else, such as "Can a 16 year old train without a coach?", is still up to the model.
+- The self-test (`validate`) used to reject many good packages. With the new rule, 54 of 60 earlier packages pass instead of 36. Of 10 good packages it passed 8, and it rejected all 20 whose text was swapped or half missing. **But 3 of 10 packages with every number changed still passed**, so check important numbers yourself. With fewer than 12 questions it proves little; the report then shows `selfcheck_conclusive: false`.
 - English and Portuguese only.
 
 Some code comments mention research files (`src/...`, `PILOT...`) that are not part of this repository.

@@ -1,6 +1,8 @@
 """python -m nskills compile SOURCE.txt OUT.nskill --name NAME [--seed 0] [--plane context|weights] [--steps 200]
 python -m nskills verify|inspect|validate SKILL.nskill
-python -m nskills ask SKILL.nskill [SKILL.nskill ...] -q "question" [--skill NAME]   (NAME skips the routing) """
+python -m nskills ask SKILL.nskill [SKILL.nskill ...] [-q "question"] [--skill NAME]   (NAME skips the routing; without -q the model stays loaded and reads one question per line)
+python -m nskills key KEYFILE                    (makes a private signing key: keep that file to yourself)
+python -m nskills sign SKILL.nskill KEYFILE      (optional: shows which key made the package) """
 import argparse, json, logging, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.environ.setdefault("HF_HOME", os.path.join(ROOT, "models", "hf"))
@@ -32,12 +34,16 @@ def main():
         sub.add_parser(n).add_argument("skill")
     a = sub.add_parser("ask")
     a.add_argument("skills", nargs="+")
-    a.add_argument("-q", "--question", required=True)
+    a.add_argument("-q", "--question")
     a.add_argument("--skill")
+    sub.add_parser("key").add_argument("keyfile")
+    s = sub.add_parser("sign")
+    s.add_argument("skill")
+    s.add_argument("keyfile")
     a = ap.parse_args()
     for o in (sys.stdout, sys.stderr):
         o.reconfigure(errors="replace")  # a Windows pipe or file cannot hold every character the model writes
-    for p in [a.source] if a.cmd == "compile" else a.skills if a.cmd == "ask" else [a.skill]:
+    for p in {"compile": lambda: [a.source], "ask": lambda: a.skills, "key": list, "sign": lambda: [a.skill, a.keyfile]}.get(a.cmd, lambda: [a.skill])():
         if not os.path.isfile(p):
             sys.exit(f"file not found: {p}")
     if a.cmd == "ask":  # before the model loads, which is slow
@@ -52,8 +58,22 @@ def main():
     show = lambda o: print(json.dumps(o, indent=1, ensure_ascii=False))
     if a.cmd == "verify":
         p = nformat.verify(a.skill)
-        print("\n".join(p) or "ok")
+        print("\n".join(p) or "ok: " + nformat.trust(nformat.read_manifest(a.skill)))
         return bool(p)
+    if a.cmd == "key":
+        try:
+            print("public key", nformat.new_key(a.keyfile))
+        except FileExistsError:
+            return f"{a.keyfile} already exists and was left as it is"
+        except ValueError as e:
+            return str(e)
+        return
+    if a.cmd == "sign":
+        try:
+            print("signed by key", nformat.sign(a.skill, a.keyfile))
+        except ValueError as e:
+            return str(e)
+        return
     if a.cmd == "inspect":
         show({**{k: v for k, v in nformat.read_manifest(a.skill).items() if k != "files"}, "statements_answered_from_text_only": unpractised(a.skill)})
     elif a.cmd == "compile":
@@ -70,10 +90,13 @@ def main():
         rt = runtime.Runtime()
         for s in a.skills:
             rt.install(s)
-        r = rt.answer(a.question, skill=a.skill)
-        print(r["out"])
-        for p in r["parts"]:
-            print(f"[{p['skill'] or 'base model'} | {p['plane']}{' (' + p['why'] + ')' if p.get('why') else ''} | {p['s']:.2f}s | {p['tokens']} tokens in {p['passes']} passes]", file=sys.stderr)
+        for q in [a.question] if a.question else (x.strip() for x in sys.stdin):
+            if not q:
+                continue
+            r = rt.answer(q, skill=a.skill)
+            print(r["out"], flush=True)
+            for p in r["parts"]:
+                print(f"[{p['skill'] or 'base model'} | {p['plane']}{' (' + p['why'] + ')' if p.get('why') else ''} | {p['s']:.2f}s | {p['tokens']} tokens in {p['passes']} passes]", file=sys.stderr, flush=True)
 
 
 if __name__ == "__main__":

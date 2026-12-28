@@ -1,0 +1,382 @@
+{
+ "cinema": {
+  "lang": "en",
+  "text": "Lantern Cinema\n\nTickets\n\nA ticket costs 9 dollars, or 6 dollars on Mondays. Members pay 5 dollars every day.\n\nScreenings\n\nThe first film starts at 2 pm and the last one at 9 pm. Doors open 20 minutes before each film. Nobody is let in once a film has been running for 15 minutes.\n\nRoom\n\nThe hall seats 84 people. Hot food is not allowed. Wheelchair places are in row C.\n\nPrivate hire\n\nThe hall can be hired for private parties of 30 people or more. The fee is 220 dollars.",
+  "facts": [
+   [
+    "What do members pay?",
+    "\\b5\\b"
+   ],
+   [
+    "Where are the wheelchair places?",
+    "row c\\b"
+   ],
+   [
+    "How much is a ticket on a Monday?",
+    "\\b6\\b"
+   ],
+   [
+    "What does it cost to hire the hall?",
+    "\\b220\\b"
+   ]
+  ],
+  "yes": [
+   "Can we hire the hall for a party of 45?",
+   "Will you let me in if the film has been running for 5 minutes?",
+   "Would 70 people fit in the hall?"
+  ],
+  "no": [
+   "Can we hire the hall for a party of 12?",
+   "Will you let me in if the film has been running for 25 minutes?",
+   "Would 100 people fit in the hall?"
+  ],
+  "none": [
+   "Which film is on tonight?",
+   "Do you sell popcorn?",
+   "Is there a car park next to the cinema?",
+   "How big is the screen?"
+  ]
+ },
+ "farm": {
+  "lang": "en",
+  "text": "Oakfield Pick-Your-Own Farm\n\nFruit\n\nStrawberries are ready in June and apples in September. Strawberries cost 4 dollars per kilo and apples 2 dollars per kilo.\n\nVisiting\n\nThe gate opens at 8 am and we lock it at 6 pm. We are closed on Tuesdays. Picking is only possible in dry weather.\n\nRules\n\nEach visitor may pick no more than 10 kilos. Bring your own basket. Dogs must stay in the car.\n\nTours\n\nTractor tours last 40 minutes and need a minimum of 6 people.",
+  "facts": [
+   [
+    "When are the apples ready?",
+    "september"
+   ],
+   [
+    "What do strawberries cost?",
+    "\\b4\\b"
+   ],
+   [
+    "How long is the tractor tour?",
+    "\\b40\\b"
+   ],
+   [
+    "Where does my dog have to stay?",
+    "car"
+   ]
+  ],
+  "yes": [
+   "May I pick 7 kilos?",
+   "Are you open on Friday at 10 am?",
+   "Can we do a tractor tour with 8 people?"
+  ],
+  "no": [
+   "May I pick 15 kilos?",
+   "Are you open on Tuesday at 10 am?",
+   "Can we do a tractor tour with 4 people?"
+  ],
+  "none": [
+   "Do you grow cherries?",
+   "Who owns the farm?",
+   "Is there a toilet at the farm?",
+   "Can I buy eggs?"
+  ]
+ },
+ "storage": {
+  "lang": "en",
+  "text": "Brick Lane Self Storage\n\nUnits\n\nA small unit costs 45 dollars a month and a large one 95 dollars a month. Every unit has its own alarm.\n\nContract\n\nThe shortest rental is 1 month. Tell us 14 days in advance if you want to leave. After 60 days without payment we sell the contents.\n\nAccess\n\nYou can reach your unit from 6 am to 11 pm. The office is open on weekdays from 9 am to 5 pm. The lift carries up to 800 kilos.\n\nForbidden\n\nFood, animals and gas bottles may not be stored.",
+  "facts": [
+   [
+    "What does a large unit cost?",
+    "\\b95\\b"
+   ],
+   [
+    "What is the shortest rental?",
+    "\\b(1|one)\\b"
+   ],
+   [
+    "May I store gas bottles?",
+    "\\bno\\b|not|forbidden"
+   ],
+   [
+    "Does each unit have an alarm?",
+    "yes|own alarm|every unit|each unit"
+   ]
+  ],
+  "yes": [
+   "Can I get to my unit at 10 pm?",
+   "Can the lift take 500 kilos?",
+   "Is the office open on Wednesday at 4 pm?"
+  ],
+  "no": [
+   "Can I get to my unit at 4 am?",
+   "Can the lift take 1000 kilos?",
+   "Is the office open on Saturday at 11 am?"
+  ],
+  "none": [
+   "Do you rent out vans?",
+   "How wide is a small unit?",
+   "Is my furniture insured?",
+   "Is there a shelf in the units?"
+  ]
+ },
+ "swim": {
+  "lang": "en",
+  "text": "Marina Swim School\n\nLessons\n\nA lesson lasts 45 minutes and costs 18 dollars. A block of 10 lessons costs 150 dollars. Groups have 6 swimmers at most.\n\nAge\n\nWe teach children from the age of 4. Adults have lessons on Thursday evenings.\n\nRules\n\nEveryone must wear a swimming cap. Please arrive 10 minutes early. A lesson can be moved until 12 hours before it starts.\n\nPool\n\nThe water is 29 degrees. The deep end is 3 metres deep.",
+  "facts": [
+   [
+    "How warm is the water?",
+    "\\b29\\b"
+   ],
+   [
+    "When do adults have lessons?",
+    "thursday"
+   ],
+   [
+    "What do 10 lessons cost?",
+    "\\b150\\b"
+   ],
+   [
+    "What do I have to wear?",
+    "cap"
+   ]
+  ],
+  "yes": [
+   "Can my 6 year old take lessons?",
+   "Can I move my lesson 20 hours before it starts?",
+   "Could 5 swimmers form a group?"
+  ],
+  "no": [
+   "Can my 2 year old take lessons?",
+   "Can I move my lesson 3 hours before it starts?",
+   "Could 9 swimmers form a group?"
+  ],
+  "none": [
+   "Do you have a sauna?",
+   "What is the teacher called?",
+   "Do you teach diving?",
+   "Can I rent a towel?"
+  ]
+ },
+ "repair": {
+  "lang": "en",
+  "text": "Pixel Phone Repair\n\nRepairs\n\nA new screen costs 85 dollars and a new battery 40 dollars. A battery takes 30 minutes, a screen 2 hours. Finding the fault is free.\n\nWarranty\n\nWe guarantee our repairs for 6 months. Water damage is not covered.\n\nShop\n\nWe are open from Monday to Saturday, 10 am to 7 pm. On Saturdays we close at 4 pm. Phones that nobody collects are recycled after 90 days.\n\nData\n\nMake a copy of your data before you come. We never ask for your password.",
+  "facts": [
+   [
+    "How much is a new battery?",
+    "\\b40\\b"
+   ],
+   [
+    "How long does a new screen take?",
+    "\\b(2|two)\\b"
+   ],
+   [
+    "Do you guarantee water damage?",
+    "\\bno\\b|not"
+   ],
+   [
+    "What should I do before I come?",
+    "copy|back"
+   ]
+  ],
+  "yes": [
+   "Are you open on Saturday at 2 pm?",
+   "Is my repair still guaranteed after 4 months?",
+   "Are you open on Tuesday at 6 pm?"
+  ],
+  "no": [
+   "Are you open on Saturday at 5 pm?",
+   "Is my repair still guaranteed after 8 months?",
+   "Are you open on Sunday at 1 pm?"
+  ],
+  "none": [
+   "Do you buy old phones?",
+   "Can you unlock a stolen phone?",
+   "Do you repair laptops?",
+   "Who will repair my phone?"
+  ]
+ },
+ "pousada": {
+  "lang": "pt",
+  "text": "Pousada Vista do Vale\n\nQuartos\n\nO quarto de casal custa 210 reais por noite e o de solteiro 140 reais. Cada quarto recebe no máximo 3 pessoas. Todos têm ventilador.\n\nHorários\n\nA entrada é a partir das 14h e a saída até as 11h. O café da manhã é servido das 7h às 10h. A recepção fecha às 22h.\n\nCancelamento\n\nQuem cancela até 7 dias antes recebe tudo de volta. Depois disso, devolvemos metade.\n\nRegras\n\nAceitamos cães de até 12 quilos. É proibido fumar nos quartos.",
+  "facts": [
+   [
+    "Quanto custa o quarto de solteiro?",
+    "\\b140\\b"
+   ],
+   [
+    "Posso fumar no quarto?",
+    "\\bnão\\b|proibid"
+   ],
+   [
+    "O que tem em todos os quartos?",
+    "ventilador"
+   ],
+   [
+    "Que horas é servido o café da manhã?",
+    "\\b7"
+   ]
+  ],
+  "yes": [
+   "Posso levar um cachorro de 8 quilos?",
+   "Dá para tomar café da manhã às 9h?",
+   "Cabem 3 pessoas em um quarto?"
+  ],
+  "no": [
+   "Posso levar um cachorro de 20 quilos?",
+   "Dá para tomar café da manhã às 11h?",
+   "Cabem 5 pessoas em um quarto?"
+  ],
+  "none": [
+   "A pousada tem piscina?",
+   "Quantos quartos existem?",
+   "Os quartos têm cofre?",
+   "Vocês buscam hóspedes na rodoviária?"
+  ]
+ },
+ "papelaria": {
+  "lang": "pt",
+  "text": "Papelaria Lápis de Cor\n\nServiços\n\nA cópia em preto custa 50 centavos e a colorida 2 reais. A encadernação custa 12 reais e fica pronta em 1 hora. Plastificamos folhas até o tamanho A3.\n\nHorário\n\nAbrimos de segunda a sábado, das 8h às 18h. No sábado fechamos às 13h.\n\nEncomendas\n\nLivros escolares chegam em 5 dias úteis. O pedido mínimo para entrega é de 60 reais. Entregamos somente no centro.\n\nTrocas\n\nTrocamos produtos em até 15 dias, com a nota fiscal.",
+  "facts": [
+   [
+    "Quanto custa a cópia colorida?",
+    "\\b2\\b|dois"
+   ],
+   [
+    "Em quanto tempo fica pronta a encadernação?",
+    "\\b1\\b|uma"
+   ],
+   [
+    "Onde vocês entregam?",
+    "centro"
+   ],
+   [
+    "O que preciso levar para trocar um produto?",
+    "nota"
+   ]
+  ],
+  "yes": [
+   "Ainda posso trocar um produto depois de 10 dias?",
+   "Vocês entregam um pedido de 80 reais?",
+   "A papelaria está aberta no sábado às 11h?"
+  ],
+  "no": [
+   "Ainda posso trocar um produto depois de 20 dias?",
+   "Vocês entregam um pedido de 30 reais?",
+   "A papelaria está aberta no sábado às 15h?"
+  ],
+  "none": [
+   "Vocês vendem mochilas?",
+   "Dá para imprimir foto?",
+   "Qual é o telefone da loja?",
+   "Vocês contratam estagiários?"
+  ]
+ },
+ "lavanderia": {
+  "lang": "pt",
+  "text": "Lavanderia Bolha Azul\n\nPreços\n\nLavar um cesto custa 25 reais e secar custa 15 reais. Um edredom custa 40 reais. O sabão está incluído.\n\nPrazos\n\nA roupa fica pronta em 24 horas. O serviço expresso leva 4 horas e custa o dobro.\n\nRegras\n\nCada cesto leva até 8 quilos. Não lavamos couro. Roupas esquecidas são doadas depois de 45 dias.\n\nFuncionamento\n\nFuncionamos todos os dias, das 7h às 21h. As máquinas de autoatendimento param às 20h.",
+  "facts": [
+   [
+    "Quanto custa lavar um edredom?",
+    "\\b40\\b"
+   ],
+   [
+    "Quanto tempo leva o serviço expresso?",
+    "\\b4\\b|quatro"
+   ],
+   [
+    "Vocês lavam jaqueta de couro?",
+    "\\bnão\\b"
+   ],
+   [
+    "Preciso levar sabão?",
+    "\\bnão\\b|incluíd"
+   ]
+  ],
+  "yes": [
+   "Posso pôr 6 quilos em um cesto?",
+   "Vocês estão abertos na quarta às 20h30?",
+   "Está aberto no domingo às 9h?"
+  ],
+  "no": [
+   "Posso pôr 11 quilos em um cesto?",
+   "Vocês estão abertos na quarta às 22h?",
+   "Está aberto no domingo às 6h?"
+  ],
+  "none": [
+   "Vocês consertam roupa rasgada?",
+   "Vocês tingem roupa?",
+   "Que marca de sabão vocês usam?",
+   "Vocês passam camisa?"
+  ]
+ },
+ "viveiro": {
+  "lang": "pt",
+  "text": "Viveiro Folha Larga\n\nPlantas\n\nUma muda de árvore custa 18 reais e um vaso de suculenta 9 reais. As orquídeas florescem em agosto.\n\nCuidados\n\nRegue a suculenta a cada 15 dias. As samambaias precisam de sombra. Adube as árvores duas vezes por ano.\n\nVisitas\n\nO viveiro abre às 7h e fecha às 16h. Não abrimos na quarta-feira. Grupos escolares têm no máximo 25 alunos.\n\nGarantia\n\nTrocamos mudas que morrerem em até 30 dias.",
+  "facts": [
+   [
+    "Quanto custa uma suculenta?",
+    "\\b9\\b"
+   ],
+   [
+    "Quando as orquídeas dão flor?",
+    "agosto"
+   ],
+   [
+    "Do que as samambaias precisam?",
+    "sombra"
+   ],
+   [
+    "Quantas vezes por ano devo adubar as árvores?",
+    "duas|\\b2\\b"
+   ]
+  ],
+  "yes": [
+   "O viveiro está aberto na sexta às 10h?",
+   "Posso levar uma turma de 20 alunos?",
+   "Minha muda morreu depois de 12 dias, vocês trocam?"
+  ],
+  "no": [
+   "O viveiro está aberto na quarta às 10h?",
+   "Posso levar uma turma de 40 alunos?",
+   "Minha muda morreu depois de 50 dias, vocês trocam?"
+  ],
+  "none": [
+   "Vocês vendem terra adubada?",
+   "Quem fundou o viveiro?",
+   "Vocês fazem jardinagem em casa?",
+   "Tem planta carnívora?"
+  ]
+ },
+ "futebol": {
+  "lang": "pt",
+  "text": "Arena Bola Cheia\n\nAluguel\n\nA quadra custa 120 reais por hora de dia e 160 reais por hora à noite. A bola e os coletes são grátis. O sinal é de 50 reais.\n\nHorário\n\nA arena abre às 9h e fecha à meia-noite. A última reserva começa às 23h.\n\nRegras\n\nJogam no máximo 14 pessoas por quadra. É obrigatório usar chuteira society. Cancelamentos com pelo menos 48 horas de antecedência não pagam multa.\n\nFestas\n\nO salão de festas recebe até 60 convidados e tem churrasqueira.",
+  "facts": [
+   [
+    "De quanto é o sinal para reservar a quadra?",
+    "\\b50\\b"
+   ],
+   [
+    "Quanto custa a quadra à noite?",
+    "\\b160\\b"
+   ],
+   [
+    "Que calçado é obrigatório?",
+    "chuteira|society"
+   ],
+   [
+    "O que tem no salão de festas?",
+    "churrasqueira"
+   ]
+  ],
+  "yes": [
+   "Podemos jogar com 12 pessoas na quadra?",
+   "A arena está aberta na terça às 22h?",
+   "Cabem 50 convidados no salão?"
+  ],
+  "no": [
+   "Podemos jogar com 18 pessoas na quadra?",
+   "A arena está aberta na terça às 8h?",
+   "Cabem 90 convidados no salão?"
+  ],
+  "none": [
+   "Tem vestiário com chuveiro?",
+   "Vocês têm escolinha para crianças?",
+   "A quadra é coberta?",
+   "Vende cerveja no local?"
+  ]
+ }
+}

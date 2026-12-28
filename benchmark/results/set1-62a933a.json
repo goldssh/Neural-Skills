@@ -1,0 +1,3962 @@
+[
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b4\\b",
+  "q": "What do shoes cost to hire?",
+  "arms": {
+   "named": {
+    "out": "Shoes cost 4 dollars to hire.",
+    "s": 1.679,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Shoes cost 4 dollars to hire.",
+    "s": 1.188,
+    "ok": true,
+    "skills": [
+     "climbing"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "one.hour|1.hour|\\b60\\b",
+  "q": "How long is the safety lesson?",
+  "arms": {
+   "named": {
+    "out": "The safety lesson is 1 hour long.",
+    "s": 1.081,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The safety lesson is 1 hour long.",
+    "s": 1.104,
+    "ok": true,
+    "skills": [
+     "climbing"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "ball",
+  "q": "What kind of chalk may I use?",
+  "arms": {
+   "named": {
+    "out": "Chalk balls are allowed, loose chalk is not.",
+    "s": 0.506,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Chalk balls are allowed, loose chalk is not.",
+    "s": 0.547,
+    "ok": true,
+    "skills": [
+     "climbing"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b15\\b",
+  "q": "What discount do groups get?",
+  "arms": {
+   "named": {
+    "out": "Groups get a 15% discount.",
+    "s": 0.817,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Groups get a 15% discount.",
+    "s": 0.886,
+    "ok": true,
+    "skills": [
+     "climbing"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b14\\b",
+  "q": "How much is a day ticket?",
+  "arms": {
+   "named": {
+    "out": "14 dollars",
+    "s": 0.422,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "14 dollars",
+    "s": 0.439,
+    "ok": true,
+    "skills": [
+     "climbing"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Is the hall open on Wednesday at 9 pm?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.126,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.958,
+    "ok": false,
+    "skills": [
+     "climbing"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Is the hall open on Sunday at 5 pm?",
+  "arms": {
+   "named": {
+    "out": "No, the hall closes at 6 pm on Sundays.",
+    "s": 1.071,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "No, the hall closes at 6 pm on Sundays.",
+    "s": 1.131,
+    "ok": false,
+    "skills": [
+     "climbing"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can a 13 year old climb without an adult watching?",
+  "arms": {
+   "named": {
+    "out": "No, a 13-year-old must be watched by an adult.",
+    "s": 1.023,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "No, a 13-year-old should not climb without an adult watching and supervising them. Safety is crucial, especially for young people. They need guidance and supervision to ensure they use the appropriate techniques and equipment, and to prevent accidents. It's important to prioritize safety and well-being.",
+    "s": 5.538,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Is the hall open on Tuesday at 8 am?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.131,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "Yes, the atelier is open on Tuesday from 8 am.",
+    "s": 1.9,
+    "ok": false,
+    "skills": [
+     "costureira"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Is the hall open on Sunday at 8 pm?",
+  "arms": {
+   "named": {
+    "out": "No, the hall closes at 6 pm on Sundays.",
+    "s": 1.145,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, the hall closes at 6 pm on Sundays.",
+    "s": 1.185,
+    "ok": true,
+    "skills": [
+     "climbing"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can our group of 12 book 2 days ahead?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.126,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.729,
+    "ok": false,
+    "skills": [
+     "climbing"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Is there a car park?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.119,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.656,
+    "ok": true,
+    "skills": [
+     "library"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Who built the climbing wall?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.135,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.845,
+    "ok": true,
+    "skills": [
+     "climbing"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I bring a dog that weighs 10 kilos?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.127,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The weight of your dog should not be a concern when traveling. However, it's important to check the specific rules and regulations for the mode of transportation you plan to use. For example, if you're flying, you'll need to ensure that the dog meets the airline's size and weight requirements. If you're driving, you'll need to make sure that the dog fits in the vehicle and that you have a suitable crate or carrier. Additionally, you'll need to consider the dog's behavior and whether it will be comfortable and safe during the journey. Always prioritize the safety and comfort of your pet.",
+    "s": 10.49,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "climbing",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Is the café open at 3 pm?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.133,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.858,
+    "ok": true,
+    "skills": [
+     "climbing"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b20\\b|0\\.20",
+  "q": "What does a late book cost per day?",
+  "arms": {
+   "named": {
+    "out": "A late book costs 20 cents per day.",
+    "s": 0.596,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A late book costs 20 cents per day.",
+    "s": 0.586,
+    "ok": true,
+    "skills": [
+     "library"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "twice|two|\\b2\\b",
+  "q": "How often can I renew a loan?",
+  "arms": {
+   "named": {
+    "out": "You can renew a loan twice.",
+    "s": 0.717,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "You can renew a loan twice.",
+    "s": 0.843,
+    "ok": true,
+    "skills": [
+     "library"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "lobby",
+  "q": "Where can I eat?",
+  "arms": {
+   "named": {
+    "out": "You can eat in the lobby.",
+    "s": 0.742,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "You can eat in the lobby.",
+    "s": 0.823,
+    "ok": true,
+    "skills": [
+     "library"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b12\\b",
+  "q": "What do visitors pay for a card?",
+  "arms": {
+   "named": {
+    "out": "12 dollars per year",
+    "s": 0.382,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "12 dollars per year",
+    "s": 0.432,
+    "ok": true,
+    "skills": [
+     "library"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "address",
+  "q": "What should I bring to get a card?",
+  "arms": {
+   "named": {
+    "out": "You should bring a proof of address.",
+    "s": 0.731,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "You should bring a proof of address.",
+    "s": 0.833,
+    "ok": true,
+    "skills": [
+     "library"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I still keep a book after 18 days?",
+  "arms": {
+   "named": {
+    "out": "Yes, you can still keep the book after 18 days. Books can be kept for 21 days.",
+    "s": 1.492,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, you can still keep a book for 18 days or even longer. Books are physical items and do not have a specific expiration date. You can keep and use the book as long as you wish. If you need to return it, you would typically do so based on the lending policy of the library or bookstore, not by a fixed time limit.",
+    "s": 6.442,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I borrow 11 items on one card?",
+  "arms": {
+   "named": {
+    "out": "Yes, you can borrow 11 items on one card. Each card holds up to 15 items, so 11 is within the limit.",
+    "s": 1.754,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, you can borrow 11 items on one card. Each card holds up to 15 items, so 11 is within the limit.",
+    "s": 1.833,
+    "ok": true,
+    "skills": [
+     "library"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I book a study room for one hour?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.12,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.637,
+    "ok": false,
+    "skills": [
+     "library"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I still keep a film after 10 days?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.121,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.65,
+    "ok": false,
+    "skills": [
+     "library"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I borrow 20 items on one card?",
+  "arms": {
+   "named": {
+    "out": "No, you cannot borrow 20 items on one card. Each card holds up to 15 items.",
+    "s": 1.036,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The number of items you can borrow depends on the specific lending policy of the library or borrowing system you are using. Generally, there are limits to the number of items you can borrow at one time. It's best to check the specific rules for the system you are using. If you have a library card, you can usually find this information in the library's guidelines or on their website.",
+    "s": 7.341,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I book a study room for 4 hours?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.109,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "I'm sorry, but I don't have the capability to book study rooms as I don't have access to your local facilities or booking systems. However, you can typically book a study room by contacting the relevant department or service desk at your institution. They will be able to assist you with booking a study room for 4 hours. If you provide me with more specific information about your location or institution, I can offer some general advice or guidance.",
+    "s": 6.573,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you have a printer?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.123,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.624,
+    "ok": true,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "When was the library founded?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.114,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "I'm sorry for the confusion, but as Qwen, I don't have access to specific historical information about the founding of libraries. My capabilities are focused on providing information and assistance based on the data and knowledge available to me, which doesn't include historical records about the founding of specific libraries.\n\nIf you're interested in a particular library, I can provide information about its history, founding, and other details once you specify which library you're asking about.",
+    "s": 6.617,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I return a book at 11 pm?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.115,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "In most libraries and bookstores, the closing time for returning books is typically set to ensure that all customers have the opportunity to return their books before the establishment closes. However, the specific closing time can vary depending on the location and the policy of the particular library or bookstore.\n\nFor the most accurate and up-to-date information, you should check the specific guidelines of the library or bookstore where you plan to return the book. If you are unsure, it's best to return the book during regular business hours, which are usually between 9 AM and 5 PM on weekdays, and on weekends and holidays.\n\nIf you absolutely need to return the book at 11 PM, you might want to call ahead to inquire if it's possible and if there are any specific procedures you need to follow.",
+    "s": 13.227,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "library",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I reserve the garden for 30 people?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.135,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "I'm sorry, but I don't have the capability to reserve gardens or spaces as I don't have access to physical locations or reservations systems. However, if you're looking to reserve a garden for 30 people, you would need to contact the specific garden or venue directly. They will be able to assist you with making the reservation and ensuring it meets your requirements.",
+    "s": 6.394,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b40\\b",
+  "q": "How much is the deposit?",
+  "arms": {
+   "named": {
+    "out": "The deposit is 40 dollars.",
+    "s": 0.586,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The deposit is 40 dollars.",
+    "s": 0.507,
+    "ok": true,
+    "skills": [
+     "boats"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b13\\b",
+  "q": "What does a kayak cost?",
+  "arms": {
+   "named": {
+    "out": "A kayak costs 13 dollars per hour.",
+    "s": 0.509,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A kayak costs 13 dollars per hour.",
+    "s": 0.562,
+    "ok": true,
+    "skills": [
+     "boats"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\bno\\b|free",
+  "q": "Do life jackets cost extra?",
+  "arms": {
+   "named": {
+    "out": "No, life jackets do not cost extra.",
+    "s": 1.032,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, life jackets do not cost extra.",
+    "s": 1.087,
+    "ok": true,
+    "skills": [
+     "boats"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\bno\\b|not|forbidden",
+  "q": "May I swim from the boat?",
+  "arms": {
+   "named": {
+    "out": "No, swimming from the boat is forbidden.",
+    "s": 0.92,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, swimming from the boat is forbidden.",
+    "s": 0.953,
+    "ok": true,
+    "skills": [
+     "boats"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "back|refund|unused",
+  "q": "What happens if you close early?",
+  "arms": {
+   "named": {
+    "out": "If you close early, you get the unused time back.",
+    "s": 0.699,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "If you close early, you get the unused time back.",
+    "s": 0.71,
+    "ok": true,
+    "skills": [
+     "boats"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I take a boat out at 3 pm?",
+  "arms": {
+   "named": {
+    "out": "Yes, you can take a boat out at 3 pm. The boats go out from 9 am to 5 pm, and 3 pm is within this time frame.",
+    "s": 1.965,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "I'm sorry, but I don't have real-time information about local regulations or availability of boats. To know if you can take a boat out at 3 pm, you should check with the relevant authorities or the boat rental service in your area. They will be able to provide you with the most accurate and up-to-date information.",
+    "s": 5.671,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can three people share a rowing boat?",
+  "arms": {
+   "named": {
+    "out": "Yes, three people can share a rowing boat. A rowing boat carries at most 4 people.",
+    "s": 0.995,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, three people can share a rowing boat. In fact, it's quite common for groups of people to share a rowing boat for activities such as fishing, sightseeing, or recreational rowing. The boat would need to be large enough to accommodate all three people comfortably and securely, with appropriate safety equipment and provisions.",
+    "s": 5.482,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can an 18 year old drive a boat?",
+  "arms": {
+   "named": {
+    "out": "Yes, an 18 year old can drive a boat because the requirement is that drivers must be at least 16 years old.",
+    "s": 1.905,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, an 18 year old can drive a boat because the requirement is that drivers must be at least 16 years old.",
+    "s": 1.963,
+    "ok": true,
+    "skills": [
+     "boats"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I take a boat out at 6 pm?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.135,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.759,
+    "ok": false,
+    "skills": [
+     "boats"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can six people share a rowing boat?",
+  "arms": {
+   "named": {
+    "out": "No, six people cannot share a rowing boat. A rowing boat carries at most 4 people.",
+    "s": 1.147,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "To determine if six people can share a rowing boat, we need to consider the physical constraints of the boat and the number of people it can accommodate.\n\n1. **Boat Capacity**: Most rowing boats, especially those designed for recreational or casual use, have a capacity of 4 to 6 people. This means that a boat designed for casual use can typically hold 4 to 6 people at a time.\n\n2. **Physical Space**: Each person needs space to sit and row the boat. The boat must be wide enough to accommodate the people comfortably and provide enough space for each person to row effectively.\n\n3. **Safety and Comfort**: A boat with a capacity of 6 people would need to be wide enough to ensure that all six people can sit and row safely and comfortably. This typically means the boat should be at least 10 feet (3 meters) long and 3 feet (1 meter) wide.\n\nGiven these factors,",
+    "s": 14.738,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can a 14 year old drive a boat?",
+  "arms": {
+   "named": {
+    "out": "No, a 14 year old cannot drive a boat because drivers must be at least 16 years old.",
+    "s": 1.033,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, a 14 year old cannot drive a boat because drivers must be at least 16 years old.",
+    "s": 1.1,
+    "ok": true,
+    "skills": [
+     "boats"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you sell fishing permits?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.568,
+    "ok": true,
+    "skills": [
+     "costureira"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "How deep is the lake?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "I'm sorry for the confusion, but I don't have access to real-time or specific geographical data about lakes. The depth of a lake can vary greatly depending on its location, size, and other factors. \n\nTo find out the depth of a specific lake, you would need to check official sources such as:\n\n1. The local government or environmental agency that manages the lake.\n2. The United States Geological Survey (USGS) for US lakes.\n3. The lake's official website if it has one.\n4. Online databases and resources that provide lake depth information.\n\nIf you can provide me with the name of the lake, I can try to find the information for you. Alternatively, if you have a particular lake in mind, you can search for it and look for depth information online.",
+    "s": 11.21,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I get a 10 percent discount?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.122,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.632,
+    "ok": true,
+    "skills": [
+     "costureira"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "boats",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I park my van for 5 hours?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.113,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.622,
+    "ok": true,
+    "skills": [
+     "cooking"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b45\\b",
+  "q": "How much is a colour page?",
+  "arms": {
+   "named": {
+    "out": "45 cents",
+    "s": 0.427,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "45 cents",
+    "s": 0.431,
+    "ok": true,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b6\\b",
+  "q": "What does binding cost?",
+  "arms": {
+   "named": {
+    "out": "Binding costs 6 dollars.",
+    "s": 0.48,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Binding costs 6 dollars.",
+    "s": 0.531,
+    "ok": true,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "pdf",
+  "q": "Which file format do you want?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.123,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.668,
+    "ok": false,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\bno\\b|not|cannot",
+  "q": "Can I return printed goods?",
+  "arms": {
+   "named": {
+    "out": "No, printed goods cannot be returned.",
+    "s": 0.725,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, printed goods cannot be returned.",
+    "s": 0.777,
+    "ok": true,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "again|reprint",
+  "q": "What if you make a mistake?",
+  "arms": {
+   "named": {
+    "out": "If you make a mistake, we will print the order again for free.",
+    "s": 0.958,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "If you make a mistake, we will print the order again for free.",
+    "s": 1.22,
+    "ok": true,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Is delivery free for an order of 90 dollars?",
+  "arms": {
+   "named": {
+    "out": "Yes, delivery is free for an order of 90 dollars because it is over 75 dollars.",
+    "s": 1.435,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, delivery is free for an order of 90 dollars because it is over 75 dollars.",
+    "s": 1.196,
+    "ok": true,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I send a file of 30 megabytes?",
+  "arms": {
+   "named": {
+    "out": "Yes, you can send a file of 30 megabytes as it is within the limit of 50 megabytes.",
+    "s": 1.521,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, you can send a file of 30 megabytes as it is within the limit of 50 megabytes.",
+    "s": 1.686,
+    "ok": true,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Will you still have my file after 9 days?",
+  "arms": {
+   "named": {
+    "out": "Yes, you will still have your file for 9 days. After that, we will delete it.",
+    "s": 2.02,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, you will still have your file for 9 days. After that, we will delete it.",
+    "s": 1.934,
+    "ok": true,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Is delivery free for an order of 50 dollars?",
+  "arms": {
+   "named": {
+    "out": "No, delivery is not free for an order of 50 dollars. The delivery cost for orders over 75 dollars is free, while orders under 75 dollars pay 9 dollars for delivery.",
+    "s": 2.199,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, delivery is not free for an order of 50 dollars. The delivery cost for orders over 75 dollars is free, while orders under 75 dollars pay 9 dollars for delivery.",
+    "s": 2.453,
+    "ok": true,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I send a file of 80 megabytes?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.121,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.655,
+    "ok": false,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Will you still have my file after 20 days?",
+  "arms": {
+   "named": {
+    "out": "Yes, you will still have your file for 20 days. After that, we will delete it.",
+    "s": 1.893,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "Yes, you will still have your file for 20 days. After that, we will delete it.",
+    "s": 1.999,
+    "ok": false,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you print on T-shirts?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.123,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.613,
+    "ok": true,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Who runs the shop?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.139,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.649,
+    "ok": true,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I pick up my order at 8 pm?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.126,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.602,
+    "ok": true,
+    "skills": [
+     "cooking"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "printshop",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Is there a discount for 500 flyers?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.112,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.624,
+    "ok": true,
+    "skills": [
+     "printshop"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "saturday",
+  "q": "Which day is the bread course?",
+  "arms": {
+   "named": {
+    "out": "Saturday",
+    "s": 0.361,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Saturday",
+    "s": 0.304,
+    "ok": true,
+    "skills": [
+     "cooking"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "three|\\b3\\b",
+  "q": "How long does a course last?",
+  "arms": {
+   "named": {
+    "out": "A course lasts 3 hours.",
+    "s": 0.475,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A course lasts 3 hours.",
+    "s": 0.512,
+    "ok": true,
+    "skills": [
+     "cooking"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "closed",
+  "q": "What shoes should I wear?",
+  "arms": {
+   "named": {
+    "out": "You should wear closed shoes.",
+    "s": 0.6,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "You should wear shoes with a flat sole.",
+    "s": 0.981,
+    "ok": false,
+    "skills": [
+     "danca"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\bno\\b|includ|not",
+  "q": "Do I have to bring ingredients?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.106,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.572,
+    "ok": false,
+    "skills": [
+     "cooking"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "half|50",
+  "q": "What do I pay if I cancel late?",
+  "arms": {
+   "named": {
+    "out": "If you cancel late (after 5 days before the course), you pay half the price.",
+    "s": 1.124,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "If you cancel late (after 5 days before the course), you pay half the price.",
+    "s": 1.276,
+    "ok": true,
+    "skills": [
+     "cooking"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I cancel for free 8 days before the course?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.109,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.591,
+    "ok": false,
+    "skills": [
+     "cooking"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Is a gift voucher still valid after 18 months?",
+  "arms": {
+   "named": {
+    "out": "No, a gift voucher is not valid after 18 months. It is valid for 24 months.",
+    "s": 1.338,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "No, a gift voucher is not valid after 18 months. It is valid for 24 months.",
+    "s": 1.525,
+    "ok": false,
+    "skills": [
+     "cooking"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can you take a group of 10 guests?",
+  "arms": {
+   "named": {
+    "out": "Yes, a group of 10 guests can be taken. There is a limit of 14 guests per course, but 10 is within the range of 6 to 14 guests specified.",
+    "s": 3.416,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, a group of 10 guests can be taken. There is a limit of 14 guests per course, but 10 is within the range of 6 to 14 guests specified.",
+    "s": 3.601,
+    "ok": true,
+    "skills": [
+     "cooking"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I cancel for free 2 days before the course?",
+  "arms": {
+   "named": {
+    "out": "No, you can cancel for free up to 5 days before the course.",
+    "s": 0.776,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, you can cancel for free up to 5 days before the course.",
+    "s": 0.837,
+    "ok": true,
+    "skills": [
+     "cooking"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Is a gift voucher still valid after 30 months?",
+  "arms": {
+   "named": {
+    "out": "No, a gift voucher is not valid after 30 months. It is valid for 24 months only.",
+    "s": 1.428,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, a gift voucher is not valid after 30 months. It is valid for 24 months only.",
+    "s": 1.686,
+    "ok": true,
+    "skills": [
+     "cooking"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can you take a group of 20 guests?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.148,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.665,
+    "ok": false,
+    "skills": [
+     "cooking"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Is there a vegan course?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.137,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "As an AI, I don't have real-time access to specific course offerings, but I can provide you with some information on how to find a vegan course.\n\nVeganism is a lifestyle choice that excludes the use of animal products, including meat, dairy, eggs, and other animal-derived products. Therefore, you can find vegan courses in various fields such as nutrition, cooking, health, and sustainability. Here are some steps you can take to find a vegan course:\n\n1. **Online Platforms**: Websites like Coursera, Udemy, and Skillshare often have courses on veganism. You can search for \"vegan nutrition,\" \"vegan cooking,\" or \"vegan lifestyle\" to find relevant courses.\n\n2. **University Courses**: Many universities offer courses on nutrition, food science, and sustainability that may include vegan topics. Check with your local university or search online for courses that meet your needs.\n\n3. **Community Colleges and Continuing Education Programs",
+    "s": 14.278,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Who teaches the pasta course?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.111,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "I'm sorry for the confusion, but as Qwen, I don't have information about specific pasta courses or their instructors. I don't have real-time access to current events, local classes, or specific teaching staff. To find out who teaches a particular pasta course, you might want to check local cooking schools, community centers, or online platforms that offer cooking classes. You could also look for local Italian restaurants that might offer pasta-making classes. If you have a specific course in mind, you can provide more details, and I'll do my best to help you find the information you need.",
+    "s": 7.801,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can a 9 year old join?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, a 9 year old can join. According to the reference, children under 10 must be watched by an adult, but since the child is 9, they do not need to be watched by an adult.",
+    "s": 2.269,
+    "ok": false,
+    "skills": [
+     "climbing"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "cooking",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I arrive at 7 pm?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.109,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.611,
+    "ok": true,
+    "skills": [
+     "boats"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "film|movie",
+  "q": "What happens if it is cloudy?",
+  "arms": {
+   "named": {
+    "out": "If it is cloudy, a film is shown instead.",
+    "s": 0.984,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "If it is cloudy, a film is shown instead.",
+    "s": 0.95,
+    "ok": true,
+    "skills": [
+     "observatory"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "red",
+  "q": "What colour of light is allowed?",
+  "arms": {
+   "named": {
+    "out": "Red lights",
+    "s": 0.338,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Red lights",
+    "s": 0.407,
+    "ok": true,
+    "skills": [
+     "observatory"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b65\\b",
+  "q": "What does membership cost?",
+  "arms": {
+   "named": {
+    "out": "Membership costs 65 dollars per year.",
+    "s": 0.402,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Membership costs 65 dollars per year.",
+    "s": 0.458,
+    "ok": true,
+    "skills": [
+     "observatory"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b90\\b",
+  "q": "How long is a tour?",
+  "arms": {
+   "named": {
+    "out": "A tour lasts 90 minutes.",
+    "s": 0.387,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A tour lasts 90 minutes.",
+    "s": 0.438,
+    "ok": true,
+    "skills": [
+     "observatory"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "coat|warm",
+  "q": "What should I wear?",
+  "arms": {
+   "named": {
+    "out": "You should bring a warm coat as the dome is not heated.",
+    "s": 0.864,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "You should tie back your long hair and wear closed shoes.",
+    "s": 0.918,
+    "ok": false,
+    "skills": [
+     "cooking"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Is the dome open on Friday at 10 pm?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.104,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.563,
+    "ok": false,
+    "skills": [
+     "observatory"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I move my ticket after 40 days?",
+  "arms": {
+   "named": {
+    "out": "No, tickets cannot be moved after 60 days.",
+    "s": 0.947,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "No, tickets cannot be moved after 60 days.",
+    "s": 0.993,
+    "ok": false,
+    "skills": [
+     "observatory"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can a member borrow a telescope for 7 nights?",
+  "arms": {
+   "named": {
+    "out": "Yes, a member can borrow a telescope for up to 10 nights. Therefore, a member can borrow a telescope for 7 nights.",
+    "s": 1.13,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, a member can borrow a telescope for up to 10 nights. Therefore, a member can borrow a telescope for 7 nights.",
+    "s": 1.238,
+    "ok": true,
+    "skills": [
+     "observatory"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Is the dome open on Saturday at 6 pm?",
+  "arms": {
+   "named": {
+    "out": "No, the dome is open on Fridays and Saturdays, from 8 pm to midnight. It is not open at 6 pm on Saturday.",
+    "s": 1.389,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, the dome is open on Fridays and Saturdays, from 8 pm to midnight. It is not open at 6 pm on Saturday.",
+    "s": 1.544,
+    "ok": true,
+    "skills": [
+     "observatory"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I move my ticket after 80 days?",
+  "arms": {
+   "named": {
+    "out": "No, tickets cannot be moved after 60 days.",
+    "s": 0.944,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, tickets cannot be moved after 60 days.",
+    "s": 0.99,
+    "ok": true,
+    "skills": [
+     "observatory"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can a member borrow a telescope for 15 nights?",
+  "arms": {
+   "named": {
+    "out": "No, a member may borrow a small telescope for up to 10 nights.",
+    "s": 0.642,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "I'm sorry for the confusion, but as Qwen, I don't have the authority to manage or approve borrowing of telescopes or any physical items. This kind of request would typically be handled by the relevant institution or organization that owns or manages the telescope, such as a library, observatory, or community center.\n\nIf you're interested in using a telescope, I recommend contacting the appropriate institution or organization directly. They will be able to provide you with the necessary information and guidelines for borrowing or using a telescope.",
+    "s": 7.278,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I take photos of the moon?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.144,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, you can take photos of the moon! However, the quality of the photos you take will depend on several factors, including the quality of your camera, the quality of your lens, and the conditions under which you take the photo.\n\nHere are some tips to help you take better photos of the moon:\n\n1. **Use a Camera with a Large Sensor**: A camera with a large sensor, such as a DSLR or mirrorless camera, will generally produce better photos than a smartphone.\n\n2. **Lenses**: A wide-angle lens can be useful for capturing the entire moon, but a telephoto lens can be better for capturing details. A lens with a focal length of around 300mm to 600mm can be particularly effective for moon photography.\n\n3. **Tripod**: A sturdy tripod will help you stabilize your camera, especially if you're using a telephoto lens. This is crucial for sharp photos.\n\n4.",
+    "s": 13.133,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "How old is the telescope?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.112,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The telescope is not a living thing, so it doesn't have an age in the traditional sense. However, the first telescope was invented in the early 17th century. Here are some key points about the history of telescopes:\n\n1. The first telescope was invented by Hans Lippershey in the Netherlands in 1608.\n2. Galileo Galilei improved the design and used it to make astronomical observations in 1609.\n3. The telescope has been continuously improved and evolved since then, with new materials, designs, and technologies being introduced.\n\nSo, if you're asking about the age of the telescope technology, it's over 400 years old, but the specific age of a particular telescope would depend on when it was manufactured.",
+    "s": 11.12,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I bring a class of 25 children?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.108,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "I'm sorry for the confusion, but as Qwen, I don't have the capability to physically bring a class of children anywhere. I exist as a digital assistant and can't interact with the physical world. \n\nHowever, I can certainly help you with any questions or tasks related to organizing a class trip or event. For example, I can assist with planning logistics, safety guidelines, or even help you with information about local attractions or activities that you might be interested in. \n\nIf you have specific questions or need assistance with planning, feel free to ask!",
+    "s": 7.264,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "observatory",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Is the gift shop open at 9 pm?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.116,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.64,
+    "ok": true,
+    "skills": [
+     "climbing"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b35\\b",
+  "q": "Quanto custa trocar um zíper?",
+  "arms": {
+   "named": {
+    "out": "Trocar um zíper custa 35 reais.",
+    "s": 0.438,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.568,
+    "ok": false,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b2\\b|dois",
+  "q": "Em quanto tempo a barra fica pronta?",
+  "arms": {
+   "named": {
+    "out": "2 dias",
+    "s": 0.33,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.556,
+    "ok": false,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "lavad",
+  "q": "Como a roupa deve chegar?",
+  "arms": {
+   "named": {
+    "out": "Peças prontas devem ser trazidas lavadas.",
+    "s": 0.895,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.567,
+    "ok": false,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b30\\b",
+  "q": "Quanto a mais custa um pedido urgente?",
+  "arms": {
+   "named": {
+    "out": "30%",
+    "s": 0.364,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.59,
+    "ok": false,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "encomenda",
+  "q": "Quando pago a primeira metade?",
+  "arms": {
+   "named": {
+    "out": "Pago a primeira metade na encomenda.",
+    "s": 0.658,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.572,
+    "ok": false,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "O ateliê está aberto na quarta às 15h?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.111,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.562,
+    "ok": false,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "O ateliê está aberto no sábado às 11h?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.109,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.573,
+    "ok": false,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "A minha peça ainda fica guardada depois de 30 dias sem custo?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.114,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.579,
+    "ok": false,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "O ateliê está aberto na sexta às 19h?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.109,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.562,
+    "ok": false,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "O ateliê está aberto no sábado às 14h?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.112,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.571,
+    "ok": false,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "A minha peça ainda fica guardada depois de 60 dias sem custo?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.107,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.584,
+    "ok": false,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês fazem vestido de noiva?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.579,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Há quanto tempo o ateliê existe?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.121,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.576,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Posso levar 10 peças de couro?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.106,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.556,
+    "ok": true,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "costureira",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Fazem entrega às 18h?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.116,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.551,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "quarta",
+  "q": "Em que dia é a aula de samba?",
+  "arms": {
+   "named": {
+    "out": "A aula de samba é na quarta.",
+    "s": 0.679,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.566,
+    "ok": false,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b40\\b",
+  "q": "Quanto custa a matrícula?",
+  "arms": {
+   "named": {
+    "out": "A matrícula custa 40 reais.",
+    "s": 0.398,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.555,
+    "ok": false,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "lisa",
+  "q": "Que sapato devo usar?",
+  "arms": {
+   "named": {
+    "out": "Você deve usar sapato de sola lisa.",
+    "s": 0.652,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.561,
+    "ok": false,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "janeiro",
+  "q": "Em que mês a escola fecha?",
+  "arms": {
+   "named": {
+    "out": "Janeiro",
+    "s": 0.317,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.557,
+    "ok": false,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b75\\b",
+  "q": "Quanto tempo dura uma aula?",
+  "arms": {
+   "named": {
+    "out": "75 minutos.",
+    "s": 0.396,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.555,
+    "ok": false,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Uma criança de 9 anos pode participar?",
+  "arms": {
+   "named": {
+    "out": "Sim, uma criança de 9 anos pode participar. No entanto, é mencionado que as crianças precisam ter pelo menos 7 anos.",
+    "s": 1.437,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.565,
+    "ok": false,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Se eu trancar por 2 meses, guardam a minha vaga?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.109,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.567,
+    "ok": false,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Posso avisar com 30 horas de antecedência e repor a aula?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.111,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.585,
+    "ok": false,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Uma criança de 5 anos pode participar?",
+  "arms": {
+   "named": {
+    "out": "Não, uma criança de 5 anos não pode participar. A exigência é que as crianças tenham pelo menos 7 anos.",
+    "s": 1.535,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, uma criança de 5 anos pode participar! No entanto, é importante considerar que a idade e o desenvolvimento da criança são fatores importantes. Algumas atividades podem ser mais apropriadas para crianças mais velhas. Se a criança estiver interessada e estiver confortável, ela provavelmente terá uma experiência muito positiva. Se você tiver alguma dúvida, é sempre melhor consultar um conselheiro ou profissional de saúde.",
+    "s": 6.201,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Se eu trancar por 5 meses, guardam a minha vaga?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.114,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "Se você estiver se referindo a um emprego ou vaga de trabalho, a maioria das empresas manterão sua vaga por um período de tempo, mesmo se você estiver fora do trabalho por um longo período. Isso é conhecido como \"guardar a vaga\" ou \"reserve a vaga\".\n\nNo entanto, é importante notar alguns pontos:\n\n1. **Contratos de Trabalho**: Dependendo do seu contrato de trabalho, pode haver cláusulas que afetam a permanência da sua vaga. Algumas empresas podem ter um prazo de reserva de vaga, geralmente de 30 a 60 dias.\n\n2. **Tempo de Trancamento**: Se você estiver fora do trabalho por um período de 5 meses, é provável que a maioria das empresas irá manter sua vaga. No entanto, é sempre melhor verificar",
+    "s": 11.381,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Posso avisar com 6 horas de antecedência e repor a aula?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.109,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.575,
+    "ok": false,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Tem aula de tango?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.11,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.586,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Quem é o professor de forró?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Para responder a essa pergunta, preciso saber em qual contexto ou cidade você está perguntando. O termo \"professor de forró\" pode se referir a vários professores, como:\n\n1. Professores de dança de forró em escolas de dança ou academias de ginastica.\n2. Professores de dança de forró em escolas de dança.\n3. Professores de dança de forró em academias de ginástica.\n4. Professores de dança de forró em escolas de música.\n5. Professores de dança de forró em escolas de dança de rua.\n\nSem mais contexto, é difícil determinar quem é o professor de forró específico que você está procurando. Se você puder fornecer mais informações, ficarei feliz em ajudar a encontrar o professor de forró mais próximo de você",
+    "s": 8.81,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Posso estacionar por 2 horas?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.107,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.561,
+    "ok": true,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "danca",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "A secretaria atende às 21h?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.108,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.574,
+    "ok": true,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b95\\b",
+  "q": "Quanto custa a betoneira?",
+  "arms": {
+   "named": {
+    "out": "A betoneira custa 95 reais por dia.",
+    "s": 0.462,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A betoneira custa 95 reais por dia.",
+    "s": 0.448,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b20\\b",
+  "q": "Quanto é a taxa de limpeza?",
+  "arms": {
+   "named": {
+    "out": "A taxa de limpeza é de 20 reais.",
+    "s": 0.53,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A taxa de limpeza é de 20 reais.",
+    "s": 0.588,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "documento|foto",
+  "q": "O que preciso mostrar para alugar?",
+  "arms": {
+   "named": {
+    "out": "Você precisa ter pelo menos 18 anos e mostrar um documento com foto.",
+    "s": 0.457,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Você precisa ter pelo menos 18 anos e mostrar um documento com foto.",
+    "s": 0.505,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b25\\b",
+  "q": "Quanto custa a entrega?",
+  "arms": {
+   "named": {
+    "out": "25 reais",
+    "s": 0.329,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "25 reais",
+    "s": 0.382,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "domingo",
+  "q": "Que dia a loja não abre?",
+  "arms": {
+   "named": {
+    "out": "A loja não abre no domingo.",
+    "s": 0.579,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A loja não abre no domingo.",
+    "s": 0.661,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "A loja está aberta na terça às 16h?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.105,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.555,
+    "ok": false,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Posso alugar a furadeira por 20 dias?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.106,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.56,
+    "ok": false,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Vocês entregam a 8 km da loja?",
+  "arms": {
+   "named": {
+    "out": "Sim, vocês entregam a até 12 km da loja.",
+    "s": 0.831,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, vocês entregam a até 12 km da loja.",
+    "s": 0.912,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "A loja está aberta na terça às 20h?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.107,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.567,
+    "ok": false,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Posso alugar a furadeira por 40 dias?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.107,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.551,
+    "ok": false,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Vocês entregam a 20 km da loja?",
+  "arms": {
+   "named": {
+    "out": "Não, a entrega é entregue num raio de até 12 km.",
+    "s": 0.852,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não, a entrega é entregue num raio de até 12 km.",
+    "s": 0.883,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês consertam ferramentas?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.107,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.569,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Qual é a marca da furadeira?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.109,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Desculpe, mas você não mencionou qual furadeira específico você está perguntando. As marcas de furadeiras podem variar muito dependendo do fabricante e do modelo. Algumas das marcas mais conhecidas incluem Bosch, Makita, Dewalt, Milwaukee e Milwaukee Tool. Se puder fornecer mais detalhes, posso ajudar a identificar a marca com mais precisão.",
+    "s": 5.919,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Tem desconto para 5 escadas?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.103,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.556,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "ferramentas",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Alugam gerador de 10 kva?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.108,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.566,
+    "ok": true,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b45\\b",
+  "q": "Quanto custa o banho?",
+  "arms": {
+   "named": {
+    "out": "O banho custa 45 reais.",
+    "s": 0.463,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O banho custa 45 reais.",
+    "s": 0.461,
+    "ok": true,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "ração",
+  "q": "O que devo trazer de casa?",
+  "arms": {
+   "named": {
+    "out": "Você deve trazer a ração de casa.",
+    "s": 0.661,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Você deve trazer a ração de casa.",
+    "s": 0.711,
+    "ok": true,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "verão",
+  "q": "Quando a piscina abre?",
+  "arms": {
+   "named": {
+    "out": "A piscina só abre no verão.",
+    "s": 0.389,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A piscina só abre no verão.",
+    "s": 0.445,
+    "ok": true,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b70\\b",
+  "q": "Quanto custa a diária?",
+  "arms": {
+   "named": {
+    "out": "A diária custa 70 reais.",
+    "s": 0.397,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A diária custa 70 reais.",
+    "s": 0.46,
+    "ok": true,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "vacina",
+  "q": "Qual documento é obrigatório?",
+  "arms": {
+   "named": {
+    "out": "A carteira de vacinação é obrigatória.",
+    "s": 0.401,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A carteira de vacinação é obrigatória.",
+    "s": 0.452,
+    "ok": true,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Posso deixar meu cachorro às 9h?",
+  "arms": {
+   "named": {
+    "out": "Sim, seu pode deixar seu cachorro às 9h, pois os cães chegam entre 7h e 10h.",
+    "s": 1.222,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, seu pode deixar seu cachorro às 9h, pois os cães chegam entre 7h e 10h.",
+    "s": 1.278,
+    "ok": true,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Vocês aceitam um filhote de 6 meses?",
+  "arms": {
+   "named": {
+    "out": "Sim, vocês aceitam filhotes a partir de 4 meses. Portanto, um filhote de 6 meses seria aceito.",
+    "s": 1.385,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, vocês aceitam filhotes a partir de 4 meses. Portanto, um filhote de 6 meses seria aceito.",
+    "s": 1.476,
+    "ok": true,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Vocês aceitam um cão de 28 quilos?",
+  "arms": {
+   "named": {
+    "out": "Sim, vocês aceitam cães até 35 quilos. Portanto, um cão de 28 quilos seria aceito.",
+    "s": 1.492,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, vocês aceitam cães até 35 quilos. Portanto, um cão de 28 quilos seria aceito.",
+    "s": 1.556,
+    "ok": true,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Posso deixar meu cachorro às 11h30?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.104,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.56,
+    "ok": false,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Vocês aceitam um filhote de 2 meses?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.106,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.558,
+    "ok": false,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Vocês aceitam um cão de 50 quilos?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.108,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.56,
+    "ok": false,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês têm câmera ao vivo?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.548,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Quem é o veterinário?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Um veterinário é um profissional de saúde animal, similar a um médico humano. Eles são treinados e licenciados para diagnosticar doenças, realizar cirurgias e fornecer tratamento e prevenção para animais. Além disso, veterinários também são responsáveis por cuidar da saúde e bem-estar dos animais, bem como fornecer orientação sobre a criação e cuidado de animais.",
+    "s": 6.268,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Aceitam 3 gatos?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.112,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.565,
+    "ok": true,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "creche",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Fazem passeio às 22h?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.106,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.564,
+    "ok": true,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b80\\b",
+  "q": "Quanto custa o guia?",
+  "arms": {
+   "named": {
+    "out": "O custo do guia é 80 reais.",
+    "s": 0.904,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O custo do guia é 80 reais.",
+    "s": 0.908,
+    "ok": true,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b4\\b|quatro",
+  "q": "Quantos quilômetros tem a trilha da pedra?",
+  "arms": {
+   "named": {
+    "out": "A trilha da pedra tem 4 km.",
+    "s": 0.388,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A trilha da pedra tem 4 km.",
+    "s": 0.445,
+    "ok": true,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "não",
+  "q": "Posso fazer fogueira?",
+  "arms": {
+   "named": {
+    "out": "Não é permitido fazer fogueira.",
+    "s": 0.403,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não é permitido fazer fogueira.",
+    "s": 0.459,
+    "ok": true,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "metade|\\b9\\b",
+  "q": "Quanto pagam os moradores da cidade?",
+  "arms": {
+   "named": {
+    "out": "Os moradores da cidade pagam metade do valor da entrada, que é R$ 18. Portanto, eles pagam R$ 9.",
+    "s": 1.945,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Os moradores da cidade pagam metade do valor da entrada, que é R$ 18. Portanto, eles pagam R$ 9.",
+    "s": 1.982,
+    "ok": true,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "limpeza",
+  "q": "Por que o parque fecha na segunda?",
+  "arms": {
+   "named": {
+    "out": "O parque fecha na segunda-feira para limpeza.",
+    "s": 0.686,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O parque fecha na segunda-feira para limpeza.",
+    "s": 0.731,
+    "ok": true,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Posso entrar no parque na quinta às 14h?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.105,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.561,
+    "ok": false,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Uma criança de 5 anos entra de graça?",
+  "arms": {
+   "named": {
+    "out": "Sim, uma criança de até 6 anos não paga a entrada. Portanto, uma criança de 5 anos entraria de graça.",
+    "s": 1.538,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, uma criança de até 6 anos não paga a entrada. Portanto, uma criança de 5 anos entraria de graça.",
+    "s": 1.683,
+    "ok": true,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Um grupo de 20 pessoas precisa de guia?",
+  "arms": {
+   "named": {
+    "out": "Sim, um grupo de 20 pessoas precisa de um guia.",
+    "s": 0.668,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, um grupo de 20 pessoas precisa de um guia.",
+    "s": 0.722,
+    "ok": true,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Posso entrar no parque na quinta às 16h?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.105,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.563,
+    "ok": false,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Uma criança de 9 anos entra de graça?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.108,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.555,
+    "ok": false,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Um grupo de 10 pessoas precisa de guia?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.103,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.562,
+    "ok": false,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Tem restaurante no parque?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.106,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.554,
+    "ok": true,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Qual é a altura da cachoeira maior?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.109,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Desculpe pela confusão, mas como assistente de inteligência artificial, eu não tenho acesso a informações em tempo real ou dados específicos sobre cachoeiras em todo o mundo. A altura de uma cachoeira pode variar muito dependendo do local. Se você puder fornecer mais detalhes, como o nome da cachoeira ou o local onde ela está localizada, posso tentar buscar informações mais precisas para você.",
+    "s": 6.244,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Posso acampar por 2 noites?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Desculpe, mas como assistente digital, não é possível acampar fisicamente. No entanto, posso ajudar você a planejar e organizar sua viagem de camping! Seja para 2 noites ou mais, posso fornecer informações úteis sobre alojamento, comida, atividades e muito mais. Por favor, forneça mais detalhes sobre onde você gostaria de ir e quando.",
+    "s": 5.873,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "parque",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Alugam bicicleta por 3 horas?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.107,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.562,
+    "ok": true,
+    "skills": [
+     "ferramentas"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b65\\b",
+  "q": "Quanto custa a torta de limão?",
+  "arms": {
+   "named": {
+    "out": "A torta de limão custa 65 reais.",
+    "s": 0.469,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A torta de limão custa 65 reais.",
+    "s": 0.46,
+    "ok": true,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b40\\b",
+  "q": "Qual é o valor do sinal?",
+  "arms": {
+   "named": {
+    "out": "O sinal é de 40% do valor.",
+    "s": 0.409,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O sinal é de 40% do valor.",
+    "s": 0.461,
+    "ok": true,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "geladeira",
+  "q": "Onde guardo o bolo?",
+  "arms": {
+   "named": {
+    "out": "Guarde o bolo na geladeira.",
+    "s": 0.405,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Guarde o bolo na geladeira.",
+    "s": 0.458,
+    "ok": true,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "sim|cont[eé]m|todos",
+  "q": "Os doces têm leite?",
+  "arms": {
+   "named": {
+    "out": "Sim, todos os doces contêm leite.",
+    "s": 0.579,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, todos os doces contêm leite.",
+    "s": 0.629,
+    "ok": true,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b90\\b",
+  "q": "Quanto custa o cento de brigadeiros?",
+  "arms": {
+   "named": {
+    "out": "O cento de brigadeiros custa 90 reais.",
+    "s": 0.434,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O cento de brigadeiros custa 90 reais.",
+    "s": 0.452,
+    "ok": true,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Posso encomendar com 7 dias de antecedência?",
+  "arms": {
+   "named": {
+    "out": "Não, as encomendas devem ser feitas com 5 dias de antecedência.",
+    "s": 0.652,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "Não, as encomendas devem ser feitas com 5 dias de antecedência.",
+    "s": 0.714,
+    "ok": false,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Posso pedir 80 doces?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.108,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.554,
+    "ok": false,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "A entrega é grátis para um pedido de 250 reais?",
+  "arms": {
+   "named": {
+    "out": "Yes, a delivery is free for a pedido of 250 reais or more.",
+    "s": 1.118,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, a delivery is free for a pedido of 250 reais or more.",
+    "s": 1.199,
+    "ok": true,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Posso encomendar com 3 dias de antecedência?",
+  "arms": {
+   "named": {
+    "out": "Não, as encomendas devem ser feitas com 5 dias de antecedência.",
+    "s": 0.662,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não, as encomendas devem ser feitas com 5 dias de antecedência.",
+    "s": 0.701,
+    "ok": true,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Posso pedir 30 doces?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.106,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.561,
+    "ok": false,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "A entrega é grátis para um pedido de 120 reais?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.107,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.561,
+    "ok": false,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês fazem doce sem açúcar?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.554,
+    "ok": true,
+    "skills": [
+     "bolos"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Onde a Clarice aprendeu a cozinhar?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Clarice Lispector não menciona em nenhum de seus livros ou contos onde ela aprendeu a cozinhar. É provável que ela aprendeu com sua mãe ou com outras mulheres de sua família, mas isso não foi explicitamente revelado. A habilidade de cozinhar é uma parte importante da vida de Clarice, mas não é detalhada em suas obras literárias.",
+    "s": 5.275,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Posso retirar às 21h?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.106,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.554,
+    "ok": true,
+    "skills": [
+     "creche"
+    ]
+   }
+  }
+ },
+ {
+  "shop": "bolos",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Fazem festa para 100 convidados?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.103,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.554,
+    "ok": true,
+    "skills": [
+     "parque"
+    ]
+   }
+  }
+ }
+]

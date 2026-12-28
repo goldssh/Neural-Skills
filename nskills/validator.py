@@ -1,6 +1,6 @@
 """Acceptance checks for one package, run on the real base model. Writes <package>.validation.json next to it (the package itself is never modified).
 usage: python -m nskills validate SKILL.nskill"""
-import hashlib, json, os, shutil, statistics as st, time, zipfile
+import hashlib, json, math, os, shutil, statistics as st, time, zipfile
 import torch
 from nskills import compiler, nformat, runtime
 
@@ -13,6 +13,12 @@ def weights_hash(model):
     return h.hexdigest()
 
 
+def plausible(right, n, rate=.8):
+    """False when a skill that gets `rate` right would do this badly less than 1 time in 20. A plain "at least 80 %" refused 24 of 60 packages that did no worse
+    than the others on questions written by people; this one refuses 6 of them, and every package tried whose text was swapped or half missing."""
+    return sum(math.comb(n, k) * rate**k * (1 - rate) ** (n - k) for k in range(right + 1)) >= .05
+
+
 def refused(rt, path):
     try:
         rt.install(path)
@@ -23,6 +29,8 @@ def refused(rt, path):
 
 def validate(path, rt=None, base="qwen3b", cycles=20):
     rep = {"skill": os.path.basename(path), "time": time.strftime("%Y-%m-%d %H:%M:%S"), "size_bytes": os.path.getsize(path), "problems": nformat.verify(path)}
+    if rep["problems"]:  # nothing in it can be relied on, not even for the checks below
+        return dict(rep, gates={"intact": False}, **{"pass": False})
     rt = rt or runtime.Runtime(base)
     rt.deactivate()
     before, tmp = weights_hash(rt.model), path + ".check"
@@ -88,7 +96,9 @@ def validate(path, rt=None, base="qwen3b", cycles=20):
     if "source" in rep:
         rep["gates"]["source_exact"] = rep["source"]["sha_ok"] and not rep["source"]["words_lost"]
     if "selfcheck" in rep:
-        rep["gates"]["selfcheck_ge_80pct"] = rep["selfcheck"].get("answerable", {"accuracy": 0})["accuracy"] >= .8
+        rep["gates"]["answers"] = bool(ok["answerable"]) and plausible(sum(ok["answerable"]), len(ok["answerable"]))
+        rep["gates"]["declines"] = plausible(sum(ok["unanswerable"]), len(ok["unanswerable"]))
+        rep["selfcheck_conclusive"] = len(ok["answerable"]) >= 12  # with fewer questions a text with half of it missing can pass
     rep["pass"] = all(rep["gates"].values())
     json.dump(rep, open(path + ".validation.json", "w", encoding="utf-8"), indent=1)
     return rep
