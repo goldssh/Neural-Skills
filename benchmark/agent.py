@@ -7,7 +7,9 @@ import argparse, concurrent.futures, json, os, random, shutil, subprocess, sys, 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.dirname(HERE), HERE]
 from nskills import export
+_argv, sys.argv = sys.argv, ["run.py", "-"]  # run.py reads its arguments when imported
 from run import right
+sys.argv = _argv
 
 TASK = "{q}\n\n(The question is about: {title}. Reply in one or two sentences. If you have no source that gives the answer, say that the source does not say it.)"
 
