@@ -1,0 +1,382 @@
+{
+ "museum": {
+  "lang": "en",
+  "text": "Harbour Clock Museum\n\nVisiting\n\nThe museum is open from Tuesday to Sunday, 10 am to 5 pm. On Fridays it stays open until 9 pm. The last visitors are let in 40 minutes before closing.\n\nAdmission\n\nAdults pay 11 dollars. Children under 12 get in free. The audio guide costs 3 dollars and is available in four languages.\n\nCollection\n\nThe oldest piece is a ship's chronometer from 1768. The great tower clock is wound by hand every Thursday morning.\n\nGroups\n\nGuided tours take at most 18 people and must be booked 6 days in advance.",
+  "facts": [
+   [
+    "How old is the oldest piece?",
+    "1768"
+   ],
+   [
+    "What does the audio guide cost?",
+    "\\b3\\b"
+   ],
+   [
+    "When is the tower clock wound?",
+    "thursday"
+   ],
+   [
+    "In how many languages is the audio guide?",
+    "\\bfour\\b|\\b4\\b"
+   ]
+  ],
+  "yes": [
+   "Is the museum open on Friday at 8 pm?",
+   "Could a guided tour take 16 people?",
+   "Does a 9 year old get in free?"
+  ],
+  "no": [
+   "Is the museum open on Monday at 11 am?",
+   "Could a guided tour take 25 people?",
+   "Is the museum open on Wednesday at 6 pm?"
+  ],
+  "none": [
+   "Who is the director of the museum?",
+   "Is there a cafe inside?",
+   "Can I take photos with flash?",
+   "Where can I leave my coat?"
+  ]
+ },
+ "backup": {
+  "lang": "en",
+  "text": "Snapvault command line manual\n\nCreating a snapshot\n\nThe command snap create FOLDER stores a copy of the folder. Snapshots are compressed with zstd. A single file may be at most 40 gigabytes.\n\nRetention\n\nSnapshots are kept for 45 days and then deleted. A snapshot with the label keep is never deleted. Up to 200 snapshots fit in one vault.\n\nRestoring\n\nThe command snap restore ID writes the files into the folder restored. Existing files are not overwritten unless the option --force is given.\n\nErrors\n\nError 17 means that the vault is locked by another process. Run snap unlock to free it.",
+  "facts": [
+   [
+    "Which command frees a locked vault?",
+    "snap unlock"
+   ],
+   [
+    "What does error 17 mean?",
+    "lock"
+   ],
+   [
+    "Which compression is used?",
+    "zstd"
+   ],
+   [
+    "How do I overwrite files that already exist?",
+    "force"
+   ]
+  ],
+  "yes": [
+   "Can I store a file of 30 gigabytes?",
+   "Will a snapshot still be there after 20 days?",
+   "Do 150 snapshots fit in one vault?"
+  ],
+  "no": [
+   "Can I store a file of 55 gigabytes?",
+   "Will an unlabelled snapshot still be there after 60 days?",
+   "Do 260 snapshots fit in one vault?"
+  ],
+  "none": [
+   "Can snapshots be encrypted?",
+   "Does it run on a Mac?",
+   "How do I schedule a nightly snapshot?",
+   "Who wrote Snapvault?"
+  ]
+ },
+ "houserules": {
+  "lang": "en",
+  "text": "House rules of Alder Court\n\nQuiet hours\n\nQuiet hours are from 10 pm to 7 am. Drilling is only allowed on weekdays between 9 am and 5 pm.\n\nLaundry room\n\nEach flat may use the laundry room twice a week. A wash costs 2 tokens, which the caretaker sells for 1.50 dollars each.\n\nPets\n\nEach flat may keep no more than 2 cats. Dogs need written permission from the owners' board.\n\nGuests and bikes\n\nGuests may stay up to 14 nights in a row. Bicycles belong in the cellar, not in the stairwell.",
+  "facts": [
+   [
+    "Where do bicycles go?",
+    "cellar"
+   ],
+   [
+    "Who sells the laundry tokens?",
+    "caretaker"
+   ],
+   [
+    "What do I need to keep a dog?",
+    "permission"
+   ],
+   [
+    "How many tokens does a wash take?",
+    "\\b2\\b|\\btwo\\b"
+   ]
+  ],
+  "yes": [
+   "Can my sister stay for 10 nights?",
+   "Is drilling allowed on Tuesday at 3 pm?",
+   "Is 11 pm within the quiet hours?"
+  ],
+  "no": [
+   "Can my sister stay for 21 nights?",
+   "Is drilling allowed on Saturday at 11 am?",
+   "Are 4 cats allowed in one flat?"
+  ],
+  "none": [
+   "How do I report a broken lift?",
+   "Is smoking allowed on the balcony?",
+   "What is the rent of a flat?",
+   "When is the rubbish collected?"
+  ]
+ },
+ "sourdough": {
+  "lang": "en",
+  "text": "Nina's sourdough\n\nStarter\n\nFeed the starter with 50 grams of rye flour and 50 grams of water every 12 hours. It is ready when it doubles in 5 hours.\n\nDough\n\nMix 500 grams of wheat flour, 350 grams of water, 100 grams of starter and 10 grams of salt. Let the dough rest for 40 minutes, then fold it four times, once every half hour.\n\nBaking\n\nBake the loaf in a closed pot at 240 degrees for 25 minutes. Then take off the lid and bake it for another 20 minutes. Do not cut the bread before it has cooled for 2 hours.\n\nKeeping\n\nThe bread keeps for 6 days in a linen bag.",
+  "facts": [
+   [
+    "How much salt goes into the dough?",
+    "\\b10\\b"
+   ],
+   [
+    "What flour feeds the starter?",
+    "rye"
+   ],
+   [
+    "How many times is the dough folded?",
+    "\\bfour\\b|\\b4\\b"
+   ],
+   [
+    "What should I keep the bread in?",
+    "linen"
+   ]
+  ],
+  "yes": [
+   "Is the bread still good after 4 days?",
+   "May I cut the bread after it has cooled for 3 hours?",
+   "Is a starter that doubles in 5 hours ready?"
+  ],
+  "no": [
+   "Is the bread still good after 9 days?",
+   "May I cut the bread after it has cooled for 1 hour?",
+   "Is the lid still on after 40 minutes of baking?"
+  ],
+  "none": [
+   "Can I freeze the dough?",
+   "How many calories does a slice have?",
+   "Can I add olives?",
+   "Which brand of flour is best?"
+  ]
+ },
+ "cardgame": {
+  "lang": "en",
+  "text": "Rules of Lantern Run\n\nSetup\n\nThe game is for 3 to 6 players and takes about 35 minutes. Each player gets 7 cards. The youngest player starts.\n\nTurns\n\nOn your turn, draw one card and play up to 2 cards. A red lantern makes the next player skip a turn. A blue lantern lets you look at another player's hand.\n\nEnd\n\nThe game ends when the deck is empty. Each blue lantern is worth 3 points and each red lantern 1 point. In a tie, the player with fewer cards in hand wins.",
+  "facts": [
+   [
+    "Who starts the game?",
+    "youngest"
+   ],
+   [
+    "What does a red lantern do?",
+    "skip"
+   ],
+   [
+    "How many points is a blue lantern worth?",
+    "\\b3\\b|\\bthree\\b"
+   ],
+   [
+    "Who wins a tie?",
+    "fewer"
+   ]
+  ],
+  "yes": [
+   "Can we play with 5 people?",
+   "May I play 2 cards in one turn?",
+   "Are 45 minutes enough for one game?"
+  ],
+  "no": [
+   "Can we play with 8 people?",
+   "May I play 4 cards in one turn?",
+   "Can we play with 2 people?"
+  ],
+  "none": [
+   "Who designed the game?",
+   "How much does the game cost?",
+   "Is there an expansion?",
+   "From what age can children play?"
+  ]
+ },
+ "vacina": {
+  "lang": "pt",
+  "text": "Posto de Saúde Jardim das Flores\n\nVacinação\n\nA sala de vacinas funciona de segunda a sexta, das 8h às 16h. No primeiro sábado do mês ela abre das 9h às 12h. É preciso trazer a caderneta e um documento com foto.\n\nConsultas\n\nAs consultas são marcadas pelo telefone 3344-1200. O paciente deve chegar 15 minutos antes. Quem falta 3 vezes volta para o fim da fila.\n\nFarmácia\n\nA receita vale por 30 dias. A farmácia entrega remédio para no máximo 60 dias de tratamento.\n\nExames\n\nO exame de sangue exige jejum de 8 horas. O resultado sai em 5 dias úteis.",
+  "facts": [
+   [
+    "O que preciso levar para tomar vacina?",
+    "caderneta|documento"
+   ],
+   [
+    "Qual é o telefone para marcar consulta?",
+    "3344"
+   ],
+   [
+    "Em quanto tempo sai o resultado do exame de sangue?",
+    "\\b5\\b|cinco"
+   ],
+   [
+    "O que acontece com quem falta 3 vezes?",
+    "fila"
+   ]
+  ],
+  "yes": [
+   "A sala de vacinas está aberta na quarta às 10h?",
+   "Minha receita de 20 dias atrás ainda vale?",
+   "Fiz 10 horas de jejum, posso fazer o exame de sangue?"
+  ],
+  "no": [
+   "A sala de vacinas está aberta na terça às 18h?",
+   "Minha receita de 45 dias atrás ainda vale?",
+   "Fiz 5 horas de jejum, posso fazer o exame de sangue?"
+  ],
+  "none": [
+   "Tem dentista no posto?",
+   "Quem é a médica responsável?",
+   "Dá para receber o resultado por e-mail?",
+   "Tem estacionamento no posto?"
+  ]
+ },
+ "cafeteira": {
+  "lang": "pt",
+  "text": "Manual da cafeteira Aurora 3\n\nPrimeiro uso\n\nLave a jarra e passe dois ciclos só com água. O reservatório comporta no máximo 1200 ml de água.\n\nPreparo\n\nUse 8 gramas de café para cada 100 ml de água. O preparo leva 6 minutos. A chapa mantém o café quente por até 40 minutos e depois desliga sozinha.\n\nLimpeza\n\nFaça a descalcificação a cada 90 dias com vinagre branco. O filtro permanente vai na lava-louças, a jarra não.\n\nLuzes\n\nLuz amarela piscando significa falta de água. Luz vermelha significa que é hora de descalcificar.\n\nGarantia\n\nA garantia é de 18 meses e não cobre a jarra.",
+  "facts": [
+   [
+    "O que quer dizer a luz amarela piscando?",
+    "água"
+   ],
+   [
+    "Com que produto se faz a descalcificação?",
+    "vinagre"
+   ],
+   [
+    "Quantos gramas de café uso para 100 ml?",
+    "\\b8\\b|oito"
+   ],
+   [
+    "O que a garantia não cobre?",
+    "jarra"
+   ]
+  ],
+  "yes": [
+   "Cabem 1000 ml de água no reservatório?",
+   "O café continua quente depois de 30 minutos na chapa?",
+   "A cafeteira ainda está na garantia depois de 12 meses?"
+  ],
+  "no": [
+   "Cabem 1500 ml de água no reservatório?",
+   "O café continua quente depois de 60 minutos na chapa?",
+   "A cafeteira ainda está na garantia depois de 24 meses?"
+  ],
+  "none": [
+   "Qual é a potência da cafeteira?",
+   "Ela faz cappuccino?",
+   "Onde compro uma jarra nova?",
+   "Dá para programar o horário do café?"
+  ]
+ },
+ "condominio": {
+  "lang": "pt",
+  "text": "Regulamento do Edifício Ipê Amarelo\n\nPiscina\n\nA piscina funciona das 7h às 21h, menos na segunda, quando fecha para limpeza. Menores de 10 anos só entram com um adulto.\n\nSalão de festas\n\nO salão comporta até 50 pessoas e a taxa é de 180 reais. A música deve parar às 23h. A reserva é feita com o síndico, seu Osvaldo.\n\nObras\n\nObras barulhentas são permitidas de segunda a sexta, das 9h às 17h.\n\nGaragem\n\nCada apartamento tem direito a uma vaga. Visitantes podem parar por até 3 horas.\n\nMultas\n\nA primeira infração gera advertência por escrito. A segunda gera multa de 250 reais.",
+  "facts": [
+   [
+    "Com quem reservo o salão?",
+    "osvaldo|síndico"
+   ],
+   [
+    "Qual é o valor da multa?",
+    "250"
+   ],
+   [
+    "O que acontece na primeira infração?",
+    "advert"
+   ],
+   [
+    "Qual é a taxa do salão?",
+    "180"
+   ]
+  ],
+  "yes": [
+   "A piscina está aberta no sábado às 20h?",
+   "Posso chamar 40 pessoas para o salão?",
+   "Meu visitante pode parar por 2 horas?"
+  ],
+  "no": [
+   "A piscina está aberta na segunda às 15h?",
+   "Posso chamar 70 pessoas para o salão?",
+   "Posso fazer obra barulhenta no sábado às 10h?"
+  ],
+  "none": [
+   "Pode ter cachorro no prédio?",
+   "Quanto é a taxa do condomínio?",
+   "Tem academia no prédio?",
+   "Quem cuida da portaria à noite?"
+  ]
+ },
+ "trilha": {
+  "lang": "pt",
+  "text": "Trilha do Pico da Coruja\n\nPercurso\n\nA trilha tem 14 quilômetros, ida e volta, e leva cerca de 6 horas. O ponto mais alto fica a 1870 metros.\n\nAcesso\n\nA entrada é permitida das 6h às 11h. O ingresso custa 25 reais e o guia Tadeu cobra 200 reais por grupo. Só entram 80 pessoas por dia.\n\nSegurança\n\nLeve pelo menos 2 litros de água por pessoa. Não há sinal de celular depois do quilômetro 4. Fogueiras são proibidas.\n\nAcampamento\n\nPode acampar por no máximo 2 noites, somente na clareira do Ipê.",
+  "facts": [
+   [
+    "Qual é a altitude do ponto mais alto?",
+    "1\\.?870"
+   ],
+   [
+    "Onde é permitido acampar?",
+    "clareira|ipê"
+   ],
+   [
+    "Quem é o guia?",
+    "tadeu"
+   ],
+   [
+    "A partir de onde não há sinal de celular?",
+    "quil[ôo]metro 4|km 4"
+   ]
+  ],
+  "yes": [
+   "Posso entrar na trilha às 9h?",
+   "Levar 3 litros de água por pessoa é suficiente?",
+   "Posso acampar por 1 noite?"
+  ],
+  "no": [
+   "Posso entrar na trilha às 14h?",
+   "Levar 1 litro de água por pessoa é suficiente?",
+   "Posso acampar por 5 noites?"
+  ],
+  "none": [
+   "Tem banheiro no caminho?",
+   "Posso levar meu cachorro na trilha?",
+   "Tem cobra na região?",
+   "Qual ônibus vai até a entrada?"
+  ]
+ },
+ "edital": {
+  "lang": "pt",
+  "text": "Edital da Bolsa Semente\n\nQuem pode participar\n\nPodem se inscrever estudantes de 16 a 24 anos com renda familiar de até 3 salários mínimos. É preciso estar matriculado em escola ou universidade pública.\n\nValor\n\nA bolsa paga 700 reais por mês durante 10 meses. O dinheiro cai na conta no dia 5.\n\nInscrição\n\nA inscrição é gratuita e feita pelo site. É obrigatório enviar uma carta de no máximo 500 palavras. São 120 bolsas.\n\nSeleção\n\nA nota mínima na entrevista é 7. O recurso deve ser enviado em até 4 dias depois do resultado.",
+  "facts": [
+   [
+    "Quanto a bolsa paga por mês?",
+    "700"
+   ],
+   [
+    "Em que dia o dinheiro cai na conta?",
+    "\\b5\\b|cinco"
+   ],
+   [
+    "Quantas bolsas são oferecidas?",
+    "120"
+   ],
+   [
+    "Onde é feita a inscrição?",
+    "site"
+   ]
+  ],
+  "yes": [
+   "Minha carta tem 420 palavras, está dentro do limite?",
+   "Posso enviar o recurso 3 dias depois do resultado?",
+   "Tirei 8 na entrevista, atingi a nota mínima?"
+  ],
+  "no": [
+   "Minha carta tem 650 palavras, está dentro do limite?",
+   "Posso enviar o recurso 7 dias depois do resultado?",
+   "Tenho 27 anos, posso me inscrever?"
+  ],
+  "none": [
+   "Posso acumular com outra bolsa?",
+   "Quem financia a bolsa?",
+   "A entrevista é presencial?",
+   "Preciso devolver o dinheiro se eu desistir?"
+  ]
+ }
+}
