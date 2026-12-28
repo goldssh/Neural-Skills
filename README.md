@@ -201,7 +201,7 @@ python -m pytest tests -q
 - The test questions and the scoring rules were written by the same AI that helped build the project. There has been no independent evaluation.
 - The 30 documents are unseen, but some come from public collections that had already appeared during development.
 - The longer documents belong to third parties and are not included, so **those two older tests cannot be reproduced from this repository**. The newest one can.
-- Documents of up to 3,500 tokens were evaluated. Above 6,000 tokens the code takes another path, which was never evaluated.
+- Documents of up to 3,500 tokens were evaluated. One text of 8,300 tokens was tried as well. Above 9,000 tokens only the three nearest passages are read, and questions that need two places of the text are often missed (6 of 24 found).
 - The detector sometimes denies a fact that is in the text.
 - The small model can still reason badly. Hours, days, simple maximums and minimums are now compared by code. Anything else, such as "Can a 16 year old train without a coach?", is still up to the model.
 - The self-test (`validate`) used to reject many good packages. With the new rule, 54 of 60 earlier packages pass instead of 36. Of 10 good packages it passed 8, and it rejected all 20 whose text was swapped or half missing. **But 3 of 10 packages with every number changed still passed**, so check important numbers yourself. With fewer than 12 questions it proves little; the report then shows `selfcheck_conclusive: false`.

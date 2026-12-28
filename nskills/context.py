@@ -9,7 +9,7 @@ import functools, json, os, re
 import torch
 SYSTEM = "You are a helpful assistant."
 BRIEF = SYSTEM + " Answer briefly and exactly, with the names and numbers of the text."  # for the reply only: the detector was trained on, and keeps reading, SYSTEM
-ROOM = 6000     # tokens of a document that is kept whole; about 36 KB of GPU memory per token for Qwen2.5-3B
+ROOM = 9000     # tokens of a document that is kept whole; measured up to 8,337, where it finds answers that need two places more often (16 against 6 of 24) and peaks at 4.3 GB; about 36 KB of GPU memory per token for Qwen2.5-3B
 KEEP = 16000    # tokens of all kept states together
 NEAR = 8
 SHORTLIST = 4   # documents the detector reads to route a question nobody named a skill for

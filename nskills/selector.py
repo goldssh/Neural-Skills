@@ -40,7 +40,7 @@ def visitor_reader():
     """-> f(embedding of a question, similarity of the nearest statement) = True for the question of a visitor or customer who names no subject ("Do you take cards?").
     To the everyday filter it looks like small talk; it belongs to the nearest skill. Fitted by src/r16_every.py."""
     f = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "visitor.json"), encoding="utf-8"))
-    return lambda x, near, slack=0.0: float(np.dot(f["coef"], x)) + f["near"] * near + f["intercept"] >= f["threshold"] - slack * f.get("slack", 1.0)
+    return lambda x, near, slack=0.0: float(np.dot(f["coef"], x)) + f["near"] * near + f["intercept"] >= f["threshold"] - slack
 
 
 PT = frozenset("o os um uma da dos das na nas em para pra por que qual quais quando quanto quanta quantos quantas como onde quem são tem posso pode podem vocês você eu meu minha se com ao vou preciso precisa".split())

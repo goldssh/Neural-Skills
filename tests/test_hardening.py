@@ -130,7 +130,7 @@ def test_what_only_the_runtime_can_know_is_checked_at_installation(rt, tmp_path)
     for sel, man in ((dict(SEL, coef=[1.0, 2.0], intercept=0, hi=.5, lo=.5), {}), (SEL, {"language": "xx"})):
         with pytest.raises(runtime.Incompatible):
             rt.install(pack(tmp_path, {"context/docs.json": J(doc()), "selector/selector.json": J(sel)}, **man))
-    rt.install(pack(tmp_path, {"context/docs.json": J(doc("word " * 7000))}))  # it says 5 tokens
+    rt.install(pack(tmp_path, {"context/docs.json": J(doc("word " * (context.ROOM + 500)))}))  # it says 5 tokens
     assert rt.skills["demo"]["docs"]["tokens"] > context.ROOM
 
 
@@ -161,7 +161,7 @@ def test_the_split_prompt_has_the_tokens_of_the_whole_one(tok):
 
 def test_a_document_read_in_parts_is_not_said_to_lack_the_answer(rt, tmp_path, monkeypatch):
     rt.detector, rt.gate = None, lambda h: True
-    for text, out, read in (("Zorblat is one.", context.DENIAL["en"], "whole"), ("word " * 7000, context.DENIAL_PART["en"], "parts")):
+    for text, out, read in (("Zorblat is one.", context.DENIAL["en"], "whole"), ("word " * (context.ROOM + 500), context.DENIAL_PART["en"], "parts")):
         rt.install(pack(tmp_path, {"context/docs.json": J(doc(text))}))
         p = rt.answer("Zorblat?", skill="demo", max_new=1)["parts"][0]
         assert (p["out"], p["read"], p["why"]) == (out, read, context.NO_ANSWER)

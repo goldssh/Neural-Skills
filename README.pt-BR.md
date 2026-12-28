@@ -199,7 +199,7 @@ python -m pytest tests -q
 - As perguntas e as regras de correção das provas foram escritas pela mesma IA que ajudou a desenvolver o projeto. Não houve avaliação independente.
 - Os 30 documentos são inéditos, mas parte vem de coleções públicas que já tinham aparecido no desenvolvimento.
 - Os documentos maiores são de terceiros e não estão aqui, então **aquelas duas provas antigas não podem ser refeitas com este repositório**. A mais recente pode.
-- Documentos de até 3.500 tokens foram avaliados. Acima de 6.000 tokens há outro caminho no código, nunca avaliado.
+- Documentos de até 3.500 tokens foram avaliados. Um texto de 8.300 tokens também foi testado. Acima de 9.000 tokens só os três trechos mais próximos são lidos, e perguntas que dependem de duas partes do texto costumam falhar (6 de 24 encontradas).
 - O detector às vezes nega um fato que está no texto.
 - O modelo pequeno ainda pode raciocinar errado. Horários, dias, máximos e mínimos simples agora são comparados por código. O resto, como "Quem tem 16 anos pode treinar sem professor?", ainda depende do modelo.
 - O autoteste (`validate`) reprovava muitos pacotes bons. Com a regra nova, 54 de 60 pacotes antigos passam, em vez de 36. De 10 pacotes bons ele aprovou 8, e reprovou todos os 20 com o texto trocado ou pela metade. **Mas 3 de 10 pacotes com todos os números trocados ainda passaram**, então confira você mesmo os números importantes. Com menos de 12 perguntas ele prova pouco; nesse caso o relatório mostra `selfcheck_conclusive: false`.
