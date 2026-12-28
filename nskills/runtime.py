@@ -122,7 +122,10 @@ class Runtime:
         self.selector, self.accepted = selector.Selector(embed), {}  # accepted: (skill, question) the router has just checked -> detector score
         self.states, self.detector = context.Store(self.model, self.tok), detector.load(self.model, self.tok, self.base_id)
         self.gate = None if self.detector else context.load_probe(self.base_id, self.device)  # the probe only stands in where there is no detector
-        if self.detector:
+        trained = self.detector is not None
+        if not trained and not self.gate and self.tok.chat_template:
+            self.detector = detector.Asker(self.model, self.tok, self.base_id)
+        if trained:  # its scores are what the routing was fitted on
             self.selector.check, self.everyday, self.visitor = self._holder, selector.everyday_filter(), selector.visitor_reader()
 
     @property
@@ -166,7 +169,7 @@ class Runtime:
         s, best = self.skills[name], float("inf")
         for w in limits.wordings(q, s["manifest"].get("language", "en")) if limits.value(q) else [q]:
             before, after = context.parts(self.tok, s["docs"], s["index"], w)
-            self.detector(name, before, self._ids(after))
+            self.detector(name, before, after)
             best = min(best, self.detector.last)
             if best <= -context.SURE:
                 break
@@ -192,7 +195,8 @@ class Runtime:
         if m.get("language", "en") not in context.DENIAL:
             raise Incompatible(f"unknown language {m['language']!r}")
         bm = (m["base_model"]["id"], m["base_model"].get("revision"))
-        if bm != self.base_id:
+        plain = m.get("adapter") is None and not any(k.startswith("adapter/") for k in files) and json.loads(files.get("context/docs.json", b"{}")).get("mode") == "compiled"
+        if bm != self.base_id and not plain:  # text, statements and selector serve any base; weights only the one they were trained on
             raise Incompatible(f"skill compiled for {bm[0]}@{bm[1]}, runtime base is {self.base_id[0]}@{self.base_id[1]}")
         try:
             skill, sel = self._build(m, files)

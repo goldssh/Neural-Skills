@@ -25,6 +25,14 @@ selector.EMBEDDERS["multilingual-e5-small"]["path"] = os.path.join(ROOT, "models
 
 SYSTEM = "You are a helpful assistant. Answer briefly and exactly, with the names and numbers of the text."
 SAY = " If the reference does not contain the answer, say that it does not say."
+# five instructions for the opponents; the best of each kind on shops2.json is the one that runs on a new set (TUNED)
+TUNE = {"plain": SYSTEM + SAY,
+        "strict": "Use only the reference. First check whether the reference answers the question. If it does not, reply exactly: The source does not say. Otherwise answer briefly, with the exact names and numbers of the reference.",
+        "compare": "Use only the reference. For a yes or no question, compare the number, day or hour in the question with the rule in the reference, and only then decide. End with a line 'Answer: ' and the short answer. If the reference does not contain the answer, write 'Answer: the source does not say'.",
+        "quote": "Use only the reference. First quote the sentence of the reference that decides the question. Then end with a line 'Answer: ' and the short answer. If no sentence decides it, write 'Answer: the source does not say'.",
+        "both": "Use only the reference. First quote the sentence of the reference that decides the question. If the question holds a number, day or hour, compare it with the quoted rule. Then end with a line 'Answer: ' and the short answer, yes or no where that is asked. If no sentence decides it, write 'Answer: the source does not say'."}
+SHOTS = [("Bluebird Taxi\n\nA ride inside the town costs 8 dollars. Taxis run from 5 am to 1 am. At most 4 passengers fit in a car.", "What does a ride inside the town cost?", "8 dollars."), ("Bluebird Taxi\n\nA ride inside the town costs 8 dollars. Taxis run from 5 am to 1 am. At most 4 passengers fit in a car.", "Can 6 of us ride in one car?", "No. At most 4 passengers fit in a car."),
+         ("Sorveteria Polo Sul\n\nA casquinha custa 6 reais. Fechamos às 22h. Aceitamos encomendas com 3 dias de antecedência.", "Vocês têm sorvete sem açúcar?", "A fonte não diz.")]
 SKILL = """You are a helpful assistant.
 
 The following skill is active. Follow its instructions.
@@ -62,6 +70,11 @@ def right(kind, gold, out):
         return bool(re.search(gold, out, re.I))
     y, n = YES.search(out), NO.search(out)  # the first yes or no counts
     return bool((y and (not n or y.start() < n.start())) if gold == "yes" else (n and (not y or n.start() < y.start())))
+
+
+def last(out):
+    """The part of a reasoned reply that counts."""
+    return out.split("Answer:")[-1].strip() if "Answer:" in out else out
 
 
 def main():

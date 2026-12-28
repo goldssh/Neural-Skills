@@ -603,7 +603,7 @@ def test_detector_leaves_the_base_alone(tmp_path, tok):
     before, ids = {k: v.clone() for k, v in m.state_dict().items()}, tok(" the end of it", return_tensors="pt")["input_ids"]
     plain = m(input_ids=ids).logits
     d = detector.load(m, tok, ("x", "y"), str(tmp_path))
-    verdict = d("doc", "Some text of a document.", ids)
+    verdict = d("doc", "Some text of a document.", " the end of it")
     assert same(m, before) and torch.equal(plain, m(input_ids=ids).logits) and len(d.states.kept["doc"][2]) == 1
     with torch.no_grad():  # the same as writing the change into the weights and reading the state after layer 1
         full, clean, score = tok("Some text of a document.", return_tensors="pt", add_special_tokens=False)["input_ids"], w.clone(), 0.75

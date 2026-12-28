@@ -54,8 +54,9 @@ def _validate(path, rt, base, cycles):
         f.write(bytes([b[0] ^ 1]))
     rep["damage_refused"] = refused(rt, tmp)
     m = nformat.read_manifest(path)
-    nformat.pack(tmp, dict(m, base_model=dict(m["base_model"], id="another/model")), nformat.read_files(path))
-    rep["other_base_refused"] = refused(rt, tmp)
+    if weights := any(k.startswith("adapter/") for k in m["files"]):  # a package without weights may run on any base
+        nformat.pack(tmp, dict(m, base_model=dict(m["base_model"], id="another/model")), nformat.read_files(path))
+        rep["other_base_refused"] = refused(rt, tmp)
     os.remove(tmp)
     name = rt.install(path)
     kept = nformat.read_files(path, "context/source.json")
@@ -98,8 +99,10 @@ def _validate(path, rt, base, cycles):
     if cuda:
         rep["peak_alloc_mib"] = round(torch.cuda.max_memory_allocated() / 2**20)
     rt.deactivate()
-    rep["gates"] = {"intact": not rep["problems"], "damage_refused": rep["damage_refused"], "other_base_refused": rep["other_base_refused"], "base_restored": rep["base_restored_bit_for_bit"] and weights_hash(rt.model) == before,
+    rep["gates"] = {"intact": not rep["problems"], "damage_refused": rep["damage_refused"], "base_restored": rep["base_restored_bit_for_bit"] and weights_hash(rt.model) == before,
                     "false_activation_le_5pct": rep["false_activation"]["rate"] <= .05}
+    if weights:
+        rep["gates"]["other_base_refused"] = rep["other_base_refused"]
     if cuda:
         rep["gates"]["memory_growth_le_32mib"] = rep["memory_growth_mib"] <= 32
     if "source" in rep:

@@ -160,11 +160,35 @@ def test_the_split_prompt_has_the_tokens_of_the_whole_one(tok):
 
 
 def test_a_document_read_in_parts_is_not_said_to_lack_the_answer(rt, tmp_path, monkeypatch):
-    rt.gate = lambda h: True
+    rt.detector, rt.gate = None, lambda h: True
     for text, out, read in (("Zorblat is one.", context.DENIAL["en"], "whole"), ("word " * 7000, context.DENIAL_PART["en"], "parts")):
         rt.install(pack(tmp_path, {"context/docs.json": J(doc(text))}))
         p = rt.answer("Zorblat?", skill="demo", max_new=1)["parts"][0]
         assert (p["out"], p["read"], p["why"]) == (out, read, context.NO_ANSWER)
+
+
+# ---- other base models
+def test_a_package_without_weights_runs_on_another_base_and_one_with_weights_does_not(rt, two, tmp_path):
+    p = str(tmp_path / "x.nskill")
+    nformat.pack(p, dict(MAN, base_model={"id": "another/model", "revision": "1"}), {"selector/selector.json": J(SEL), "context/docs.json": J(doc())})
+    assert rt.install(p) == "demo"
+    q = str(two[3] / "one.nskill")
+    nformat.pack(p, dict(nformat.read_manifest(q), base_model={"id": "another/model", "revision": "1"}), nformat.read_files(q))
+    with pytest.raises(runtime.Incompatible, match="compiled for"):
+        two[0].install(p)
+
+
+def test_without_a_trained_detector_the_model_is_asked(rt, tmp_path):
+    rt.install(pack(tmp_path, {"context/docs.json": J(doc())}))
+    d = rt.detector
+    assert isinstance(d, detector.Asker) and rt.selector.check is None
+    seen = []
+    rt.model.model.register_forward_pre_hook(lambda m, a, k: seen.append(k["input_ids"]), with_kwargs=True)
+    for bias, why in ((1e3, context.NO_ANSWER), (-1e3, None)):
+        d.bias = bias
+        assert rt.answer("What is Zorblat?", skill="demo", max_new=2)["parts"][0]["why"] == why
+    asked = [rt.tok.decode(x[0]) for x in seen]
+    assert any(t.endswith("yes or no.<|im_end|>\n<|im_start|>assistant\n") for t in asked)
 
 
 # ---- comparing answers
