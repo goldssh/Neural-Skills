@@ -2,7 +2,7 @@
 python -m nskills verify|inspect|validate SKILL.nskill
 python -m nskills ask SKILL.nskill [SKILL.nskill ...] [-q "question"] [--skill NAME]   (NAME skips the routing; without -q the model stays loaded and reads one question per line)
 python -m nskills key KEYFILE                    (makes a private signing key: keep that file to yourself)
-python -m nskills export SKILL.nskill FOLDER     (the skill as a folder for Claude Code and other agents; needs no model)
+python -m nskills export SKILL.nskill FOLDER [--hook]     (the skill as a folder for Claude Code and other agents; needs no model)
 python -m nskills sign SKILL.nskill KEYFILE      (optional: shows which key made the package) """
 import argparse, json, logging, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -41,6 +41,7 @@ def main():
     e = sub.add_parser("export")
     e.add_argument("skill")
     e.add_argument("folder")
+    e.add_argument("--hook", action="store_true", help="a Claude Code plugin that adds the passages of a long text to each question about it; start it with: claude --plugin-dir FOLDER")
     s = sub.add_parser("sign")
     s.add_argument("skill")
     s.add_argument("keyfile")
@@ -81,7 +82,7 @@ def main():
     if a.cmd == "export":
         from nskills import export
         try:
-            print({"whole": "the whole text is in SKILL.md", "lookup": "long text: the agent asks lookup.py"}[export.export(a.skill, a.folder)])
+            print({"whole": "the whole text is in SKILL.md", "lookup": "long text: the agent asks lookup.py"}[export.export(a.skill, a.folder, a.hook)])
         except FileExistsError:
             return f"{a.folder} already exists and was left as it is"
         except ValueError as e:

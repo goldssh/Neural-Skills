@@ -38,5 +38,20 @@ def test_a_long_text_is_looked_up(tmp_path):
     if sh := shutil.which("bash"):  # the block itself, as the agent's shell gets it
         block = re.search(r"```!\n(.*?)\n```", md, re.S)[1].replace("${CLAUDE_SKILL_DIR}", out.as_posix()).replace("$ARGUMENTS", evil).replace("python ", f'"{sys.executable.replace(chr(92), "/")}" ', 1)
         r = subprocess.run([sh], input=block.encode(), capture_output=True).stdout.decode("utf-8", "replace")
-        assert "HACKED" not in r and "Loja" in r or "Esta" in r
+        assert "HACKED" not in r and ("Loja" in r or "Esta" in r)
     assert "Loja 33: " in ask("Onde fica a loja 33?") and "produto5 " not in (out / "SKILL.md").read_text(encoding="utf-8")
+
+
+def test_a_plugin_brings_the_passages_with_the_question(tmp_path):
+    text = "Guia\n\n" + "\n\n".join(f"Loja {i}\n\nA loja {i} vende produto{i} e fica na rua {i * 7}." + " Aberta todos os dias da semana." * 8 for i in range(40)) + "\n\nEstação\n\nO trem para Évora sai às 9h.\n"
+    out = tmp_path / "p"
+    assert export.export(packed(tmp_path, text, "pt"), str(out), hook=True) == "lookup"
+    assert json.loads((out / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))["name"] == "demo" and (out / "skills" / "demo" / "SKILL.md").exists()
+    cmd = json.loads((out / "hooks" / "hooks.json").read_text(encoding="utf-8"))["hooks"]["UserPromptSubmit"][0]["hooks"][0]["command"]
+    assert cmd == 'python "${CLAUDE_PLUGIN_ROOT}/skills/demo/lookup.py" --hook'
+    say = lambda q: subprocess.run([sys.executable, "-I", str(out / "skills" / "demo" / "lookup.py"), "--hook"], input=json.dumps({"prompt": q}).encode(), capture_output=True, check=True).stdout.decode("utf-8")
+    assert "Trechos de" in say("Que horas sai o trem para Évora?") and "sai às 9h" in say("Que horas sai o trem para Évora?")
+    assert say("Que horas sai o trem para Évora?\n\n(Responda em uma frase. A loja 3 e a loja 5 não interessam.)") == say("Que horas sai o trem para Évora?")
+    assert say("continue") == say("fix the failing test in app.py") == say("/clear") == say("") == ""
+    with pytest.raises(ValueError, match="short"):
+        export.export(packed(tmp_path, "Town Pool\n\nA ticket costs 4 dollars.\n"), str(tmp_path / "q"), hook=True)
