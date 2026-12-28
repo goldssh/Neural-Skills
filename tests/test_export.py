@@ -1,0 +1,32 @@
+"""Packages as agent skill folders."""
+import json, subprocess, sys
+import pytest
+from nskills import export, nformat
+
+J = lambda o: json.dumps(o).encode()
+
+
+def packed(tmp_path, text, lang="en"):
+    p = str(tmp_path / "x.nskill")
+    nformat.pack(p, {"name": "demo", "version": "1", "language": lang, "base_model": {"id": "a/b", "revision": "1"}, "system_prompt": "s"},
+                 {"selector/selector.json": J({"strong": [], "weak": [], "namespace": [], "ambiguous": []}), "context/docs.json": J({"mode": "compiled", "title": "T", "text": text, "statements": ["a"], "passages": [1], "retrieval": "semantic", "tokens": 1}),
+                  "context/source.json": J({"text": text})})
+    return p
+
+
+def test_a_short_text_is_whole_in_the_skill(tmp_path):
+    p, out = packed(tmp_path, "Town Pool\n\nPrices\n\nA ticket costs 4 dollars: \"cheap\".\n"), tmp_path / "s"
+    assert export.export(p, str(out)) == "whole"
+    s = (out / "SKILL.md").read_text(encoding="utf-8")
+    assert "A ticket costs 4 dollars" in s and "Prices" in s.split("---")[1] and [f.name for f in out.iterdir()] == ["SKILL.md"]
+    with pytest.raises(FileExistsError):
+        export.export(p, str(out))
+
+
+def test_a_long_text_is_looked_up(tmp_path):
+    text = "Guia\n\n" + "\n\n".join(f"Loja {i}\n\nA loja {i} vende produto{i} e fica na rua {i * 7}." + " Aberta todos os dias da semana." * 8 for i in range(40)) + "\n\nEstação\n\nO trem para Évora sai às 9h.\n"
+    out = tmp_path / "s"
+    assert export.export(packed(tmp_path, text, "pt"), str(out)) == "lookup"
+    ask = lambda q: subprocess.run([sys.executable, "-I", str(out / "lookup.py"), q, "2"], capture_output=True).stdout.decode("utf-8")
+    assert "Estação: O trem para Évora" in ask("que horas sai o trem para evora?") and "xyz" not in ask("xyz") and "no passage" in ask("xyz")
+    assert "Loja 33: " in ask("Onde fica a loja 33?") and "produto5 " not in (out / "SKILL.md").read_text(encoding="utf-8")

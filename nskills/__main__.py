@@ -2,6 +2,7 @@
 python -m nskills verify|inspect|validate SKILL.nskill
 python -m nskills ask SKILL.nskill [SKILL.nskill ...] [-q "question"] [--skill NAME]   (NAME skips the routing; without -q the model stays loaded and reads one question per line)
 python -m nskills key KEYFILE                    (makes a private signing key: keep that file to yourself)
+python -m nskills export SKILL.nskill FOLDER     (the skill as a folder for Claude Code and other agents; needs no model)
 python -m nskills sign SKILL.nskill KEYFILE      (optional: shows which key made the package) """
 import argparse, json, logging, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -37,6 +38,9 @@ def main():
     a.add_argument("-q", "--question")
     a.add_argument("--skill")
     sub.add_parser("key").add_argument("keyfile")
+    e = sub.add_parser("export")
+    e.add_argument("skill")
+    e.add_argument("folder")
     s = sub.add_parser("sign")
     s.add_argument("skill")
     s.add_argument("keyfile")
@@ -71,6 +75,15 @@ def main():
     if a.cmd == "sign":
         try:
             print("signed by key", nformat.sign(a.skill, a.keyfile))
+        except ValueError as e:
+            return str(e)
+        return
+    if a.cmd == "export":
+        from nskills import export
+        try:
+            print({"whole": "the whole text is in SKILL.md", "lookup": "long text: the agent asks lookup.py"}[export.export(a.skill, a.folder)])
+        except FileExistsError:
+            return f"{a.folder} already exists and was left as it is"
         except ValueError as e:
             return str(e)
         return
