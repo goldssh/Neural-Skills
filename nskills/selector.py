@@ -43,6 +43,17 @@ def visitor_reader():
     return lambda x, near: float(np.dot(f["coef"], x)) + f["near"] * near + f["intercept"] >= f["threshold"]
 
 
+PT = frozenset("o os um uma da dos das na nas em para pra por que qual quais quando quanto quanta quantos quantas como onde quem são tem posso pode podem vocês você eu meu minha se com ao vou preciso precisa".split())
+EN = frozenset("the an is are you your what when where how who which can does did i my to of and for if it have has there much many long will at in on".split())
+
+
+def question_language(q):
+    """"pt", "en", or None when the words do not tell."""
+    w = re.findall(r"[a-zà-ÿ]+", q.lower())
+    pt, en = sum(x in PT or bool(re.search("[à-ÿ]", x)) for x in w), sum(x in EN for x in w)
+    return "pt" if pt > en else "en" if en > pt else None
+
+
 def _word(t, q):
     return re.search(rf"\b{re.escape(t)}\b", q, re.I) is not None
 

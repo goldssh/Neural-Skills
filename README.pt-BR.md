@@ -87,9 +87,11 @@ O conserto foi medido uma única vez em 10 textos curtos novos, em inglês e por
 
 60 perguntas com resposta, 60 sem e 80 do dia a dia. O "antes" é a regra antiga aplicada às mesmas medições, assim como as linhas com 1 skill.
 
+**Depois dessa prova veio mais uma mudança:** uma pergunta de cliente agora vai primeiro para as skills escritas no idioma dela. Nos mesmos 10 textos, que já eram conhecidos e por isso não valem como prova independente: skill certa 86,7 % → **91,7 %**, negadas 93,3 % → **95,0 %**, dia a dia 2,5 % → 2,5 %. A tabela e a lista abaixo são de antes dessa mudança, salvo onde indicado.
+
 O que piorou ou continua ruim:
 
-- **Com várias skills parecidas instaladas, a errada pode responder.** "What do I pay if I miss my visit?" era para o dentista e recebeu o preço do pet shop. Das 60 perguntas com resposta, 6 foram para a skill errada e 2 para o modelo puro.
+- **Com várias skills parecidas instaladas, a errada pode responder.** "Quanto tempo leva?" era para a barbearia e recebeu o tempo do pet shop. Com a mudança do idioma, das 60 perguntas com resposta, 3 ainda vão para a skill errada (antes dela, 6) e 2 para o modelo puro.
 - **Uma pergunta de cliente vai para a skill mais próxima, mesmo que você pensasse em outro negócio.** Com uma só skill, de outro assunto, isso aconteceu em 78 % dessas perguntas em desenvolvimento, contra 1 % antes. Em geral a skill nega.
 - Perguntas sobre outros documentos: só com a loja de bicicletas instalada, ela pegou 5,4 % de 240, contra 3,8 % antes.
 - Antes da medição, o autor do conserto tinha visto 30 das 60 perguntas com resposta e 5 das do dia a dia. Só nas não vistas: 93,3 % na skill certa e 2,7 % do dia a dia. Nenhuma das 60 sem resposta tinha sido vista.
@@ -147,7 +149,7 @@ python -m nskills ask oficina.nskill --skill oficina -q "Quanto custa a revisão
 | `validate PACOTE` | roda o autoteste completo |
 
 - **Compilar** leva uns 2 minutos por documento (mediana de 128 s, máximo de 213 s), fora o carregamento do modelo.
-- **`compile`, `ask` e `validate` carregam o modelo a cada comando**, o que levou cerca de 1 minuto aqui.
+- **`compile`, `ask` e `validate` carregam o modelo a cada comando**, o que levou de 17 segundos a 1 minuto aqui.
 
 Testes, depois de baixar os modelos (não usam a placa de vídeo e levam uns 5 minutos):
 

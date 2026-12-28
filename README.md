@@ -87,9 +87,11 @@ The fix was measured once on 10 new short texts, in English and Portuguese, with
 
 60 questions with an answer, 60 without, 80 everyday ones. "Before" is the old rule applied to the same measurements, and so are the rows with 1 skill.
 
+**One more change came after that test:** a customer-style question now goes first to the skills written in its own language. On the same 10 texts, which were already known by then, so this is not an independent test: right skill 86.7% → **91.7%**, declined 93.3% → **95.0%**, everyday questions 2.5% → 2.5%. The table and the list below are from before this change, except where noted.
+
 What got worse, or is still bad:
 
-- **With several similar skills installed, the wrong one may answer.** "What do I pay if I miss my visit?" was meant for the dentist and got the pet shop's price. Of the 60 questions with an answer, 6 went to the wrong skill and 2 to the plain model.
+- **With several similar skills installed, the wrong one may answer.** "Quanto tempo leva?" (how long does it take?) was meant for the barbershop and got the pet shop's time. With the language change, of the 60 questions with an answer, 3 still go to the wrong skill (6 before it) and 2 to the plain model.
 - **A customer-style question goes to the nearest skill, even if you meant another business.** With one unrelated skill installed, this happened to 78% of such questions in development, against 1% before. The skill usually declines.
 - Questions about unrelated documents: with only the bike shop installed, it took 5.4% of 240, against 3.8% before.
 - Before the run, the author of the fix had seen 30 of the 60 questions with an answer and 5 of the everyday ones. On the unseen ones alone: 93.3% right skill, 2.7% everyday. None of the 60 without an answer had been seen.
@@ -147,7 +149,7 @@ python -m nskills ask bike-shop.nskill --skill bike-shop -q "How much does a ful
 | `validate PACKAGE` | runs the full self-test |
 
 - **Compiling** takes about 2 minutes per document (median 128 s, maximum 213 s), plus loading the model.
-- **`compile`, `ask` and `validate` load the model on every command**, which took about 1 minute here.
+- **`compile`, `ask` and `validate` load the model on every command**, which took from 17 seconds to 1 minute here.
 
 Tests, after downloading the models (they do not use the graphics card and take about 5 minutes):
 

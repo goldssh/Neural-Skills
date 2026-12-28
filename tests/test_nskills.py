@@ -426,7 +426,7 @@ def test_router_lets_the_detector_read_before_a_pick_counts():
     from types import SimpleNamespace
     import numpy as np
     e = WordEmbedder()
-    make = lambda *s: {"docs": {"mode": "compiled", "statements": list(s)}, "index": runtime.SemanticIndex(e, list(s))}
+    make = lambda *s, lang="en": {"manifest": {"language": lang}, "docs": {"mode": "compiled", "statements": list(s)}, "index": runtime.SemanticIndex(e, list(s))}
     skills = {"pump": make("The pump runs at 40 bar."), "valve": make("The valve of the pump is red."), "tax": make("Pay before May."), "rules": {"docs": {}, "index": None}}
     holds, small = {("pump", "What bar does the pump run at?")}, [False, False]
     rt = SimpleNamespace(skills=skills, selector=SimpleNamespace(embedder=lambda: e), accepted=None, _denied=lambda q, n: (n, q) not in holds, everyday=lambda x: small[0], visitor=lambda x, near: small[1], detector=SimpleNamespace(last=-1.0))
@@ -441,6 +441,24 @@ def test_router_lets_the_detector_read_before_a_pick_counts():
     assert route("What bar does the pump run at?", []) == ["pump"]
     small[1] = True  # a visitor's question: the nearest document takes it although no selector picked it and the everyday filter objects
     assert route("How many bar at night?", []) == ["pump"]
+    skills["bomba"] = make("A bomba opera a 40 bar at night, how many.", lang="pt")  # nearest by words, but in the other language
+    assert route("How many bar at night?", []) == ["pump"]
+    assert route("Quantos bar para a bomba?", []) == ["bomba"]
+    del skills["pump"], skills["valve"], skills["tax"]
+    assert route("How many bar at night?", []) == ["bomba"]  # a preference, not a wall
+
+
+def test_question_language():
+    f = selector.question_language
+    assert [f(q) for q in ("Do you take credit cards?", "Aceita cartão?", "Quanto custa a revisão?", "Is it open on Sunday?", "Fazem entrega?")] == ["en", "pt", "pt", "en", None]
+
+
+def test_command_line_mistakes_get_one_line(tmp_path):
+    import subprocess
+    (tmp_path / "bad.nskill").write_text("not a package")
+    for args, want in ((["compile", "nope.txt", "x.nskill", "--name", "x"], "file not found: nope.txt"), (["ask", "nope.nskill", "-q", "hi"], "file not found: nope.nskill"), (["ask", str(tmp_path / "bad.nskill"), "-q", "hi"], "not a zip file")):
+        p = subprocess.run([sys.executable, "-m", "nskills", *args], cwd=ROOT, capture_output=True, text=True)
+        assert p.returncode == 1 and want in p.stderr and "Traceback" not in p.stderr, p.stderr
 
 
 def test_a_visitors_question_reaches_the_only_shop_and_others_do_not():
@@ -450,7 +468,7 @@ def test_a_visitors_question_reaches_the_only_shop_and_others_do_not():
     from types import SimpleNamespace
     e = selector.Embedder()
     _, paras, _ = source.read(open(os.path.join(ROOT, "examples", "bike-shop.txt"), encoding="utf-8").read())
-    shop = {"docs": {"mode": "compiled"}, "index": runtime.SemanticIndex(e, [s for p in paras for s in p])}
+    shop = {"manifest": {"language": "en"}, "docs": {"mode": "compiled"}, "index": runtime.SemanticIndex(e, [s for p in paras for s in p])}
     rt = SimpleNamespace(skills={"shop": shop}, selector=SimpleNamespace(embedder=lambda: e), accepted=None, _denied=lambda q, n: True, everyday=selector.everyday_filter(), visitor=selector.visitor_reader(), detector=SimpleNamespace(last=9.0))
     route = lambda q: runtime.Runtime._holder(rt, q, [])
     for q in ("Does the shop take credit cards?", "Does the shop sell new bikes?", "Who owns the shop?"):

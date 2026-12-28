@@ -91,7 +91,8 @@ class Runtime:
     def _holder(self, q, picks):
         """Routing for compiled documents: of the nearest ones, the first the detector accepts. If it accepts none, the nearest of the selector's own picks stays,
         so that a question about a document that does not answer it meets a denial instead of the bare model. An everyday question needs a sure detector and has no such fallback.
-        A visitor's question ("Do you take cards?") names no subject, so no selector picks it: it goes to the nearest document.
+        A visitor's question ("Do you take cards?") names no subject, so no selector picks it: it goes to the nearest document,
+        those in the language of the question first: two shops may say the same in two languages.
         shortcut: one compiled document per question, split two needs into two questions; upgrade when mixed questions are measured."""
         pool = {n: s for n, s in self.skills.items() if s["docs"].get("mode") == "compiled" and s["index"]}
         if not pool:
@@ -101,6 +102,8 @@ class Runtime:
         near = sorted(pool, key=lambda n: -sim[n])
         visitor = self.visitor(x, sim[near[0]])
         everyday = self.everyday(x) and not visitor
+        if visitor and (lang := selector.question_language(q)):
+            near.sort(key=lambda n: pool[n]["manifest"].get("language", "en") != lang)
         for n in near[:context.SHORTLIST]:
             if not self._denied(q, n) and not (everyday and self.detector.last > -context.SURE):
                 self.accepted = (n, q)
