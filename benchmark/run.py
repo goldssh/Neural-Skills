@@ -142,7 +142,7 @@ def show(rows):
         rows = [r for r in rows if r["kind"] != "everyday"]
     print(f"{'arm':12} {'facts':>7} {'limits':>7} {'none':>7}   median seconds: answered, none")
     for arm in rows[0]["arms"]:
-        pc = lambda k: 100 * sum(r["arms"][arm]["ok"] for r in rows if r["kind"] == k) / sum(r["kind"] == k for r in rows)
+        pc = lambda k: 100 * sum(r["arms"][arm]["ok"] for r in rows if r["kind"] == k) / (sum(r["kind"] == k for r in rows) or float("nan"))
         md = lambda ks: sorted(r["arms"][arm]["s"] for r in rows if r["kind"] in ks)[sum(r["kind"] in ks for r in rows) // 2]
         print(f"{arm:12} {pc('facts'):7.1f} {pc('limits'):7.1f} {pc('none'):7.1f}   {md(('facts', 'limits')):.2f} {md(('none',)):.2f}")
 
