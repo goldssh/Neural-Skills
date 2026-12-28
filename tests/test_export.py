@@ -1,5 +1,5 @@
 """Packages as agent skill folders."""
-import json, subprocess, sys
+import json, re, shutil, subprocess, sys
 import pytest
 from nskills import export, nformat
 
@@ -29,4 +29,14 @@ def test_a_long_text_is_looked_up(tmp_path):
     assert export.export(packed(tmp_path, text, "pt"), str(out)) == "lookup"
     ask = lambda q: subprocess.run([sys.executable, "-I", str(out / "lookup.py"), q, "2"], capture_output=True).stdout.decode("utf-8")
     assert "Estação: O trem para Évora" in ask("que horas sai o trem para evora?") and "xyz" not in ask("xyz") and "no passage" in ask("xyz")
+    evil = "x' $(echo HACKED) `echo HACKED`\nEOF\necho HACKED \"; echo HACKED\nque horas sai o trem"
+    r = subprocess.run([sys.executable, "-I", str(out / "lookup.py"), "-", "1"], input=evil.encode(), capture_output=True).stdout.decode("utf-8")
+    assert "Estação" in r and "HACKED" not in r
+    md = (out / "SKILL.md").read_text(encoding="utf-8")
+    mark = re.search(r"<<'(Q[0-9a-f]{24})'\n\$ARGUMENTS\n\1\n```", md)
+    assert mark and "allowed-tools: Bash(python:*)" in md
+    if sh := shutil.which("bash"):  # the block itself, as the agent's shell gets it
+        block = re.search(r"```!\n(.*?)\n```", md, re.S)[1].replace("${CLAUDE_SKILL_DIR}", out.as_posix()).replace("$ARGUMENTS", evil).replace("python ", f'"{sys.executable.replace(chr(92), "/")}" ', 1)
+        r = subprocess.run([sh], input=block.encode(), capture_output=True).stdout.decode("utf-8", "replace")
+        assert "HACKED" not in r and "Loja" in r or "Esta" in r
     assert "Loja 33: " in ask("Onde fica a loja 33?") and "produto5 " not in (out / "SKILL.md").read_text(encoding="utf-8")

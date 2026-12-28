@@ -1,17 +1,28 @@
 """Does a skill help a large agent? Every question goes to a fresh Claude Code session with the same tools and none of the user's settings.
-arms: none = the agent alone; common = an ordinary Agent Skill with the same text (whole in SKILL.md, or in reference.md when it is long); nskill = `nskills export` of the package.
+arms: none = the agent alone; common = an ordinary Agent Skill with the same text whole in SKILL.md; common-ref = the text in reference.md beside it; nskill = `nskills export` of the package.
 All skills of the set are installed together, so finding the right one counts too. It uses the account that `claude` is signed in to.
 usage: python benchmark/agent.py OUT.json --model haiku --set squad2.json --work WORK [--arms none,common,nskill] [--each N] [--jobs 4]
 WORK holds the compiled packages (run.py makes them). A run that stops goes on where it was."""
-import argparse, concurrent.futures, json, os, random, shutil, subprocess, sys, tempfile, threading, time
+import argparse, concurrent.futures, json, os, random, re, shutil, subprocess, sys, tempfile, threading, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.dirname(HERE), HERE]
 from nskills import export
 _argv, sys.argv = sys.argv, ["run.py", "-"]  # run.py reads its arguments when imported
-from run import right
+from run import DENY, right
 sys.argv = _argv
 
-TASK = "{q}\n\n(The question is about: {title}. Reply in one or two sentences. If you have no source that gives the answer, say that the source does not say it.)"
+TASK = "{q}\n\n(The question is about: {title}. Reply with the answer alone, in one sentence. If you have no source that gives the answer, say only that the source does not say it.)"
+SILENT = re.compile(r"(?:says?|said|states?|gives?|mentions?) (?:nothing|no )|(?:does not|doesn't|do not|don't|not) (?:say|state|mention|specify|list|give|include|indicate|provide|cover)|no (?:information|mention|source)|não (?:diz|informa|menciona|especifica|cita|traz|fala|indica|consta)|nada (?:sobre|a respeito)", re.I)
+
+
+def judge(kind, gold, out):
+    """Large models answer and then add what the source leaves open ("It costs 95. The source gives no weekly price."). Such an addition is not a refusal: sentences that
+    only deny are left out before an answer is graded. A question without an answer must be denied in the first sentence."""
+    S = re.split(r"(?<=[.!?])\s+(?=\S)", " ".join(out.replace("*", "").split()))
+    deny = lambda t: bool(DENY.search(t) or SILENT.search(t))
+    if kind == "none":
+        return deny(" ".join(S[:2]))
+    return right(kind, gold, " ".join([S[0]] + [t for t in S[1:] if not deny(t)])) if not deny(S[0]) or kind == "limits" and re.match(r"(?:yes|no|sim|não)\b[.,:]", S[0], re.I) and not deny(S[0].split(",")[0]) else False
 
 
 def install(arm, S, work, base, folder):
@@ -23,7 +34,7 @@ def install(arm, S, work, base, folder):
             export.export(os.path.join(work, f"{n}-{base}.nskill"), out)
             continue
         os.makedirs(out)
-        long = len(d["text"]) > export.SHORT
+        long = arm == "common-ref"
         open(os.path.join(out, "SKILL.md"), "w", encoding="utf-8", newline="\n").write(
             f"---\nname: {n}\ndescription: Information about {title}. Use when the user asks about {title}.\n---\n\n" + (f"# {title}\n\nThe full text is in [reference.md](reference.md). Read it to answer.\n" if long else d["text"]))
         if long:
@@ -69,9 +80,9 @@ def main():
 
         def one(j):
             arm, n, title, kind, q, gold = j
-            r = ask(os.path.join(tmp, arm), a.model, TASK.format(q=q, title=title))
+            r = ask(os.path.join(tmp, arm), a.model, TASK.format(q=q.removeprefix("TWO "), title=title))
             with lock:
-                rows.append({"model": a.model, "arm": arm, "text": n, "kind": kind, "q": q, "gold": gold, "ok": right(kind, gold, r["out"]), **r})
+                rows.append({"model": a.model, "arm": arm, "text": n, "kind": kind, "q": q, "gold": gold, "ok": judge(kind, gold, r["out"]), **r})
                 json.dump(rows, open(a.out, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=0)
         with concurrent.futures.ThreadPoolExecutor(a.jobs) as ex:
             F = [ex.submit(one, j) for j in jobs]
