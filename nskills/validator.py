@@ -1,6 +1,6 @@
 """Acceptance checks for one package, run on the real base model. Writes <package>.validation.json next to it (the package itself is never modified).
 usage: python -m nskills validate SKILL.nskill"""
-import hashlib, json, math, os, shutil, statistics as st, time, zipfile
+import hashlib, json, math, os, shutil, statistics as st, tempfile, time, zipfile
 import torch
 from nskills import compiler, nformat, runtime
 
@@ -28,7 +28,16 @@ def refused(rt, path):
 
 
 def validate(path, rt=None, base="qwen3b", cycles=20):
-    rep = {"skill": os.path.basename(path), "time": time.strftime("%Y-%m-%d %H:%M:%S"), "size_bytes": os.path.getsize(path), "problems": nformat.verify(path)}
+    """Works on a private copy, so that the file that was checked is the file that is measured."""
+    with tempfile.TemporaryDirectory() as d:
+        own = shutil.copy(path, os.path.join(d, os.path.basename(path)))
+        rep = _validate(own, rt, base, cycles)
+    json.dump(rep, open(path + ".validation.json", "w", encoding="utf-8"), indent=1)
+    return rep
+
+
+def _validate(path, rt, base, cycles):
+    rep = {"skill": os.path.basename(path), "sha256": hashlib.sha256(open(path, "rb").read()).hexdigest(), "time": time.strftime("%Y-%m-%d %H:%M:%S"), "size_bytes": os.path.getsize(path), "problems": nformat.verify(path)}
     if rep["problems"]:  # nothing in it can be relied on, not even for the checks below
         return dict(rep, gates={"intact": False}, **{"pass": False})
     rt = rt or runtime.Runtime(base)
@@ -76,7 +85,7 @@ def validate(path, rt=None, base="qwen3b", cycles=20):
             if rt.skills[name]["docs"].get("mode") == "compiled":  # full sentences there, a short answer otherwise
                 says_no = r.get("why") is not None or says_no
                 rt.deactivate()  # the judge is the untouched base
-                good = lambda: compiler.holds(x["a"], o) or compiler.judged_right(rt.tok, rt.model, x["q"], x["a"], o)
+                good = lambda: compiler.holds(x["a"], o, x["q"]) or compiler.judged_right(rt.tok, rt.model, x["q"], x["a"], o)
             else:
                 good = lambda: compiler.agree(o, x["a"])
             ok["unanswerable" if x["a"] is None else "answerable"].append(says_no if x["a"] is None else (not says_no and good()))
@@ -100,5 +109,4 @@ def validate(path, rt=None, base="qwen3b", cycles=20):
         rep["gates"]["declines"] = plausible(sum(ok["unanswerable"]), len(ok["unanswerable"]))
         rep["selfcheck_conclusive"] = len(ok["answerable"]) >= 12  # with fewer questions a text with half of it missing can pass
     rep["pass"] = all(rep["gates"].values())
-    json.dump(rep, open(path + ".validation.json", "w", encoding="utf-8"), indent=1)
     return rep

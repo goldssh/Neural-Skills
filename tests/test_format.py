@@ -3,7 +3,7 @@ import io, json, os, random, zipfile
 import pytest
 from nskills import nformat
 MAN = {"name": "demo", "version": "1.0", "language": "en", "base_model": {"id": "m", "revision": None}, "system_prompt": "s"}
-DOCS = {"mode": "compiled", "title": "t", "statements": ["a b.", "c d."], "passages": [2], "text": "a b. c d.", "tokens": 6}
+DOCS = {"mode": "compiled", "title": "t", "statements": ["a b.", "c d."], "passages": [2], "text": "a b. c d.", "tokens": 6, "retrieval": "semantic"}
 
 
 def packed(tmp_path, docs=DOCS, name="a.nskill"):

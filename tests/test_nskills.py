@@ -123,7 +123,7 @@ def make_skill(path, model, tmp, name, seed, words, base="tiny"):
     sel = {"strong": words, "weak": [], "namespace": [], "ambiguous": [], "coef": None}
     nformat.pack(path, dict(MAN, name=name, base_model={"id": base, "revision": None}), {
         "adapter/adapter_model.safetensors": rd("adapter_model.safetensors"), "adapter/adapter_config.json": rd("adapter_config.json"),
-        "context/docs.json": json.dumps({"statements": [f"{words[0]} is one.", "b"], "rules": [], "demos": ""}).encode(),
+        "context/docs.json": json.dumps({"statements": [f"{words[0]} is one.", "b"], "rules": [], "demos": ""}).encode(), "context/coverage.json": b'{"practice": [9, 9]}',
         "precise/rules.json": json.dumps([{"id": "r", "all": [words[0].lower()], "any": ["color"], "none": ["`"], "answer": "blue"}]).encode(),
         "selector/selector.json": json.dumps(sel).encode()})
     return pm.eval()
@@ -156,7 +156,7 @@ def test_activation_equals_peft_and_never_writes_a_weight(two):
             assert torch.allclose(look(rt.model), look(refs[n]), atol=.2) and not torch.allclose(look(rt.model), plain, atol=.2)
             assert same(rt.model, before)
         rt.deactivate()
-        assert torch.equal(look(rt.model), plain) and not rt.hooks
+        assert torch.equal(look(rt.model), plain) and not rt.shared.hooks
 
 
 def test_a_failure_leaves_no_adapter_behind_and_a_refused_package_changes_nothing(two, monkeypatch):
@@ -168,7 +168,7 @@ def test_a_failure_leaves_no_adapter_behind_and_a_refused_package_changes_nothin
     with pytest.raises(ZeroDivisionError):
         rt.activate("one")
     monkeypatch.undo()
-    assert rt.hooks
+    assert rt.shared.hooks
     rt.deactivate()
     assert torch.equal(look(), plain)
     # same name, broken contents: the installed skill stays as it was
@@ -214,13 +214,13 @@ def test_unpractised_parts_use_the_context_but_not_the_weights(two, monkeypatch)
     lines = ["Zorblat.spin(x) turns x.", "Zorblat.fold(x) halves x."]
     rt.skills["one"]["coverage"] = c = coverage.Coverage(lines, [5, 0])
     ask = lambda q: rt.answer(q, max_new=3)["parts"][0]
-    assert (ask("What is Zorblat.spin(3)?")["plane"], rt.active) == ("neural", "one")
+    assert (ask("What is Zorblat.spin(3)?")["plane"], rt.active) == ("hybrid", "one")
     r = ask("What is Zorblat.fold(3)?")
     assert (r["plane"], r["why"], r["skill"]) == ("context", "name", "one") and same(rt.model, before)
     assert ask("What is Zorblat.spin(Zorblat.fold(3))?")["plane"] == "context" and ask("What is Zorblat.warp(3)?")["why"] == "unknown name"
     p = coverage.read(rt.tok, rt.model, "x", lines)
     assert p.shape == (2,) and abs(p.sum() - 1) < 1e-3
-    for prob, plane in (([.9, .1], "neural"), ([.2, .8], "context")):
+    for prob, plane in (([.9, .1], "hybrid"), ([.2, .8], "context")):
         monkeypatch.setattr(coverage, "read", lambda *a, prob=prob: prob)
         rt.activate("one")
         r = ask("Can Zorblat make it smaller?")

@@ -4,6 +4,7 @@ The detector reads such a question in three wordings, since a value that the tex
 shortcut: one value per question, English and Portuguese; upgrade when questions with two values are measured."""
 import re
 import torch
+from nskills import context
 WORDS = {w: i for i, ws in enumerate(("zero", "one", "two|dois|duas", "three|três", "four|quatro", "five|cinco", "six|seis", "seven|sete", "eight|oito", "nine|nove", "ten|dez", "eleven|onze", "twelve|doze")) for w in ws.split("|")}
 UNITS = {"minute": 1 / 60, "minuto": 1 / 60, "hour": 1, "hora": 1, "day": 24, "dia": 24, "week": 168, "semana": 168, "month": 720, "mês": 720, "mes": 720, "mese": 720, "year": 8760, "ano": 8760}
 OPEN = re.compile(r"^\W*(what|when|where|who|whom|whose|which|why|how|qual|quais|quando|onde|por que|porque|como|quanto|quanta|quantos|quantas|que|o que|até|a que|de quem)\b", re.I)
@@ -173,6 +174,7 @@ def compare(q, rule, lang):
 @torch.no_grad()
 def conclude(tok, model, q, rule, lang):
     """-> margin of yes over no."""
+    q, rule = context.clean(tok, q), context.clean(tok, rule)
     msgs = [{"role": "system", "content": HEAD[lang]}]
     for r, a, no in SHOTS[lang]:
         msgs += [{"role": "user", "content": FORM[lang].format(own_day(a, r, lang)[0] or r, compare(a, r, lang)[0], a)}, {"role": "assistant", "content": SAY[lang][no]}]

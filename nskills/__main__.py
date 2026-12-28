@@ -75,6 +75,8 @@ def main():
             return str(e)
         return
     if a.cmd == "inspect":
+        if problems := nformat.verify(a.skill):
+            sys.exit("; ".join(problems))
         show({**{k: v for k, v in nformat.read_manifest(a.skill).items() if k != "files"}, "statements_answered_from_text_only": unpractised(a.skill)})
     elif a.cmd == "compile":
         from nskills import compiler

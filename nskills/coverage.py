@@ -8,6 +8,7 @@ embedder could not do this: at most half of the unpractised requests were recogn
 import collections, re
 import numpy as np
 import torch
+from nskills import context
 MIN_PRACTICE = 3
 SHORTLIST = 10
 _ID = re.compile(r"[^\W\d]\w*")
@@ -19,7 +20,7 @@ ASK = "Lines of a manual:\n{lines}\n\nRequest: {q}\n\nWhich line is needed to ha
 @torch.no_grad()
 def read(tok, model, q, lines):
     """Probability that each line is the one the request needs: one forward pass over the lines in both orders, which cancels the preference for early letters."""
-    n = len(lines)
+    n, q, lines = len(lines), context.clean(tok, q), [context.clean(tok, s) for s in lines]
     ids = [tok(x, add_special_tokens=False)["input_ids"][0] for x in _LETTERS[:n]]
     P = [ASK.format(lines="\n".join(f"{a}. {s}" for a, s in zip(_LETTERS, o)), q=q) for o in (lines, lines[::-1])]
     enc = tok([tok.apply_chat_template([{"role": "user", "content": p}], tokenize=False, add_generation_prompt=True) for p in P], return_tensors="pt", padding=True, add_special_tokens=False).to(model.device)
@@ -32,6 +33,7 @@ class Coverage:
         """index: SemanticIndex over the statements, needed only for sources with more than SHORTLIST statements."""
         self.statements, self.practice, self.index = statements, practice, index
         self.new = {i for i, n in enumerate(practice or []) if n < MIN_PRACTICE}
+        self.known = practice is not None and len(practice) == len(statements)  # without a full record nothing counts as practised
         owners = collections.defaultdict(set)
         for i, s in enumerate(statements):
             for w in _ID.findall(s):
@@ -45,11 +47,13 @@ class Coverage:
 
     def __call__(self, q, read):
         """(practised?, how it was decided). read(q, lines) -> probabilities; called only when names do not settle it and it can change the answer."""
+        if not self.known:
+            return False, "no practice record"
         own, unknown = self.named(q)
+        if unknown:  # also next to a known name: one step that was never trained is enough to go wrong
+            return False, "unknown name"
         if own:
             return not own & self.new, "name"
-        if unknown:
-            return False, "unknown name"
         if not self.new:
             return True, "all practised"
         cand = list(range(len(self.statements))) if len(self.statements) <= SHORTLIST or self.index is None else self.index.rank(q)[:SHORTLIST]

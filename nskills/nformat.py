@@ -7,13 +7,14 @@ edits, not forgery: anyone can compute it. A signature (Ed25519, optional) says 
 
 A package is read once, into memory, within the limits below; what was checked is what is used.
 """
-import hashlib, io, json, os, re, zipfile
+import hashlib, io, json, math, os, re, zipfile
 FORMAT_VERSION = 2
 SUPPORTED = (1, 2)
 SUFFIXES = (".json", ".safetensors")
 NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,63}")
 VERSION = re.compile(r"[A-Za-z0-9][A-Za-z0-9.+_-]{0,63}")
 MAX_FILES, MAX_BYTES, MAX_JSON, MAX_MANIFEST = 64, 512 * 2**20, 64 * 2**20, 2**20  # entries, whole package, one JSON file, manifest
+MAX_STATEMENTS = 50_000  # each is read by the sentence embedder at installation
 ARCNAME = re.compile(r"[A-Za-z0-9_-]+(/[A-Za-z0-9_-]+)*\.[a-z]+")
 
 
@@ -62,19 +63,33 @@ def _schema(m, files):
     text = lambda x: isinstance(x, str)
     texts = lambda x: isinstance(x, list) and all(map(text, x))
     count = lambda x: isinstance(x, int) and not isinstance(x, bool) and x >= 0
+    number = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool) and math.isfinite(x)
+    each = lambda k, **f: all(isinstance(x, dict) and all(ok(x.get(n)) for n, ok in f.items()) for x in J[k])
     need = [("base_model", isinstance(m.get("base_model"), dict) and text(m["base_model"].get("id"))), ("system_prompt", text(m.get("system_prompt")))]
     d = J.get("context/docs.json")
     if d is not None:
-        need += [("docs", isinstance(d, dict) and texts(d.get("statements", [])))]
+        need += [("docs", isinstance(d, dict) and texts(d.get("statements", [])) and len(d.get("statements", [])) <= MAX_STATEMENTS and texts(d.get("rules", [])) and text(d.get("demos", "")))]
         if isinstance(d, dict) and d.get("mode") == "compiled":
             p = d.get("passages")
-            need += [("docs.text", text(d.get("text"))), ("docs.tokens", count(d.get("tokens"))), ("docs.statements", bool(d.get("statements"))),
+            need += [("docs.text", text(d.get("text"))), ("docs.tokens", count(d.get("tokens"))), ("docs.statements", bool(d.get("statements"))), ("docs.retrieval", d.get("retrieval") == "semantic"),
                      ("docs.passages", isinstance(p, list) and all(map(count, p)) and sum(p) == len(d.get("statements", [])))]
     need += [("context/drafts.json", texts(J["context/drafts.json"]))] if "context/drafts.json" in J else []
     for k in ("precise/rules.json", "precise/lookup.json", "validation/selfcheck.json"):
         need += [(k, isinstance(J[k], list) and all(isinstance(x, dict) for x in J[k]))] if k in J else []
+        if k in J and need[-1][1]:
+            need += [(k, each(k, all=texts, any=texts, none=texts, answer=text) if "rules" in k else each(k, terms=texts, line=text) if "lookup" in k else each(k, q=text, a=lambda a: a is None or text(a)))]
     for k in ("selector/selector.json", "context/coverage.json", "context/source.json", "adapter/adapter_config.json"):
         need += [(k, isinstance(J[k], dict))] if k in J else []
+    s = J.get("selector/selector.json", {})
+    if isinstance(s, dict) and s:  # a selector that fails would fail for every question, also for those about other skills
+        need += [(f"selector.{k}", texts(s.get(k))) for k in ("strong", "weak", "namespace", "ambiguous")]
+        if s.get("coef") is not None:
+            need += [("selector.coef", isinstance(s["coef"], list) and all(map(number, s["coef"])))] + [(f"selector.{k}", number(s.get(k))) for k in ("intercept", "hi", "lo")]
+    need += [("selector", isinstance(m["selector"], dict) and texts(m["selector"].get("terms")))] if "selector" in m else []  # format 1
+    c = J.get("context/coverage.json")
+    if isinstance(c, dict) and isinstance(d, dict):
+        need += [("coverage.practice", isinstance(c.get("practice"), list) and all(map(count, c["practice"])) and len(c["practice"]) == len(d.get("statements", [])))]
+    need += [("target", isinstance(m["target"], dict))] if "target" in m else []
     return [f"invalid field {k}" for k, ok in need if not ok]
 
 

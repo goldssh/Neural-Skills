@@ -4,7 +4,7 @@ declarative rule applies, otherwise from the model with the skill active.
 Activation adds B·A·x·scale to the outputs of the adapted layers through hooks. No weight of the base is ever written, so there is nothing to restore and an
 adapter also fits a 4-bit base. The price: one token takes 1.94 times as long on the 4-bit base.
 """
-import collections, json, math, os, re, threading, time
+import collections, functools, hashlib, json, math, os, re, threading, time, types, weakref
 import torch
 import safetensors.torch
 from nskills import context, coverage, decode, detector, nformat, selector, limits
@@ -75,7 +75,38 @@ def lora_pairs(files):
         raise Incompatible("adapter holds tensors other than LoRA A/B pairs")
     if not all(torch.isfinite(x).all() for x in t.values()):
         raise Incompatible("adapter holds values that are not finite")
-    return pairs, cfg["lora_alpha"] / cfg["r"]
+    if any(a.ndim != 2 or b.ndim != 2 or a.shape[0] != cfg["r"] or b.shape[1] != cfg["r"] for a, b in pairs.values()):
+        raise Incompatible("adapter rank differs from its settings")  # the scale is computed from it
+    scale = cfg["lora_alpha"] / cfg["r"]
+    if not 0 < scale < 1e3:
+        raise Incompatible(f"adapter scale {scale}")
+    return pairs, scale
+
+
+def fingerprint(tok, model):
+    """What an adapter was trained on beyond the name of the base: another tokenizer, chat template, shape or quantization gives other activations."""
+    c, sha = model.config, lambda o: hashlib.sha256(json.dumps(o, sort_keys=True).encode()).hexdigest()[:16]
+    kinds = collections.Counter(type(m).__name__ for m in model.modules() if isinstance(m, torch.nn.Linear))
+    return {"tokenizer": sha(tok.get_vocab()), "chat_template": sha(tok.chat_template), "layers": c.num_hidden_layers, "hidden": c.hidden_size, "linear": dict(sorted(kinds.items()))}
+
+
+_SHARED = weakref.WeakKeyDictionary()  # per model, not per runtime: two runtimes on one model share its layers
+
+
+def shared(model):
+    return _SHARED.setdefault(model, types.SimpleNamespace(lock=threading.RLock(), hooks=[], owner=None))
+
+
+def locked(f):
+    """One caller at a time: detector, kept states and adapters all act on the one model."""
+    @functools.wraps(f)
+    def g(self, *a, **k):
+        with self.lock:
+            return f(self, *a, **k)
+    return g
+
+
+MAX_DRAFTS = 200_000  # tokens; drafts only save time, and the index takes about 1 KB of memory for each
 
 
 class Runtime:
@@ -85,13 +116,20 @@ class Runtime:
         self.device = next(self.model.parameters()).device
         eos = self.model.generation_config.eos_token_id
         self.eos = eos if isinstance(eos, list) else [eos]
-        self.skills, self.active, self.hooks, self.foreign = {}, None, [], None
-        self.lock = threading.RLock()  # one question at a time: detector, kept states and adapters all act on the one model
+        self.skills, self.foreign, self.print = {}, None, None
+        self.shared, self.me = shared(self.model), object()
+        self.lock = self.shared.lock
         self.selector, self.accepted = selector.Selector(embed), {}  # accepted: (skill, question) the router has just checked -> detector score
         self.states, self.detector = context.Store(self.model, self.tok), detector.load(self.model, self.tok, self.base_id)
         self.gate = None if self.detector else context.load_probe(self.base_id, self.device)  # the probe only stands in where there is no detector
         if self.detector:
             self.selector.check, self.everyday, self.visitor = self._holder, selector.everyday_filter(), selector.visitor_reader()
+
+    @property
+    def active(self):
+        """The skill of this runtime whose adapter is on the model now, or None."""
+        o = self.shared.owner
+        return o[1] if o and o[0] is self.me else None
 
     def _holder(self, q, picks):
         """Routing for compiled documents: of the nearest ones, the first the detector accepts. If it accepts none, the nearest of the selector's own picks stays,
@@ -151,6 +189,8 @@ class Runtime:
         m, files, problems = nformat.read_package(path)
         if problems:
             raise Incompatible("integrity: " + "; ".join(problems))
+        if m.get("language", "en") not in context.DENIAL:
+            raise Incompatible(f"unknown language {m['language']!r}")
         bm = (m["base_model"]["id"], m["base_model"].get("revision"))
         if bm != self.base_id:
             raise Incompatible(f"skill compiled for {bm[0]}@{bm[1]}, runtime base is {self.base_id[0]}@{self.base_id[1]}")
@@ -178,12 +218,28 @@ class Runtime:
                 raise Incompatible(f"the base has no layer {name}") from None
             if not isinstance(layer, torch.nn.Linear) or (layer.out_features, layer.in_features) != (b.shape[0], a.shape[1]) or a.shape[0] != b.shape[1]:
                 raise Incompatible(f"adapter shape does not fit {name}")
-        store = decode.NgramIndex(self.tok(t, add_special_tokens=False)["input_ids"] for t in J("context/drafts.json", []))
+        if pairs and "target" in m:
+            self.print = self.print or fingerprint(self.tok, self.model)
+            if odd := [k for k, v in self.print.items() if m["target"].get(k) != v]:
+                raise Incompatible(f"adapter trained on another build of the base: {', '.join(odd)}")
+        store, left = decode.NgramIndex(), MAX_DRAFTS
+        for t in J("context/drafts.json", []):
+            ids = self.tok(t, add_special_tokens=False)["input_ids"]
+            left -= len(ids)
+            if left < 0:
+                break
+            store.add(ids)
         docs = J("context/docs.json", {})
+        if docs.get("mode") == "compiled":
+            docs["tokens"] = len(self.tok(docs["text"], add_special_tokens=False)["input_ids"])  # counted here: it decides how much memory a question may take
+        sel = J("selector/selector.json", None) or selector.legacy(m["selector"]["terms"])
+        if sel.get("coef") is not None and len(sel["coef"]) != len(self.selector.embedder()(["x"])[0]):
+            raise Incompatible("selector made for another sentence embedder")
         index = SemanticIndex(self.selector.embedder(), docs["statements"]) if docs.get("retrieval") == "semantic" else None
         return ({"manifest": m, "docs": docs, "index": index, "rules": J("precise/rules.json", []), "lookup": J("precise/lookup.json", []), "lora": pairs, "scale": scale, "store": store,
-                 "coverage": coverage.Coverage(docs.get("statements", []), J("context/coverage.json", {}).get("practice"), index)}, J("selector/selector.json", None) or selector.legacy(m["selector"]["terms"]))
+                 "coverage": coverage.Coverage(docs.get("statements", []), J("context/coverage.json", {}).get("practice"), index)}, sel)
 
+    @locked
     def uninstall(self, name):
         if self.active == name:
             self.deactivate()
@@ -193,6 +249,7 @@ class Runtime:
         del self.skills[name], self.selector.skills[name]
 
     # ---- activation: the adapter is added to the layer outputs, no weight of the model is ever written; so it also fits 4-bit weights
+    @locked
     def activate(self, name):
         """Returns the seconds spent; 0 when the skill is already active."""
         if self.active == name:
@@ -200,16 +257,18 @@ class Runtime:
         t = self._now()
         s = self.skills[name]
         self.deactivate()
-        self.active = name  # set first: after a failure half way deactivate() still removes every hook
+        self.shared.owner = (self.me, name)  # set first: after a failure half way deactivate() still removes every hook
         for mod, (a, b) in s["lora"].items():
             a, b = a.to(self.device), b.to(self.device)
-            self.hooks.append(self.model.get_submodule(mod).register_forward_hook(lambda _, i, o, a=a, b=b, k=s["scale"]: (o + i[0].to(a.dtype) @ a.T @ b.T * k).to(o.dtype)))
+            self.shared.hooks.append(self.model.get_submodule(mod).register_forward_hook(lambda _, i, o, a=a, b=b, k=s["scale"]: (o + i[0].to(a.dtype) @ a.T @ b.T * k).to(o.dtype)))
         return self._now() - t
 
+    @locked
     def deactivate(self):
-        for h in self.hooks:
+        """Takes off whatever adapter is on the model, also one that another runtime put there."""
+        for h in self.shared.hooks:
             h.remove()
-        self.hooks, self.active = [], None
+        self.shared.hooks, self.shared.owner = [], None
 
     def _now(self):
         if self.device.type == "cuda":
@@ -217,6 +276,7 @@ class Runtime:
         return time.perf_counter()
 
     # ---- answering
+    @locked
     def covers(self, name, q):
         """Should the skill's weights answer q, or only its context? See coverage.py."""
         def read(q, lines):
@@ -237,10 +297,12 @@ class Runtime:
 
     def prompt(self, name, q):
         """name None: the bare question under the base model's own chat template, i.e. exactly what the base model would get without this runtime."""
-        msgs = [{"role": "user", "content": q}] if name is None else [{"role": "system", "content": self.skills[name]["manifest"]["system_prompt"]}, {"role": "user", "content": self.user_text(name, q)}]
+        msgs = [{"role": "user", "content": q}] if name is None else [{"role": "system", "content": context.clean(self.tok, self.skills[name]["manifest"]["system_prompt"])}, {"role": "user", "content": context.clean(self.tok, self.user_text(name, q))}]
         return self.tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
 
+    @locked
     def answer_one(self, q, name, use_precise=True, max_new=192):
+        """plane: precise = a rule of the package decided, no model; context = the base model read the skill's text; hybrid = the same with the skill's adapter on; base = no skill."""
         t0 = self._now()
         if name is not None and use_precise:
             a = self.precise(name, q)
@@ -248,19 +310,20 @@ class Runtime:
                 return {"q": q, "skill": name, "plane": "precise", "out": f"Answer: {a}", "s": self._now() - t0, "tokens": 0, "passes": 0}
         if name is not None and self.skills[name]["docs"].get("mode") == "compiled":
             return self._from_compiled(q, name, t0, max_new)
-        covered, why = self.covers(name, q) if name is not None else (False, None)
+        covered, why = self.covers(name, q) if name is not None and self.skills[name]["lora"] else (False, None)
         if covered:
             self.activate(name)
         else:
             self.deactivate()
         ids = self.tok([self.prompt(name, q)], return_tensors="pt", add_special_tokens=False)["input_ids"].to(self.device)
         out, passes = decode.generate(self.model, ids, self.eos, max_new, store=self.skills[name]["store"] if name else None, penalty=1.0)
-        return {"q": q, "skill": name, "plane": "neural" if covered else "context" if name else "base", "why": why, "out": self.tok.decode(out, skip_special_tokens=True), "s": self._now() - t0, "tokens": len(out), "passes": passes}
+        return {"q": q, "skill": name, "plane": "hybrid" if covered else "context" if name else "base", "why": why, "out": self.tok.decode(out, skip_special_tokens=True), "s": self._now() - t0, "tokens": len(out), "passes": passes}
 
     def _from_compiled(self, q, name, t0, max_new):
         s = self.skills[name]
         self.deactivate()  # the kept state and the probe belong to the base weights
         lang, out, passes, text = s["manifest"].get("language", "en"), [], 1, None
+        whole, asked = s["docs"]["tokens"] <= context.ROOM, context.clean(self.tok, q)
         sure = True
         if self.detector:
             score = self.accepted[name, q] if (name, q) in self.accepted else float("inf") if self._denied(q, name) else self.detector.last
@@ -269,13 +332,13 @@ class Runtime:
             before, after = context.parts(self.tok, s["docs"], s["index"], q)
             ban = None if re.search("[\u2e80-\u9fff\uac00-\ud7af]", s["docs"]["text"] + q) else self._foreign()
             if self.detector and limits.value(q):
-                rule, _ = decode.generate(self.model, self._ids(after.replace(f"Question: {q}", limits.pick(q, lang)) + limits.PICK[lang][1] + ":"), self.eos, 60, store=s["store"], prefix=self.states.get(name, context.brief(before)))
+                rule, _ = decode.generate(self.model, self._ids(after.replace(f"Question: {asked}", limits.pick(asked, lang)) + limits.PICK[lang][1] + ":"), self.eos, 60, store=s["store"], prefix=self.states.get(name, context.brief(before)))
                 text = limits.reply(q, self.tok.decode(rule, skip_special_tokens=True).strip().split("\n")[0], s["docs"]["statements"], self.tok, self.model, lang)
                 out = rule if text else []
             if text is None and sure:
                 out, passes = decode.generate(self.model, self._ids(after), self.eos, max_new, store=s["store"], prefix=self.states.get(name, context.brief(before) if self.detector else before), gate=self.gate, ban=ban)
                 text = self.tok.decode(out, skip_special_tokens=True) if out else None
-        return {"q": q, "skill": name, "plane": "context", "why": None if text else context.NO_ANSWER, "out": text or context.DENIAL[lang], "s": self._now() - t0, "tokens": len(out), "passes": passes}
+        return {"q": q, "skill": name, "plane": "context", "why": None if text else context.NO_ANSWER, "read": "whole" if whole else "parts", "out": text or (context.DENIAL if whole else context.DENIAL_PART)[lang], "s": self._now() - t0, "tokens": len(out), "passes": passes}
 
     def answer(self, q, use_precise=True, max_new=192, skill=None):
         """Routes the query, answers every part with the skill it needs, and returns {"out": text, "parts": [...]}. skill: the user names it, no routing."""

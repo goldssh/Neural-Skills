@@ -2,8 +2,9 @@
 same question with its evidence in the text and with the evidence cut out; src/r14_det.py). Several trained separately read side by side, as one batch, and
 their scores are added. It is the same for every skill and every document, reads the same compiled context as the answer, and never writes a word.
 
-It is added to the layer outputs only inside `with self.on():`; no weight of the base model is ever written, so there is nothing to restore. It keeps its own key/value state of the document, since its attention differs from the base model's."""
-import contextlib, json, os
+It is added to the layer outputs only inside `with self.on():` and only for the thread that is inside; no weight and no setting of the base model is ever written, so there is nothing to
+restore. It keeps its own key/value state of the document, since its attention differs from the base model's."""
+import contextlib, copy, json, os, threading
 import torch
 from safetensors.torch import load_file
 from nskills import context
@@ -27,20 +28,24 @@ class Detector:
         self.model, self.top, self.scale, self.bias = model, c["top"], c["scale"], sum(c["bias"])
         self.head = t.pop("head").float()  # readings x width; A is readings x rank x in, B is readings x out x rank
         self.pairs = {k[:-2]: (v, t[k[:-2] + ".B"]) for k, v in t.items() if k.endswith(".A")}
-        self.states = context.Store(model, tok, len(self.head))
-        self.last = None
+        m = model.model
+        self.short = copy.copy(m)  # the same layers under a settings object of its own: those above the read-out are not needed
+        self.short._modules, self.short.config = dict(m._modules, norm=torch.nn.Identity()), copy.copy(m.config)
+        self.short.config.num_hidden_layers = self.top
+        self.states = context.Store(self.short, tok, len(self.head))
+        self.last, self.inside = None, threading.local()
 
     @contextlib.contextmanager
     def on(self):
-        m, hooks = self.model.model, []
-        n, norm = m.config.num_hidden_layers, m.norm
+        hooks = []
+        add = lambda i, o, a, b: o + (i[0].to(a.dtype) @ a.mT @ b.mT).to(o.dtype) * self.scale if getattr(self.inside, "on", False) else o
         try:
+            self.inside.on = True
             for name, (a, b) in self.pairs.items():
-                hooks.append(self.model.get_submodule(name).register_forward_hook(lambda _, i, o, a=a, b=b: o + (i[0].to(a.dtype) @ a.mT @ b.mT).to(o.dtype) * self.scale))
-            m.config.num_hidden_layers, m.norm = self.top, torch.nn.Identity()  # the layers above the read-out are not needed
+                hooks.append(self.model.get_submodule(name).register_forward_hook(lambda _, i, o, a=a, b=b: add(i, o, a, b)))
             yield
         finally:
-            m.config.num_hidden_layers, m.norm = n, norm
+            self.inside.on = False
             for h in hooks:
                 h.remove()
 
@@ -53,6 +58,6 @@ class Detector:
             c = DynamicCache()
             for i, (k, v) in enumerate(kept):
                 c.update(k, v, i)
-            h = self.model.model(input_ids=after_ids.expand(len(self.head), -1), past_key_values=c, use_cache=True).last_hidden_state[:, -1]
+            h = self.short(input_ids=after_ids.expand(len(self.head), -1), past_key_values=c, use_cache=True).last_hidden_state[:, -1]
         self.last = float((h.float() * self.head).sum()) + self.bias
         return self.last > 0

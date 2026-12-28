@@ -5,7 +5,7 @@ whether the document answers the question at all; it replaces the instruction "s
 probe.json holds one weight vector per base model, the same for every skill (src/r12_probefit2.py). It is fitted on matched pairs: one question with its evidence in the
 text and with the evidence cut out. Fitted on plausible questions alone it learns their wording instead (it then sees 16 % of the cut answers).
 """
-import json, os
+import functools, json, os, re
 import torch
 SYSTEM = "You are a helpful assistant."
 BRIEF = SYSTEM + " Answer briefly and exactly, with the names and numbers of the text."  # for the reply only: the detector was trained on, and keeps reading, SYSTEM
@@ -16,7 +16,19 @@ SHORTLIST = 4   # documents the detector reads to route a question nobody named 
 SURE = 3.0      # detector score that wakes a skill for a question that looks everyday; 0 is enough for any other
 NO_ANSWER = "the document does not answer this"
 DENIAL = {"en": "The source does not say.", "pt": "A fonte não diz."}
+DENIAL_PART = {"en": "The parts of the source I read do not say.", "pt": "As partes da fonte que li não dizem."}  # a document over ROOM: not found is not the same as not there
 PROBE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "probe.json")
+
+
+@functools.lru_cache(maxsize=8)
+def _marks(tok):
+    names = sorted({t.content for t in tok.added_tokens_decoder.values() if t.special}, key=len, reverse=True)
+    return re.compile("|".join(map(re.escape, names)) or r"(?!)")
+
+
+def clean(tok, s):
+    """Text from a document or a user cannot open a turn of its own: "<|im_start|>" written in it stays text. Any other text comes back unchanged."""
+    return _marks(tok).sub(lambda m: m[0][0] + " " + m[0][1:], s.replace("\0", " "))
 
 
 def load_probe(base_id, device):
@@ -30,14 +42,14 @@ def load_probe(base_id, device):
 
 def parts(tok, docs, index, q):
     """-> (text before, text after) the point where the kept state ends. A document over ROOM tokens is not kept: its three nearest passages take its place."""
-    near = index.top(q, NEAR)
+    near, q = [clean(tok, s) for s in index.top(q, NEAR)], clean(tok, q)
     if docs["tokens"] <= ROOM:
-        body, tail = docs["text"], ""
+        body, tail = clean(tok, docs["text"]), ""
     else:
-        body, tail = None, "\n\n".join(passages(docs, index, q)) + "\n\nMost relevant parts:\n"
+        body, tail = None, clean(tok, "\n\n".join(passages(docs, index, q))) + "\n\nMost relevant parts:\n"
     head = "Reference:\n" + (body + "\n\nMost relevant parts:\n" if body else "")
-    a, b = tok.apply_chat_template([{"role": "system", "content": SYSTEM}, {"role": "user", "content": head + "\0"}], tokenize=False, add_generation_prompt=True).split("\0")
-    return a, tail + "\n".join(near) + f"\n\nQuestion: {q}" + b
+    a, b = tok.apply_chat_template([{"role": "system", "content": SYSTEM}, {"role": "user", "content": "\0"}], tokenize=False, add_generation_prompt=True).split("\0")
+    return a + head, tail + "\n".join(near) + f"\n\nQuestion: {q}" + b
 
 
 def brief(before):
@@ -67,7 +79,7 @@ class Store:
         while self.kept and sum(len(v[1]) for v in self.kept.values()) + len(ids) > KEEP:
             del self.kept[next(iter(self.kept))]
         c = DynamicCache()
-        self.model.model(input_ids=torch.tensor([ids] * self.batch, device=next(self.model.parameters()).device), past_key_values=c, use_cache=True)
+        getattr(self.model, "model", self.model)(input_ids=torch.tensor([ids] * self.batch, device=next(self.model.parameters()).device), past_key_values=c, use_cache=True)
         self.kept[name] = (text, ids, [(l.keys, l.values) for l in c.layers])
         return self.kept[name][1:]
 

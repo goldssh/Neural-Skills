@@ -15,8 +15,11 @@ class NgramIndex:
     def __init__(self, seqs=()):
         self.toks, self.pos = [], {}
         for s in seqs:
-            self.extend(s)
-            self.toks.append(-1)  # separator: never a real token, so no match or draft crosses two sequences
+            self.add(s)
+
+    def add(self, s):
+        self.extend(s)
+        self.toks.append(-1)  # separator: never a real token, so no match or draft crosses two sequences
 
     def extend(self, new):
         for t in new:

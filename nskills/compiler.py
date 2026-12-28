@@ -12,6 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SYSTEM = ("Answer the question from the source '{title}'. First quote the sentence of the source that decides the answer, then end with 'Answer: <short answer>'. "
           "If the source does not give the information, end with '{unknown}'. Use the language of the question.")
 UNKNOWN = {"en": "Answer: the source does not say", "pt": "Answer: a fonte não diz"}
+TARGETS = ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
 LANG = {"en": "English", "pt": "Portuguese"}
 ASK = ("Text from '{title}':\n{text}\n\nWrite 8 different questions that this text answers, in {lang}, each with its short answer taken from the text. {style} "
        "Every question must make sense without seeing the text. Use exactly this format, one pair per line:\nQ: <question> | A: <short answer>")
@@ -33,19 +34,55 @@ def _norm(s):
     return re.findall(r"[0-9]+|[a-zà-ÿ]+", s.lower())
 
 
+_NUMBER = re.compile(r"(?<![\w.,)])[-−]?\d+(?:[.,]\d+)*|\d+(?:[.,]\d+)*")  # a minus counts at the start of a word only: "10-20" is a span
+_NOT = re.compile(r"\b(?:not|no|never|none|nobody|nothing|cannot|without|except|não|nunca|sem|nem|nenhum\w*|ninguém|nada|exceto)\b|n['’]t\b", re.I)
+
+
+def numbers(s):
+    """-> [set of the values a number may mean]: 1,5 is 1.5, 95,373 is 95373 in one country and 95.373 in another. Versions and dates stay text."""
+    out = []
+    for t in _NUMBER.findall(s):
+        sign, t = (-1 if t[0] in "-−" else 1), t.lstrip("-−")
+        p, seps = re.split(r"[.,]", t), re.findall(r"[.,]", t)
+        r = {float(t)} if not seps else {t}
+        if len(seps) == 1:
+            r = {float(".".join(p))}
+        if seps and len(p[0]) <= 3 and p[0] != "0" and all(len(x) == 3 for x in p[1:]) and len(set(seps)) == 1:
+            r = (r if len(seps) == 1 else set()) | {float("".join(p))}
+        elif len(set(seps)) == 2 and seps.count(seps[-1]) == 1 and all(len(x) == 3 for x in p[1:-1]):  # 1.234,56
+            r = {float("".join(p[:-1]) + "." + p[-1])}
+        out.append({sign * x if isinstance(x, float) else x for x in r})
+    return out
+
+
+def _numbers_in(a, b):
+    """Every number of a occurs in b."""
+    y = numbers(b)
+    return all(any(x & v for v in y) for x in numbers(a))
+
+
+def negated(s):
+    return bool(_NOT.search(s))
+
+
 def agree(a, b):
-    """Two short answers say the same: equal numbers, and most words of the shorter one occur in the other."""
-    x, y = _norm(a), _norm(b)
-    if not x or not y or {w for w in x if w.isdigit()} != {w for w in y if w.isdigit()}:
+    """Two short answers say the same: equal numbers, neither denies what the other states, and most words of the shorter one occur in the other."""
+    x, y = (_norm(_NUMBER.sub(" ", t)) for t in (a, b))
+    if not _norm(a) or not _norm(b) or not (x and y or numbers(a)) or not _numbers_in(a, b) or not _numbers_in(b, a) or negated(a) != negated(b):
         return False
     s, l = sorted((set(x), set(y)), key=len)
     return len(s & l) >= .6 * len(s)
 
 
-def holds(a, o):
-    """The reply o, a sentence or two, contains the short answer a."""
-    w, v = ({x.rstrip("s") for x in _norm(re.sub(r"(?<=\d),(?=\d)", "", t))} for t in (a, o))  # 95,373 = 95373, fixes = fix(e)
-    return bool(w) and len(w & v) >= .8 * len(w)
+def holds(a, o, q=""):
+    """The reply o, a sentence or two, contains the short answer a: all its numbers, most of its words, and no "not" in front of it that neither a nor the question q has."""
+    w, v = ({x.rstrip("s") for x in _norm(_NUMBER.sub(" ", t))} for t in (a, o))  # fixes = fix(e)
+    if not (w or numbers(a)) or not _numbers_in(a, o) or len(w & v) < .8 * len(w):
+        return False
+    if negated(a):
+        return negated(o)
+    first = re.search(r"\w+", a)
+    return negated(q) or not first or not re.search(rf"(?:{_NOT.pattern})(?:\s+\w+)?\s+{re.escape(first[0])}\b", o, re.I)
 
 
 ENOUGH = 64     # checked questions: the selector finds 87.9 % of the human questions with 60 of them and with 144 (src/r14_sel.py)
@@ -56,7 +93,7 @@ JUDGE = ("Question: {q}\nCorrect answer: {a}\nStudent's reply: {o}\n\nDoes the s
 @torch.no_grad()
 def judged_right(tok, model, q, a, o):
     """The untouched base model compares the reply with the reference answer. It only ever adds to `holds`: on 417 labelled replies `holds` alone rejects 12.8 % of the right ones, both together 5.7 %, and either way 2.2 % of the wrong ones pass."""
-    ids = tok([tok.apply_chat_template([{"role": "user", "content": JUDGE.format(q=q, a=a, o=o[:600])}], tokenize=False, add_generation_prompt=True)], return_tensors="pt", add_special_tokens=False)["input_ids"].to(model.device)
+    ids = tok([tok.apply_chat_template([{"role": "user", "content": context.clean(tok, JUDGE.format(q=q, a=a, o=o[:600]))}], tokenize=False, add_generation_prompt=True)], return_tensors="pt", add_special_tokens=False)["input_ids"].to(model.device)
     p = model(input_ids=ids, use_cache=False).logits[0, -1].float()
     yes, no = ([tok(w, add_special_tokens=False)["input_ids"][0] for w in ws] for ws in (("yes", "Yes"), ("no", "No")))
     return bool(p[yes].logsumexp(0) > p[no].logsumexp(0))
@@ -69,7 +106,7 @@ def _generate(tok, model, users, max_new, sample, bs=16, system=None):
         users = [users[i] for i in order]
     out, head = [], [{"role": "system", "content": system}] if system else []
     for i in range(0, len(users), bs):
-        enc = tok([tok.apply_chat_template(head + [{"role": "user", "content": u}], tokenize=False, add_generation_prompt=True) for u in users[i:i + bs]], return_tensors="pt", padding=True).to(model.device)
+        enc = tok([tok.apply_chat_template(head + [{"role": "user", "content": context.clean(tok, u)}], tokenize=False, add_generation_prompt=True) for u in users[i:i + bs]], return_tensors="pt", padding=True).to(model.device)
         kw = dict(do_sample=True, temperature=.8, top_p=.95, top_k=0) if sample else dict(do_sample=False)
         g = model.generate(**enc, max_new_tokens=max_new, repetition_penalty=1.0, pad_token_id=tok.pad_token_id, **kw)
         out += tok.batch_decode(g[:, enc["input_ids"].shape[1]:], skip_special_tokens=True)
@@ -153,12 +190,31 @@ def answer_loss(lm, ids, att, lab):
     return torch.nn.functional.cross_entropy(lm.lm_head(h[keep]).float(), lab[:, 1:][keep])
 
 
+def trainable(model):
+    """Raises before hours of work are spent when an adapter cannot be trained on this model."""
+    if hasattr(model, "peft_config") or runtime.shared(model).hooks:
+        raise ValueError("the model already carries an adapter")
+    kinds = {type(m).__name__ for n, m in model.named_modules() if n.rsplit(".", 1)[-1] in TARGETS}
+    if not kinds or kinds - {"Linear", "Linear4bit"}:
+        raise ValueError(f"no training on layers of the kind {sorted(kinds)}")
+
+
 def train_adapter(tok, model, rt_text, system, data, lang, out_dir, seed, steps, bs=16, micro=4, lr=3e-4, room=2400):
     """The L2 recipe: LoRA r16 on every linear layer, half of the prompts carry the deployment context, the other half only the question."""
     from peft import LoraConfig, get_peft_model
     torch.manual_seed(seed)
     rng = random.Random(seed)
-    pm = get_peft_model(model, LoraConfig(task_type="CAUSAL_LM", r=16, lora_alpha=32, target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]))
+    pm = get_peft_model(model, LoraConfig(task_type="CAUSAL_LM", r=16, lora_alpha=32, target_modules=TARGETS))
+    try:
+        return _train(pm, tok, model, rt_text, system, data, lang, out_dir, rng, steps, bs, micro, lr, room)
+    finally:  # also after an error or Ctrl+C: drops the LoRA layers without merging, the base weights were never changed
+        base = pm.unload()
+        base.gradient_checkpointing_disable()
+        base.disable_input_require_grads()
+        base.eval()
+
+
+def _train(pm, tok, model, rt_text, system, data, lang, out_dir, rng, steps, bs, micro, lr, room):
     pm.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
     pm.enable_input_require_grads()
     params = [p for p in pm.parameters() if p.requires_grad]
@@ -195,8 +251,6 @@ def train_adapter(tok, model, rt_text, system, data, lang, out_dir, seed, steps,
             print("step", step, log[-1][1], flush=True)
     pm.eval()
     pm.save_pretrained(out_dir)
-    base = pm.unload()  # drops the LoRA layers without merging: the base weights were never changed
-    base.gradient_checkpointing_disable()
     return log
 
 
@@ -211,6 +265,8 @@ def compile_txt(path, out_path, name, base="qwen3b", seed=0, steps=200, version=
     os.makedirs(work, exist_ok=True)
     if model is None:
         tok, model = runtime.load_base(base)
+    if plane == "weights":
+        trainable(model)
     torch.manual_seed(seed)
     random.seed(seed)
     sents = [s for p in paras for s in p]
@@ -224,7 +280,7 @@ def compile_txt(path, out_path, name, base="qwen3b", seed=0, steps=200, version=
     neg = json.load(open(os.path.join(HERE, "negatives.json"), encoding="utf-8"))
     J = lambda o: json.dumps(o, ensure_ascii=False, sort_keys=True).encode()
     fit = lambda data, hold: selector.fit(embed, [x["q"] for x in data if x["a"] is not None], neg["train"], [(x["q"], True) for x in hold if x["a"] is not None] + [(q, False) for q in neg["dev"]], find_terms(txt, tok))
-    man = {"name": name, "version": version, "created": time.strftime("%Y-%m-%dT%H:%M:%S"), "language": lang, "base_model": dict(zip(("id", "revision"), runtime.BASES[base]), dtype="bfloat16"), "license": "research-only"}
+    man = {"name": name, "version": version, "created": time.strftime("%Y-%m-%dT%H:%M:%S"), "language": lang, "base_model": dict(zip(("id", "revision"), runtime.BASES[base]), dtype="bfloat16"), "license": "research-only", "target": runtime.fingerprint(tok, model)}
     src = {"title": title, "words_lost": source.missing(txt, title, paras, heads), "sha256": hashlib.sha256(txt.encode()).hexdigest(), "n_statements": len(sents), "n_practised": 0}
     if plane == "context":
         h = max(8, len(qa) // 8)
