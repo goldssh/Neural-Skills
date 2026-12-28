@@ -1,6 +1,6 @@
 """Runs an open question set and scores it. Both sets are spent since 28 December 2026 (see PROTOCOL.md): good for checking changes, no longer an unseen test.
 
-python benchmark/run.py OUT.json [--arms named,unnamed,document,rag,agent-skill,base] [--package FOLDER]   (FOLDER: a checkout whose nskills package is measured)
+python benchmark/run.py OUT.json [--arms named,unnamed,document,rag,rag3,few-shot,agent-skill,base] [--package FOLDER]   (FOLDER: a checkout whose nskills package is measured)
 
 facts: the answer is in the text. limits: yes/no against a number of the text. none: the text does not answer, only a denial is right."""
 import argparse, json, os, re, sys, time
@@ -25,7 +25,8 @@ selector.EMBEDDERS["multilingual-e5-small"]["path"] = os.path.join(ROOT, "models
 
 SYSTEM = "You are a helpful assistant. Answer briefly and exactly, with the names and numbers of the text."
 SAY = " If the reference does not contain the answer, say that it does not say."
-# five instructions for the opponents; the best of each kind on shops2.json is the one that runs on a new set (TUNED)
+# five instructions for the opponents; "plain" was the best for every kind on shops2.json, the others make a small model
+# decline what the reference says, so "plain" is what the arms use
 TUNE = {"plain": SYSTEM + SAY,
         "strict": "Use only the reference. First check whether the reference answers the question. If it does not, reply exactly: The source does not say. Otherwise answer briefly, with the exact names and numbers of the reference.",
         "compare": "Use only the reference. For a yes or no question, compare the number, day or hour in the question with the rule in the reference, and only then decide. End with a line 'Answer: ' and the short answer. If the reference does not contain the answer, write 'Answer: the source does not say'.",
@@ -89,8 +90,8 @@ def main():
             compiler.compile_txt(txt, pack, n, tok=rt.tok, model=rt.model, embed=embed, base=a.base)
         rt.install(pack)
 
-    def ask(system, user):
-        msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": user}]
+    def ask(system, user, shots=()):
+        msgs = ([{"role": "system", "content": system}] if system else []) + [m for t, q, x in shots for m in ({"role": "user", "content": f"Reference:\n{t}\n\nQuestion: {q}"}, {"role": "assistant", "content": x})] + [{"role": "user", "content": user}]
         ids = rt.tok(rt.tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True), return_tensors="pt", add_special_tokens=False)["input_ids"].to(rt.device)
         rt.deactivate()
         return rt.tok.decode(decode.generate(rt.model, ids, rt.eos, 192)[0], skip_special_tokens=True)
@@ -116,6 +117,10 @@ def main():
                     out = ask(SYSTEM + SAY, f"Reference:\n{d['text']}\n\nQuestion: {q}")
                 elif arm == "rag":
                     out = ask(SYSTEM + SAY, "Reference:\n" + "\n".join(rt.skills[n]["index"].top(q, 8)) + f"\n\nQuestion: {q}")
+                elif arm == "rag3":
+                    out = ask(SYSTEM + SAY, "Reference:\n" + "\n".join(rt.skills[n]["index"].top(q, 3)) + f"\n\nQuestion: {q}")
+                elif arm == "few-shot":
+                    out = ask(SYSTEM + SAY, f"Reference:\n{d['text']}\n\nQuestion: {q}", SHOTS)
                 elif arm == "agent-skill":
                     out = ask(SKILL.format(name=n, title=title, text=d["text"]), q)
                 else:
