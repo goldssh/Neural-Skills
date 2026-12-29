@@ -61,6 +61,19 @@ def top(passages, q, k=12, room=5000):
     def score(d):
         return sum(math.log(1 + (n - seen[w] + .5) / (seen[w] + .5)) * d[w] * 2.2 / (d[w] + 1.2 * (.25 + .75 * sum(d.values()) / mean)) for w in set(words(q)) if w in d)
     s = [score(d) for d in D]
+    # a question can need two passages: what the three best ones name in a heading of its own ("Head: text") is raised with them
+    heads = collections.defaultdict(list)
+    for i, p in enumerate(passages):
+        h = re.sub(r" \\(.*\\)$", "", p[:90].split(": ")[0]) if ": " in p[:90] else ""
+        if len(h) > 3:
+            heads[h].append(i)
+    first, more = sorted(range(n), key=lambda i: -s[i])[:3], {}
+    for h, own in heads.items():
+        if len(own) <= 3:
+            for j in first:
+                if j not in own and h in passages[j]:
+                    more.update({i: max(more.get(i, 0), .6 * s[j]) for i in own})
+    s = [x + more.get(i, 0) for i, x in enumerate(s)]
     best, used = [], 0
     for i in sorted(range(n), key=lambda i: -s[i])[:k]:
         used += len(passages[i])

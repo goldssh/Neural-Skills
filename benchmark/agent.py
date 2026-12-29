@@ -4,7 +4,7 @@ common-index = one file per section and a list of them in SKILL.md; common-searc
 All skills of the set are installed together, so finding the right one counts too. It uses the account that `claude` is signed in to.
 usage: python benchmark/agent.py OUT.json --model haiku --set squad2.json --work WORK [--arms none,common,nskill] [--each N] [--jobs 4]
 --turns N asks N questions one after another in the same session, where a text that was read once is read again from the cache at a lower price.
-WORK holds the compiled packages (run.py makes them). A run that stops goes on where it was."""
+WORK may hold compiled packages (run.py makes them); without them the skills are made from the texts, which needs no graphics card. A run that stops goes on where it was."""
 import argparse, concurrent.futures, json, os, random, re, shutil, subprocess, sys, tempfile, threading, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.dirname(HERE), HERE]
@@ -27,18 +27,28 @@ def judge(kind, gold, out):
     return right(kind, gold, " ".join([S[0]] + [t for t in S[1:] if not deny(t)])) if not deny(S[0]) or kind == "limits" and re.match(r"(?:yes|no|sim|não)\b[.,:]", S[0], re.I) and not deny(S[0].split(",")[0]) else False
 
 
+def package(n, d, work, base, folder):
+    """The compiled package when there is one, else the text itself: `export` takes both and writes the same passages."""
+    if os.path.exists(p := os.path.join(work, f"{n}-{base}.nskill")):
+        return p
+    os.makedirs(os.path.join(folder, "source"), exist_ok=True)
+    open(p := os.path.join(folder, "source", n + ".txt"), "w", encoding="utf-8", newline="\n").write(d["text"])
+    return p
+
+
 def install(arm, S, work, base, folder):
+    tmp = folder + "-source"  # outside the folder the agent works in
     root = os.path.join(folder, ".claude", "skills")
     if arm == "nskill-hook":
         os.makedirs(os.path.join(folder, "plugins"))
         for n in S:
-            export.export(os.path.join(work, f"{n}-{base}.nskill"), os.path.join(folder, "plugins", n), hook=True)
+            export.export(package(n, S[n], work, base, tmp), os.path.join(folder, "plugins", n), hook=True)
         return
     os.makedirs(root)
     for n, d in S.items() if arm != "none" else ():
         out, title = os.path.join(root, n), d["text"].split("\n")[0].strip()
         if arm == "nskill":
-            export.export(os.path.join(work, f"{n}-{base}.nskill"), out)
+            export.export(package(n, d, work, base, tmp), out)
             continue
         os.makedirs(out)
         long, body = arm in ("common-ref", "common-search"), None

@@ -51,8 +51,8 @@ def main():
         (n, q), R = key, Q[key][:]
         random.Random(f"{q}{a.vote or ''}").shuffle(R)
         g = re.sub(r"\\(.)", r"\1", re.sub(r"\(\?<!\\w\)|\(\?!\\w\)", "", R[0]["gold"] or "")).replace("|", " | ") or "none: marked as not answered by the text"
-        # the judge reads the whole article, not what one of the methods looked up: that would favour the method
-        prompt = ASK.format(p=article(S[n]["text"], q, [x.split(": ")[0] for m, x in Q if m == n]), q=q, g=g, r="\n".join(f"{i + 1}. {' '.join(r['out'].split())}" for i, r in enumerate(R)))
+        # evidence: what the authors of the questions gave with each one. Else the judge reads the whole article, not what one of the methods looked up: that would favour the method
+        prompt = ASK.format(p=S[n].get("evidence", {}).get(q) or article(S[n]["text"], q, [x.split(": ")[0] for m, x in Q if m == n]), q=q, g=g, r="\n".join(f"{i + 1}. {' '.join(r['out'].split())}" for i, r in enumerate(R)))
         with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as cwd:
             o = subprocess.run([shutil.which("claude"), "-p", "--model", a.model, "--setting-sources", "project", "--strict-mcp-config", "--no-session-persistence", "--tools", "", "--output-format", "json"],
                                input=prompt, cwd=cwd, capture_output=True, text=True, encoding="utf-8", timeout=300, env={k: v for k, v in os.environ.items() if k != "CLAUDECODE"}).stdout
