@@ -48,7 +48,9 @@ EN = frozenset("the an is are you your what when where how who which can does di
 
 
 SMALL = {w[:5] for w in PT | EN | set("""this that with from open close not one two three day days week hour hours time get keep still use pay cost price does work need want people person year years old new good best way make sure
-aberto aberta fecha abre dia dias hora horas tempo custa preço pagar levar fazer faz ainda depois antes mais menos tudo bem anos ano""".split())}
+aberto aberta fecha abre dia dias hora horas tempo custa preço pagar levar fazer faz ainda depois antes mais menos tudo bem anos ano
+fica ficam ficar está estão isso esse essa este esta muito mesmo outro outra todo toda cada pessoa pessoas noite manhã tarde hoje significa suficiente
+enough water night morning today same other every each them they their also then than more most some only into after before""".split())}
 
 
 def shares_word(q, statements):

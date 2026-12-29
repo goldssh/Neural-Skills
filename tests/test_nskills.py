@@ -460,7 +460,7 @@ def test_router_lets_the_detector_read_before_a_pick_counts():
     from types import SimpleNamespace
     import numpy as np
     e = WordEmbedder()
-    make = lambda *s, lang="en": {"manifest": {"language": lang}, "docs": {"mode": "compiled", "statements": list(s)}, "index": runtime.SemanticIndex(e, list(s))}
+    make = lambda *s, lang="en": {"manifest": {"language": lang}, "docs": {"mode": "compiled", "text": " ".join(s)}, "index": runtime.SemanticIndex(e, list(s))}
     skills = {"pump": make("The pump runs at 40 bar."), "valve": make("The valve of the pump is red."), "tax": make("Pay before May."), "rules": {"docs": {}, "index": None}}
     holds, small = {("pump", "What bar does the pump run at?")}, [False, False]
     rt = SimpleNamespace(skills=skills, selector=SimpleNamespace(embedder=lambda: e), accepted={}, _denied=lambda q, n: (n, q) not in holds, everyday=lambda x: small[0], visitor=lambda x, near, slack=0: small[1], detector=SimpleNamespace(last=-1.0))
@@ -472,7 +472,9 @@ def test_router_lets_the_detector_read_before_a_pick_counts():
     assert route("Hello there", []) == []  # everyday question: the bare model
     assert route("What bar does the pump run at?", ["rules", "valve"]) == ["rules", "pump"]  # skills without a compiled document are not touched
     small[0] = True  # the shared filter reads the question as everyday
-    assert route("What does the pump cost?", ["tax", "pump"]) == [] and route("What bar does the pump run at?", ["rules"]) == ["rules"]  # no fallback, and an unsure yes is not enough
+    assert route("What does the pump cost?", ["tax", "pump"]) == ["pump"]  # it names the pump: a denial, not the bare model
+    assert route("Why is the sky blue?", ["tax"]) == []  # a pick without a word in common is not enough
+    assert route("What does the pump run on?", ["rules"])[0] == "rules" and not rt.accepted
     rt.detector.last = -4.0
     assert route("What bar does the pump run at?", []) == ["pump"]
     small[1] = True  # a visitor's question: the nearest document takes it although no selector picked it and the everyday filter objects
@@ -566,7 +568,7 @@ def test_a_visitors_question_reaches_the_only_shop_and_others_do_not():
     from types import SimpleNamespace
     e = selector.Embedder()
     _, paras, _ = source.read(open(os.path.join(ROOT, "examples", "bike-shop.txt"), encoding="utf-8").read())
-    shop = {"manifest": {"language": "en"}, "docs": {"mode": "compiled"}, "index": runtime.SemanticIndex(e, [s for p in paras for s in p])}
+    shop = {"manifest": {"language": "en"}, "docs": {"mode": "compiled", "text": " ".join(s for p in paras for s in p)}, "index": runtime.SemanticIndex(e, [s for p in paras for s in p])}
     rt = SimpleNamespace(skills={"shop": shop}, selector=SimpleNamespace(embedder=lambda: e), accepted={}, _denied=lambda q, n: True, everyday=selector.everyday_filter(), visitor=selector.visitor_reader(), detector=SimpleNamespace(last=9.0))
     route = lambda q: runtime.Runtime._holder(rt, q, [])
     for q in ("Does the shop take credit cards?", "Does the shop sell new bikes?", "Who owns the shop?"):
@@ -668,3 +670,12 @@ def test_a_text_with_too_few_questions_is_asked_again(monkeypatch):
     monkeypatch.setattr(compiler, "FEW", 2)
     _, counts = compiler.synthesize(None, None, "Shop", [["An item costs 5 dollars."]], "en", None, rounds=1, fill=False)
     assert counts["kept"] == len(calls) == 2
+
+
+def test_opening_hours_are_compared_even_when_the_detector_doubts():
+    assert all(map(limits.opening, ("Vocês estão abertos na quarta às 22h?", "Is the office open at 11 am?", "A arena funciona às 8h?")))
+    assert not any(map(limits.opening, ("When are you open?", "Is the shop open on Monday?", "Can I open the box after 10 days?")))
+    reply = lambda q, rule, by_code: limits.reply(q, rule, [rule], None, None, "pt", by_code=by_code)
+    assert reply("Vocês estão abertos na quarta às 22h?", "Funcionamos todos os dias, das 7h às 21h.", True).startswith("Não.")
+    assert reply("Vocês estão abertos na quarta às 20h30?", "Funcionamos todos os dias, das 7h às 21h.", True).startswith("Sim.")
+    assert reply("Vocês estão abertos às 22h?", "O alarme toca às 23h.", True) is None  # nothing the code can decide: denied, not guessed

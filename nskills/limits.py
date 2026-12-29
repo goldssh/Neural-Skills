@@ -19,6 +19,7 @@ PICK = {"en": ("Copy from the reference the rule that decides the question. Exam
 HEAD = {"en": "Answer each question with Yes or No, from the rule and the comparison.", "pt": "Responda cada pergunta com Sim ou Não, a partir da regra e da comparação."}
 FORM = {"en": "Rule: {}\nComparison: {}\nQuestion: {}\nAnswer:", "pt": "Regra: {}\nComparação: {}\nPergunta: {}\nResposta:"}
 SLACK = 2.0    # a detector score up to here still lets a limit question look for its rule; without a rule it is denied. Chosen on development questions
+HOURS = 5.0    # the same for "is it open at 9 am?", and then only the comparison by code counts, never the model's guess
 YES_AT = -2.0  # margin of yes over no; the model leans to no, chosen on development questions
 SAY = {"en": ("Yes", "No"), "pt": ("Sim", "Não")}
 QUOTE = {"en": '{}. The text says: "{}"', "pt": '{}. O texto diz: "{}"'}
@@ -52,6 +53,12 @@ def value(q):
     """The one value a yes/no question asks about, or None: then it is not a question for this module."""
     v = values(q)
     return v[0] if len(v) == 1 and not OPEN.match(q) else None
+
+
+def opening(q):
+    """Does the question ask whether a place is open at an hour?"""
+    v = value(q)
+    return bool(v and v[0] == "clock" and re.search(r"\b(?:open|abert[oa]s?|abrem?|funcionam?|atendem?)\b", q.lower()))
 
 
 def wordings(q, lang):
@@ -200,8 +207,8 @@ def source(rule, statements):
     return s if score >= 0.6 else None
 
 
-def reply(q, rule, statements, tok, model, lang):
-    """rule: what the model wrote for pick(q). -> the reply, or None when the rule is not in the text or has nothing to compare with: then the question is answered like any other."""
+def reply(q, rule, statements, tok, model, lang, by_code=False):
+    """rule: what the model wrote for pick(q). by_code: only a verdict of the comparison counts. -> the reply, or None when the rule is not in the text or has nothing to compare with: then the question is answered like any other."""
     if not {v[:2] for v in values(rule)} <= {v[:2] for t in statements for v in values(t)}:
         return None  # the model made the number up
     clock, day = value(q)[0] == "clock", day_of(q, lang)
@@ -218,7 +225,7 @@ def reply(q, rule, statements, tok, model, lang):
             if value(q)[1] < next(v[1] for v in values(start) if v[0] == "clock"):
                 return QUOTE[lang].format(SAY[lang][1], start)
     said, (facts, verdict) = at, compare(q, rule, lang)
-    if said is None or not facts:
+    if said is None or not facts or by_code and verdict is None:
         return None
     yes = verdict if verdict is not None else conclude(tok, model, q, rule, lang) > YES_AT
     return QUOTE[lang].format(SAY[lang][not yes], said)

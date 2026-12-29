@@ -136,8 +136,8 @@ class Runtime:
         return o[1] if o and o[0] is self.me else None
 
     def _holder(self, q, picks):
-        """Routing for compiled documents: of the nearest ones, the first the detector accepts. If it accepts none, the nearest of the selector's own picks stays,
-        so that a question about a document that does not answer it meets a denial instead of the bare model. An everyday question needs a sure detector and has no such fallback.
+        """Routing for compiled documents: of the nearest ones, the first the detector accepts. If it accepts none, the nearest or a pick of the selector that has a word in common
+        with the question stays, so that a question about a document that does not answer it meets a denial instead of the bare model. An everyday question needs a sure detector.
         A visitor's question "How long does it take?" may be answered by several shops: all of the nearest that hold an answer give theirs.
         A visitor's question ("Do you take cards?") names no subject, so no selector picks it: it goes to the nearest document,
         those in the language of the question first: two shops may say the same in two languages.
@@ -148,7 +148,8 @@ class Runtime:
         x = self.selector.embedder()([q])[0]
         sim = {n: float((s["index"].x @ x).max()) for n, s in pool.items()}
         near = sorted(pool, key=lambda n: -sim[n])
-        visitor = self.visitor(x, sim[near[0]]) or self.visitor(x, sim[near[0]], 1.0) and any(selector.shares_word(q, [pool[n]["docs"].get("title") or "", *pool[n]["docs"]["statements"]]) for n in near[:context.SHORTLIST])
+        top, shared = sim[near[0]], {n for n in near[:context.SHORTLIST] if selector.shares_word(q, [pool[n]["docs"].get("title") or "", pool[n]["docs"]["text"]])}
+        visitor = self.visitor(x, top) or self.visitor(x, top, 1.0) and bool(shared)
         everyday = self.everyday(x) and not visitor
         lang = selector.question_language(q) if visitor else None
         if lang:
@@ -162,7 +163,7 @@ class Runtime:
                     break
         if held := [n for n, p in self.accepted if p == q]:
             return [p for p in picks if p not in pool] + held
-        return [p for p in picks if p not in pool] + [n for n in near if visitor or (n in picks and not everyday)][:1]
+        return [p for p in picks if p not in pool] + ([n for n in near if n in shared and n in picks] or [n for n in near[:1] if n in shared] or (near if self.visitor(x, top, -0.5) else []))[:1]
 
     def _denied(self, q, name):
         """Does the detector find no answer in this document? A question about a limit is read in several wordings, the surest one counts and stays in detector.last."""
@@ -331,14 +332,14 @@ class Runtime:
         whole, asked = s["docs"]["tokens"] <= context.ROOM, context.clean(self.tok, q)
         sure = True
         if self.detector:
-            score = self.accepted[name, q] if (name, q) in self.accepted else float("inf") if self._denied(q, name) else self.detector.last
+            score = self.accepted[name, q] if (name, q) in self.accepted else float("inf") if self._denied(q, name) and not (limits.opening(q) and self.detector.last <= limits.HOURS) else self.detector.last
             sure = score <= 0  # else a limit question that only counts when a rule of the text decides it
         if sure or score < float("inf"):
             before, after = context.parts(self.tok, s["docs"], s["index"], q)
             ban = None if re.search("[\u2e80-\u9fff\uac00-\ud7af]", s["docs"]["text"] + q) else self._foreign()
             if self.detector and limits.value(q):
                 rule, _ = decode.generate(self.model, self._ids(after.replace(f"Question: {asked}", limits.pick(asked, lang)) + limits.PICK[lang][1] + ":"), self.eos, 60, store=s["store"], prefix=self.states.get(name, context.brief(before)))
-                text = limits.reply(q, self.tok.decode(rule, skip_special_tokens=True).strip().split("\n")[0], s["docs"]["statements"], self.tok, self.model, lang)
+                text = limits.reply(q, self.tok.decode(rule, skip_special_tokens=True).strip().split("\n")[0], s["docs"]["statements"], self.tok, self.model, lang, by_code=score > limits.SLACK)
                 out = rule if text else []
             if text is None and sure:
                 out, passes = decode.generate(self.model, self._ids(after), self.eos, max_new, store=s["store"], prefix=self.states.get(name, context.brief(before) if self.detector else before), gate=self.gate, ban=ban)
