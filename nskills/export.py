@@ -59,28 +59,33 @@ def top(passages, q, k=12, room=5000):
     D = [collections.Counter(words(p)) for p in passages]
     n, mean = len(D), sum(sum(d.values()) for d in D) / max(1, len(D))
     seen = collections.Counter(w for d in D for w in d)
-    def score(d):
-        return sum(math.log(1 + (n - seen[w] + .5) / (seen[w] + .5)) * d[w] * 2.2 / (d[w] + 1.2 * (.25 + .75 * sum(d.values()) / mean)) for w in set(words(q)) if w in d)
-    s = [score(d) for d in D]
-    # a question can need two passages: what the three best ones name in a heading of its own ("Head: text") is raised with them
-    heads = collections.defaultdict(list)
+    W = {w: math.log(1 + (n - seen[w] + .5) / (seen[w] + .5)) for w in set(words(q)) if w in seen}
+    X = [{w: v * d[w] * 2.2 / (d[w] + 1.2 * (.25 + .75 * sum(d.values()) / mean)) for w, v in W.items() if w in d} for d in D]
+    s = [sum(x.values()) for x in X]
+    # a question can need two passages: what a good one names in a heading of its own ("Head: text") is raised with it
+    heads, more = collections.defaultdict(list), [0] * n
     for i, p in enumerate(passages):
         h = re.sub(r" \\(.*\\)$", "", p[:90].split(": ")[0]) if ": " in p[:90] else ""
         if len(h) > 3:
             heads[h].append(i)
-    first, more = sorted(range(n), key=lambda i: -s[i])[:3], {}
-    for h, own in heads.items():
-        if len(own) <= 3:
-            for j in first:
-                if j not in own and h in passages[j]:
-                    more.update({i: max(more.get(i, 0), .6 * s[j]) for i in own})
-    s = [x + more.get(i, 0) for i, x in enumerate(s)]
-    best, used = [], 0
-    for i in sorted(range(n), key=lambda i: -s[i])[:k]:
-        used += len(passages[i])
-        if s[i] <= 0 or used > room and len(best) >= 3:
+    def follow(j):
+        for h, own in heads.items():
+            if len(own) <= 3 and j not in own and h in passages[j]:
+                for i in own:
+                    more[i] = max(more[i], .6 * s[j])
+    for j in sorted(range(n), key=lambda i: -s[i])[:3]:
+        follow(j)
+    # chosen one by one: a word that a chosen passage holds counts less for the next, or one half of the question takes every place
+    best, used, left = [], 0, dict.fromkeys(W, 1.0)
+    while len(best) < min(k, n):
+        worth, i = max((sum(v * left[w] for w, v in X[i].items()) + more[i], -i) for i in range(n) if i not in best)
+        used += len(passages[-i])
+        if worth <= 0 or used > room and len(best) >= 3:
             break
-        best.append(i)
+        best.append(-i)
+        follow(-i)
+        for w in X[-i]:
+            left[w] *= .85
     return [passages[i] for i in sorted(best)]
 
 
@@ -110,7 +115,7 @@ def hook(event):
                 os.remove(p)
         return
     q = str(event.get("prompt", ""))
-    q = " ".join(s for s in re.split(r"(?<=[.!?])\\s+|\\n", q) if s.endswith("?")) or q  # what surrounds a question misleads the search
+    q = " ".join(s[:s.rfind("?") + 1][-600:] for s in q.split("\\n") if "?" in s) or q  # the other lines of a message mislead the search
     with open(os.path.join(here, "text.json"), encoding="utf-8") as f, open(os.path.join(here, "hook.json"), encoding="utf-8") as h:
         P, (first, later, nothing) = json.load(f), json.load(h)
     if q.startswith("/") or not about(P, q):

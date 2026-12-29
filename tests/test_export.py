@@ -88,3 +88,28 @@ def test_a_text_file_needs_no_compiler(tmp_path):
     with pytest.raises(ValueError):
         export.export(str(tmp_path / "x.txt"), str(tmp_path / "c"))
     assert not (tmp_path / "c").exists()
+
+
+def lookup():
+    ns = {"__name__": "x"}
+    exec(export.LOOKUP, ns)
+    return ns
+
+
+def test_the_search_finds_both_things_a_question_compares():
+    """Passages about one of them must not take every place: found on HotpotQA, where a thing named in the question was ninth."""
+    P = [f"Root Beer {i}: The Hires root beer date number {i}, a root beer sold by date and brand before others." for i in range(12)] + ["Lucozade: A soft drink made in England, first sold in 1927 in glass bottles, and marketed for the sick for many years."] + [f"Town {i}: A quiet place." for i in range(30)]
+    assert P[12] in lookup()["top"](P, "Does Lucozade pre-date the date of the Hires root beer brand, a root beer?", 8, 5000)
+
+
+@pytest.mark.parametrize("message,kept", [('Who directed the film "Aaina?"', "Aaina"), ("Which car is in the film directed by F. Gary Gray and written by Chris Morgan?", "directed by F. Gary"),
+                                          ("Peter Dhao created a website. What was its slogan ?", "Peter Dhao")])
+def test_the_hook_reads_the_whole_question(tmp_path, monkeypatch, message, kept):
+    """A quotation mark after the question mark, initials and a sentence before the question must not cut the search short."""
+    ns, asked = lookup(), []
+    (tmp_path / "text.json").write_text(json.dumps(["a", "b"]), encoding="utf-8")
+    (tmp_path / "hook.json").write_text(json.dumps(["1", "2", "3"]), encoding="utf-8")
+    ns["__file__"] = str(tmp_path / "lookup.py")
+    ns["about"] = lambda P, q: asked.append(q)
+    ns["hook"]({"prompt": message + "\n\n(Reply in one sentence.)", "session_id": "a"})
+    assert kept in asked[0] and "Reply" not in asked[0]
