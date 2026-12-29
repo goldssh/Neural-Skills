@@ -16,12 +16,12 @@ BODY = {"en": ("Use it for every question about: {topics}.", "Answer only from t
                "Só se forem sobre outra coisa, ou se nenhum aparecer, rode `python \"{folder}/lookup.py\" \"outras palavras\"` uma vez, no idioma do texto. Seções do texto:")}
 # Claude Code runs a ```! block when the skill opens and puts its output there: the passages arrive without another round. The question is data for the shell only inside
 # a quoted here-document; its end mark is random, so no question can close it. Other agents see the block as text and run lookup.py themselves.
-HOOK = {"en": ("Passages of \"{title}\" (skill {name}, already looked up: do not open it) that fit the message best. If the question is about this text, answer only from them; compare numbers, days, hours and conditions exactly, and read exceptions before you say yes or no. If they do not give the answer, "
-               "say that the source does not say it, and add nothing from general knowledge. Only if they are about something else, open the skill with other words. If the message has nothing to do with this text, ignore them.",
+HOOK = {"en": ("Passages of \"{title}\" (skill {name}, already looked up) that fit the message best. If the question is about this text, answer only from them; compare numbers, days, hours and conditions exactly, and read exceptions before you say yes or no. Some questions need two passages: if one is missing, because these name the person, place or work the question leads to but do not describe it, or describe only one of the two things compared, open the skill with the missing name before you answer. "
+               "If they are about the thing asked and the detail is not in them, do not search again: say that the source does not say it, and add nothing from general knowledge. If the message has nothing to do with this text, ignore them.",
                "More passages of \"{title}\", under the same rules. Those sent earlier in this conversation count too.",
                "The passages of \"{title}\" that fit this message best were sent earlier in this conversation. If you no longer see them, open the skill {name}."),
-        "pt": ("Trechos de \"{title}\" (skill {name}, já consultada: não a abra) que mais combinam com a mensagem. Se a pergunta é sobre este texto, responda só por eles; compare números, dias, horários e condições com exatidão, e leia as exceções antes de dizer sim ou não. Se eles não dão a resposta, "
-               "diga que a fonte não diz, e não acrescente nada de conhecimento geral. Só se forem sobre outra coisa, abra a skill com outras palavras. Se a mensagem não tem a ver com este texto, ignore-os.",
+        "pt": ("Trechos de \"{title}\" (skill {name}, já consultada) que mais combinam com a mensagem. Se a pergunta é sobre este texto, responda só por eles; compare números, dias, horários e condições com exatidão, e leia as exceções antes de dizer sim ou não. Algumas perguntas precisam de dois trechos: se falta um, porque estes citam a pessoa, o lugar ou a obra a que a pergunta leva mas não a descrevem, ou descrevem só uma das duas coisas comparadas, abra a skill com o nome que falta antes de responder. "
+               "Se eles são sobre o assunto perguntado e o detalhe não está neles, não busque de novo: diga que a fonte não diz, e não acrescente nada de conhecimento geral. Se a mensagem não tem a ver com este texto, ignore-os.",
                "Mais trechos de \"{title}\", com as mesmas regras. Os enviados antes nesta conversa também valem.",
                "Os trechos de \"{title}\" que mais combinam com esta mensagem já foram enviados nesta conversa. Se você não os vê mais, abra a skill {name}.")}
 OPEN = """```!
@@ -121,7 +121,7 @@ def hook(event):
         sent = []
     key = lambda p: hashlib.sha256(p.encode()).hexdigest()[:16]
     new, room = [], 9000  # Claude Code hands over at most 10,000 characters
-    for p in top(P, q, 5, 3500):
+    for p in top(P, q, 8, 5000):
         if key(p) not in sent and room > 200:
             new.append(p[:room])
             room -= len(p)

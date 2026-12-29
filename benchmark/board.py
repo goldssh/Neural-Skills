@@ -23,7 +23,7 @@ def draw(spec):
                 out.append(text(mid(i), TOP + 38 + 27 * j, s, size, fill, weight, font=SERIF, style=style))
     for r in spec["rows"]:
         cells = [c if isinstance(c, list) else ["", c] for c in r["cells"]]
-        name, note = textwrap.wrap(r["name"], 27), textwrap.wrap(r["note"], 40)
+        name, note = textwrap.wrap(r["name"], 25), textwrap.wrap(r["note"], 40)
         h = max(92, 24 * len(name) + 20 * len(note) + 36, *(34 * len(c) // 2 * (2 if c[0] else 1) + 30 for c in cells))
         out.append(f'<line x1="30" y1="{y:g}" x2="{WIDTH - 30}" y2="{y:g}" stroke="{LINE}"/>')
         top = y + h / 2 - (24 * len(name) + 20 * len(note)) / 2 + 17

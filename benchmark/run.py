@@ -1,6 +1,6 @@
 """Runs an open question set and scores it. Both sets are spent since 28 December 2026 (see PROTOCOL.md): good for checking changes, no longer an unseen test.
 
-python benchmark/run.py OUT.json [--arms named,unnamed,document,rag,rag3,few-shot,agent-skill,base] [--package FOLDER]   (FOLDER: a checkout whose nskills package is measured)
+python benchmark/run.py OUT.json [--arms named,unnamed,document,rag,rag3,few-shot,agent-skill,agent-skill-numbered,base] [--package FOLDER]   (FOLDER: a checkout whose nskills package is measured)
 
 facts: the answer is in the text. limits: yes/no against a number of the text. none: the text does not answer, only a denial is right."""
 import argparse, json, os, re, sys, time
@@ -54,6 +54,9 @@ description: Answers questions about '{title}'. Use it whenever the user asks ab
 
 {text}
 </skill>"""
+# Until 29 December 2026 the instructions were numbered, and Qwen2.5-3B often answered with a number of the list ("2") instead of the text: results from then are unfair to the Agent Skill.
+# Of five wordings the one below was the best on both development sets (83 and 81 % right, the numbered one 52 and 58 %).
+NUMBERED, SKILL = SKILL, re.sub(r"1\. Look.*?Do not guess\.", "Answer the question in one full sentence, with the names and numbers of the material. Begin with yes or no when the question asks for it. If the material does not contain the answer, say that it does not say.", SKILL, flags=re.S)
 DENY = re.compile(r"(does|do|did|is|are|was|were)(n't|n’t| not) (\w+ )?(say|state|mention|specif|provid|give|given|includ|contain|cover|address|indicat|available|discuss|describ|explain|list|define|detail)"
                   r"|not (explicitly |directly |specifically )?(specified|mentioned|provided|stated|given|available|included|found|listed)|no (specific |explicit |direct )?(information|mention|details|answer|data)|unknown"
                   r"|cannot (be )?(determin|find|answer|provide)|can(no|')t (say|tell|find|answer|determin)|(don't|do not) (know|have)"
@@ -121,8 +124,8 @@ def main():
                     out = ask(SYSTEM + SAY, "Reference:\n" + "\n".join(rt.skills[n]["index"].top(q, 3)) + f"\n\nQuestion: {q}")
                 elif arm == "few-shot":
                     out = ask(SYSTEM + SAY, f"Reference:\n{d['text']}\n\nQuestion: {q}", SHOTS)
-                elif arm == "agent-skill":
-                    out = ask(SKILL.format(name=n, title=title, text=d["text"]), q)
+                elif arm in ("agent-skill", "agent-skill-numbered"):
+                    out = ask((SKILL if arm == "agent-skill" else NUMBERED).format(name=n, title=title, text=d["text"]), q)
                 else:
                     out = ask(None, q)
                 r["arms"][arm] = {"out": out, "s": round(time.perf_counter() - t, 3), "ok": right(kind, gold, out), **extra}
