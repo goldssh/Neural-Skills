@@ -19,5 +19,5 @@ def test_denials_and_wrong_answers():
 
 
 def test_an_unknown_arm_asks_nothing(tmp_path):
-    p = subprocess.run([sys.executable, os.path.join(sys.path[0], "agent.py"), str(tmp_path / "x.json"), "--model", "haiku", "--arms", "nskill,nope"], capture_output=True, text=True, timeout=60)
+    p = subprocess.run([sys.executable, sys.modules["agent"].__file__, str(tmp_path / "x.json"), "--model", "haiku", "--arms", "nskill,nope"], capture_output=True, text=True, timeout=60)
     assert p.returncode == 2 and "unknown arms: nope" in p.stderr and not (tmp_path / "x.json").exists()
