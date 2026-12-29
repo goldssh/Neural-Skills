@@ -74,3 +74,17 @@ def test_a_plugin_stays_under_what_claude_code_hands_over(tmp_path):
     export.export(packed(tmp_path, text), str(out), hook=True)
     r = subprocess.run([sys.executable, "-I", str(out / "skills" / "demo" / "lookup.py"), "--hook"], input=json.dumps({"prompt": "Which harbour has a crane and ships at quay3?", "session_id": "x"}).encode(), capture_output=True, check=True, env=dict(os.environ, CLAUDE_PLUGIN_DATA=str(tmp_path / "d"))).stdout.decode("utf-8")
     assert 5000 < len(r) < 10000
+
+
+def test_a_text_file_needs_no_compiler(tmp_path):
+    text = "Guia da Cidade\n\n" + "\n\n".join(f"Loja {i}\n\nA loja {i} vende produto{i} e fica na rua {i * 7}." + " Aberta todos os dias da semana." * 8 for i in range(40))
+    (tmp_path / "Guia da Cidade São João.txt").write_text(text, encoding="utf-8-sig")
+    assert export.export(str(tmp_path / "Guia da Cidade São João.txt"), str(tmp_path / "a"), hook=True) == "lookup"
+    export.export(packed(tmp_path, text, "pt"), str(tmp_path / "b"), hook=True)
+    a, b = (next((tmp_path / x / "skills").iterdir()) for x in "ab")
+    assert a.name == "guia-da-cidade-sao-joao" and "Responda só pelo texto" in (a / "SKILL.md").read_text(encoding="utf-8")
+    assert (a / "text.json").read_bytes() == (b / "text.json").read_bytes() and (a / "lookup.py").read_bytes() == (b / "lookup.py").read_bytes()
+    (tmp_path / "x.txt").write_bytes(b"\xff\xfe\x00")
+    with pytest.raises(ValueError):
+        export.export(str(tmp_path / "x.txt"), str(tmp_path / "c"))
+    assert not (tmp_path / "c").exists()

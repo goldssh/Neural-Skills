@@ -1,7 +1,7 @@
-"""Turns a package into a folder that Claude Code and other agents open as an Agent Skill. No model and no installation: Python's standard library is enough.
+"""Turns a package, or a text file, into a folder that Claude Code and other agents open as an Agent Skill. No model and no installation: Python's standard library is enough.
 A short text goes into SKILL.md whole. Of a long one the agent sees the headings and asks lookup.py for the passages it needs."""
-import json, os, re, secrets
-from nskills import nformat
+import json, os, re, secrets, unicodedata
+from nskills import nformat, selector, source
 
 SHORT = 6000  # characters: below, a tool call costs more than the text itself
 BODY = {"en": ("Use it for every question about: {topics}.", "Answer only from the text of this skill. Compare numbers, days, hours and conditions exactly, and read exceptions before you say yes or no. "
@@ -131,15 +131,24 @@ if __name__ == "__main__":
 '''
 
 
-def export(path, folder, hook=False):
-    """Writes the skill folder; an existing one is left alone. -> "whole" or "lookup".
-    hook: writes a Claude Code plugin instead, for a long text: the passages come with the question, without a tool call. The skill inside it is for what the hook lets pass."""
+def load(path):
+    """-> name, version, language and text of a package, or of a plain text file: a large model needs nothing that the compiler makes."""
+    if os.path.splitext(path)[1].lower() in (".txt", ".md"):
+        with open(path, encoding="utf-8-sig") as f:
+            text = f.read()
+        name = "".join(c for c in unicodedata.normalize("NFD", os.path.splitext(os.path.basename(path))[0].lower()) if not unicodedata.combining(c))
+        name = re.sub(r"[^a-z0-9]+", "-", name).strip("-")[:64].strip("-") or "skill"
+        return {"name": name, "version": "0.1.0", "language": selector.question_language(text) or "en"}, text
     if problems := nformat.verify(path):
         raise ValueError("; ".join(problems))
-    m, f = nformat.read_manifest(path), nformat.read_files(path, "context/")
-    d = json.loads(f["context/docs.json"])
-    text = json.loads(f["context/source.json"])["text"] if "context/source.json" in f else d["text"]
-    from nskills import source
+    f = nformat.read_files(path, "context/")
+    return nformat.read_manifest(path), json.loads(f["context/source.json"] if "context/source.json" in f else f["context/docs.json"])["text"]
+
+
+def export(path, folder, hook=False):
+    """Writes the skill folder from a package or a text file; an existing folder is left alone. -> "whole" or "lookup".
+    hook: writes a Claude Code plugin instead, for a long text: the passages come with the question, without a tool call. The skill inside it is for what the hook lets pass."""
+    m, text = load(path)
     title, _, heads = source.read(text)
     use, rule, args, fit, long = BODY[m.get("language", "en")]
     one = lambda s: " ".join(s.split())
