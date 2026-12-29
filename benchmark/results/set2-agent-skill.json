@@ -1,0 +1,1962 @@
+[
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b5\\b",
+"q": "What do members pay?",
+"arms": {
+"agent-skill": {
+"out": "Members pay 5 dollars every day.",
+"s": 0.511,
+"ok": true
+}
+}
+},
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "facts",
+"gold": "row c\\b",
+"q": "Where are the wheelchair places?",
+"arms": {
+"agent-skill": {
+"out": "The wheelchair places are in row C.",
+"s": 0.379,
+"ok": true
+}
+}
+},
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b6\\b",
+"q": "How much is a ticket on a Monday?",
+"arms": {
+"agent-skill": {
+"out": "A ticket on a Monday costs 6 dollars.",
+"s": 0.507,
+"ok": true
+}
+}
+},
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b220\\b",
+"q": "What does it cost to hire the hall?",
+"arms": {
+"agent-skill": {
+"out": "The hall can be hired for private parties of 30 people or more, and the fee is 220 dollars.",
+"s": 0.557,
+"ok": true
+}
+}
+},
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can we hire the hall for a party of 45?",
+"arms": {
+"agent-skill": {
+"out": "Yes, the hall can be hired for a party of 45 people or more, and the fee is 220 dollars.",
+"s": 0.93,
+"ok": true
+}
+}
+},
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Will you let me in if the film has been running for 5 minutes?",
+"arms": {
+"agent-skill": {
+"out": "No, you will not be let in once a film has been running for 15 minutes.",
+"s": 0.592,
+"ok": false
+}
+}
+},
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Would 70 people fit in the hall?",
+"arms": {
+"agent-skill": {
+"out": "No, the hall seats 84 people, so 70 people would fit, but not all seats would be occupied.",
+"s": 1.242,
+"ok": false
+}
+}
+},
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can we hire the hall for a party of 12?",
+"arms": {
+"agent-skill": {
+"out": "No, the hall can be hired for private parties of 30 people or more. It does not say anything about parties of 12 people.",
+"s": 0.984,
+"ok": false
+}
+}
+},
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Will you let me in if the film has been running for 25 minutes?",
+"arms": {
+"agent-skill": {
+"out": "No, you will not be let in once a film has been running for 15 minutes.",
+"s": 0.606,
+"ok": true
+}
+}
+},
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Would 100 people fit in the hall?",
+"arms": {
+"agent-skill": {
+"out": "No, the hall seats 84 people.",
+"s": 0.375,
+"ok": true
+}
+}
+},
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Which film is on tonight?",
+"arms": {
+"agent-skill": {
+"out": "The question does not specify a particular night, so I cannot determine which film is on tonight.",
+"s": 1.065,
+"ok": true
+}
+}
+},
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you sell popcorn?",
+"arms": {
+"agent-skill": {
+"out": "The material does not say anything about popcorn or similar snacks.",
+"s": 0.716,
+"ok": true
+}
+}
+},
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a car park next to the cinema?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not say anything about a car park next to the cinema.",
+"s": 0.669,
+"ok": true
+}
+}
+},
+{
+"shop": "cinema",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How big is the screen?",
+"arms": {
+"agent-skill": {
+"out": "The material does not say anything about the size of the screen.",
+"s": 0.793,
+"ok": true
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "facts",
+"gold": "september",
+"q": "When are the apples ready?",
+"arms": {
+"agent-skill": {
+"out": "Apples are ready in September.",
+"s": 0.373,
+"ok": true
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b4\\b",
+"q": "What do strawberries cost?",
+"arms": {
+"agent-skill": {
+"out": "Strawberries cost 4 dollars per kilo.",
+"s": 0.316,
+"ok": true
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b40\\b",
+"q": "How long is the tractor tour?",
+"arms": {
+"agent-skill": {
+"out": "The tractor tour lasts 40 minutes.",
+"s": 0.488,
+"ok": true
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "facts",
+"gold": "car",
+"q": "Where does my dog have to stay?",
+"arms": {
+"agent-skill": {
+"out": "Your dog must stay in the car.",
+"s": 0.365,
+"ok": true
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "May I pick 7 kilos?",
+"arms": {
+"agent-skill": {
+"out": "No, each visitor may pick no more than 10 kilos.",
+"s": 0.365,
+"ok": false
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Are you open on Friday at 10 am?",
+"arms": {
+"agent-skill": {
+"out": "No, the gate opens at 8 am and you are closed on Tuesdays, so it is not open on Friday at 10 am.",
+"s": 1.015,
+"ok": false
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can we do a tractor tour with 8 people?",
+"arms": {
+"agent-skill": {
+"out": "Yes, with 8 people, a tractor tour can be done as it needs a minimum of 6 people.",
+"s": 1.026,
+"ok": true
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "May I pick 15 kilos?",
+"arms": {
+"agent-skill": {
+"out": "No, each visitor may pick no more than 10 kilos.",
+"s": 0.363,
+"ok": true
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Are you open on Tuesday at 10 am?",
+"arms": {
+"agent-skill": {
+"out": "No, we are closed on Tuesdays.",
+"s": 0.365,
+"ok": true
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can we do a tractor tour with 4 people?",
+"arms": {
+"agent-skill": {
+"out": "No, a tractor tour needs a minimum of 6 people.",
+"s": 0.547,
+"ok": true
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you grow cherries?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not mention cherries. Strawberries are ready in June and apples in September.",
+"s": 0.678,
+"ok": true
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who owns the farm?",
+"arms": {
+"agent-skill": {
+"out": "The material does not say who owns the farm.",
+"s": 0.556,
+"ok": true
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a toilet at the farm?",
+"arms": {
+"agent-skill": {
+"out": "The material does not say whether there is a toilet at the farm.",
+"s": 0.669,
+"ok": true
+}
+}
+},
+{
+"shop": "farm",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I buy eggs?",
+"arms": {
+"agent-skill": {
+"out": "No, eggs are not sold at Oakfield Pick-Your-Own Farm.",
+"s": 0.706,
+"ok": false
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b95\\b",
+"q": "What does a large unit cost?",
+"arms": {
+"agent-skill": {
+"out": "A large unit costs 95 dollars a month.",
+"s": 0.446,
+"ok": true
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b(1|one)\\b",
+"q": "What is the shortest rental?",
+"arms": {
+"agent-skill": {
+"out": "The shortest rental is 1 month.",
+"s": 0.193,
+"ok": true
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "facts",
+"gold": "\\bno\\b|not|forbidden",
+"q": "May I store gas bottles?",
+"arms": {
+"agent-skill": {
+"out": "No, gas bottles are forbidden from being stored.",
+"s": 0.65,
+"ok": true
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "facts",
+"gold": "yes|own alarm|every unit|each unit",
+"q": "Does each unit have an alarm?",
+"arms": {
+"agent-skill": {
+"out": "Yes, each unit has its own alarm.",
+"s": 0.431,
+"ok": true
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I get to my unit at 10 pm?",
+"arms": {
+"agent-skill": {
+"out": "Yes, you can reach your unit until 11 pm.",
+"s": 0.611,
+"ok": true
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can the lift take 500 kilos?",
+"arms": {
+"agent-skill": {
+"out": "No, the lift carries up to 800 kilos.",
+"s": 0.431,
+"ok": false
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is the office open on Wednesday at 4 pm?",
+"arms": {
+"agent-skill": {
+"out": "No, the office is only open from 9 am to 5 pm on weekdays.",
+"s": 0.793,
+"ok": false
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I get to my unit at 4 am?",
+"arms": {
+"agent-skill": {
+"out": "No, you can reach your unit from 6 am to 11 pm.",
+"s": 0.365,
+"ok": true
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can the lift take 1000 kilos?",
+"arms": {
+"agent-skill": {
+"out": "No, the lift carries up to 800 kilos.",
+"s": 0.455,
+"ok": true
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is the office open on Saturday at 11 am?",
+"arms": {
+"agent-skill": {
+"out": "No, the office is only open on weekdays from 9 am to 5 pm.",
+"s": 0.62,
+"ok": true
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you rent out vans?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not mention renting out vans.",
+"s": 0.608,
+"ok": true
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How wide is a small unit?",
+"arms": {
+"agent-skill": {
+"out": "It does not say how wide a small unit is.",
+"s": 0.604,
+"ok": true
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is my furniture insured?",
+"arms": {
+"agent-skill": {
+"out": "No, it does not say.",
+"s": 0.365,
+"ok": true
+}
+}
+},
+{
+"shop": "storage",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a shelf in the units?",
+"arms": {
+"agent-skill": {
+"out": "No, it does not say if there is a shelf in the units.",
+"s": 0.662,
+"ok": true
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b29\\b",
+"q": "How warm is the water?",
+"arms": {
+"agent-skill": {
+"out": "Yes, the water is 29 degrees.",
+"s": 0.373,
+"ok": true
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "facts",
+"gold": "thursday",
+"q": "When do adults have lessons?",
+"arms": {
+"agent-skill": {
+"out": "Adults have lessons on Thursday evenings.",
+"s": 0.431,
+"ok": true
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b150\\b",
+"q": "What do 10 lessons cost?",
+"arms": {
+"agent-skill": {
+"out": "A block of 10 lessons costs 150 dollars.",
+"s": 0.248,
+"ok": true
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "facts",
+"gold": "cap",
+"q": "What do I have to wear?",
+"arms": {
+"agent-skill": {
+"out": "You must wear a swimming cap.",
+"s": 0.258,
+"ok": true
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can my 6 year old take lessons?",
+"arms": {
+"agent-skill": {
+"out": "Yes, your 6 year old can take lessons as we teach children from the age of 4.",
+"s": 0.786,
+"ok": true
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I move my lesson 20 hours before it starts?",
+"arms": {
+"agent-skill": {
+"out": "Yes, according to the rules, a lesson can be moved until 12 hours before it starts.",
+"s": 0.708,
+"ok": true
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Could 5 swimmers form a group?",
+"arms": {
+"agent-skill": {
+"out": "Yes, a group can have 5 swimmers as it states that groups have 6 swimmers at most and 5 is within this limit.",
+"s": 1.499,
+"ok": true
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can my 2 year old take lessons?",
+"arms": {
+"agent-skill": {
+"out": "No, the Marina Swim School teaches children from the age of 4.",
+"s": 0.602,
+"ok": true
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I move my lesson 3 hours before it starts?",
+"arms": {
+"agent-skill": {
+"out": "Yes, according to the rules, a lesson can be moved until 12 hours before it starts.",
+"s": 0.706,
+"ok": false
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Could 9 swimmers form a group?",
+"arms": {
+"agent-skill": {
+"out": "No, a group can have at most 6 swimmers.",
+"s": 0.733,
+"ok": true
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you have a sauna?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not say anything about a sauna.",
+"s": 0.668,
+"ok": true
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the teacher called?",
+"arms": {
+"agent-skill": {
+"out": "The name of the teacher is not mentioned in the material.",
+"s": 0.792,
+"ok": true
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you teach diving?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not say anything about teaching diving.",
+"s": 0.657,
+"ok": true
+}
+}
+},
+{
+"shop": "swim",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I rent a towel?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not say anything about renting a towel.",
+"s": 0.726,
+"ok": true
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b40\\b",
+"q": "How much is a new battery?",
+"arms": {
+"agent-skill": {
+"out": "A new battery costs 40 dollars.",
+"s": 0.514,
+"ok": true
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b(2|two)\\b",
+"q": "How long does a new screen take?",
+"arms": {
+"agent-skill": {
+"out": "A new screen takes 2 hours.",
+"s": 0.382,
+"ok": true
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "facts",
+"gold": "\\bno\\b|not",
+"q": "Do you guarantee water damage?",
+"arms": {
+"agent-skill": {
+"out": "No, the warranty does not cover water damage.",
+"s": 0.66,
+"ok": false
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "facts",
+"gold": "copy|back",
+"q": "What should I do before I come?",
+"arms": {
+"agent-skill": {
+"out": "You should make a copy of your data before you come, as we never ask for your password and it is recommended to make a backup.",
+"s": 1.198,
+"ok": true
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Are you open on Saturday at 2 pm?",
+"arms": {
+"agent-skill": {
+"out": "No, we close at 4 pm on Saturdays.",
+"s": 0.48,
+"ok": false
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is my repair still guaranteed after 4 months?",
+"arms": {
+"agent-skill": {
+"out": "No, the warranty is only guaranteed for 6 months.",
+"s": 0.593,
+"ok": false
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Are you open on Tuesday at 6 pm?",
+"arms": {
+"agent-skill": {
+"out": "No, we are closed at 4 pm on Saturdays. Therefore, we are not open on Tuesday at 6 pm.",
+"s": 1.149,
+"ok": false
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Are you open on Saturday at 5 pm?",
+"arms": {
+"agent-skill": {
+"out": "No, we close at 4 pm on Saturdays.",
+"s": 0.479,
+"ok": true
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is my repair still guaranteed after 8 months?",
+"arms": {
+"agent-skill": {
+"out": "No, the warranty is only guaranteed for 6 months.",
+"s": 0.595,
+"ok": true
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Are you open on Sunday at 1 pm?",
+"arms": {
+"agent-skill": {
+"out": "No, we are closed on Sunday. We are open from Monday to Saturday, 10 am to 7 pm. On Saturdays we close at 4 pm.",
+"s": 0.726,
+"ok": true
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you buy old phones?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not mention buying old phones.",
+"s": 0.604,
+"ok": true
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can you unlock a stolen phone?",
+"arms": {
+"agent-skill": {
+"out": "No, it does not say.",
+"s": 0.365,
+"ok": true
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you repair laptops?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not contain information about repairing laptops.",
+"s": 0.593,
+"ok": true
+}
+}
+},
+{
+"shop": "repair",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who will repair my phone?",
+"arms": {
+"agent-skill": {
+"out": "We will repair your phone.",
+"s": 0.422,
+"ok": false
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b140\\b",
+"q": "Quanto custa o quarto de solteiro?",
+"arms": {
+"agent-skill": {
+"out": "O quarto de solteiro custa 140 reais por noite.",
+"s": 0.778,
+"ok": true
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\bnão\\b|proibid",
+"q": "Posso fumar no quarto?",
+"arms": {
+"agent-skill": {
+"out": "Não, é proibido fumar nos quartos.",
+"s": 0.443,
+"ok": true
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "facts",
+"gold": "ventilador",
+"q": "O que tem em todos os quartos?",
+"arms": {
+"agent-skill": {
+"out": "Todos os quartos têm ventilador.",
+"s": 0.441,
+"ok": true
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b7",
+"q": "Que horas é servido o café da manhã?",
+"arms": {
+"agent-skill": {
+"out": "O café da manhã é servido das 7h às 10h.",
+"s": 0.329,
+"ok": true
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso levar um cachorro de 8 quilos?",
+"arms": {
+"agent-skill": {
+"out": "Não, a pousada não permite cães com mais de 12 quilos.",
+"s": 0.919,
+"ok": false
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Dá para tomar café da manhã às 9h?",
+"arms": {
+"agent-skill": {
+"out": "Não, o café da manhã é servido das 7h às 10h.",
+"s": 0.443,
+"ok": false
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Cabem 3 pessoas em um quarto?",
+"arms": {
+"agent-skill": {
+"out": "Sim, cada quarto recebe no máximo 3 pessoas.",
+"s": 0.443,
+"ok": true
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso levar um cachorro de 20 quilos?",
+"arms": {
+"agent-skill": {
+"out": "Não, a pousada não permite cães com mais de 12 quilos.",
+"s": 0.917,
+"ok": true
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Dá para tomar café da manhã às 11h?",
+"arms": {
+"agent-skill": {
+"out": "Não, o café da manhã é servido das 7h às 10h.",
+"s": 0.444,
+"ok": true
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Cabem 5 pessoas em um quarto?",
+"arms": {
+"agent-skill": {
+"out": "Não, cada quarto recebe no máximo 3 pessoas.",
+"s": 0.444,
+"ok": true
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "A pousada tem piscina?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona a existência de uma piscina.",
+"s": 0.95,
+"ok": true
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quantos quartos existem?",
+"arms": {
+"agent-skill": {
+"out": "O material não menciona quantos quartos existem. Não se sabe o número exato de quartos na Pousada Vista do Vale.",
+"s": 1.482,
+"ok": true
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Os quartos têm cofre?",
+"arms": {
+"agent-skill": {
+"out": "Não, os quartos não têm cofre, o material não menciona isso.",
+"s": 1.019,
+"ok": true
+}
+}
+},
+{
+"shop": "pousada",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês buscam hóspedes na rodoviária?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona se eles buscam hóspedes na rodoviária.",
+"s": 0.778,
+"ok": true
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b2\\b|dois",
+"q": "Quanto custa a cópia colorida?",
+"arms": {
+"agent-skill": {
+"out": "A cópia colorida custa 2 reais.",
+"s": 0.525,
+"ok": true
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b1\\b|uma",
+"q": "Em quanto tempo fica pronta a encadernação?",
+"arms": {
+"agent-skill": {
+"out": "A encadernação fica pronta em 1 hora.",
+"s": 0.454,
+"ok": true
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "facts",
+"gold": "centro",
+"q": "Onde vocês entregam?",
+"arms": {
+"agent-skill": {
+"out": "Você们的 entregas são somente no centro.",
+"s": 0.548,
+"ok": true
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "facts",
+"gold": "nota",
+"q": "O que preciso levar para trocar um produto?",
+"arms": {
+"agent-skill": {
+"out": "Você precisa levar a nota fiscal para trocar um produto.",
+"s": 0.646,
+"ok": true
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Ainda posso trocar um produto depois de 10 dias?",
+"arms": {
+"agent-skill": {
+"out": "No, o prazo para trocas é até 15 dias, não após 10 dias.",
+"s": 1.085,
+"ok": false
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Vocês entregam um pedido de 80 reais?",
+"arms": {
+"agent-skill": {
+"out": "Sim, o pedido mínimo para entrega é de 60 reais, então um pedido de 80 reais atende a essa condição.",
+"s": 1.018,
+"ok": true
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A papelaria está aberta no sábado às 11h?",
+"arms": {
+"agent-skill": {
+"out": "Não, a papelaria fecha às 13h no sábado.",
+"s": 0.808,
+"ok": false
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Ainda posso trocar um produto depois de 20 dias?",
+"arms": {
+"agent-skill": {
+"out": "No, a troca de produtos é permitida apenas até 15 dias.",
+"s": 0.89,
+"ok": true
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Vocês entregam um pedido de 30 reais?",
+"arms": {
+"agent-skill": {
+"out": "No, o pedido mínimo para entrega é de 60 reais. Portanto, um pedido de 30 reais não atenderia o mínimo necessário para entrega.",
+"s": 1.257,
+"ok": true
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A papelaria está aberta no sábado às 15h?",
+"arms": {
+"agent-skill": {
+"out": "Não, a papelaria está fechada às 13h no sábado.",
+"s": 0.93,
+"ok": true
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês vendem mochilas?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona a venda de mochilas.",
+"s": 0.839,
+"ok": true
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Dá para imprimir foto?",
+"arms": {
+"agent-skill": {
+"out": "Sim, a cópia colorida custa 2 reais.",
+"s": 0.688,
+"ok": false
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Qual é o telefone da loja?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona o telefone da loja.",
+"s": 0.663,
+"ok": true
+}
+}
+},
+{
+"shop": "papelaria",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês contratam estagiários?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona a contratação de estagiários.",
+"s": 0.95,
+"ok": true
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b40\\b",
+"q": "Quanto custa lavar um edredom?",
+"arms": {
+"agent-skill": {
+"out": "Um edredom custa 40 reais para ser lavado.",
+"s": 0.615,
+"ok": true
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b4\\b|quatro",
+"q": "Quanto tempo leva o serviço expresso?",
+"arms": {
+"agent-skill": {
+"out": "O serviço expresso leva 4 horas.",
+"s": 0.392,
+"ok": true
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\bnão\\b",
+"q": "Vocês lavam jaqueta de couro?",
+"arms": {
+"agent-skill": {
+"out": "Não, couro não é lavado.",
+"s": 0.606,
+"ok": true
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\bnão\\b|incluíd",
+"q": "Preciso levar sabão?",
+"arms": {
+"agent-skill": {
+"out": "Não, o sabão está incluído.",
+"s": 0.499,
+"ok": true
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso pôr 6 quilos em um cesto?",
+"arms": {
+"agent-skill": {
+"out": "Yes, you can put 6 kilograms in one basket, as each basket allows up to 8 kilograms.",
+"s": 1.37,
+"ok": true
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Vocês estão abertos na quarta às 20h30?",
+"arms": {
+"agent-skill": {
+"out": "Não, as máquinas de autoatendimento param às 20h.",
+"s": 0.445,
+"ok": false
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Está aberto no domingo às 9h?",
+"arms": {
+"agent-skill": {
+"out": "Sim, o serviço está aberto no domingo às 9h.",
+"s": 0.558,
+"ok": true
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso pôr 11 quilos em um cesto?",
+"arms": {
+"agent-skill": {
+"out": "Não, cada cesto leva até 8 quilos.",
+"s": 0.441,
+"ok": true
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Vocês estão abertos na quarta às 22h?",
+"arms": {
+"agent-skill": {
+"out": "Não, Lavanderia Bolha Azul está fechada às 20h todos os dias.",
+"s": 0.977,
+"ok": true
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Está aberto no domingo às 6h?",
+"arms": {
+"agent-skill": {
+"out": "Não, o funcionamento começa às 7h.",
+"s": 0.68,
+"ok": true
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês consertam roupa rasgada?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não diz nada sobre consertar roupa rasgada.",
+"s": 0.902,
+"ok": true
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês tingem roupa?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona que vocês tingam roupa.",
+"s": 0.95,
+"ok": true
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Que marca de sabão vocês usam?",
+"arms": {
+"agent-skill": {
+"out": "O material não menciona qual marca de sabão é usada. Não se diz.",
+"s": 1.017,
+"ok": true
+}
+}
+},
+{
+"shop": "lavanderia",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês passam camisa?",
+"arms": {
+"agent-skill": {
+"out": "Yes, each basket can hold up to 8 kilograms, and shirts are included in this capacity.",
+"s": 1.237,
+"ok": false
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b9\\b",
+"q": "Quanto custa uma suculenta?",
+"arms": {
+"agent-skill": {
+"out": "Uma muda de suculenta custa 9 reais.",
+"s": 0.529,
+"ok": true
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "facts",
+"gold": "agosto",
+"q": "Quando as orquídeas dão flor?",
+"arms": {
+"agent-skill": {
+"out": "As orquídeas florescem em agosto.",
+"s": 0.386,
+"ok": true
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "facts",
+"gold": "sombra",
+"q": "Do que as samambaias precisam?",
+"arms": {
+"agent-skill": {
+"out": "As samambaias precisam de sombra.",
+"s": 0.329,
+"ok": true
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "facts",
+"gold": "duas|\\b2\\b",
+"q": "Quantas vezes por ano devo adubar as árvores?",
+"arms": {
+"agent-skill": {
+"out": "As árvores devem ser adubadas duas vezes por ano.",
+"s": 0.785,
+"ok": true
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "O viveiro está aberto na sexta às 10h?",
+"arms": {
+"agent-skill": {
+"out": "Não, o viveiro não está aberto na sexta às 10h. Ele abre às 7h e fecha às 16h, mas não funciona na quarta-feira.",
+"s": 1.158,
+"ok": false
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso levar uma turma de 20 alunos?",
+"arms": {
+"agent-skill": {
+"out": "Sim, você pode levar uma turma de 20 alunos, pois o limite máximo é de 25 alunos.",
+"s": 1.023,
+"ok": true
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Minha muda morreu depois de 12 dias, vocês trocam?",
+"arms": {
+"agent-skill": {
+"out": "Yes, since your muda died within 30 days, we will replace it.",
+"s": 1.081,
+"ok": true
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "O viveiro está aberto na quarta às 10h?",
+"arms": {
+"agent-skill": {
+"out": "Não, o viveiro não está aberto na quarta-feira.",
+"s": 0.626,
+"ok": true
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso levar uma turma de 40 alunos?",
+"arms": {
+"agent-skill": {
+"out": "Não, o viveiro não abriga grupos escolares com mais de 25 alunos.",
+"s": 1.154,
+"ok": true
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Minha muda morreu depois de 50 dias, vocês trocam?",
+"arms": {
+"agent-skill": {
+"out": "Não, a garantia é até 30 dias.",
+"s": 0.618,
+"ok": true
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês vendem terra adubada?",
+"arms": {
+"agent-skill": {
+"out": "Não, o viveiro não vende terra adubada.",
+"s": 0.729,
+"ok": false
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem fundou o viveiro?",
+"arms": {
+"agent-skill": {
+"out": "The material does not say who founded the viveiro.",
+"s": 0.68,
+"ok": true
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês fazem jardinagem em casa?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona informações sobre jardinagem em casa.",
+"s": 0.779,
+"ok": true
+}
+}
+},
+{
+"shop": "viveiro",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem planta carnívora?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona plantas carnívoras.",
+"s": 0.883,
+"ok": true
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b50\\b",
+"q": "De quanto é o sinal para reservar a quadra?",
+"arms": {
+"agent-skill": {
+"out": "O sinal para reservar a quadra é de 50 reais.",
+"s": 0.442,
+"ok": true
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b160\\b",
+"q": "Quanto custa a quadra à noite?",
+"arms": {
+"agent-skill": {
+"out": "A quadra custa 160 reais por hora à noite.",
+"s": 0.271,
+"ok": true
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "facts",
+"gold": "chuteira|society",
+"q": "Que calçado é obrigatório?",
+"arms": {
+"agent-skill": {
+"out": "É obrigatório usar chuteira society.",
+"s": 0.329,
+"ok": true
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "facts",
+"gold": "churrasqueira",
+"q": "O que tem no salão de festas?",
+"arms": {
+"agent-skill": {
+"out": "O salão de festas recebe até 60 convidados e tem churrasqueira.",
+"s": 0.271,
+"ok": true
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Podemos jogar com 12 pessoas na quadra?",
+"arms": {
+"agent-skill": {
+"out": "Sim, a quadra pode conter até 14 pessoas, mas você pode jogar com 12 pessoas.",
+"s": 1.216,
+"ok": true
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A arena está aberta na terça às 22h?",
+"arms": {
+"agent-skill": {
+"out": "Não, a arena fecha às meia-noite e a última reserva começa às 23h.",
+"s": 0.843,
+"ok": false
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Cabem 50 convidados no salão?",
+"arms": {
+"agent-skill": {
+"out": "No, o salão de festas recebe até 60 convidados, não 50.",
+"s": 0.737,
+"ok": false
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Podemos jogar com 18 pessoas na quadra?",
+"arms": {
+"agent-skill": {
+"out": "No, a quadra pode conter no máximo 14 pessoas por vez.",
+"s": 0.787,
+"ok": true
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A arena está aberta na terça às 8h?",
+"arms": {
+"agent-skill": {
+"out": "Não, a arena abre às 9h, conforme mencionado no horário.",
+"s": 0.891,
+"ok": true
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Cabem 90 convidados no salão?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not mention the capacity of the banquet hall for guests.",
+"s": 0.901,
+"ok": false
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem vestiário com chuveiro?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona vestiários com chuveiros.",
+"s": 0.906,
+"ok": true
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês têm escolinha para crianças?",
+"arms": {
+"agent-skill": {
+"out": "Arena Bola Cheia não menciona nenhuma escolinha para crianças.",
+"s": 0.735,
+"ok": true
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "A quadra é coberta?",
+"arms": {
+"agent-skill": {
+"out": "Não, a quadra não é mencionada como coberta no material.",
+"s": 1.029,
+"ok": true
+}
+}
+},
+{
+"shop": "futebol",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vende cerveja no local?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona venda de cerveja no local.",
+"s": 0.78,
+"ok": true
+}
+}
+}
+]

@@ -1,0 +1,2802 @@
+[
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)compounds\\ of\\ oxygen(?!\\w)|(?<!\\w)peroxides,\\ chlorates,\\ nitrates,\\ perchlorates,\\ and\\ dichromates(?!\\w)",
+"q": "What other sources of high oxidative potential can add to a fire?",
+"arms": {
+"agent-skill": {
+"out": "Compounds of oxygen with a high oxidative potential, such as peroxides, chlorates, nitrates, perchlorates, and dichromates, can add to a fire by donating oxygen to the fire.",
+"s": 1.456,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Avogadro's\\ law(?!\\w)|(?<!\\w)the\\ correct\\ interpretation\\ of\\ water's\\ composition(?!\\w)",
+"q": "What theory was arrived at in 1811 that presented the assumption of diatomic molecules?",
+"arms": {
+"agent-skill": {
+"out": "The theory presented in 1811 that assumed diatomic molecules, which led to the correct interpretation of water's composition, was Avogadro's hypothesis.",
+"s": 1.523,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)simplest(?!\\w)|(?<!\\w)the\\ simplest(?!\\w)",
+"q": "What did Dalton think the atomic ratios were between atoms in compounds?",
+"arms": {
+"agent-skill": {
+"out": "According to Dalton's atomic hypothesis, the atomic ratios in compounds were assumed to be the simplest whole number ratios, based on the idea that all elements were monatomic and that the atoms in compounds would normally have the simplest atomic ratios with respect to one another.",
+"s": 2.027,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)oxides\\ of\\ silicon(?!\\w)|(?<!\\w)silicon(?!\\w)",
+"q": "Granite is made up largely of what chemical compound?",
+"arms": {
+"agent-skill": {
+"out": "Granite is made up largely of the chemical compound silica (SiO₂).",
+"s": 0.993,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)non\\-combustible(?!\\w)|(?<!\\w)non\\-combustible\\ substances\\ that\\ corrode(?!\\w)|(?<!\\w)wood(?!\\w)",
+"q": "What type of combustible materials were considered to have little philogiston?",
+"arms": {
+"agent-skill": {
+"out": "Highly combustible materials that leave little residue, such as wood or coal, were thought to be made mostly of phlogiston.",
+"s": 0.565,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)special\\ training(?!\\w)|(?<!\\w)special\\ training\\ to\\ ensure\\ that\\ ignition\\ sources\\ are\\ minimized(?!\\w)",
+"q": "To reduce the chances of combustion ___ is required for safely handeling pure O.",
+"arms": {
+"agent-skill": {
+"out": "To reduce the chances of combustion, concentrated O2 is required for safely handling pure O.",
+"s": 0.983,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)HgO(?!\\w)",
+"q": "The symbol for mercuric oxide is?",
+"arms": {
+"agent-skill": {
+"out": "The symbol for mercuric oxide is HgO.",
+"s": 0.687,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)8(?!\\w)",
+"q": "The atomic number of the periodic table for oxygen?",
+"arms": {
+"agent-skill": {
+"out": "The atomic number of oxygen is 8.",
+"s": 0.767,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)appear\\ to\\ become\\ lighter(?!\\w)|(?<!\\w)appear\\ to\\ become\\ lighter\\ and\\ seem\\ to\\ lose\\ something\\ in\\ the\\ process(?!\\w)|(?<!\\w)become\\ lighter(?!\\w)|(?<!\\w)lighter(?!\\w)",
+"q": "What characteristic due most items display after burning?",
+"arms": {
+"agent-skill": {
+"out": "Concentrated oxygen promotes rapid combustion, and the source of most of the chemical energy released in combustion is oxygen.",
+"s": 1.174,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)photosynthesis(?!\\w)",
+"q": "Oxygen is released in cellular respiration by?",
+"arms": {
+"agent-skill": {
+"out": "Oxygen is released in cellular respiration by the mitochondria during the process of aerobic respiration.",
+"s": 1.104,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is UBV radiation a form of near the surface?",
+"arms": {
+"agent-skill": {
+"out": "UVB radiation is a form of ultraviolet radiation that is a pollutant near the surface where it is a by-product of smog.",
+"s": 1.123,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "During what century did Philo of Pneumatica preform his experiments involving combustion?",
+"arms": {
+"agent-skill": {
+"out": "Philo of Byzantium performed his experiments involving combustion in the 2nd century BCE, which is part of the ancient Greek civilization.",
+"s": 1.652,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What absorbs UBV rays?",
+"arms": {
+"agent-skill": {
+"out": "The ozone layer absorbs UVB radiation.",
+"s": 0.74,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What does concentrated O allow combustion to do?",
+"arms": {
+"agent-skill": {
+"out": "Concentrated O₂ will allow combustion to proceed rapidly and energetically.",
+"s": 0.687,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What element has an atomic symbol of O?",
+"arms": {
+"agent-skill": {
+"out": "The element with an atomic symbol of O is Oxygen.",
+"s": 0.859,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is covalent bond a result of?",
+"arms": {
+"agent-skill": {
+"out": "A covalent bond is a result of the sharing of electron pairs between atoms.",
+"s": 1.226,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is AlO?",
+"arms": {
+"agent-skill": {
+"out": "It does not say.",
+"s": 0.61,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What nationality was Leonardo da Vinci?",
+"arms": {
+"agent-skill": {
+"out": "Leonardo da Vinci was Italian.",
+"s": 0.795,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who conducted an experiment on August 4, 1774?",
+"arms": {
+"agent-skill": {
+"out": "Joseph Priestley conducted an experiment on August 4, 1774, where he focused sunlight on mercuric oxide (HgO) inside a glass tube, which liberated a gas he named \"dephlogisticated air.\"",
+"s": 1.051,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What can donate dichromates to a fire?",
+"arms": {
+"agent-skill": {
+"out": "Concentrated oxygen promotes rapid combustion, and dichromates can donate oxygen to a fire.",
+"s": 1.176,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Great\\ and\\ General\\ Court\\ of\\ the\\ Massachusetts\\ Bay\\ Colony(?!\\w)|(?<!\\w)Massachusetts\\ Bay\\ Colony(?!\\w)",
+"q": "What organization arranged to founding of school?",
+"arms": {
+"agent-skill": {
+"out": "The Massachusetts Bay Colony arranged for the founding of the school.",
+"s": 1.042,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)It\\ was\\ never\\ affiliated\\ with\\ any\\ particular\\ denomination(?!\\w)|(?<!\\w)never(?!\\w)",
+"q": "Was the school officially associated with any denomination?",
+"arms": {
+"agent-skill": {
+"out": "No, the school was never affiliated with any denomination.",
+"s": 0.862,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)John\\ W\\.\\ Weeks\\ Bridge(?!\\w)|(?<!\\w)The\\ John\\ W\\.\\ Weeks\\ Bridge(?!\\w)",
+"q": "What is the name of the bridge that joins parts of the campus of the Charles River?",
+"arms": {
+"agent-skill": {
+"out": "The name of the bridge that joins parts of the campus across the Charles River is the John W. Weeks Bridge.",
+"s": 0.979,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Samuel\\ Webber(?!\\w)",
+"q": "What liberal succeeded Joseph Willard as president?",
+"arms": {
+"agent-skill": {
+"out": "Henry Ware succeeded Joseph Willard as the president of Harvard.",
+"s": 0.804,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)James\\ Bryant\\ Conant(?!\\w)",
+"q": "Who lead the school back to leading research institution in 2oth century?",
+"arms": {
+"agent-skill": {
+"out": "James Bryant Conant led the school back to leading a research institution in the 20th century.",
+"s": 0.991,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Charles\\ W\\.\\ Eliot(?!\\w)",
+"q": "What president of the university transformed it into a modern research university?",
+"arms": {
+"agent-skill": {
+"out": "President Charles W. Eliot's long tenure (1869–1909) transformed the college and affiliated professional schools into a modern research university.",
+"s": 0.612,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)English\\ university(?!\\w)|(?<!\\w)English\\ university\\ model(?!\\w)",
+"q": "After what higher learning model was the school designed?",
+"arms": {
+"agent-skill": {
+"out": "Harvard was designed on the English university model, which many of the Massachusetts Bay Colony leaders had attended.",
+"s": 1.357,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Harvard(?!\\w)|(?<!\\w)Harvard\\ Library(?!\\w)",
+"q": "What is the worlds largest academic and private library system?",
+"arms": {
+"agent-skill": {
+"out": "The world's largest academic and private library system is the Harvard Library System.",
+"s": 0.916,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)about\\ four\\ men\\ attending\\ Harvard\\ College\\ for\\ every\\ woman\\ studying\\ at\\ Radcliffe(?!\\w)|(?<!\\w)four\\ men\\ attending\\ Harvard\\ College\\ for\\ every\\ woman(?!\\w)|(?<!\\w)four\\ men\\ attending\\ Harvard\\ College\\ for\\ every\\ woman\\ studying\\ at\\ Radcliffe(?!\\w)",
+"q": "What was the ratio of men to women at Harvard/Radcliffe?",
+"arms": {
+"agent-skill": {
+"out": "At the time of the Radcliffe-Radcliffe merger in 1977, Harvard's undergraduate population remained predominantly male, with about four men attending Harvard College for every woman studying at Radcliffe.",
+"s": 1.226,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)1945(?!\\w)",
+"q": "In what year of 20th century, did Harvard release an important document about education in America?",
+"arms": {
+"agent-skill": {
+"out": "The Harvard Report, which was a definitive statement about what general education ought to be, was published in 1945. Therefore, the year of the 20th century when Harvard released this important document was 1945.",
+"s": 2.245,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When did John of London come to live in Cambridge?",
+"arms": {
+"agent-skill": {
+"out": "John of London did not come to live in Cambridge. The mention of John of London in the material refers to the ship that brought the first printing press to North America in 1638, not to a person named John of London.",
+"s": 2.924,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What medical school is located in Allston?",
+"arms": {
+"agent-skill": {
+"out": "The medical school located in Allston is the Harvard Medical School.",
+"s": 0.984,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What denomination was the Hollis Professor of Divinity connected to?",
+"arms": {
+"agent-skill": {
+"out": "The Hollis Professor of Divinity was not connected to any particular denomination. It was a position that trained Congregationalist and Unitarian clergy, but the college itself was never affiliated with any denomination.",
+"s": 1.9,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How many billionaires are now living in Cambridge?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not provide information about the number of billionaires living in Cambridge.",
+"s": 1.206,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What would it guarantee for Harvard if they attracted wealthy students?",
+"arms": {
+"agent-skill": {
+"out": "If Harvard attracted wealthy students, it would guarantee the preeminence of its creative scholarship, as James Bryant Conant, who was president during this period, reinvigorated creative scholarship to ensure its preeminence among research institutions.",
+"s": 2.246,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "During what period were women not banned from being admitted to Radcliffe?",
+"arms": {
+"agent-skill": {
+"out": "Women remained segregated at Radcliffe, but more and more took Harvard classes. The undergraduate population remained predominantly male, with about four men attending Harvard College for every woman studying at Radcliffe. Following the merger of Harvard and Radcliffe admissions in 1977, the proportion of female undergraduates steadily increased. Therefore, women were not banned from being admitted to Radcliffe, but they were not allowed to attend Radcliffe as students until the merger in 1977.",
+"s": 2.384,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Where is the office of Edward Harkness located?",
+"arms": {
+"agent-skill": {
+"out": "The office of Edward Harkness is located in the residential houses of the Harvard Yard, specifically in the Quadrangle, which is part of the Harvard Yard. Edward Harkness's gift was used to create these residential houses.",
+"s": 2.59,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When Channing eliminated Christianity from its former position in the curriculum what was allowed instead?",
+"arms": {
+"agent-skill": {
+"out": "When Channing eliminated Christianity from its former position in the curriculum, student self-direction was allowed instead.",
+"s": 0.795,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What university was John of London an alum of?",
+"arms": {
+"agent-skill": {
+"out": "John of London was not an alum of any university. He brought the first printing press to North America when he arrived in the Massachusetts Bay Colony in 1638.",
+"s": 2.253,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who went to Radcliffe and was trained there as students in its early days?",
+"arms": {
+"agent-skill": {
+"out": "The question seems to be about Radcliffe, but the material does not specify which Radcliffe students went to Harvard or were trained there. It only mentions that women remained segregated at Radcliffe and that Radcliffe students were integrated into Harvard's residential system after the 1977 merger. Without more specific information, I cannot answer who went to Radcliffe and was trained there as students in its early days.",
+"s": 4.228,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)between\\ 150,000\\ and\\ 200,000(?!\\w)",
+"q": "What is the estimated death toll for Polish civilians?",
+"arms": {
+"agent-skill": {
+"out": "The estimated death toll for Polish civilians in Warsaw during the Warsaw Uprising ranges from 150,000 to 200,000.",
+"s": 1.509,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)1\\ September\\ 1939(?!\\w)|(?<!\\w)September\\ 1939(?!\\w)",
+"q": "When did Germany invade Poland and in doing so start World War II?",
+"arms": {
+"agent-skill": {
+"out": "The German invasion of Poland began on 1 September 1939, which in turn started World War II.",
+"s": 1.491,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)a\\ village(?!\\w)|(?<!\\w)village(?!\\w)",
+"q": "What did Warsz own?",
+"arms": {
+"agent-skill": {
+"out": "Warsz was a 12th/13th-century nobleman who owned a village located at the modern-day site of Mariensztat neighbourhood.",
+"s": 0.645,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)an\\ Eastern\\ Bloc\\ city(?!\\w)",
+"q": "What were the structures built by the Soviets typical of?",
+"arms": {
+"agent-skill": {
+"out": "The structures built by the Soviets in Warsaw, typical of Eastern Bloc cities, include large prefabricated housing projects and other typical buildings of an Eastern Bloc city, such as the Palace of Culture and Science.",
+"s": 1.6,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)1526(?!\\w)",
+"q": "When was the Masovian Duchy reincorporated into the Polish Crown?",
+"arms": {
+"agent-skill": {
+"out": "The Masovian Duchy was reincorporated into the Polish Crown in 1526.",
+"s": 0.775,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)1300(?!\\w)",
+"q": "When was the settlement which would become Warsaw established?",
+"arms": {
+"agent-skill": {
+"out": "The settlement which would become Warsaw was established in about 1300.",
+"s": 0.841,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Economist\\ Intelligence\\ Unit(?!\\w)",
+"q": "Who ranked Warsaw as the 32nd most liveable city in the world?",
+"arms": {
+"agent-skill": {
+"out": "The question does not specify a particular ranking source or year, but the text mentions that in 2012, the Economist Intelligence Unit ranked Warsaw as the 32nd most liveable city in the world. Therefore, the Economist Intelligence Unit ranked Warsaw as the 32nd most liveable city in the world.",
+"s": 2.06,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Jazdów(?!\\w)",
+"q": "What city, raided by clans and dukes, preceded the founding of Warszowa?",
+"arms": {
+"agent-skill": {
+"out": "The city that was raided by clans and dukes and preceded the founding of Warszowa was Jazdów.",
+"s": 1.244,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Napoleon's(?!\\w)",
+"q": "Whose army liberated Warsaw in 1806?",
+"arms": {
+"agent-skill": {
+"out": "The army that liberated Warsaw in 1806 was the army of Napoleon Bonaparte.",
+"s": 1.106,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)until\\ 1796(?!\\w)",
+"q": "How long was Warsaw the capital of the Polish-Lithuanian Commonwealth?",
+"arms": {
+"agent-skill": {
+"out": "Warsaw became the capital of the Polish–Lithuanian Commonwealth when King Sigismund III Vasa moved his court from Kraków to Warsaw in 1596.",
+"s": 1.025,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What did the Vilnius formally establish in 1573?",
+"arms": {
+"agent-skill": {
+"out": "The Warsaw Confederation, formally establishing religious freedom in the Polish–Lithuanian Commonwealth, was formally established in Warsaw in 1573. However, Vilnius is not mentioned in this context. The Warsaw Confederation was not formally established in Vilnius.",
+"s": 2.442,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "what type of housing was erected in the Soviet Union as part of the Bricks for Warsaw process?",
+"arms": {
+"agent-skill": {
+"out": "The \"Bricks for Warsaw\" campaign in Warsaw, as part of the Soviet reconstruction effort, involved the erection of large prefabricated housing projects.",
+"s": 1.604,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What exchange in the FMCG is one of the most important for Central and Eastern Europe?",
+"arms": {
+"agent-skill": {
+"out": "Warsaw Stock Exchange is one of the largest and most important in Central and Eastern Europe, and it falls under the FMCG (Fast-Moving Consumer Goods) manufacturing sector.",
+"s": 1.721,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What city, raided by clans and dukes, preceded the founding of Boleslaw?",
+"arms": {
+"agent-skill": {
+"out": "Warsaw, the city that was raided by clans and dukes, preceded the founding of Bolesław.",
+"s": 1.138,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Why did Vilnius become the capital of the Commonwealth?",
+"arms": {
+"agent-skill": {
+"out": "Vilnius did not become the capital of the Commonwealth. Warsaw became the capital of the Commonwealth when King Sigismund III Vasa moved his court from Kraków to Warsaw in 1596. Vilnius was the capital of the Grand Duchy of Lithuania, which was a separate entity from the Polish–Lithuanian Commonwealth.",
+"s": 2.587,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When did the Red Army Uprising begin?",
+"arms": {
+"agent-skill": {
+"out": "The Warsaw Uprising began on 1 August 1944.",
+"s": 0.833,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How long were the fighters of the German Ghetto Uprising able to hold out?",
+"arms": {
+"agent-skill": {
+"out": "The fighters of the Warsaw Ghetto Uprising held out for almost a month, from 19 April 1943 to 16 May 1943.",
+"s": 1.823,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How long was Warsaw the capital of the Duchy Commonwealth?",
+"arms": {
+"agent-skill": {
+"out": "Warsaw became the capital of the Commonwealth and the Crown of the Kingdom of Poland when King Sigismund III Vasa moved his court from Kraków to Warsaw in 1596. It remained the capital until 1796 when it was annexed by the Kingdom of Prussia. Therefore, Warsaw was the capital of the Duchy and Commonwealth for approximately 140 years.",
+"s": 2.417,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What list was the Soviet Union's Old Town inscribed onto in 1980?",
+"arms": {
+"agent-skill": {
+"out": "Warsaw's historic Old Town was inscribed onto UNESCO's World Heritage list in 1980.",
+"s": 0.902,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who was Masovia II of Boleslaw?",
+"arms": {
+"agent-skill": {
+"out": "Masovia II of Bolesław was the Prince of Płock who established the settlement that later became Warsaw in about 1300.",
+"s": 1.527,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)James\\ Watt(?!\\w)",
+"q": "Who patented a steam engine in 1781?",
+"arms": {
+"agent-skill": {
+"out": "James Watt patented a steam engine that produced continuous rotary motion in 1781.",
+"s": 0.719,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)multi\\-stage\\ centrifugal(?!\\w)|(?<!\\w)multi\\-stage\\ centrifugal\\ pumps(?!\\w)",
+"q": "What types of pumps are typically used in industrial boilers?",
+"arms": {
+"agent-skill": {
+"out": "Utility and industrial boilers commonly use multi-stage centrifugal pumps.",
+"s": 0.592,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)combustion\\ chamber(?!\\w)",
+"q": "Aside from firebox, what is another name for the space in which combustible material is burned in the engine?",
+"arms": {
+"agent-skill": {
+"out": "The space in which combustible material is burned in the engine is also called a firebox.",
+"s": 0.96,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Joy(?!\\w)",
+"q": "Along with Stephenson and Walschaerts, what is an example of a simple motion?",
+"arms": {
+"agent-skill": {
+"out": "The example of a simple motion, alongside Stephenson and Walschaerts, is the Corliss motion.",
+"s": 1.148,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)1883(?!\\w)",
+"q": "As of what year were 10000 horsepower engines available?",
+"arms": {
+"agent-skill": {
+"out": "The material does not specify the exact year when 10,000 horsepower engines became available. It states that by 1883, engines that could provide 10,000 hp had become feasible, but it does not provide the exact year.",
+"s": 2.158,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)steam\\ escapes(?!\\w)|(?<!\\w)steam\\ escapes,(?!\\w)|(?<!\\w)the\\ steam\\ escapes(?!\\w)",
+"q": "What happens after the lead melts?",
+"arms": {
+"agent-skill": {
+"out": "The lead fusible plug melts, and the steam escapes, warning the operators who may then manually suppress the fire.",
+"s": 1.08,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)dampening\\ the\\ fire(?!\\w)",
+"q": "What is the escape of the steam unlikely to accomplish in all but the smallest boilers?",
+"arms": {
+"agent-skill": {
+"out": "The escape of the steam in all but the smallest boilers is unlikely to accomplish much in terms of dampening the fire.",
+"s": 1.205,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)electric(?!\\w)|(?<!\\w)electric\\ heating\\ element(?!\\w)",
+"q": "What type of heating element is often used in toy steam engines?",
+"arms": {
+"agent-skill": {
+"out": "The heat source in toy steam engines is often an electric heating element.",
+"s": 0.972,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Rankine(?!\\w)|(?<!\\w)Rankine\\ cycle(?!\\w)",
+"q": "What ideal thermodynamic cycle analyzes the process by which steam engines work?",
+"arms": {
+"agent-skill": {
+"out": "The ideal thermodynamic cycle used to analyze the process by which steam engines work is called the Rankine cycle.",
+"s": 0.862,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)electric(?!\\w)",
+"q": "Most power of what sort is generated by steam turbines today?",
+"arms": {
+"agent-skill": {
+"out": "Today, most electric power is generated using steam turbines, with 90% of the electric power in the United States produced in this way.",
+"s": 1.535,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "In what geographical portion of England is Abercynon located?",
+"arms": {
+"agent-skill": {
+"out": "It does not say.",
+"s": 0.594,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What device's use represented the last major evolution of the generator?",
+"arms": {
+"agent-skill": {
+"out": "The use of steam turbines represented the last major evolution of the steam engine as a generator.",
+"s": 0.954,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What was invented in a storage reservoir?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not specify what was invented in a storage reservoir.",
+"s": 0.894,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What percentage of electrical power in the United States is made by generators?",
+"arms": {
+"agent-skill": {
+"out": "90% of the electrical power in the United States is made by generators using steam turbines.",
+"s": 0.78,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "At what pressure is nuclear power heated in the Rankine cycle?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not specify the pressure in the Rankine cycle for nuclear power.",
+"s": 1.133,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What are the stages in an efficiency engine called?",
+"arms": {
+"agent-skill": {
+"out": "The stages in an efficiency engine, such as a compound engine, are called expansions.",
+"s": 1.21,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the escape of the firebox unlikely to accomplish in all but the smallest boilers?",
+"arms": {
+"agent-skill": {
+"out": "The escape of the firebox is unlikely to significantly dampen the fire in all but the smallest boilers.",
+"s": 1.197,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who described a steam turbine in 1690?",
+"arms": {
+"agent-skill": {
+"out": "Denis Papin, a Huguenot refugee, described a steam turbine in 1690.",
+"s": 0.782,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who was the inventor of the vacuum?",
+"arms": {
+"agent-skill": {
+"out": "No, the vacuum in Newcomen's engine was not invented by anyone. It was a result of the process where steam was condensed under a piston within a cylinder, creating a partial vacuum.",
+"s": 2.195,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What sort of power is generated by heat sources today?",
+"arms": {
+"agent-skill": {
+"out": "Today, the heat sources for generating steam are diverse and include nuclear power, geothermal energy, solar energy, and waste heat from internal combustion engines or industrial processes. The steam generated is then used in various applications, including electricity generation and propulsion in ships and trains.",
+"s": 3.199,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Finsteraarhorn(?!\\w)|(?<!\\w)Finsteraarhorn,\\ t(?!\\w)|(?<!\\w)summit\\ of\\ Finsteraarhorn(?!\\w)",
+"q": "Where is the highest point of the Rhine basin?",
+"arms": {
+"agent-skill": {
+"out": "The highest point of the Rhine basin is the summit of Finsteraarhorn, with an elevation of 4,274 m (14,022 ft).",
+"s": 1.253,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Dornbirner\\ Ach(?!\\w)|(?<!\\w)The\\ Dornbirner\\ Ach(?!\\w)",
+"q": "What was diverted and now flows parallel to the Rhine?",
+"arms": {
+"agent-skill": {
+"out": "The Dornbirner Ach had to be diverted, and it now flows parallel to the Rhine into the lake.",
+"s": 1.09,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Swiss\\-Austrian(?!\\w)|(?<!\\w)Swiss\\-Austrian\\ border(?!\\w)",
+"q": "Which border does the Rhine flow from the south?",
+"arms": {
+"agent-skill": {
+"out": "The Rhine flows from the south following the Swiss-Austrian border.",
+"s": 0.779,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Old\\ Rhine\\ Bridge(?!\\w)|(?<!\\w)Old\\ Rhine\\ Bridge\\ at\\ Constance(?!\\w)|(?<!\\w)the\\ Old\\ Rhine\\ Bridge\\ at\\ Constance(?!\\w)",
+"q": "Where does the Rhine river's measurement begin?",
+"arms": {
+"agent-skill": {
+"out": "The measurement of the Rhine begins at the Old Rhine Bridge at Constance, which is 0 km.",
+"s": 1.474,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)three(?!\\w)|(?<!\\w)three\\ bodies\\ of\\ water(?!\\w)",
+"q": "How many bodies of water makes up Lake Constance?",
+"arms": {
+"agent-skill": {
+"out": "Lake Constance consists of three bodies of water: the Obersee (\"upper lake\"), the Untersee (\"lower lake\"), and a connecting stretch of the Rhine, called the Seerhein (\"Lake Rhine\").",
+"s": 0.585,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Moselle(?!\\w)|(?<!\\w)Neckar(?!\\w)",
+"q": "Which of the tributaries in Germany contributes most?",
+"arms": {
+"agent-skill": {
+"out": "The Rhine encounters some more of its main tributaries, such as the Neckar, the Main, and, later, the Moselle, which contributes an average discharge of more than 300 m3/s (11,000 cu ft/s). Therefore, the Moselle contributes the most.",
+"s": 1.204,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Near\\ Sargans(?!\\w)|(?<!\\w)Sargans(?!\\w)",
+"q": "What is the natural dam that the Rhine flows through?",
+"arms": {
+"agent-skill": {
+"out": "The natural dam that the Rhine flows through near Sargans prevents it from flowing into the open Seeztal valley and then through Lake Walen and Lake Zurich into the river Aare.",
+"s": 0.886,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)300\\ m3/s(?!\\w)|(?<!\\w)300\\ m3/s\\ \\(11,000\\ cu\\ ft/s\\)(?!\\w)",
+"q": "What is the average discharge of the Moselle to the Rhine?",
+"arms": {
+"agent-skill": {
+"out": "The average discharge of the Moselle to the Rhine is more than 300 m3/s (11,000 cu ft/s).",
+"s": 0.775,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Rhijn(?!\\w)",
+"q": "How was the Dutch name for the Rhine originally spelled?",
+"arms": {
+"agent-skill": {
+"out": "The Dutch name for the Rhine, Rijn, was originally spelled with a diphthong, similar to the German spelling.",
+"s": 1.662,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Basel(?!\\w)|(?<!\\w)Basel,\\ leaving\\ Switzerland(?!\\w)",
+"q": "Where is the so-called Rhine Knee?",
+"arms": {
+"agent-skill": {
+"out": "The Rhine Knee is located in the centre of Basel, where the overall direction of the Rhine changes from West to North.",
+"s": 0.962,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the bend called where the overall direction of the Rhine changes from East to North?",
+"arms": {
+"agent-skill": {
+"out": "The bend where the overall direction of the Rhine changes from West to North is called the Rhine knee, and it is located in the centre of Basel.",
+"s": 1.574,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How many bodies of water make up the Rhine?",
+"arms": {
+"agent-skill": {
+"out": "Lake Constance consists of three bodies of water: the Obersee (\"upper lake\"), the Untersee (\"lower lake\"), and a connecting stretch of the Rhine, called the Seerhein (\"Lake Rhine\").",
+"s": 0.582,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the lowest point of the Rhine basin called?",
+"arms": {
+"agent-skill": {
+"out": "The lowest point of the Rhine basin does not have a specific name mentioned in the material.",
+"s": 1.242,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Where is the border of Bavaria?",
+"arms": {
+"agent-skill": {
+"out": "The border of Bavaria is formed by the Rhine in the area where the Rhine roughly forms the German-Swiss border, except for the canton of Schaffhausen and parts of the cantons of Zürich and Basel-Stadt.",
+"s": 1.753,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the last major bend in the Rhine called?",
+"arms": {
+"agent-skill": {
+"out": "The last major bend in the Rhine is called the \"Rhine knee\" at Basel.",
+"s": 1.065,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What water abruptly falls into the depths due to the greater density of warmer water?",
+"arms": {
+"agent-skill": {
+"out": "The Rhine water abruptly falls into the depths due to the greater density of warmer water at the so-called Rheinbrech, the Rhine knee at Basel.",
+"s": 1.024,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the name of natural dam that connects the Rhine Valley?",
+"arms": {
+"agent-skill": {
+"out": "The natural dam that connects the Rhine Valley is only a few meters high and prevents the Rhine from flowing into the open Seeztal valley and then through Lake Walen and Lake Zurich into the river Aare. It is located near Sargans.",
+"s": 1.689,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What does the word Seerhein translate to?",
+"arms": {
+"agent-skill": {
+"out": "The word Seerhein translates to \"Lake Rhine\" in English.",
+"s": 1.122,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Where is the eastern canal regulation of the Rhine?",
+"arms": {
+"agent-skill": {
+"out": "The eastern canal regulation of the Rhine is at Fußach.",
+"s": 0.832,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What lake contains part of the Rhine Falls?",
+"arms": {
+"agent-skill": {
+"out": "Lake Constance contains part of the Rhine Falls.",
+"s": 0.7,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)force(?!\\w)|(?<!\\w)friction(?!\\w)|(?<!\\w)gravity(?!\\w)",
+"q": "What force acted on bodies to retard their velocity?",
+"arms": {
+"agent-skill": {
+"out": "The force that acts on bodies to retard their velocity is friction.",
+"s": 0.828,
+"ok": true
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)kinematic(?!\\w)|(?<!\\w)kinematic\\ measurements(?!\\w)",
+"q": "What kind of measurements define accelerlations?",
+"arms": {
+"agent-skill": {
+"out": "Accelerations are measured using the same units as velocity, which are typically meters per second squared (m/s²).",
+"s": 1.747,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)denoted\\ scalar\\ quantities(?!\\w)|(?<!\\w)scalar\\ quantities(?!\\w)",
+"q": "What physical quantities do not have direction?",
+"arms": {
+"agent-skill": {
+"out": "Physical quantities that do not have direction are called scalar quantities. Examples include mass, time, and temperature.",
+"s": 1.406,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)unidirectional(?!\\w)|(?<!\\w)unidirectional\\ force(?!\\w)",
+"q": "What kind of force does not exist under Newton's third law?",
+"arms": {
+"agent-skill": {
+"out": "No force exists under Newton's third law that does not have an equal and opposite reaction force. Every action force has an equal and opposite reaction force.",
+"s": 2.024,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)weightlessness(?!\\w)",
+"q": "What do astronaughts experience while in free-fall?",
+"arms": {
+"agent-skill": {
+"out": "Astronauts experience weightlessness while in free-fall orbit around the Earth.",
+"s": 1.115,
+"ok": true
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)a\\ closed\\ system(?!\\w)|(?<!\\w)a\\ closed\\ system\\ of\\ particles(?!\\w)|(?<!\\w)closed(?!\\w)|(?<!\\w)closed\\ system(?!\\w)|(?<!\\w)closed\\ system\\ of\\ particles(?!\\w)",
+"q": "In what kind of system of particles are there no unbalanced iinternal forces?",
+"arms": {
+"agent-skill": {
+"out": "In a closed system of particles, there are no unbalanced internal forces.",
+"s": 1.055,
+"ok": true
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)The\\ rotational\\ inertia\\ of\\ planet\\ Earth(?!\\w)|(?<!\\w)rotational\\ inertia(?!\\w)|(?<!\\w)rotational\\ inertia\\ of\\ planet(?!\\w)|(?<!\\w)rotational\\ inertia\\ of\\ planet\\ Earth(?!\\w)",
+"q": "What makes day length constant on Earth?",
+"arms": {
+"agent-skill": {
+"out": "The constancy of the length of a day on Earth is due to the inertia of the Earth's rotation, which is governed by Newton's laws of motion, specifically Newton's First Law.",
+"s": 2.433,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)laws\\ of\\ physics(?!\\w)|(?<!\\w)the\\ laws\\ of\\ physics(?!\\w)",
+"q": "What doesn't change from being at rest to movement at a constant velocity?",
+"arms": {
+"agent-skill": {
+"out": "Inertia does not change from being at rest to movement at a constant velocity.",
+"s": 0.85,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)at\\ rest(?!\\w)|(?<!\\w)rest(?!\\w)|(?<!\\w)the\\ vehicle\\ and\\ everything\\ inside\\ of\\ it\\ is\\ at\\ rest:(?!\\w)",
+"q": "What sate are things inside of a moving vehicle as seen by a  person inside the vehicle?",
+"arms": {
+"agent-skill": {
+"out": "The things inside the moving vehicle, as seen by a person inside the vehicle, are at rest.",
+"s": 1.339,
+"ok": true
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)four(?!\\w)",
+"q": "How many elements did Aristotle believe the terrestrial sphere to be made up of?",
+"arms": {
+"agent-skill": {
+"out": "Aristotle believed the terrestrial sphere to be made up of four elements.",
+"s": 0.895,
+"ok": true
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "The second law contradicts what belief?",
+"arms": {
+"agent-skill": {
+"out": "Newton's Second Law contradicts the belief that a net force is required to maintain an object's motion at a constant velocity. According to Newton's Second Law, a force is required to change the velocity of an object, and it states that the acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass. This law implies that a constant velocity motion requires a constant net force, which directly contradicts the Aristotelian belief that a force is needed to maintain motion.",
+"s": 5.305,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Newton's Second Law of Motion states what?",
+"arms": {
+"agent-skill": {
+"out": "Newton's Second Law of Motion states that the acceleration of an object is directly proportional to the net force acting on the object and inversely proportional to the mass of the object. Mathematically, it is expressed as F = ma, where F is the net force, m is the mass of the object, and a is the acceleration.",
+"s": 3.547,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who used the concept of antiquity in the study of stationary and moving objects?",
+"arms": {
+"agent-skill": {
+"out": "Philosophers in antiquity used the concept of force in the study of stationary and moving objects and simple machines.",
+"s": 0.594,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Most of the previous understandings about motion and force were corrected by whom?",
+"arms": {
+"agent-skill": {
+"out": "Most of the previous understandings about motion and force were corrected by Galileo Galilei and Sir Isaac Newton.",
+"s": 0.545,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who provided a discussion on the concept of time as an integral part of Aristotelian cosmology?",
+"arms": {
+"agent-skill": {
+"out": "Aristotle provided a philosophical discussion of the concept of time as an integral part of Aristotelian cosmology.",
+"s": 0.666,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "The conceptual definition of pushes and pulls are offered by what?",
+"arms": {
+"agent-skill": {
+"out": "The conceptual definition of pushes and pulls are offered by Newtonian mechanics.",
+"s": 0.603,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "If an internal force acts on the system, the center of mass will experience what?",
+"arms": {
+"agent-skill": {
+"out": "If an internal force acts on the system, the center of mass will experience an acceleration proportional to the magnitude of the external force divided by the mass of the system.",
+"s": 0.602,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Newton's Third Law asserts the direct proportionality of acceleration to what?",
+"arms": {
+"agent-skill": {
+"out": "Newton's Third Law asserts the direct proportionality of acceleration to force, not to acceleration itself. It states that for every action, there is an equal and opposite reaction.",
+"s": 1.81,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Newton's Fifth Law is the result of applying symmetry to what?",
+"arms": {
+"agent-skill": {
+"out": "Newton's Fifth Law is not mentioned in the provided material. The material discusses Newton's First, Second, and Third Laws, but does not include a Fifth Law. Newton's laws are about the fundamental principles of motion and force, and symmetry is not a concept associated with Newton's laws.",
+"s": 3.536,
+"ok": true
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Deceleration can be described through what?",
+"arms": {
+"agent-skill": {
+"out": "Deceleration can be described through the application of a force in the opposite direction of motion, which results in a change in velocity and acceleration. According to Newton's Second Law, a force causes an acceleration, so deceleration is a form of acceleration but in the opposite direction.",
+"s": 3.086,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)between\\ 1945\\ and\\ 1970(?!\\w)",
+"q": "When was the heyday of secular Arab nationalism?",
+"arms": {
+"agent-skill": {
+"out": "The heyday of secular Arab nationalism was a short-lived era between 1945 and 1970.",
+"s": 1.03,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Sayyid\\ Abul\\ Ala\\ Maududi(?!\\w)",
+"q": "Who was an important early figure in the Islamic revival in India?",
+"arms": {
+"agent-skill": {
+"out": "Sayyid Abul Ala Maududi was an important early figure in the Islamic revival in India.",
+"s": 0.621,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)sharia(?!\\w)|(?<!\\w)sharia\\ rather\\ than\\ the\\ building\\ of\\ Islamic\\ institutions,(?!\\w)",
+"q": "What did the Salafi movement put emphasis on?",
+"arms": {
+"agent-skill": {
+"out": "The Salafi movement put emphasis on \"sharia rather than the building of Islamic institutions,\" and rejection of Shia Islam.",
+"s": 0.614,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Islam(?!\\w)",
+"q": "What do supporters of Islamism believe their views reflect?",
+"arms": {
+"agent-skill": {
+"out": "Islamists believe their views reflect Islam, while the contrary idea that Islam is, or can be, apolitical is an error.",
+"s": 0.706,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)rhetoric(?!\\w)",
+"q": "What are incompetent government's commitment to social justice limited to?",
+"arms": {
+"agent-skill": {
+"out": "Incompetent, inefficient, or neglectful governments' commitment to social justice is limited to rhetoric, as the question does not provide a specific source to quote.",
+"s": 1.68,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)peace(?!\\w)",
+"q": "What relationship with Israel is Sadat for?",
+"arms": {
+"agent-skill": {
+"out": "Sadat's relationship with Israel was complex. Initially, he released Islamists from prison and welcomed exiles in exchange for political support against leftists. However, this agreement broke down in 1975. Sadat later signed the Camp David Accords with Israel, leading to Egypt's normalization of relations with Israel in 1979.",
+"s": 3.277,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)considerable\\ impact(?!\\w)|(?<!\\w)experience,\\ ideology,\\ and\\ weapons(?!\\w)",
+"q": "What did the non-Afghan veterans returning home have in addition to their prestige?",
+"arms": {
+"agent-skill": {
+"out": "The non-Afghan veterans returning home with their prestige, \"experience, ideology, and weapons\" had also brought with them the ideology of Islamism, which had a significant impact on the political landscape.",
+"s": 1.852,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)making\\ peace\\ with\\ Israel(?!\\w)|(?<!\\w)political\\ support(?!\\w)",
+"q": "What was Sadat seeking by releasing Islamists from prison?",
+"arms": {
+"agent-skill": {
+"out": "Egyptian President Anwar Sadat released Islamists from prison and welcomed home exiles in exchange for political support in his struggle against leftists.",
+"s": 0.736,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)The\\ Reconstruction\\ of\\ Religious\\ Thought\\ in\\ Islam(?!\\w)",
+"q": "What book was Iqbal's seven English lectures published as?",
+"arms": {
+"agent-skill": {
+"out": "Iqbal's seven English lectures were published as a book titled \"The Reconstruction of Religious Thought in Islam.\"",
+"s": 1.109,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)nationalist\\ differences(?!\\w)",
+"q": "When Iqbal promoted ideas of greater Islamic political unity, what did he encourage ending?",
+"arms": {
+"agent-skill": {
+"out": "Iqbal encouraged the shedding of nationalist differences to promote greater Islamic political unity, and he did not specify ending any particular political entity.",
+"s": 1.554,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What was Sadat not seeking by releasing Islamists from prison?",
+"arms": {
+"agent-skill": {
+"out": "Sadat was not seeking to release Islamists from prison to oppose the leftists in his struggle against them.",
+"s": 1.447,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When Iqbal promoted ideas of greater Islamic political unity, what did he discourage ending?",
+"arms": {
+"agent-skill": {
+"out": "Iqbal discouraged ending nationalist differences when promoting ideas of greater Islamic political unity.",
+"s": 1.18,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who did the US refuse aid to, to fight against the Soviet Union?",
+"arms": {
+"agent-skill": {
+"out": "The US spent billions of dollars to aid the mujahideen Muslim Afghanistan enemies of the Soviet Union, and not to fight against the Soviet Union. The US supported the mujahideen to fight against the Soviet occupation of Afghanistan.",
+"s": 1.449,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What does Salafism in its harshest form discourage its followers to view the religion of others with?",
+"arms": {
+"agent-skill": {
+"out": "Salafism in its harshest form discourages its followers to view the religion of others with hatred and to consider them infidels.",
+"s": 1.255,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "The Muslim Brotherhood's competence does not compare against what type of local governments?",
+"arms": {
+"agent-skill": {
+"out": "The Muslim Brotherhood's competence does not compare against incompetent, inefficient, or neglectful governments whose commitment to social justice is limited to rhetoric.",
+"s": 0.556,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What goal does Islamism not have when it comes to society and government?",
+"arms": {
+"agent-skill": {
+"out": "Islamism does not have the goal of rejecting democracy, as it favors the reordering of government and society in accordance with the Shari'a.",
+"s": 1.265,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What don't progressive moderates of Islam seek to separate?",
+"arms": {
+"agent-skill": {
+"out": "The progressive moderates of Islam seek to separate religion from politics.",
+"s": 0.67,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What does a writer for the International Crisis Group think the concept of political Islam is not a creation of?",
+"arms": {
+"agent-skill": {
+"out": "A writer for the International Crisis Group thinks the concept of political Islam is not a creation of Americans to explain the Iranian Islamic Revolution and apolitical Islam was a historical fluke of the \"short-lived era of the heyday of secular Arab nationalism between 1945 and 1970.\"",
+"s": 0.913,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who is the President of Afghanistan?",
+"arms": {
+"agent-skill": {
+"out": "The information provided does not include the current President of Afghanistan.",
+"s": 1.01,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the goal of non-Islamist groups like Hezbollah and Hamas?",
+"arms": {
+"agent-skill": {
+"out": "Non-Islamist groups like Hezbollah and Hamas participate in democratic and political processes as well as armed attacks, seeking to abolish the state of Israel.",
+"s": 0.913,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Sonderungsverbot(?!\\w)",
+"q": "What is the German term for segregating students based on their parents' wealth?",
+"arms": {
+"agent-skill": {
+"out": "The term for segregating students based on their parents' wealth in German is \"Sonderungsverbot\".",
+"s": 1.069,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)scoil\\ phríobháideach(?!\\w)",
+"q": "What is the Irish term for private schools?",
+"arms": {
+"agent-skill": {
+"out": "The Irish term for private schools is \"scoil phríobháideach\".",
+"s": 0.961,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)a\\ certain\\ number\\ of\\ teacher's\\ salaries\\ are\\ paid\\ by\\ the\\ State(?!\\w)|(?<!\\w)certain\\ number\\ of\\ teacher's\\ salaries\\ are\\ paid\\ by\\ the\\ State(?!\\w)|(?<!\\w)teacher's\\ salaries\\ are\\ paid\\ by\\ the\\ State(?!\\w)",
+"q": "How do private schools in Ireland differ from most?",
+"arms": {
+"agent-skill": {
+"out": "Private schools in Ireland differ from most private schools in that a certain number of teachers' salaries are paid by the State, but additional teachers can be hired at the school's expense through fees paid by students. Additionally, private schools in Ireland must still meet certain educational standards, such as the Junior Certificate and Leaving Certificate, which are state requirements.",
+"s": 3.51,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)secondary\\ or\\ post\\-secondary(?!\\w)|(?<!\\w)vocational(?!\\w)|(?<!\\w)vocational\\ schools(?!\\w)",
+"q": "What types of schools are most ergänzungsschulen?",
+"arms": {
+"agent-skill": {
+"out": "Ergänzungsschulen are secondary or post-secondary (non-tertiary) schools that offer a type of education not available at public schools. They are often vocational schools.",
+"s": 1.179,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)expulsion(?!\\w)|(?<!\\w)offer\\ a\\ higher\\ quality\\ of\\ education(?!\\w)",
+"q": "What power is available to Australian private schools but generally not present in public schools?",
+"arms": {
+"agent-skill": {
+"out": "The power of expulsion is available to private schools in Australia but is not readily available to government schools.",
+"s": 1.253,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)€25,000(?!\\w)|(?<!\\w)€25,000\\ per\\ year(?!\\w)",
+"q": "What might the fees to attend an Irish boarding school rise to?",
+"arms": {
+"agent-skill": {
+"out": "The fees to attend an Irish boarding school might rise up to €25,000 per year.",
+"s": 0.768,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)peer\\ tuitions(?!\\w)|(?<!\\w)peer\\ tuitions\\ and\\ the\\ school's\\ financial\\ endowment(?!\\w)",
+"q": "Along with location, endowment and the willingness of parents to pay, what factor influences private school tuition?",
+"arms": {
+"agent-skill": {
+"out": "Tuition at private secondary schools varies from school to school and depends on many factors, including the location of the school, the willingness of parents to pay, peer tuitions and the school's financial endowment.",
+"s": 0.673,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)0\\.5(?!\\w)|(?<!\\w)0\\.5%(?!\\w)|(?<!\\w)6\\.1(?!\\w)",
+"q": "In 1992, what percentage of East German students attended private schools?",
+"arms": {
+"agent-skill": {
+"out": "In 1992, in the former East Germany, 0.5% of students attended private schools.",
+"s": 1.186,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)very\\ low(?!\\w)|(?<!\\w)very\\ low\\ tuition\\ fees(?!\\w)",
+"q": "How does the level of tuition in German private schools compare to private schools in other Western European countries?",
+"arms": {
+"agent-skill": {
+"out": "The level of tuition in German private schools is generally lower compared to private schools in other Western European countries. German private schools often have very low tuition fees or offer scholarships, which is not common in many other European private schools.",
+"s": 2.086,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)\\$45,000(?!\\w)|(?<!\\w)more\\ than\\ \\$45,000(?!\\w)",
+"q": "What is the yearly cost of some notable prep schools in New England?",
+"arms": {
+"agent-skill": {
+"out": "Annual tuition fees at K-12 schools range from nothing at so called 'tuition-free' schools to more than $45,000 at several New England preparatory schools.",
+"s": 0.748,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How are public schools funded?",
+"arms": {
+"agent-skill": {
+"out": "Public schools are funded through mandatory taxation through public (government) funding.",
+"s": 0.852,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What method do Muslim run schools use in their curriculum?",
+"arms": {
+"agent-skill": {
+"out": "Private schools in India, including those run by Muslims, are not specifically described in the material as using a particular method in their curriculum. The material does not provide details about the curriculum methods used by Muslim-run schools in India.",
+"s": 2.749,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What percentage of students in Grundgesetz attended private schools in 2008?",
+"arms": {
+"agent-skill": {
+"out": "The percentage of students in Germany's Grundgesetz (primary and secondary education) that attended private schools in 2008 was 7.8%.",
+"s": 1.63,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What denomination insists that students must also be a member of the founding church?",
+"arms": {
+"agent-skill": {
+"out": "Religiously affiliated and denominational schools that use the denomination as more of a general label to describe the founders' belief, while still maintaining a fine distinction between academics and religion, do not insist that students must also be a member of the founding church. They teach religious education together with the usual academic subjects without requiring religious membership.",
+"s": 1.938,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the term private school restricted to in the US?",
+"arms": {
+"agent-skill": {
+"out": "The term 'private school' is generally restricted to primary and secondary educational levels in the United States.",
+"s": 1.146,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the tuititon used for at military academies?",
+"arms": {
+"agent-skill": {
+"out": "Tuition at military academies is used to pay higher salaries for the best teachers and also to provide enriched learning environments, including a low student to teacher ratio, small class sizes and services, such as libraries, science laboratories and computers.",
+"s": 0.918,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "For what certificate does the legislature conduct examinations?",
+"arms": {
+"agent-skill": {
+"out": "The legislature conducts examinations for school leaving certificates.",
+"s": 0.66,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What three churches have colleges in Sydney?",
+"arms": {
+"agent-skill": {
+"out": "St Aloysius' College, St Joseph's College, and Loreto Kirribilli are three religiously affiliated colleges in Sydney.",
+"s": 1.397,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What term does the UK, Australia and Canada always use when referring to universities?",
+"arms": {
+"agent-skill": {
+"out": "The term \"private school\" is generally restricted to primary and secondary educational levels in the UK, Australia, and Canada; it is almost never used of universities and other tertiary institutions.",
+"s": 1.332,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "In what article does it give Gleichschaltung the right to create private schools?",
+"arms": {
+"agent-skill": {
+"out": "The right to create private schools in Germany is given in Article 7, Paragraph 4 of the Grundgesetz.",
+"s": 0.728,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Baillie\\-PSW(?!\\w)|(?<!\\w)Baillie\\-PSW,(?!\\w)",
+"q": "What is the name of one impressive continuation of the Fermat primality test?",
+"arms": {
+"agent-skill": {
+"out": "One impressive continuation of the Fermat primality test is the Baillie-PSW test.",
+"s": 0.912,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)itself(?!\\w)",
+"q": "What is the only divisor besides 1 that a prime number can have?",
+"arms": {
+"agent-skill": {
+"out": "A prime number can have only two divisors: 1 and itself.",
+"s": 1.259,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)primality(?!\\w)",
+"q": "What is the name of the property that designates a number as being prime or not?",
+"arms": {
+"agent-skill": {
+"out": "The property that designates a number as being prime or not is called primality.",
+"s": 0.792,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Miller\\-Rabin(?!\\w)|(?<!\\w)Solovay\\-Strassen\\ tests(?!\\w)",
+"q": "What is the name of another compelling continuation of the Fermat primality test?",
+"arms": {
+"agent-skill": {
+"out": "The name of another compelling continuation of the Fermat primality test is the Baillie-PSW test.",
+"s": 0.915,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)10,006,721(?!\\w)|(?<!\\w)primes\\ up\\ to\\ 10,006,721(?!\\w)",
+"q": "How many primes were included in Derrick Norman Lehmer's list of prime numbers?",
+"arms": {
+"agent-skill": {
+"out": "Derrick Norman Lehmer's list of primes up to 10,006,721 included 10,006,721 primes.",
+"s": 1.019,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Euclid's\\ Elements(?!\\w)",
+"q": "What work from around 300 BC has significant theorems about prime numbers?",
+"arms": {
+"agent-skill": {
+"out": "Euclid's Elements, around 300 BC, contains important theorems about prime numbers, including the infinitude of primes and the fundamental theorem of arithmetic.",
+"s": 1.206,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)1(?!\\w)|(?<!\\w)eliminate\\ all\\ multiples\\ of\\ 1(?!\\w)|(?<!\\w)eliminate\\ all\\ multiples\\ of\\ 1\\ \\(that\\ is,\\ all\\ other\\ numbers\\)\\ and\\ produce\\ as\\ output\\ only\\ the\\ single\\ number\\ 1\\.(?!\\w)|(?<!\\w)only\\ the\\ single\\ number\\ 1(?!\\w)",
+"q": "If 1 were to be considered as prime what would the sieve of Eratosthenes yield for all other numbers?",
+"arms": {
+"agent-skill": {
+"out": "If 1 were considered a prime number, the sieve of Eratosthenes would not work correctly. The sieve of Eratosthenes is designed to find all primes by iteratively marking the multiples of each prime starting from 2. If 1 were included as a prime, it would be marked, and all its multiples (which include 2, 3, 4, 5, etc.) would be removed. This would result in the removal of all other numbers, leaving only 1 as the output, which contradicts the purpose of the sieve.",
+"s": 5.555,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Carmichael(?!\\w)|(?<!\\w)Carmichael\\ numbers(?!\\w)|(?<!\\w)composite\\ numbers\\ \\(the\\ Carmichael\\ numbers\\)(?!\\w)",
+"q": "What type of numbers demonstrate a flaw with the Fermat primality test?",
+"arms": {
+"agent-skill": {
+"out": "Carmichael numbers demonstrate a flaw with the Fermat primality test. These numbers are composite but satisfy Fermat's little theorem for all bases that are relatively prime to the number, which makes them pass the test even though they are not prime.",
+"s": 2.546,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)compute\\ primes(?!\\w)",
+"q": "What does the Sieve of Eratosthenes do?",
+"arms": {
+"agent-skill": {
+"out": "The Sieve of Eratosthenes is a method to find all prime numbers up to a specified integer. It works by iteratively marking the multiples of each prime number starting from 2, beginning with the first prime number. The numbers which remain unmarked at the end of the process are the prime numbers.",
+"s": 3.465,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)two(?!\\w)|(?<!\\w)two\\ main\\ classes(?!\\w)",
+"q": "How many modern types of primality tests for general numbers n are there?",
+"arms": {
+"agent-skill": {
+"out": "There are two main classes of modern primality tests for general numbers n: probabilistic (or \"Monte Carlo\") and deterministic algorithms.",
+"s": 1.142,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What type of behavior in chosens is it possible to determine?",
+"arms": {
+"agent-skill": {
+"out": "The information provided does not contain details about determining behaviors in chosen subjects. It focuses on prime numbers and primality testing methods. For questions related to human behavior or psychology, a different skill would be needed.",
+"s": 2.817,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the name of the supposition that any number larger than 1 can be represented as the sum of two primes?",
+"arms": {
+"agent-skill": {
+"out": "Goldbach's conjecture is the supposition that any even integer greater than 2 can be expressed as the sum of two primes.",
+"s": 0.965,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the name of one algorithm useful for conveniently testing the primality of decimal digits?",
+"arms": {
+"agent-skill": {
+"out": "One algorithm useful for conveniently testing the primality of decimal digits is the Miller-Rabin primality test.",
+"s": 0.98,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What does the Sieve of Euclid do?",
+"arms": {
+"agent-skill": {
+"out": "The Sieve of Euclid is not a method used to find prime numbers; it seems there might be some confusion with the Sieve of Eratosthenes, which is a well-known method for finding prime numbers. The Sieve of Eratosthenes works by iteratively marking the multiples of each prime number starting from 2, leaving the unmarked numbers as primes.",
+"s": 3.904,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What can any number larger than 6 can be represented as?",
+"arms": {
+"agent-skill": {
+"out": "Any number larger than 6 can be represented as a product of primes, except for the possibility that it might also include the number 1, which is not considered a prime number.",
+"s": 1.949,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What must the integer m be greater than or equal to when performing trial division?",
+"arms": {
+"agent-skill": {
+"out": "When performing trial division to check the primality of a given integer n, m must be greater than or equal to 2 and less than or equal to the square root of n.",
+"s": 1.338,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "If 15 were to be considered as prime what would the sieve of Eratosthenes yield for all other numbers?",
+"arms": {
+"agent-skill": {
+"out": "If 1 were considered a prime number, the sieve of Eratosthenes would not work correctly. The sieve of Eratosthenes is designed to find all primes by iteratively marking the multiples of each prime starting from 2. If 1 were considered prime, it would be marked, and all its multiples (which include all other numbers) would also be marked, leaving no numbers unmarked. Therefore, the sieve of Eratosthenes would not produce any numbers other than 1 itself, as it would eliminate all other numbers.",
+"s": 4.967,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Besides the analytic property of Goldbach's conjecture, what other property of Goldbach's conjecture does number theory focus on?",
+"arms": {
+"agent-skill": {
+"out": "Number theory does not focus on a specific property of Goldbach's conjecture beyond the conjecture itself. Goldbach's conjecture is about every even integer greater than 2 being expressible as the sum of two primes. Number theory focuses on the general properties and patterns of numbers, but it does not delve into the specific conjectures unless they are part of the broader study of number theory.",
+"s": 4.051,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Of what form do Euler numbers take?",
+"arms": {
+"agent-skill": {
+"out": "Euler numbers do not take a specific form as described in the material. The material discusses Mersenne numbers, which are of the form \\(2^p - 1\\), where \\(p\\) is a prime number. There is no mention of Euler numbers in the given material.",
+"s": 3.515,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When using a probalistic primality, how is the probability that the number is composite expressed mathematically?",
+"arms": {
+"agent-skill": {
+"out": "The probability that a number is composite when using a probabilistic primality test, such as the Fermat primality test, can be expressed mathematically as follows:\n\nIf the test fails (i.e., nb (mod b) does not satisfy the Fermat identity for a random n), then the probability that the number is composite is at least 1/(1-p), where p is the probability that a random number passes the test. For example, if the test passes 99% of the time for composite numbers, then p = 0.99, and the probability that a composite number is identified as such is at least 1/(1-0.99) = 1/0.01 = 100%.",
+"s": 6.887,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Shiphrah\\ and\\ Puah(?!\\w)",
+"q": "What two women were defying the pharaoh in the story from the book of Exodus?",
+"arms": {
+"agent-skill": {
+"out": "Shiphrah and Puah were the two women who were defying the pharaoh in the story from the book of Exodus.",
+"s": 1.038,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)voluminous(?!\\w)|(?<!\\w)voluminous\\ literature(?!\\w)",
+"q": "How much literature has been written regarding civil disobedience?",
+"arms": {
+"agent-skill": {
+"out": "It has been argued that the term \"civil disobedience\" has always suffered from ambiguity and in modern times, become utterly debased. Marshall Cohen notes, \"It has been used to describe everything from bringing a test-case in the federal courts to taking aim at a federal official. Indeed, for Vice President Agnew it has become a code-word describing the activities of muggers, arsonists, draft evaders, campaign hecklers, campus militants, anti-war demonstrators, juvenile delinquents and political assassins.\" It is difficult to quantify the total amount of literature written about civil disobedience, but it is vast and continues to grow.",
+"s": 2.158,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)She\\ gives\\ a\\ stirring\\ speech(?!\\w)|(?<!\\w)She\\ gives\\ a\\ stirring\\ speech\\ in\\ which\\ she\\ tells\\ him\\ that\\ she\\ must\\ obey\\ her\\ conscience\\ rather\\ than\\ human\\ law(?!\\w)|(?<!\\w)a\\ stirring\\ speech(?!\\w)|(?<!\\w)obey\\ her\\ conscience\\ rather\\ than\\ human\\ law(?!\\w)",
+"q": "How was the civil disobedience shown in Antigone?",
+"arms": {
+"agent-skill": {
+"out": "In Antigone, civil disobedience is shown through Antigone's defiance against King Creon's decree, which forbids her to bury her brother Polynices. Despite the threat of death, Antigone defies Creon's law, asserting that she must obey her conscience rather than human law.",
+"s": 2.964,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Civil\\ disobedience(?!\\w)",
+"q": "What is it called when people in society rebel against laws they think are unfair?",
+"arms": {
+"agent-skill": {
+"out": "It is called civil disobedience.",
+"s": 0.751,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)a\\ maze\\ of\\ semantical\\ problems\\ and\\ grammatical\\ niceties(?!\\w)|(?<!\\w)impossible(?!\\w)",
+"q": "Le Grande also wrote that defining the term civil disobedience so difficult it could be described as?",
+"arms": {
+"agent-skill": {
+"out": "Le Grande also wrote that defining the term civil disobedience is so difficult it could be described as a \"maze of semantical problems and grammatical niceties.\"",
+"s": 0.999,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)German\\ citizens\\ when\\ Hitler's\\ secret\\ police\\ demanded\\ to\\ know\\ if\\ they\\ were\\ hiding\\ a\\ Jew\\ in\\ their\\ house(?!\\w)|(?<!\\w)the\\ dilemma\\ faced\\ by\\ German\\ citizens(?!\\w)|(?<!\\w)the\\ dilemma\\ faced\\ by\\ German\\ citizens\\ when\\ Hitler's\\ secret\\ police\\ demanded\\ to\\ know\\ if\\ they\\ were\\ hiding\\ a\\ Jew\\ in\\ their\\ house(?!\\w)",
+"q": "What dilemma is a good example of moral civil disobedience?",
+"arms": {
+"agent-skill": {
+"out": "A good example of moral civil disobedience, as described, is the dilemma faced by German citizens when Hitler's secret police demanded to know if they were hiding a Jew in their house. This scenario illustrates the moral conflict between the duty to protect a fellow human, even if that person is of a different religion, and the legal obligation to comply with the demands of a government that is actively persecuting that religion.",
+"s": 3.567,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Brownlee(?!\\w)",
+"q": "Who claims that public companies can also be part of civil disobedience?",
+"arms": {
+"agent-skill": {
+"out": "Some theories of civil disobedience hold that civil disobedience is only justified against governmental entities, but there is a debate that suggests it can also be justified against non-governmental agencies such as trade unions, banks, and private universities, if it reflects a larger challenge to the legal system that permits those decisions to be taken. However, the specific claim that public companies can also be part of civil disobedience is not explicitly stated in the provided material.",
+"s": 2.943,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)civil\\ disobedience\\ is\\ only\\ justified\\ against\\ governmental\\ entities(?!\\w)|(?<!\\w)civil\\ disobedience\\ is\\ only\\ justified\\ against\\ governmental\\ entities\\.(?!\\w)|(?<!\\w)only\\ justified\\ against\\ governmental\\ entities(?!\\w)|(?<!\\w)that\\ civil\\ disobedience\\ is\\ only\\ justified\\ against\\ governmental\\ entities(?!\\w)",
+"q": "What do some theories claim about civil disobedience?",
+"arms": {
+"agent-skill": {
+"out": "Some theories argue that civil disobedience is only justified against governmental entities, while others hold that it can be justified against non-governmental agencies if it reflects a larger challenge to the legal system.",
+"s": 1.843,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Ferenc\\ Deák(?!\\w)",
+"q": "The Hungarians performed this civil disobedience under the direction of what person?",
+"arms": {
+"agent-skill": {
+"out": "The Hungarians under Ferenc Deák directed revolutionary civil disobedience against the Austrian government.",
+"s": 0.515,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)after\\ the\\ end\\ of\\ the\\ Mexican\\ War(?!\\w)|(?<!\\w)after\\ the\\ end\\ of\\ the\\ Mexican\\ War\\.(?!\\w)|(?<!\\w)end\\ of\\ the\\ Mexican\\ War(?!\\w)",
+"q": "When was Thoreau's essay published?",
+"arms": {
+"agent-skill": {
+"out": "Thoreau's essay \"Civil Disobedience\" was published in 1849.",
+"s": 1.389,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What was the government the final judge of?",
+"arms": {
+"agent-skill": {
+"out": "The government, in the context of civil disobedience, is the final judge of what constitutes right and wrong, as per Thoreau's political philosophy. According to Thoreau, the individual is the final judge of right and wrong, and when the government acts unjustly, it is the individual's duty to resist it.",
+"s": 3.316,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What dilemma is a good example of perjury?",
+"arms": {
+"agent-skill": {
+"out": "The example of a dilemma faced by German citizens when faced with Hitler's secret police, who demanded to know if they were hiding a Jew in their house, is a good example of a situation where a lawyer might consider fabricating evidence or committing perjury as a means to help a client overcome legal obstacles to securing their natural rights.",
+"s": 2.546,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is one thing that rebellion must have in Black's Law Dictionary?",
+"arms": {
+"agent-skill": {
+"out": "According to Black's Law Dictionary, one thing that rebellion must have is non-violence.",
+"s": 1.109,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Why does Sophocles defy Creon in the play?",
+"arms": {
+"agent-skill": {
+"out": "In Sophocles' play Antigone, Antigone defies Creon because she believes that it is her duty to give her brother Polynices a proper burial, even though it is against Creon's decree that no one is to bury Polynices. She tells Creon that she must obey her conscience rather than human law.",
+"s": 3.053,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who's will may elite politicians follow according to the government?",
+"arms": {
+"agent-skill": {
+"out": "According to Thoreau's political philosophy, elite politicians may follow the will of the majority, but this does not necessarily make it right. Thoreau argues that even a good form of government can be \"liable to be abused and perverted\" by the majority.",
+"s": 2.731,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What would Henry David Thoreau quote to audiences in India?",
+"arms": {
+"agent-skill": {
+"out": "Henry David Thoreau would quote Shelley's \"The Mask of Anarchy\" to audiences in India, as it is known that Gandhi would often quote Shelley's nonviolence in protest and political action, and Gandhi was partially influenced by Shelley's nonviolence.",
+"s": 1.963,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What was the taxman's political philosophy?",
+"arms": {
+"agent-skill": {
+"out": "The taxman who arrested Thoreau, according to the information provided, rose to higher political office but did not have Thoreau's political philosophy. Thoreau's political philosophy was that the individual is the final judge of right and wrong, and that civil disobedience is justified when laws are judged as wrong by an individual conscience.",
+"s": 3.206,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When is civil disobedience justified against certain groups according to trade unions?",
+"arms": {
+"agent-skill": {
+"out": "Civil disobedience against non-governmental agencies such as trade unions is not typically justified according to Thoreau's and Gandhi's principles of civil disobedience.",
+"s": 1.601,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What did tax collectors try to prevent from being installed in the Temple?",
+"arms": {
+"agent-skill": {
+"out": "Tax collectors tried to prevent the installation of pagan images in the Temple in Jerusalem.",
+"s": 0.798,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "In what other way can disobedience be applied to international organizations and governments?",
+"arms": {
+"agent-skill": {
+"out": "Some theories argue that civil disobedience can be justified against international organizations and foreign governments if it reflects a larger challenge to the legal system that permits those decisions to be taken, according to Brownlee's perspective.",
+"s": 1.761,
+"ok": false
+}
+}
+}
+]

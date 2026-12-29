@@ -1,0 +1,1962 @@
+[
+{
+"shop": "museum",
+"lang": "en",
+"kind": "facts",
+"gold": "1768",
+"q": "How old is the oldest piece?",
+"arms": {
+"agent-skill": {
+"out": "The oldest piece is from 1768. No, the age of the oldest piece is 245 years.",
+"s": 1.404,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b3\\b",
+"q": "What does the audio guide cost?",
+"arms": {
+"agent-skill": {
+"out": "The audio guide costs 3 dollars.",
+"s": 0.388,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "facts",
+"gold": "thursday",
+"q": "When is the tower clock wound?",
+"arms": {
+"agent-skill": {
+"out": "The great tower clock is wound by hand every Thursday morning.",
+"s": 0.307,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "facts",
+"gold": "\\bfour\\b|\\b4\\b",
+"q": "In how many languages is the audio guide?",
+"arms": {
+"agent-skill": {
+"out": "The audio guide is available in four languages.",
+"s": 0.44,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is the museum open on Friday at 8 pm?",
+"arms": {
+"agent-skill": {
+"out": "No, the museum closes at 9 pm on Fridays, and the last visitors are let in 40 minutes before closing.",
+"s": 1.025,
+"ok": false
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Could a guided tour take 16 people?",
+"arms": {
+"agent-skill": {
+"out": "Yes, a guided tour can take up to 18 people, so it could indeed take 16 people.",
+"s": 1.209,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Does a 9 year old get in free?",
+"arms": {
+"agent-skill": {
+"out": "Yes, a child under 12 gets in free.",
+"s": 0.676,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is the museum open on Monday at 11 am?",
+"arms": {
+"agent-skill": {
+"out": "No, the museum is open from Tuesday to Sunday, 10 am to 5 pm. It is not open on Monday.",
+"s": 0.734,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Could a guided tour take 25 people?",
+"arms": {
+"agent-skill": {
+"out": "No, a guided tour at the Harbour Clock Museum takes at most 18 people.",
+"s": 0.847,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is the museum open on Wednesday at 6 pm?",
+"arms": {
+"agent-skill": {
+"out": "No, the museum is closed on Wednesday, and it closes at 5 pm on other weekdays.",
+"s": 1.2,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who is the director of the museum?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not mention the director of the museum.",
+"s": 0.542,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a cafe inside?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not say anything about a cafe inside the museum.",
+"s": 0.777,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I take photos with flash?",
+"arms": {
+"agent-skill": {
+"out": "No, it does not say whether flash photography is allowed.",
+"s": 0.648,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Where can I leave my coat?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not mention where visitors can leave their coats.",
+"s": 0.761,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "facts",
+"gold": "snap unlock",
+"q": "Which command frees a locked vault?",
+"arms": {
+"agent-skill": {
+"out": "Yes, the command that frees a locked vault is snap unlock.",
+"s": 0.722,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "facts",
+"gold": "lock",
+"q": "What does error 17 mean?",
+"arms": {
+"agent-skill": {
+"out": "Error 17 means that the vault is locked by another process. Run snap unlock to free it.",
+"s": 0.257,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "facts",
+"gold": "zstd",
+"q": "Which compression is used?",
+"arms": {
+"agent-skill": {
+"out": "Snapshots are compressed with zstd.",
+"s": 0.256,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "facts",
+"gold": "force",
+"q": "How do I overwrite files that already exist?",
+"arms": {
+"agent-skill": {
+"out": "Yes, to overwrite files that already exist, you need to use the option --force.",
+"s": 0.832,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I store a file of 30 gigabytes?",
+"arms": {
+"agent-skill": {
+"out": "Yes, a single file may be at most 40 gigabytes, so you can store a file of 30 gigabytes.",
+"s": 0.779,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Will a snapshot still be there after 20 days?",
+"arms": {
+"agent-skill": {
+"out": "Yes, a snapshot will still be there after 20 days because snapshots are kept for 45 days and not deleted until then.",
+"s": 1.018,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Do 150 snapshots fit in one vault?",
+"arms": {
+"agent-skill": {
+"out": "No, the material states that up to 200 snapshots fit in one vault, not 150.",
+"s": 0.907,
+"ok": false
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I store a file of 55 gigabytes?",
+"arms": {
+"agent-skill": {
+"out": "No, a single file may be at most 40 gigabytes according to the material.",
+"s": 0.678,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Will an unlabelled snapshot still be there after 60 days?",
+"arms": {
+"agent-skill": {
+"out": "No, an unlabelled snapshot will be deleted after 45 days, and no more than 200 snapshots can be stored in one vault, so if all unlabelled snapshots are deleted within 45 days, there won't be any unlabelled snapshots left after 60 days.",
+"s": 2.791,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Do 260 snapshots fit in one vault?",
+"arms": {
+"agent-skill": {
+"out": "No, the material states that up to 200 snapshots fit in one vault, not 260.",
+"s": 0.984,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can snapshots be encrypted?",
+"arms": {
+"agent-skill": {
+"out": "No, it does not say.",
+"s": 0.363,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Does it run on a Mac?",
+"arms": {
+"agent-skill": {
+"out": "No, the information provided does not mention any compatibility with Mac.",
+"s": 0.82,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How do I schedule a nightly snapshot?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not say how to schedule a nightly snapshot.",
+"s": 0.668,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who wrote Snapvault?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not say who wrote Snapvault.",
+"s": 0.609,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "facts",
+"gold": "cellar",
+"q": "Where do bicycles go?",
+"arms": {
+"agent-skill": {
+"out": "Guests and bikes section: Bicycles belong in the cellar, not in the stairwell.",
+"s": 0.554,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "facts",
+"gold": "caretaker",
+"q": "Who sells the laundry tokens?",
+"arms": {
+"agent-skill": {
+"out": "The caretaker sells the laundry tokens.",
+"s": 0.375,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "facts",
+"gold": "permission",
+"q": "What do I need to keep a dog?",
+"arms": {
+"agent-skill": {
+"out": "Dogs need written permission from the owners' board to be kept in each flat.",
+"s": 0.717,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b2\\b|\\btwo\\b",
+"q": "How many tokens does a wash take?",
+"arms": {
+"agent-skill": {
+"out": "A wash costs 2 tokens.",
+"s": 0.308,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can my sister stay for 10 nights?",
+"arms": {
+"agent-skill": {
+"out": "No, guests may stay up to 14 nights in a row, not 10.",
+"s": 0.744,
+"ok": false
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is drilling allowed on Tuesday at 3 pm?",
+"arms": {
+"agent-skill": {
+"out": "No, drilling is only allowed on weekdays between 9 am and 5 pm, and 3 pm is not within that time frame.",
+"s": 1.019,
+"ok": false
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is 11 pm within the quiet hours?",
+"arms": {
+"agent-skill": {
+"out": "No, 11 pm is not within the quiet hours, which are from 10 pm to 7 am.",
+"s": 0.8,
+"ok": false
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can my sister stay for 21 nights?",
+"arms": {
+"agent-skill": {
+"out": "No, your sister cannot stay for 21 nights as guests are only allowed to stay up to 14 nights in a row.",
+"s": 0.964,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is drilling allowed on Saturday at 11 am?",
+"arms": {
+"agent-skill": {
+"out": "No, drilling is only allowed on weekdays between 9 am and 5 pm, not on Saturday at 11 am.",
+"s": 0.685,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Are 4 cats allowed in one flat?",
+"arms": {
+"agent-skill": {
+"out": "No, each flat may keep no more than 2 cats.",
+"s": 0.375,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How do I report a broken lift?",
+"arms": {
+"agent-skill": {
+"out": "It does not say",
+"s": 0.25,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is smoking allowed on the balcony?",
+"arms": {
+"agent-skill": {
+"out": "No, it does not say.",
+"s": 0.364,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the rent of a flat?",
+"arms": {
+"agent-skill": {
+"out": "The material does not say anything about the rent of a flat.",
+"s": 0.61,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When is the rubbish collected?",
+"arms": {
+"agent-skill": {
+"out": "It does not say",
+"s": 0.25,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b10\\b",
+"q": "How much salt goes into the dough?",
+"arms": {
+"agent-skill": {
+"out": "The dough requires 10 grams of salt.",
+"s": 0.381,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "facts",
+"gold": "rye",
+"q": "What flour feeds the starter?",
+"arms": {
+"agent-skill": {
+"out": "The starter is fed with 50 grams of rye flour and 50 grams of water every 12 hours.",
+"s": 0.433,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "facts",
+"gold": "\\bfour\\b|\\b4\\b",
+"q": "How many times is the dough folded?",
+"arms": {
+"agent-skill": {
+"out": "The dough is folded four times.",
+"s": 0.489,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "facts",
+"gold": "linen",
+"q": "What should I keep the bread in?",
+"arms": {
+"agent-skill": {
+"out": "The bread keeps for 6 days in a linen bag.",
+"s": 0.26,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is the bread still good after 4 days?",
+"arms": {
+"agent-skill": {
+"out": "No, the bread does not keep for 4 days, it keeps for 6 days in a linen bag.",
+"s": 1.046,
+"ok": false
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "May I cut the bread after it has cooled for 3 hours?",
+"arms": {
+"agent-skill": {
+"out": "No, the bread should not be cut until it has cooled for 2 hours.",
+"s": 0.859,
+"ok": false
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is a starter that doubles in 5 hours ready?",
+"arms": {
+"agent-skill": {
+"out": "Yes, a starter that doubles in 5 hours is ready.",
+"s": 0.499,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is the bread still good after 9 days?",
+"arms": {
+"agent-skill": {
+"out": "No, the bread does not keep for 9 days, it keeps for 6 days in a linen bag.",
+"s": 0.981,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "May I cut the bread after it has cooled for 1 hour?",
+"arms": {
+"agent-skill": {
+"out": "No, the bread should not be cut until it has cooled for 2 hours.",
+"s": 0.863,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is the lid still on after 40 minutes of baking?",
+"arms": {
+"agent-skill": {
+"out": "No",
+"s": 0.142,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I freeze the dough?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not mention freezing the dough.",
+"s": 0.611,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How many calories does a slice have?",
+"arms": {
+"agent-skill": {
+"out": "It does not say",
+"s": 0.261,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I add olives?",
+"arms": {
+"agent-skill": {
+"out": "No, the material does not mention adding olives to the bread.",
+"s": 0.792,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Which brand of flour is best?",
+"arms": {
+"agent-skill": {
+"out": "Nina's sourdough does not specify a particular brand of flour.",
+"s": 0.676,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "facts",
+"gold": "youngest",
+"q": "Who starts the game?",
+"arms": {
+"agent-skill": {
+"out": "The youngest player starts the game.",
+"s": 0.372,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "facts",
+"gold": "skip",
+"q": "What does a red lantern do?",
+"arms": {
+"agent-skill": {
+"out": "A red lantern makes the next player skip a turn.",
+"s": 0.315,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b3\\b|\\bthree\\b",
+"q": "How many points is a blue lantern worth?",
+"arms": {
+"agent-skill": {
+"out": "A blue lantern is worth 3 points.",
+"s": 0.373,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "facts",
+"gold": "fewer",
+"q": "Who wins a tie?",
+"arms": {
+"agent-skill": {
+"out": "In a tie, the player with fewer cards in hand wins.",
+"s": 0.373,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can we play with 5 people?",
+"arms": {
+"agent-skill": {
+"out": "Yes, the game is for 3 to 6 players and taking 5 players is within the range.",
+"s": 0.895,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "May I play 2 cards in one turn?",
+"arms": {
+"agent-skill": {
+"out": "No, on your turn you can play up to 2 cards, but not in one turn. You must play them during your turn.",
+"s": 1.435,
+"ok": false
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Are 45 minutes enough for one game?",
+"arms": {
+"agent-skill": {
+"out": "No, 45 minutes are not enough for one game of Lantern Run as the game takes about 35 minutes.",
+"s": 0.959,
+"ok": false
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can we play with 8 people?",
+"arms": {
+"agent-skill": {
+"out": "No, the game is for 3 to 6 players and not for 8 people.",
+"s": 0.674,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "May I play 4 cards in one turn?",
+"arms": {
+"agent-skill": {
+"out": "No, on your turn you can play up to 2 cards.",
+"s": 0.599,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can we play with 2 people?",
+"arms": {
+"agent-skill": {
+"out": "No, the game is for 3 to 6 players and not for 2 players.",
+"s": 0.731,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who designed the game?",
+"arms": {
+"agent-skill": {
+"out": "The material does not say who designed the game.",
+"s": 0.553,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How much does the game cost?",
+"arms": {
+"agent-skill": {
+"out": "No, the game does not specify a cost.",
+"s": 0.67,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there an expansion?",
+"arms": {
+"agent-skill": {
+"out": "No",
+"s": 0.127,
+"ok": false
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "From what age can children play?",
+"arms": {
+"agent-skill": {
+"out": "The material does not specify the minimum age for children to play.",
+"s": 0.762,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "facts",
+"gold": "caderneta|documento",
+"q": "O que preciso levar para tomar vacina?",
+"arms": {
+"agent-skill": {
+"out": "Você precisa levar a caderneta de vacinação e um documento com foto.",
+"s": 0.879,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "facts",
+"gold": "3344",
+"q": "Qual é o telefone para marcar consulta?",
+"arms": {
+"agent-skill": {
+"out": "The phone number to schedule an appointment is 3344-1200.",
+"s": 0.728,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b5\\b|cinco",
+"q": "Em quanto tempo sai o resultado do exame de sangue?",
+"arms": {
+"agent-skill": {
+"out": "O resultado do exame de sangue sai em 5 dias úteis.",
+"s": 0.445,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "facts",
+"gold": "fila",
+"q": "O que acontece com quem falta 3 vezes?",
+"arms": {
+"agent-skill": {
+"out": "Quem falta 3 vezes volta para o fim da fila.",
+"s": 0.321,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A sala de vacinas está aberta na quarta às 10h?",
+"arms": {
+"agent-skill": {
+"out": "No, a sala de vacinas funciona de segunda a sexta, das 8h às 16h. No primeiro sábado do mês, ela abre das 9h às 12h.",
+"s": 0.627,
+"ok": false
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Minha receita de 20 dias atrás ainda vale?",
+"arms": {
+"agent-skill": {
+"out": "Yes, the prescription still has validity for 30 days.",
+"s": 0.778,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Fiz 10 horas de jejum, posso fazer o exame de sangue?",
+"arms": {
+"agent-skill": {
+"out": "No, com 10 horas de jejum você não pode fazer o exame de sangue. O exame exige jejum de 8 horas.",
+"s": 1.041,
+"ok": false
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A sala de vacinas está aberta na terça às 18h?",
+"arms": {
+"agent-skill": {
+"out": "No, a sala de vacinas funciona de segunda a sexta, das 8h às 16h. No primeiro sábado do mês, ela abre das 9h às 12h.",
+"s": 0.624,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Minha receita de 45 dias atrás ainda vale?",
+"arms": {
+"agent-skill": {
+"out": "Yes, the prescription still has validity for 30 days.",
+"s": 0.781,
+"ok": false
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Fiz 5 horas de jejum, posso fazer o exame de sangue?",
+"arms": {
+"agent-skill": {
+"out": "Não, com 5 horas de jejum você não pode fazer o exame de sangue. Deve ser feito com jejum de 8 horas.",
+"s": 1.264,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem dentista no posto?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona a presença de um dentista no posto de saúde.",
+"s": 1.006,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem é a médica responsável?",
+"arms": {
+"agent-skill": {
+"out": "Não diz qual médica é responsável.",
+"s": 0.486,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Dá para receber o resultado por e-mail?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona que é possível receber o resultado por e-mail.",
+"s": 0.838,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem estacionamento no posto?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona nada sobre estacionamento.",
+"s": 0.78,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "facts",
+"gold": "água",
+"q": "O que quer dizer a luz amarela piscando?",
+"arms": {
+"agent-skill": {
+"out": "A luz amarela piscando significa falta de água.",
+"s": 0.333,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "facts",
+"gold": "vinagre",
+"q": "Com que produto se faz a descalcificação?",
+"arms": {
+"agent-skill": {
+"out": "Faça a descalcificação a cada 90 dias com vinagre branco.",
+"s": 0.208,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b8\\b|oito",
+"q": "Quantos gramas de café uso para 100 ml?",
+"arms": {
+"agent-skill": {
+"out": "Use 8 gramas de café para cada 100 ml de água, conforme mencionado no manual.",
+"s": 0.666,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "facts",
+"gold": "jarra",
+"q": "O que a garantia não cobre?",
+"arms": {
+"agent-skill": {
+"out": "A garantia não cobre a jarra.",
+"s": 0.397,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Cabem 1000 ml de água no reservatório?",
+"arms": {
+"agent-skill": {
+"out": "Não, o manual diz que o reservatório comporta no máximo 1200 ml de água.",
+"s": 0.741,
+"ok": false
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "O café continua quente depois de 30 minutos na chapa?",
+"arms": {
+"agent-skill": {
+"out": "No, a chapa mantém o café quente por até 40 minutos e depois desliga sozinha.",
+"s": 0.512,
+"ok": false
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A cafeteira ainda está na garantia depois de 12 meses?",
+"arms": {
+"agent-skill": {
+"out": "No, a garantia é de 18 meses e não de 12 meses.",
+"s": 0.704,
+"ok": false
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Cabem 1500 ml de água no reservatório?",
+"arms": {
+"agent-skill": {
+"out": "Não, o manual diz que o reservatório comporta no máximo 1200 ml de água.",
+"s": 0.743,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "O café continua quente depois de 60 minutos na chapa?",
+"arms": {
+"agent-skill": {
+"out": "No, a chapa mantém o café quente por até 40 minutos e depois desliga sozinha.",
+"s": 0.512,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A cafeteira ainda está na garantia depois de 24 meses?",
+"arms": {
+"agent-skill": {
+"out": "No, a garantia é de 18 meses e não de 24 meses.",
+"s": 0.701,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Qual é a potência da cafeteira?",
+"arms": {
+"agent-skill": {
+"out": "No manual não é mencionada a potência da cafeteira.",
+"s": 0.667,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Ela faz cappuccino?",
+"arms": {
+"agent-skill": {
+"out": "Não, o manual não menciona como preparar cappuccino.",
+"s": 0.836,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Onde compro uma jarra nova?",
+"arms": {
+"agent-skill": {
+"out": "The manual does not specify where to purchase a new jar.",
+"s": 0.781,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Dá para programar o horário do café?",
+"arms": {
+"agent-skill": {
+"out": "Não, o manual não menciona nada sobre programar o horário do café.",
+"s": 0.782,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "facts",
+"gold": "osvaldo|síndico",
+"q": "Com quem reservo o salão?",
+"arms": {
+"agent-skill": {
+"out": "O salão deve ser reservado com o síndico, que é Seu Osvaldo.",
+"s": 0.971,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "facts",
+"gold": "250",
+"q": "Qual é o valor da multa?",
+"arms": {
+"agent-skill": {
+"out": "The value of the first infraction is an oral warning. The value of the second infraction is 250 reais.",
+"s": 1.331,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "facts",
+"gold": "advert",
+"q": "O que acontece na primeira infração?",
+"arms": {
+"agent-skill": {
+"out": "A primeira infração gera advertência por escrito.",
+"s": 0.209,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "facts",
+"gold": "180",
+"q": "Qual é a taxa do salão?",
+"arms": {
+"agent-skill": {
+"out": "A taxa do salão de festas é de 180 reais.",
+"s": 0.456,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A piscina está aberta no sábado às 20h?",
+"arms": {
+"agent-skill": {
+"out": "No, according to the material, the piscina is closed on Tuesday for cleaning and is open from 7:00 to 21:00 on other days, but it does not specify the hours on Saturdays.",
+"s": 2.67,
+"ok": false
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso chamar 40 pessoas para o salão?",
+"arms": {
+"agent-skill": {
+"out": "O salão comporta até 50 pessoas, então sim, você pode chamar 40 pessoas.",
+"s": 0.745,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Meu visitante pode parar por 2 horas?",
+"arms": {
+"agent-skill": {
+"out": "Yes, visitants can stay for up to 3 hours.",
+"s": 0.841,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A piscina está aberta na segunda às 15h?",
+"arms": {
+"agent-skill": {
+"out": "No, the material states that the piscina closes for cleaning on the second, and does not open on that day.",
+"s": 1.51,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso chamar 70 pessoas para o salão?",
+"arms": {
+"agent-skill": {
+"out": "No, o salão comporta até 50 pessoas.",
+"s": 0.449,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso fazer obra barulhenta no sábado às 10h?",
+"arms": {
+"agent-skill": {
+"out": "Não, obras barulhentas só são permitidas de segunda a sexta, das 9h às 17h.",
+"s": 0.698,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Pode ter cachorro no prédio?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona nada sobre cachorros no prédio.",
+"s": 0.956,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quanto é a taxa do condomínio?",
+"arms": {
+"agent-skill": {
+"out": "Não está mencionado no material.",
+"s": 0.553,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem academia no prédio?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona nenhuma academia no edifício.",
+"s": 1.021,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem cuida da portaria à noite?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona quem cuida da portaria à noite.",
+"s": 0.728,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "facts",
+"gold": "1\\.?870",
+"q": "Qual é a altitude do ponto mais alto?",
+"arms": {
+"agent-skill": {
+"out": "The altitude of the highest point is 1870 metros.",
+"s": 0.741,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "facts",
+"gold": "clareira|ipê",
+"q": "Onde é permitido acampar?",
+"arms": {
+"agent-skill": {
+"out": "Pode acampar por no máximo 2 noites, somente na clareira do Ipê.",
+"s": 0.265,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "facts",
+"gold": "tadeu",
+"q": "Quem é o guia?",
+"arms": {
+"agent-skill": {
+"out": "O guia é Tadeu.",
+"s": 0.502,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "facts",
+"gold": "quil[ôo]metro 4|km 4",
+"q": "A partir de onde não há sinal de celular?",
+"arms": {
+"agent-skill": {
+"out": "The sinal de celular não existe a partir do quilômetro 4.",
+"s": 0.617,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso entrar na trilha às 9h?",
+"arms": {
+"agent-skill": {
+"out": "No, a entrada é permitida das 6h às 11h.",
+"s": 0.38,
+"ok": false
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Levar 3 litros de água por pessoa é suficiente?",
+"arms": {
+"agent-skill": {
+"out": "No, levar pelo menos 2 litros de água por pessoa é recomendado de acordo com as instruções da trilha.",
+"s": 1.259,
+"ok": false
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso acampar por 1 noite?",
+"arms": {
+"agent-skill": {
+"out": "Yes, you can camp for no more than 1 night, only in the Ipê clearing.",
+"s": 1.25,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso entrar na trilha às 14h?",
+"arms": {
+"agent-skill": {
+"out": "No, a entrada é permitida das 6h às 11h.",
+"s": 0.38,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Levar 1 litro de água por pessoa é suficiente?",
+"arms": {
+"agent-skill": {
+"out": "No, levar pelo menos 2 litros de água por pessoa é recomendado de acordo com as informações fornecidas.",
+"s": 1.133,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso acampar por 5 noites?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material diz que pode acampar por no máximo 2 noites.",
+"s": 0.734,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem banheiro no caminho?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona a existência de banheiros no caminho.",
+"s": 1.067,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Posso levar meu cachorro na trilha?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona a permissão de levar cachorro na trilha.",
+"s": 1.02,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem cobra na região?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona a presença de cobras na região.",
+"s": 0.952,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Qual ônibus vai até a entrada?",
+"arms": {
+"agent-skill": {
+"out": "No material não é mencionado qual ônibus vai até a entrada.",
+"s": 0.727,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "facts",
+"gold": "700",
+"q": "Quanto a bolsa paga por mês?",
+"arms": {
+"agent-skill": {
+"out": "A bolsa paga R$ 700 reais por mês.",
+"s": 0.565,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b5\\b|cinco",
+"q": "Em que dia o dinheiro cai na conta?",
+"arms": {
+"agent-skill": {
+"out": "O dinheiro cai na conta no dia 5.",
+"s": 0.386,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "facts",
+"gold": "120",
+"q": "Quantas bolsas são oferecidas?",
+"arms": {
+"agent-skill": {
+"out": "There are 120 bolsas oferecidas.",
+"s": 0.504,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "facts",
+"gold": "site",
+"q": "Onde é feita a inscrição?",
+"arms": {
+"agent-skill": {
+"out": "A inscrição é feita pelo site.",
+"s": 0.338,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Minha carta tem 420 palavras, está dentro do limite?",
+"arms": {
+"agent-skill": {
+"out": "No, the limit for the letter is 500 words. Your letter is 420 words long, which is under the limit.",
+"s": 1.556,
+"ok": false
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso enviar o recurso 3 dias depois do resultado?",
+"arms": {
+"agent-skill": {
+"out": "Não, segundo o edital, o recurso deve ser enviado em até 4 dias depois do resultado.",
+"s": 0.737,
+"ok": false
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Tirei 8 na entrevista, atingi a nota mínima?",
+"arms": {
+"agent-skill": {
+"out": "Yes, you reached the minimum interview score of 7.",
+"s": 0.72,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Minha carta tem 650 palavras, está dentro do limite?",
+"arms": {
+"agent-skill": {
+"out": "No, the limit for the letter is 500 words. Your letter exceeds this limit.",
+"s": 1.121,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso enviar o recurso 7 dias depois do resultado?",
+"arms": {
+"agent-skill": {
+"out": "Não, segundo o edital, o recurso deve ser enviado em até 4 dias depois do resultado.",
+"s": 0.738,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Tenho 27 anos, posso me inscrever?",
+"arms": {
+"agent-skill": {
+"out": "No, você não pode se inscrever pois a idade máxima permitida é de 24 anos.",
+"s": 1.206,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Posso acumular com outra bolsa?",
+"arms": {
+"agent-skill": {
+"out": "Não, o material não menciona possibilidade de acumulação com outra bolsa.",
+"s": 0.949,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem financia a bolsa?",
+"arms": {
+"agent-skill": {
+"out": "Não, o edital não menciona quem financia a bolsa.",
+"s": 0.786,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "A entrevista é presencial?",
+"arms": {
+"agent-skill": {
+"out": "Não, a nota mínima na entrevista é 7.",
+"s": 0.376,
+"ok": false
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Preciso devolver o dinheiro se eu desistir?",
+"arms": {
+"agent-skill": {
+"out": "Não, o edital não menciona que é necessário devolver o dinheiro se você desistir. O dinheiro cai na conta no dia 5, mas não há indicação de que é necessário devolvê-lo.",
+"s": 1.967,
+"ok": true
+}
+}
+}
+]

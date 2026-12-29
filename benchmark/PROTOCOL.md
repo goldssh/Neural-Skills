@@ -49,4 +49,65 @@ By language on the second set, skill named: English 95.0 facts, 90.0 limits; Por
 
 **After the second run**, its errors were used to fix three faults (see the README). Both sets are now spent. The code in this repository gives, for the record and not as a test, 92.5 facts, 91.7 limits and 100 declined on the second set with the skill named; 92.5, 91.7 and 85.0 with none named; 4 of 50 everyday questions still wake a skill (`results/set2-shipped.json`).
 
-**Grading.** A limit counts as right only with a clear yes or no. The chart in the README also accepts a reply without either ("It opens at 10 am"), for every method, because the Agent Skill often writes that way.
+**Grading.** A limit counts as right only with a clear yes or no. An older chart also accepted a reply without either ("It opens at 10 am"), for every method.
+
+# Round of 28 and 29 December 2026
+
+Every bar below was fixed before its run, each run was made once, and failures are listed with the rest. The questions on short texts are by the same AI as the code; SQuAD 2.0 and HotpotQA questions (CC BY-SA 4.0) are by other people, drawn by seed, none picked, dropped or reworded. The models have probably seen both sets, which holds for every method alike.
+
+**Correction.** Until this round the Agent Skill arm of `run.py` had numbered instructions, and Qwen2.5-3B often replied with the number of one. Five wordings were compared on the first two sets; the best one is now the arm `agent-skill`, the old one is `agent-skill-numbered`. On the first two sets it goes from 52.2 and 57.9 % right to 83.3 and 81.4 %. All earlier numbers of that arm, in every chart, are withdrawn.
+
+## Small model, set 3 (`documents3.json`, 140 questions, and `everyday3.json`)
+
+| | facts | limits | no answer |
+|---|---|---|---|
+| Neural Skills, named | 97.5 | 88.3 | 97.5 |
+| Neural Skills, none named | 97.5 | 78.3 | 75.0 |
+| Agent Skill, new wording, measured afterwards | 100 | 66.7 | 95.0 |
+| RAG, 3 passages | 95.0 | 71.7 | 82.5 |
+| RAG, 8 sentences | 100 | 63.3 | 75.0 |
+| document | 95.0 | 58.3 | 80.0 |
+| document and solved examples | 95.0 | 66.7 | 57.5 |
+
+- Named skill above every rival, 95 % interval of the paired difference above 0: **passed.** Agent Skill +9.3 [2.9, 16.4], RAG with 3 passages +12.1 [5.0, 20.0], RAG with 8 sentences +16.4 [9.3, 23.6], document +18.6 [11.4, 25.7], document and examples +21.4 [12.9, 29.3].
+- None named: at least 85 % of the unanswerable declined (75.0) and at most 2 of 50 everyday questions waking a skill (6): **both failed.**
+
+## Small model, SQuAD 2.0 (`squad2.json`, 100 answerable and 100 unanswerable)
+
+Neural Skills named 75 and 50; none named 72 and 18; Agent Skill 70 and 12; RAG with 3 passages 68 and 44; RAG with 8 sentences 70 and 29; document 65 and 17; document and examples 75 and 12; the model alone 24 and 12.
+
+- Above every rival with an interval above 0: **failed**, +6.5 [-1.5, +14.5] over RAG with 3 passages.
+- At least 80 and 60: **failed**, 75 and 50.
+
+## Large models in Claude Code
+
+Ten questions per conversation, no user settings, the same tools for every method. Replies are graded by a model that sees the source and not the method, three votes, majority. Dollars are the estimate Claude Code prints, not a bill. Rivals: an Agent Skill with the whole text in SKILL.md, with an index and one file per subject, and one told to search the text. "Cheapest" is the cheapest rival on that model.
+
+| test | bar | result |
+|---|---|---|
+| K, first plugin, 100 questions | accuracy: lower end above -5 points | +0.3 [-2.0, +2.7], **passed** |
+| | cost at most 60 % of the cheapest | 61, 65 and 78 % (Haiku, Sonnet, Opus), **failed** |
+| L, each passage sent once, 90 questions | accuracy as in K | -0.4 [-2.6, +2.2], **passed** |
+| | cost at most 70 %, upper end below 80 % | 47, 48 and 60 %, **passed** |
+| N, questions that need two passages, 100 | accuracy as in K | -10.3 [-18.7, -2.7], **failed** |
+| | cost as in L | 48, 56 and 70 % [60, 80], **failed** on Opus |
+
+After N the plugin was changed: it sends more passages and tells the agent to look up a missing name before it declines.
+
+Test O, the changed plugin on new questions: 100 that need two passages and 100 ordinary ones. This is the version in this repository, and the one in the README.
+
+| bar | result |
+|---|---|
+| two passages, accuracy against the best rival (search): lower end above -5 points | +3.0 [-2.0, +8.0], **passed**; by model +19, -7 and -3 (Haiku, Sonnet, Opus) |
+| ordinary, the same | -0.7 [-4.3, +3.0], **passed** |
+| ordinary, cost at most 70 % of the cheapest | 53, 59 and 63 %, **passed** |
+| two passages, cost at most 85 % | 71, 70 and 89 %, **failed** on Opus |
+
+To run it again: `python benchmark/agent.py OUT.json --model haiku --set agent-ordinary.json --arms common-index,common-search,nskill-hook --turns 10`, then `benchmark/judge.py`. It uses your own Claude Code account.
+
+## A procedure learned from its text and 4 solved examples (research, not in the package)
+
+Two rules never used before, 180 questions. The model writes 192 programs, the 4 examples pick one, and the worked answers it confirms train an adapter. Program run directly 100 %, adapter without the text 85.8 % (two seeds), text 62.8 %, text and the same examples 32.2 %, adapter trained on the 4 examples 9.4 %.
+
+- The program picked is right on 300 of 300 inputs: **passed.** Program at least 20 points above text and examples: +67.8, **passed.** Adapter at least 10 above it: +53.6, **passed.** Against the text alone, the stronger rival: +37.2 and +23.1.
+- The same idea without the examples failed twice before: the model could not tell its right programs from the wrong ones.

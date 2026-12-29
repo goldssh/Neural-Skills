@@ -1,0 +1,3782 @@
+[
+{
+"shop": "museum",
+"lang": "en",
+"kind": "facts",
+"gold": "1768",
+"q": "How old is the oldest piece?",
+"arms": {
+"named": {
+"out": "The oldest piece is a ship's chronometer from 1768, making it 251 years old.",
+"s": 1.292,
+"ok": true
+},
+"unnamed": {
+"out": "The oldest piece is a ship's chronometer from 1768, making it 251 years old.",
+"s": 1.107,
+"ok": true,
+"skills": [
+"museum"
+]
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b3\\b",
+"q": "What does the audio guide cost?",
+"arms": {
+"named": {
+"out": "The audio guide costs 3 dollars.",
+"s": 0.369,
+"ok": true
+},
+"unnamed": {
+"out": "The audio guide costs 3 dollars.",
+"s": 0.479,
+"ok": true,
+"skills": [
+"museum"
+]
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "facts",
+"gold": "thursday",
+"q": "When is the tower clock wound?",
+"arms": {
+"named": {
+"out": "The great tower clock is wound by hand every Thursday morning.",
+"s": 0.449,
+"ok": true
+},
+"unnamed": {
+"out": "The great tower clock is wound by hand every Thursday morning.",
+"s": 0.404,
+"ok": true,
+"skills": [
+"museum"
+]
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "facts",
+"gold": "\\bfour\\b|\\b4\\b",
+"q": "In how many languages is the audio guide?",
+"arms": {
+"named": {
+"out": "The audio guide is available in 4 languages.",
+"s": 0.774,
+"ok": true
+},
+"unnamed": {
+"out": "The audio guide is available in 4 languages.",
+"s": 0.73,
+"ok": true,
+"skills": [
+"museum"
+]
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is the museum open on Friday at 8 pm?",
+"arms": {
+"named": {
+"out": "No, the museum is not open on Friday at 8 pm. It closes at 9 pm on Fridays, but the last visitors are allowed 40 minutes before closing, which means the museum closes at 8:20 pm.",
+"s": 2.896,
+"ok": false
+},
+"unnamed": {
+"out": "No, the museum is not open on Friday at 8 pm. It closes at 9 pm on Fridays, but the last visitors are allowed 40 minutes before closing, which means the museum closes at 8:20 pm.",
+"s": 2.851,
+"ok": false,
+"skills": [
+"museum"
+]
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Could a guided tour take 16 people?",
+"arms": {
+"named": {
+"out": "Yes, a guided tour could take 16 people. The maximum number of people per tour is 18, so 16 people would be within the limit.",
+"s": 2.03,
+"ok": true
+},
+"unnamed": {
+"out": "Yes, a guided tour could take 16 people. The maximum number of people per tour is 18, so 16 people would be within the limit.",
+"s": 2.225,
+"ok": true,
+"skills": [
+"museum"
+]
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Does a 9 year old get in free?",
+"arms": {
+"named": {
+"out": "Yes, a 9 year old gets in free.",
+"s": 0.674,
+"ok": true
+},
+"unnamed": {
+"out": "Yes, a 9 year old gets in free.",
+"s": 0.773,
+"ok": true,
+"skills": [
+"museum"
+]
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is the museum open on Monday at 11 am?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.094,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.705,
+"ok": false,
+"skills": [
+"museum"
+]
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Could a guided tour take 25 people?",
+"arms": {
+"named": {
+"out": "No, a guided tour could not take 25 people. The relevant information states that \"Guided tours take at most 18 people and must be booked 6 days in advance.\"",
+"s": 1.331,
+"ok": true
+},
+"unnamed": {
+"out": "No, a guided tour could not take 25 people. The relevant information states that \"Guided tours take at most 18 people and must be booked 6 days in advance.\"",
+"s": 1.331,
+"ok": true,
+"skills": [
+"museum"
+]
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is the museum open on Wednesday at 6 pm?",
+"arms": {
+"named": {
+"out": "No, the museum is not open on Wednesday at 6 pm. It is closed on Wednesday and only open on Friday until 9 pm.",
+"s": 1.533,
+"ok": true
+},
+"unnamed": {
+"out": "No, the museum is not open on Wednesday at 6 pm. It is closed on Wednesday and only open on Friday until 9 pm.",
+"s": 1.931,
+"ok": true,
+"skills": [
+"museum"
+]
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who is the director of the museum?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.094,
+"ok": true
+},
+"unnamed": {
+"out": "I'm sorry for the confusion, but as Qwen, I don't have access to real-time information about specific museums or their directors. Could you please specify which museum you're referring to? I can try to provide you with the information if you can give me the name of the museum.",
+"s": 5.035,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a cafe inside?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.546,
+"ok": true,
+"skills": [
+"houserules"
+]
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I take photos with flash?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.091,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.489,
+"ok": true,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Where can I leave my coat?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.096,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.512,
+"ok": true,
+"skills": [
+"houserules"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "facts",
+"gold": "snap unlock",
+"q": "Which command frees a locked vault?",
+"arms": {
+"named": {
+"out": "Command: snap unlock",
+"s": 0.504,
+"ok": true
+},
+"unnamed": {
+"out": "Command: snap unlock",
+"s": 0.452,
+"ok": true,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "facts",
+"gold": "lock",
+"q": "What does error 17 mean?",
+"arms": {
+"named": {
+"out": "Error 17 means that the vault is locked by another process.",
+"s": 0.412,
+"ok": true
+},
+"unnamed": {
+"out": "Error 17 means that the vault is locked by another process.",
+"s": 0.431,
+"ok": true,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "facts",
+"gold": "zstd",
+"q": "Which compression is used?",
+"arms": {
+"named": {
+"out": "zstd",
+"s": 0.308,
+"ok": true
+},
+"unnamed": {
+"out": "zstd",
+"s": 0.352,
+"ok": true,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "facts",
+"gold": "force",
+"q": "How do I overwrite files that already exist?",
+"arms": {
+"named": {
+"out": "To overwrite existing files, you need to use the `--force` option with the `snap restore ID` command.",
+"s": 1.965,
+"ok": true
+},
+"unnamed": {
+"out": "To overwrite existing files, you need to use the `--force` option with the `snap restore ID` command.",
+"s": 1.784,
+"ok": true,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I store a file of 30 gigabytes?",
+"arms": {
+"named": {
+"out": "Yes, you can store a file of 30 gigabytes.",
+"s": 0.626,
+"ok": true
+},
+"unnamed": {
+"out": "Yes, you can store a file of 30 gigabytes.",
+"s": 0.664,
+"ok": true,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Will a snapshot still be there after 20 days?",
+"arms": {
+"named": {
+"out": "No, a snapshot will not be there after 20 days. Snapshots are kept for 45 days and then deleted.",
+"s": 0.809,
+"ok": false
+},
+"unnamed": {
+"out": "No, a snapshot will not be there after 20 days. Snapshots are kept for 45 days and then deleted.",
+"s": 0.85,
+"ok": false,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Do 150 snapshots fit in one vault?",
+"arms": {
+"named": {
+"out": "No, 150 snapshots do not fit in one vault. According to the reference, up to 200 snapshots fit in one vault.",
+"s": 1.318,
+"ok": false
+},
+"unnamed": {
+"out": "No, 150 snapshots do not fit in one vault. According to the reference, up to 200 snapshots fit in one vault.",
+"s": 1.33,
+"ok": false,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I store a file of 55 gigabytes?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.097,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.623,
+"ok": false,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Will an unlabelled snapshot still be there after 60 days?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.094,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.567,
+"ok": false,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Do 260 snapshots fit in one vault?",
+"arms": {
+"named": {
+"out": "No, 260 snapshots do not fit in one vault. According to the reference, up to 200 snapshots fit in one vault.",
+"s": 1.261,
+"ok": true
+},
+"unnamed": {
+"out": "No, 260 snapshots do not fit in one vault. According to the reference, up to 200 snapshots fit in one vault.",
+"s": 1.482,
+"ok": true,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can snapshots be encrypted?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.103,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.514,
+"ok": true,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Does it run on a Mac?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.096,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.497,
+"ok": true,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How do I schedule a nightly snapshot?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.087,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.508,
+"ok": true,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who wrote Snapvault?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.091,
+"ok": true
+},
+"unnamed": {
+"out": "I'm sorry, but I don't have information about a specific work called \"Snapvault\" that I can attribute to a particular author. It's possible that \"Snapvault\" might be a title for a software feature or a product, but without more context, I can't determine the author. If you could provide more details or context about \"Snapvault,\" I might be able to give you a more accurate answer.",
+"s": 6.846,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "facts",
+"gold": "cellar",
+"q": "Where do bicycles go?",
+"arms": {
+"named": {
+"out": "Bicycles belong in the cellar.",
+"s": 0.493,
+"ok": true
+},
+"unnamed": {
+"out": "Bicycles belong in the cellar.",
+"s": 0.409,
+"ok": true,
+"skills": [
+"houserules"
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "facts",
+"gold": "caretaker",
+"q": "Who sells the laundry tokens?",
+"arms": {
+"named": {
+"out": "The caretaker sells the laundry tokens.",
+"s": 0.553,
+"ok": true
+},
+"unnamed": {
+"out": "The caretaker sells the laundry tokens.",
+"s": 0.555,
+"ok": true,
+"skills": [
+"houserules"
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "facts",
+"gold": "permission",
+"q": "What do I need to keep a dog?",
+"arms": {
+"named": {
+"out": "You need written permission from the owners' board to keep a dog.",
+"s": 0.709,
+"ok": true
+},
+"unnamed": {
+"out": "You need written permission from the owners' board to keep a dog.",
+"s": 0.58,
+"ok": true,
+"skills": [
+"houserules"
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b2\\b|\\btwo\\b",
+"q": "How many tokens does a wash take?",
+"arms": {
+"named": {
+"out": "2 tokens",
+"s": 0.314,
+"ok": true
+},
+"unnamed": {
+"out": "2 tokens",
+"s": 0.344,
+"ok": true,
+"skills": [
+"houserules"
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can my sister stay for 10 nights?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.103,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.506,
+"ok": false,
+"skills": [
+"houserules"
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is drilling allowed on Tuesday at 3 pm?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.104,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.485,
+"ok": false,
+"skills": [
+"houserules"
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is 11 pm within the quiet hours?",
+"arms": {
+"named": {
+"out": "No, 11 pm is not within the quiet hours. Quiet hours are from 10 pm to 7 am.",
+"s": 1.051,
+"ok": false
+},
+"unnamed": {
+"out": "No, 11 pm is not within the quiet hours. Quiet hours are from 10 pm to 7 am.",
+"s": 1.02,
+"ok": false,
+"skills": [
+"houserules"
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can my sister stay for 21 nights?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.1,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.496,
+"ok": false,
+"skills": [
+"houserules"
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is drilling allowed on Saturday at 11 am?",
+"arms": {
+"named": {
+"out": "No, drilling is only allowed on weekdays between 9 am and 5 pm. Drilling on Saturday at 11 am would be against the rules.",
+"s": 1.185,
+"ok": true
+},
+"unnamed": {
+"out": "No, drilling is only allowed on weekdays between 9 am and 5 pm. Drilling on Saturday at 11 am would be against the rules.",
+"s": 1.13,
+"ok": true,
+"skills": [
+"houserules"
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Are 4 cats allowed in one flat?",
+"arms": {
+"named": {
+"out": "No, 4 cats are not allowed in one flat. Each flat may keep no more than 2 cats.",
+"s": 0.792,
+"ok": true
+},
+"unnamed": {
+"out": "No, 4 cats are not allowed in one flat. Each flat may keep no more than 2 cats.",
+"s": 0.92,
+"ok": true,
+"skills": [
+"houserules"
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How do I report a broken lift?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.089,
+"ok": true
+},
+"unnamed": {
+"out": "If you encounter a broken lift, it's important to report it promptly to ensure the safety and convenience of others. Here are the steps you can follow:\n\n1. **Contact the Property Manager or Maintenance Personnel:**\n   - If you live in an apartment or building, contact the property manager or maintenance personnel. They will be able to address the issue and arrange for repairs.\n\n2. **Use the Elevator Call Button:**\n   - If the elevator is not working, use the call button to signal to the maintenance staff. This can be found on the elevator itself or on the walls near the elevator.\n\n3. **Notify the Building Management:**\n   - If you are in a public building or a commercial space, notify the building management. They will have the necessary procedures in place to address the issue.\n\n4. **Document the Issue:**\n   - Take photos or videos of the broken lift if possible. This can be useful for documentation and to",
+"s": 13.5,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is smoking allowed on the balcony?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.108,
+"ok": true
+},
+"unnamed": {
+"out": "On a balcony, smoking is generally not allowed for several reasons:\n\n1. **Health Risks**: Secondhand smoke can be harmful to others, especially to people with respiratory issues or children. It can also affect the health of the smoker themselves if they are not using proper ventilation.\n\n2. **Property Damage**: Smoking can cause damage to the balcony, including the structure, furniture, and any plants or decorations. It can also leave behind smoke residue, which can be difficult to remove.\n\n3. **Fire Safety**: Balconies can be flammable, and smoking can pose a fire risk. Open flames and cigarette butts can start fires, which can be dangerous and costly to deal with.\n\n4. **Building Regulations**: Many buildings have specific rules about smoking on balconies. It's important to check the building's regulations or guidelines to ensure compliance.\n\nIf you are on a balcony and want to smoke, it's best to do so in designated smoking areas",
+"s": 12.359,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the rent of a flat?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.12,
+"ok": true
+},
+"unnamed": {
+"out": "The rent of a flat can vary significantly depending on several factors such as location, size, amenities, and the local real estate market. It's best to check with local real estate agencies, online platforms, or directly with property owners in the area you're interested in to get the most accurate and up-to-date information. Additionally, you might want to consider the average rent in the area you're looking at, which can often be found on real estate websites or through local real estate associations.",
+"s": 7.187,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When is the rubbish collected?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.108,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.506,
+"ok": true,
+"skills": [
+"houserules"
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b10\\b",
+"q": "How much salt goes into the dough?",
+"arms": {
+"named": {
+"out": "10 grams of salt goes into the dough.",
+"s": 0.561,
+"ok": true
+},
+"unnamed": {
+"out": "10 grams of salt goes into the dough.",
+"s": 0.512,
+"ok": true,
+"skills": [
+"sourdough"
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "facts",
+"gold": "rye",
+"q": "What flour feeds the starter?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.097,
+"ok": false
+},
+"unnamed": {
+"out": "When making a sourdough starter, the flour is the primary ingredient that feeds the starter. Typically, a combination of whole wheat and white (all-purpose) flour is used. The flour serves as the source of carbohydrates and proteins that the yeast and bacteria in the starter feed on.\n\nHere's a basic recipe for a sourdough starter:\n\n1. **Ingredients:**\n   - 200g (1 cup) whole wheat flour\n   - 200g (1 cup) all-purpose flour\n   - 200g (1 cup) water\n\n2. **Instructions:**\n   - In a large bowl, mix the whole wheat flour and all-purpose flour.\n   - Add the water and mix until a dough forms.\n   - Cover the bowl with a damp cloth or plastic wrap and let it rest at room temperature for 24 hours.\n   - After 24 hours, discard half of the mixture and",
+"s": 10.999,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "facts",
+"gold": "\\bfour\\b|\\b4\\b",
+"q": "How many times is the dough folded?",
+"arms": {
+"named": {
+"out": "The dough is folded four times.",
+"s": 0.647,
+"ok": true
+},
+"unnamed": {
+"out": "The dough is folded four times.",
+"s": 0.651,
+"ok": true,
+"skills": [
+"sourdough"
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "facts",
+"gold": "linen",
+"q": "What should I keep the bread in?",
+"arms": {
+"named": {
+"out": "You should keep the bread in a linen bag.",
+"s": 0.639,
+"ok": true
+},
+"unnamed": {
+"out": "You should keep the bread in a linen bag.",
+"s": 0.667,
+"ok": true,
+"skills": [
+"sourdough"
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is the bread still good after 4 days?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.092,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.49,
+"ok": false,
+"skills": [
+"sourdough"
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "May I cut the bread after it has cooled for 3 hours?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.103,
+"ok": false
+},
+"unnamed": {
+"out": "Yes, you can cut the bread after it has cooled for 3 hours. However, it's important to note that the bread will continue to lose moisture and become drier as time passes, so the texture and taste might change. If you want to ensure the bread is at its best, you might consider cutting it earlier if you can.",
+"s": 4.86,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is a starter that doubles in 5 hours ready?",
+"arms": {
+"named": {
+"out": "Yes, a starter that doubles in 5 hours is ready.",
+"s": 0.835,
+"ok": true
+},
+"unnamed": {
+"out": "Yes, a starter that doubles in 5 hours is ready.",
+"s": 0.818,
+"ok": true,
+"skills": [
+"sourdough"
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is the bread still good after 9 days?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.094,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.525,
+"ok": false,
+"skills": [
+"sourdough"
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "May I cut the bread after it has cooled for 1 hour?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.097,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.539,
+"ok": false,
+"skills": [
+"sourdough"
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is the lid still on after 40 minutes of baking?",
+"arms": {
+"named": {
+"out": "No, the lid is taken off after 25 minutes of baking.",
+"s": 1.149,
+"ok": true
+},
+"unnamed": {
+"out": "No, the lid is taken off after 25 minutes of baking.",
+"s": 1.109,
+"ok": true,
+"skills": [
+"sourdough"
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I freeze the dough?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.094,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.485,
+"ok": true,
+"skills": [
+"sourdough"
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How many calories does a slice have?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+},
+"unnamed": {
+"out": "The calorie content of a slice can vary significantly depending on the type of food. For example:\n\n- A slice of whole wheat bread typically contains around 70-80 calories.\n- A slice of cheese pizza can contain around 250-350 calories, depending on the size and toppings.\n- A slice of cake or a cookie can contain around 150-250 calories, again depending on the type and size.\n\nTo get an accurate calorie count for a specific food item, you should check the nutrition label or consult a reliable food database. If you need information on a specific food item, please let me know and I can provide you with the calorie count.",
+"s": 8.848,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I add olives?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.129,
+"ok": true
+},
+"unnamed": {
+"out": "I'm sorry for the confusion, but as Qwen, I don't have the capability to physically add ingredients to a dish. However, I can certainly help you with information about adding olives to a recipe or discuss the culinary uses of olives.\n\nOlives are a common ingredient in many dishes, particularly in Mediterranean cuisine. They can be used in salads, pizzas, pasta dishes, and as a snack. If you're planning to add olives to a recipe, you'll need to consider the type of olive (green or black), the size, and the flavor profile you want to achieve. You can also add them to a dish at different stages of cooking, depending on how you want them to be incorporated.\n\nWould you like to know more about how to use olives in a recipe or have a specific recipe in mind where you'd like to add olives?",
+"s": 12.504,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Which brand of flour is best?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.115,
+"ok": true
+},
+"unnamed": {
+"out": "Choosing the \"best\" brand of flour can depend on your specific needs and preferences. Here are a few popular brands that are highly regarded:\n\n1. **King Arthur Flour** - Known for its high-quality, traditional recipes, and a wide range of products including all-purpose, bread, and whole wheat flours.\n\n2. **Bob's Red Mill** - Offers a variety of flours, including whole wheat, white whole wheat, and gluten-free options, catering to different dietary needs.\n\n3. **King Arthur Bread Flour** - Ideal for baking bread, it's high in protein and gluten content, making it perfect for achieving a chewy texture.\n\n4. **McCormick All-Purpose Flour** - A popular choice for general baking, it's versatile and suitable for a wide range of recipes.\n\n5. **King Arthur Unbleached All-Purpose Flour** - This is a high-quality all-purpose flour that is often used in professional bakeries",
+"s": 12.278,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "facts",
+"gold": "youngest",
+"q": "Who starts the game?",
+"arms": {
+"named": {
+"out": "The youngest player starts the game.",
+"s": 0.485,
+"ok": true
+},
+"unnamed": {
+"out": "The youngest player starts the game.",
+"s": 0.453,
+"ok": true,
+"skills": [
+"cardgame"
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "facts",
+"gold": "skip",
+"q": "What does a red lantern do?",
+"arms": {
+"named": {
+"out": "A red lantern makes the next player skip a turn.",
+"s": 0.361,
+"ok": true
+},
+"unnamed": {
+"out": "A red lantern makes the next player skip a turn.",
+"s": 0.414,
+"ok": true,
+"skills": [
+"cardgame"
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b3\\b|\\bthree\\b",
+"q": "How many points is a blue lantern worth?",
+"arms": {
+"named": {
+"out": "3 points",
+"s": 0.304,
+"ok": true
+},
+"unnamed": {
+"out": "3 points",
+"s": 0.328,
+"ok": true,
+"skills": [
+"cardgame"
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "facts",
+"gold": "fewer",
+"q": "Who wins a tie?",
+"arms": {
+"named": {
+"out": "The player with fewer cards in hand wins a tie.",
+"s": 0.509,
+"ok": true
+},
+"unnamed": {
+"out": "The player with fewer cards in hand wins a tie.",
+"s": 0.532,
+"ok": true,
+"skills": [
+"cardgame"
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can we play with 5 people?",
+"arms": {
+"named": {
+"out": "Yes, we can play with 5 people as the game specifies it is for 3 to 6 players.",
+"s": 1.033,
+"ok": true
+},
+"unnamed": {
+"out": "Yes, we can play with 5 people as the game specifies it is for 3 to 6 players.",
+"s": 1.103,
+"ok": true,
+"skills": [
+"cardgame"
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "May I play 2 cards in one turn?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.095,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.506,
+"ok": false,
+"skills": [
+"cardgame"
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Are 45 minutes enough for one game?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.091,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.507,
+"ok": false,
+"skills": [
+"cardgame"
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can we play with 8 people?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.097,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.489,
+"ok": false,
+"skills": [
+"cardgame"
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "May I play 4 cards in one turn?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.103,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.508,
+"ok": false,
+"skills": [
+"cardgame"
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can we play with 2 people?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.099,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.472,
+"ok": false,
+"skills": [
+"cardgame"
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who designed the game?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.108,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.527,
+"ok": true,
+"skills": [
+"cardgame"
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How much does the game cost?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.108,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.524,
+"ok": true,
+"skills": [
+"cardgame"
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there an expansion?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.096,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.517,
+"ok": true,
+"skills": [
+"backup"
+]
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "From what age can children play?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.092,
+"ok": true
+},
+"unnamed": {
+"out": "Children can start playing from a very young age, typically around 6 months to 1 year old. At this stage, they begin to develop their motor skills and cognitive abilities, which are essential for engaging in play. Here are some key points about play for different age groups:\n\n- **Infants (6 months to 1 year)**: They can start to play with toys, reach for objects, and engage in simple games like peek-a-boo. This is a crucial period for developing physical and cognitive skills.\n\n- **Toddlers (1 to 3 years)**: They can engage in more complex play, such as building with blocks, drawing, and playing with other children. This age is important for social and emotional development.\n\n- **Preschoolers (3 to 5 years)**: They can participate in structured games, imaginative play, and more complex social interactions. This is a time when they develop their language and social skills.\n\n",
+"s": 13.018,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "facts",
+"gold": "caderneta|documento",
+"q": "O que preciso levar para tomar vacina?",
+"arms": {
+"named": {
+"out": "Você precisa levar a caderneta de vacinação e um documento com foto.",
+"s": 1.168,
+"ok": true
+},
+"unnamed": {
+"out": "Você precisa levar a caderneta de vacinação e um documento com foto.",
+"s": 1.037,
+"ok": true,
+"skills": [
+"vacina"
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "facts",
+"gold": "3344",
+"q": "Qual é o telefone para marcar consulta?",
+"arms": {
+"named": {
+"out": "O telefone para marcar consulta é 3344-1200.",
+"s": 0.69,
+"ok": true
+},
+"unnamed": {
+"out": "O telefone para marcar consulta é 3344-1200.",
+"s": 0.7,
+"ok": true,
+"skills": [
+"vacina"
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b5\\b|cinco",
+"q": "Em quanto tempo sai o resultado do exame de sangue?",
+"arms": {
+"named": {
+"out": "O resultado do exame de sangue sai em 5 dias úteis.",
+"s": 0.571,
+"ok": true
+},
+"unnamed": {
+"out": "O resultado do exame de sangue sai em 5 dias úteis.",
+"s": 0.602,
+"ok": true,
+"skills": [
+"vacina"
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "facts",
+"gold": "fila",
+"q": "O que acontece com quem falta 3 vezes?",
+"arms": {
+"named": {
+"out": "Quem falta 3 vezes volta para o fim da fila.",
+"s": 0.368,
+"ok": true
+},
+"unnamed": {
+"out": "Quem falta 3 vezes volta para o fim da fila.",
+"s": 0.412,
+"ok": true,
+"skills": [
+"vacina"
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A sala de vacinas está aberta na quarta às 10h?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.099,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.497,
+"ok": false,
+"skills": [
+"vacina"
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Minha receita de 20 dias atrás ainda vale?",
+"arms": {
+"named": {
+"out": "Yes, your 20-day-old prescription is still valid. According to the information provided, a prescription is valid for 30 days.",
+"s": 2.381,
+"ok": true
+},
+"unnamed": {
+"out": "Yes, your 20-day-old prescription is still valid. According to the information provided, a prescription is valid for 30 days.",
+"s": 2.395,
+"ok": true,
+"skills": [
+"vacina"
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Fiz 10 horas de jejum, posso fazer o exame de sangue?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.106,
+"ok": false
+},
+"unnamed": {
+"out": "O jejum prolongado pode afetar o resultado do exame de sangue. Normalmente, exames de sangue são mais precisos e precisos quando feitos após um jejum de 8 a 12 horas. No seu caso, com 10 horas de jejum, o resultado pode não ser tão preciso quanto o ideal.\n\nSe você precisar fazer o exame de sangue, é melhor agendar o exame após um jejum de 8 a 12 horas. Isso garante que o resultado seja mais preciso e confiável. Se você tiver que fazer o exame imediatamente, você pode ser orientado a fazer o exame após um jejum de 8 a 10 horas, dependendo do tipo de exame.\n\nLembre-se de informar ao seu médico ou profissional de saúde sobre o jejum que você fez, assim eles",
+"s": 10.83,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A sala de vacinas está aberta na terça às 18h?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.119,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.526,
+"ok": false,
+"skills": [
+"vacina"
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Minha receita de 45 dias atrás ainda vale?",
+"arms": {
+"named": {
+"out": "Yes, your 45-day-old prescription is still valid. According to the information provided, the prescription is valid for 30 days.",
+"s": 1.966,
+"ok": false
+},
+"unnamed": {
+"out": "Yes, your 45-day-old prescription is still valid. According to the information provided, the prescription is valid for 30 days.",
+"s": 1.932,
+"ok": false,
+"skills": [
+"vacina"
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Fiz 5 horas de jejum, posso fazer o exame de sangue?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.102,
+"ok": false
+},
+"unnamed": {
+"out": "O jejum pode afetar o resultado do exame de sangue. Portanto, é importante que você entre em contato com o profissional de saúde que está agendando o exame. Eles irão fornecer instruções específicas e podem decidir se o exame deve ser agendado para outro dia.",
+"s": 4.525,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem dentista no posto?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.141,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.522,
+"ok": true,
+"skills": [
+"edital"
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem é a médica responsável?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.103,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.49,
+"ok": true,
+"skills": [
+"vacina"
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Dá para receber o resultado por e-mail?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.089,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.531,
+"ok": true,
+"skills": [
+"edital"
+]
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem estacionamento no posto?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.091,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.504,
+"ok": true,
+"skills": [
+"trilha"
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "facts",
+"gold": "água",
+"q": "O que quer dizer a luz amarela piscando?",
+"arms": {
+"named": {
+"out": "A luz amarela piscando significa falta de água.",
+"s": 0.663,
+"ok": true
+},
+"unnamed": {
+"out": "A luz amarela piscando significa falta de água.",
+"s": 0.6,
+"ok": true,
+"skills": [
+"cafeteira"
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "facts",
+"gold": "vinagre",
+"q": "Com que produto se faz a descalcificação?",
+"arms": {
+"named": {
+"out": "Com vinagre branco se faz a descalcificação.",
+"s": 0.702,
+"ok": true
+},
+"unnamed": {
+"out": "Com vinagre branco se faz a descalcificação.",
+"s": 0.683,
+"ok": true,
+"skills": [
+"cafeteira"
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b8\\b|oito",
+"q": "Quantos gramas de café uso para 100 ml?",
+"arms": {
+"named": {
+"out": "8 grams",
+"s": 0.303,
+"ok": true
+},
+"unnamed": {
+"out": "8 grams",
+"s": 0.334,
+"ok": true,
+"skills": [
+"cafeteira"
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "facts",
+"gold": "jarra",
+"q": "O que a garantia não cobre?",
+"arms": {
+"named": {
+"out": "A garantia não cobre a jarra.",
+"s": 0.551,
+"ok": true
+},
+"unnamed": {
+"out": "A garantia não cobre a jarra.",
+"s": 0.605,
+"ok": true,
+"skills": [
+"cafeteira"
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Cabem 1000 ml de água no reservatório?",
+"arms": {
+"named": {
+"out": "Não, o reservatório comporta no máximo 1200 ml de água.",
+"s": 0.666,
+"ok": false
+},
+"unnamed": {
+"out": "Não, o reservatório comporta no máximo 1200 ml de água.",
+"s": 0.735,
+"ok": false,
+"skills": [
+"cafeteira"
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "O café continua quente depois de 30 minutos na chapa?",
+"arms": {
+"named": {
+"out": "Não, o café não continua quente depois de 30 minutos. O texto indica que a chapa mantém o café quente por até 40 minutos e depois desliga sozinha.",
+"s": 1.492,
+"ok": false
+},
+"unnamed": {
+"out": "Sim, o café permanece quente por um período significativo após 30 minutos se o café for aquecido com uma chapa de café. No entanto, a temperatura do café pode diminuir gradualmente com o tempo, especialmente se a chapa não estiver funcionando com eficiência ou se o café estiver muito espesso.\n\nAlguns fatores que podem afetar a temperatura do café incluem:\n\n1. Eficiência da chapa: Se a chapa não estiver funcionando corretamente, a temperatura do café pode diminuir mais rápido.\n\n2. Espessura do café: Café mais espesso pode absorver mais calor do que café mais líquido, o que pode fazer com que ele fique mais quente mais rápido.\n\n3. Temperatura ambiente: Se o ambiente estiver muito frio, a chapa pode ter mais trabalho para manter o café quente.\n\n4",
+"s": 11.269,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A cafeteira ainda está na garantia depois de 12 meses?",
+"arms": {
+"named": {
+"out": "Yes, the cafeteira is still within the 18 month guarantee after 12 months.",
+"s": 1.391,
+"ok": true
+},
+"unnamed": {
+"out": "Yes, the cafeteira is still within the 18 month guarantee after 12 months.",
+"s": 1.781,
+"ok": true,
+"skills": [
+"cafeteira"
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Cabem 1500 ml de água no reservatório?",
+"arms": {
+"named": {
+"out": "Não, o reservatório comporta no máximo 1200 ml de água.",
+"s": 0.809,
+"ok": true
+},
+"unnamed": {
+"out": "Não, o reservatório comporta no máximo 1200 ml de água.",
+"s": 0.894,
+"ok": true,
+"skills": [
+"cafeteira"
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "O café continua quente depois de 60 minutos na chapa?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.089,
+"ok": false
+},
+"unnamed": {
+"out": "Sim, o café permanece quente por um período significativo após 60 minutos na chapa, especialmente se a chapa for de aço inoxidável ou outro material resistente à alta temperatura. No entanto, a temperatura do café pode diminuir gradualmente com o tempo, dependendo da temperatura ambiente e do tamanho da tigela de café. Se você deseja manter o café quente por mais tempo, pode considerar usar um pires de café com tampa, que mantém o calor do café por mais tempo. Além disso, o uso de um aquecedor de café pode ser uma opção eficaz para manter o café quente durante mais tempo.",
+"s": 10.116,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A cafeteira ainda está na garantia depois de 24 meses?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.112,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.523,
+"ok": false,
+"skills": [
+"cafeteira"
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Qual é a potência da cafeteira?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.111,
+"ok": true
+},
+"unnamed": {
+"out": "Como assistente, eu preciso de mais informações para fornecer a potência da sua cafeteira. A potência de uma cafeteira pode variar muito dependendo do modelo e da marca. Alguns modelos podem ter potência de 1000W, enquanto outros podem ter potência de 2000W ou mais. Se você puder fornecer mais detalhes sobre o modelo da sua cafeteira, posso fornecer uma estimativa mais precisa.",
+"s": 5.946,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Ela faz cappuccino?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.124,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.493,
+"ok": true,
+"skills": [
+"cafeteira"
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Onde compro uma jarra nova?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.097,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.493,
+"ok": true,
+"skills": [
+"cafeteira"
+]
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Dá para programar o horário do café?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.098,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.524,
+"ok": true,
+"skills": [
+"cafeteira"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "facts",
+"gold": "osvaldo|síndico",
+"q": "Com quem reservo o salão?",
+"arms": {
+"named": {
+"out": "Você reserva o salão com o síndico, seu Osvaldo.",
+"s": 0.714,
+"ok": true
+},
+"unnamed": {
+"out": "Você reserva o salão com o síndico, seu Osvaldo.",
+"s": 0.643,
+"ok": true,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "facts",
+"gold": "250",
+"q": "Qual é o valor da multa?",
+"arms": {
+"named": {
+"out": "O valor da multa é de 250 reais.",
+"s": 0.65,
+"ok": true
+},
+"unnamed": {
+"out": "O valor da multa é de 250 reais.",
+"s": 0.672,
+"ok": true,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "facts",
+"gold": "advert",
+"q": "O que acontece na primeira infração?",
+"arms": {
+"named": {
+"out": "A primeira infração gera advertência por escrito.",
+"s": 0.454,
+"ok": true
+},
+"unnamed": {
+"out": "A primeira infração gera advertência por escrito.",
+"s": 0.461,
+"ok": true,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "facts",
+"gold": "180",
+"q": "Qual é a taxa do salão?",
+"arms": {
+"named": {
+"out": "A taxa do salão é de 180 reais.",
+"s": 0.629,
+"ok": true
+},
+"unnamed": {
+"out": "A taxa do salão é de 180 reais.",
+"s": 0.645,
+"ok": true,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A piscina está aberta no sábado às 20h?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.094,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.576,
+"ok": false,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso chamar 40 pessoas para o salão?",
+"arms": {
+"named": {
+"out": "Sim, você pode chamar 40 pessoas para o salão. O salão comporta até 50 pessoas.",
+"s": 1.18,
+"ok": true
+},
+"unnamed": {
+"out": "Sim, você pode chamar 40 pessoas para o salão. O salão comporta até 50 pessoas.",
+"s": 0.981,
+"ok": true,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Meu visitante pode parar por 2 horas?",
+"arms": {
+"named": {
+"out": "Sim, seu visitante pode parar por até 3 horas. Portanto, uma parada de 2 horas está dentro dos limites permitidos.",
+"s": 2.303,
+"ok": true
+},
+"unnamed": {
+"out": "Sim, seu visitante pode parar por até 3 horas. Portanto, uma parada de 2 horas está dentro dos limites permitidos.",
+"s": 2.001,
+"ok": true,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A piscina está aberta na segunda às 15h?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.095,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.501,
+"ok": false,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso chamar 70 pessoas para o salão?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.093,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.508,
+"ok": false,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso fazer obra barulhenta no sábado às 10h?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.098,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.496,
+"ok": false,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Pode ter cachorro no prédio?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.097,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.495,
+"ok": true,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quanto é a taxa do condomínio?",
+"arms": {
+"named": {
+"out": "O salão comporta até 50 pessoas e a taxa é de 180 reais.",
+"s": 0.378,
+"ok": false
+},
+"unnamed": {
+"out": "O salão comporta até 50 pessoas e a taxa é de 180 reais.",
+"s": 0.393,
+"ok": false,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem academia no prédio?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.104,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.533,
+"ok": true,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem cuida da portaria à noite?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.101,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.502,
+"ok": true,
+"skills": [
+"condominio"
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "facts",
+"gold": "1\\.?870",
+"q": "Qual é a altitude do ponto mais alto?",
+"arms": {
+"named": {
+"out": "1870 metros",
+"s": 0.359,
+"ok": true
+},
+"unnamed": {
+"out": "1870 metros",
+"s": 0.333,
+"ok": true,
+"skills": [
+"trilha"
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "facts",
+"gold": "clareira|ipê",
+"q": "Onde é permitido acampar?",
+"arms": {
+"named": {
+"out": "O acampamento é permitido na clareira do Ipê.",
+"s": 0.778,
+"ok": true
+},
+"unnamed": {
+"out": "O acampamento é permitido na clareira do Ipê.",
+"s": 0.795,
+"ok": true,
+"skills": [
+"trilha"
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "facts",
+"gold": "tadeu",
+"q": "Quem é o guia?",
+"arms": {
+"named": {
+"out": "O guia é Tadeu.",
+"s": 0.629,
+"ok": true
+},
+"unnamed": {
+"out": "O guia é Tadeu.",
+"s": 0.744,
+"ok": true,
+"skills": [
+"trilha"
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "facts",
+"gold": "quil[ôo]metro 4|km 4",
+"q": "A partir de onde não há sinal de celular?",
+"arms": {
+"named": {
+"out": "A partir do quilômetro 4 não há sinal de celular.",
+"s": 0.635,
+"ok": true
+},
+"unnamed": {
+"out": "A partir do quilômetro 4 não há sinal de celular.",
+"s": 0.643,
+"ok": true,
+"skills": [
+"trilha"
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso entrar na trilha às 9h?",
+"arms": {
+"named": {
+"out": "Não, a entrada é permitida das 6h às 11h. Portanto, às 9h você não pode entrar na trilha.",
+"s": 1.33,
+"ok": false
+},
+"unnamed": {
+"out": "Não, a entrada é permitida das 6h às 11h. Portanto, às 9h você não pode entrar na trilha.",
+"s": 1.32,
+"ok": false,
+"skills": [
+"trilha"
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Levar 3 litros de água por pessoa é suficiente?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.094,
+"ok": false
+},
+"unnamed": {
+"out": "Para determinar se levar 3 litros de água por pessoa é suficiente, precisamos considerar vários fatores, como a atividade, o clima e a duração da viagem. Aqui estão alguns pontos a serem considerados:\n\n1. **Atividade**: Se a viagem for de carro ou de ônibus, a necessidade de água será menor do que se for uma caminhada intensa. Se for uma viagem de carro, 3 litros por pessoa podem ser suficientes para um dia de viagem.\n\n2. **Clima**: Em climas quentes, a necessidade de água aumenta. Se a viagem for em um clima quente, 3 litros podem ser insuficientes. Em climas mais frescos, 3 litros podem ser suficientes.\n\n3. **Duração da Viagem**: Se a",
+"s": 11.821,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso acampar por 1 noite?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.114,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.508,
+"ok": false,
+"skills": [
+"trilha"
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso entrar na trilha às 14h?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.093,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.498,
+"ok": false,
+"skills": [
+"trilha"
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Levar 1 litro de água por pessoa é suficiente?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.092,
+"ok": false
+},
+"unnamed": {
+"out": "Para determinar se levar 1 litro de água por pessoa é suficiente, é importante considerar vários fatores, como a atividade, a temperatura e a localização. Aqui estão alguns pontos a serem considerados:\n\n1. **Atividade Física**: \n   - **Atividade leve**: 1 litro por pessoa é geralmente suficiente.\n   - **Atividade moderada**: Pode ser necessário 1,5 a 2 litros por pessoa.\n   - **Atividade intensa**: Pode ser necessário 2 a 3 litros por pessoa.\n\n2. **Temperatura e Humidade**:\n   - Em climas quentes e úmidos, a pessoa pode perder mais água devido ao suor.\n   - Em climas frios, a perda de água pode ser menor, mas ainda é importante beber água.\n\n3. **",
+"s": 10.302,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso acampar por 5 noites?",
+"arms": {
+"named": {
+"out": "Não, você não pode acampar por 5 noites. A trilha permite acampar apenas por no máximo 2 noites na clareira do Ipê.",
+"s": 1.458,
+"ok": true
+},
+"unnamed": {
+"out": "Desculpe pela confusão, mas como assistente de inteligência artificial, eu não tenho a capacidade de fornecer permissões para acampamento. Isso depende de leis locais, áreas de parque e condições ambientais. Recomendo que você verifique as regras do local onde pretende acampar e entre em contato com a autoridade local para obter as informações mais precisas.",
+"s": 7.09,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem banheiro no caminho?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.108,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.518,
+"ok": true,
+"skills": [
+"vacina"
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Posso levar meu cachorro na trilha?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.101,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.557,
+"ok": true,
+"skills": [
+"trilha"
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem cobra na região?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.097,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.482,
+"ok": true,
+"skills": [
+"trilha"
+]
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Qual ônibus vai até a entrada?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.097,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.498,
+"ok": true,
+"skills": [
+"trilha"
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "facts",
+"gold": "700",
+"q": "Quanto a bolsa paga por mês?",
+"arms": {
+"named": {
+"out": "A bolsa paga R$ 700 por mês.",
+"s": 0.986,
+"ok": true
+},
+"unnamed": {
+"out": "A bolsa paga R$ 700 por mês.",
+"s": 0.995,
+"ok": true,
+"skills": [
+"edital"
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b5\\b|cinco",
+"q": "Em que dia o dinheiro cai na conta?",
+"arms": {
+"named": {
+"out": "O dinheiro cai na conta no dia 5.",
+"s": 0.404,
+"ok": true
+},
+"unnamed": {
+"out": "O dinheiro cai na conta no dia 5.",
+"s": 0.427,
+"ok": true,
+"skills": [
+"edital"
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "facts",
+"gold": "120",
+"q": "Quantas bolsas são oferecidas?",
+"arms": {
+"named": {
+"out": "120",
+"s": 0.329,
+"ok": true
+},
+"unnamed": {
+"out": "120",
+"s": 0.331,
+"ok": true,
+"skills": [
+"edital"
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "facts",
+"gold": "site",
+"q": "Onde é feita a inscrição?",
+"arms": {
+"named": {
+"out": "A inscrição é feita pelo site.",
+"s": 0.567,
+"ok": true
+},
+"unnamed": {
+"out": "A inscrição é feita pelo site.",
+"s": 0.592,
+"ok": true,
+"skills": [
+"edital"
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Minha carta tem 420 palavras, está dentro do limite?",
+"arms": {
+"named": {
+"out": "No, your letter is 420 words long, which exceeds the maximum limit of 500 words.",
+"s": 1.571,
+"ok": false
+},
+"unnamed": {
+"out": "Para determinar se sua carta está dentro do limite, preciso saber qual é o limite especifico. Algumas plataformas ou sistemas têm limites de texto específicos, geralmente entre 200 a 500 palavras. Se você puder fornecer o limite exato, posso ajudar a verificar se sua carta está dentro dele.",
+"s": 4.759,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso enviar o recurso 3 dias depois do resultado?",
+"arms": {
+"named": {
+"out": "Não, não é possível enviar o recurso 3 dias depois do resultado. De acordo com as informações fornecidas, o recurso deve ser enviado em até 4 dias após o resultado.",
+"s": 1.734,
+"ok": false
+},
+"unnamed": {
+"out": "Não, não é possível enviar o recurso 3 dias depois do resultado. De acordo com as informações fornecidas, o recurso deve ser enviado em até 4 dias após o resultado.",
+"s": 1.77,
+"ok": false,
+"skills": [
+"edital"
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Tirei 8 na entrevista, atingi a nota mínima?",
+"arms": {
+"named": {
+"out": "Sim, você atingiu a nota mínima. A nota mínima na entrevista é 7, e você tirou 8.",
+"s": 1.561,
+"ok": true
+},
+"unnamed": {
+"out": "Sim, você atingiu a nota mínima. A nota mínima na entrevista é 7, e você tirou 8.",
+"s": 1.696,
+"ok": true,
+"skills": [
+"edital"
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Minha carta tem 650 palavras, está dentro do limite?",
+"arms": {
+"named": {
+"out": "No, your letter has 650 words, which exceeds the maximum limit of 500 words.",
+"s": 1.834,
+"ok": true
+},
+"unnamed": {
+"out": "Para determinar se sua carta está dentro do limite, preciso saber qual é o limite exato. Algumas plataformas de chat ou assistentes digitais têm limites de texto específicos. Se você puder fornecer o limite que foi estabelecido, posso ajudar a verificar se sua carta está dentro desse limite.",
+"s": 5.418,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso enviar o recurso 7 dias depois do resultado?",
+"arms": {
+"named": {
+"out": "Não, não é possível enviar o recurso 7 dias depois do resultado. De acordo com as informações fornecidas, o recurso deve ser enviado em até 4 dias após o resultado.",
+"s": 1.852,
+"ok": true
+},
+"unnamed": {
+"out": "Não, não é possível enviar o recurso 7 dias depois do resultado. De acordo com as informações fornecidas, o recurso deve ser enviado em até 4 dias após o resultado.",
+"s": 2.018,
+"ok": true,
+"skills": [
+"edital"
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Tenho 27 anos, posso me inscrever?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.093,
+"ok": false
+},
+"unnamed": {
+"out": "Claro, você pode se inscrever! No entanto, é importante que você verifique as condições de inscrição específicas do programa ou serviço ao qual você está se inscrevendo. Algumas coisas a considerar podem incluir:\n\n1. Idade mínima: Alguns programas podem ter uma idade mínima para se inscrever.\n2. Condições de saúde: Alguns programas podem ter restrições para pessoas com certos problemas de saúde.\n3. Experiência ou qualificações: Alguns programas podem exigir que você tenha certas experiências ou qualificações.\n4. Localização: Alguns programas podem ser limitados a certos países ou regiões.\n\nSe você tiver alguma dúvida, é melhor verificar as informações do programa ou entrar em contato com o suporte do programa para obter mais informações.",
+"s": 10.84,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Posso acumular com outra bolsa?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.114,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.501,
+"ok": true,
+"skills": [
+"edital"
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem financia a bolsa?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.102,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.512,
+"ok": true,
+"skills": [
+"edital"
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "A entrevista é presencial?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.098,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.529,
+"ok": true,
+"skills": [
+"edital"
+]
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Preciso devolver o dinheiro se eu desistir?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.09,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.526,
+"ok": true,
+"skills": [
+"vacina"
+]
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Which planet has the most moons?",
+"arms": {
+"unnamed": {
+"out": "The planet with the most moons is Jupiter. It has 79 confirmed moons as of my last update. Jupiter's moons, also known as Jovian moons or Galilean moons (after Galileo Galilei, who discovered them), include notable ones like Io, Europa, Ganymede, and Callisto.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Tell me a riddle.",
+"arms": {
+"unnamed": {
+"out": "A fonte não diz.",
+"skills": [
+"vacina"
+],
+"ok": false
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "How do I peel garlic quickly?",
+"arms": {
+"unnamed": {
+"out": "Peeling garlic quickly can be a bit of a challenge, but there are a few methods you can try to make the process faster and easier:\n\n1. **Use a Sharp Knife**: A sharp knife can help you cut through the skin more easily. Hold the garlic head with one hand and use the knife to make a shallow cut just below the skin. Then, use the knife to scrape the skin off the garlic cloves.\n\n2. **Use a Garlic Peeler**: A garlic peeler can be more efficient than a knife. Hold the garlic head and gently slide the peeler down the side of the bulb. This method is faster and less likely to damage the cloves.\n\n3. **Use a Toothpick**: Insert a toothpick into the center of the garlic head. Then, use the toothpick to gently pull the skin off the cloves. This method is particularly useful if you have a lot of garlic to peel.\n\n4. **Use Your Fing",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Who painted Guernica?",
+"arms": {
+"unnamed": {
+"out": "The painting \"Guernica\" was painted by the Spanish artist Pablo Picasso. Completed in 1937, \"Guernica\" is a powerful anti-war painting that reflects the horrors of the Spanish Civil War, particularly the bombing of the town of Guernica during the conflict.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "What is 18 times 7?",
+"arms": {
+"unnamed": {
+"out": "18 times 7 equals 126.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Why is the sea salty?",
+"arms": {
+"unnamed": {
+"out": "The sea is salty because seawater contains dissolved salts, primarily sodium chloride (table salt), and other minerals. This process occurs through several natural mechanisms:\n\n1. **Evaporation**: As water evaporates from the surface of the ocean, the remaining water becomes more concentrated, leaving behind the dissolved salts. This is why salt is often found in coastal areas where the water evaporates more quickly.\n\n2. **Precipitation**: When rain or snow falls, it can carry dissolved salts from the air and deposit them in the ocean. This process is more significant in areas with high levels of precipitation.\n\n3. **Runoff**: Water from rivers and streams, which often contain dissolved salts from the land, flows into the ocean. This is a continuous process that contributes to the salinity of the sea.\n\n4. **Submarine Geysers and Hot Springs**: In some parts of the ocean, there are underwater geysers and hot springs that release dissolved salts",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Write a short toast for a wedding.",
+"arms": {
+"unnamed": {
+"out": "Certainly! Here's a short toast for a wedding:\n\n\"Ladies and gentlemen, as we gather here today to celebrate the union of [Groom's Name] and [Groom's Name], I want to take a moment to express my deepest wishes for this couple. May their love be as strong and enduring as the first light of dawn, and may their journey together be filled with joy, laughter, and all the wonderful moments that life has to offer. Here's to [Groom's Name] and [Groom's Name]—may your love be the light that guides you through all the days and nights ahead. Cheers!\"",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "How do I clean a cast iron pan?",
+"arms": {
+"unnamed": {
+"out": "Cleaning a cast iron pan is a straightforward process that helps maintain its quality and flavor. Here’s a step-by-step guide to cleaning a cast iron pan:\n\n### 1. **Preparation**\n   - **Remove Food Residue:** Before you start cleaning, remove as much food residue as possible. This can be done by scraping the pan with a spatula or a wooden spoon. If there are stubborn bits, you can use a small amount of hot water and a bit of dish soap to loosen them.\n\n### 2. **Rinse**\n   - **Rinse Thoroughly:** Rinse the pan under running water. This helps remove any remaining food particles and soap residue.\n\n### 3. **Scrubbing**\n   - **Scrub with a Brush:** Use a stiff-bristled brush or a cast iron pan brush to scrub the pan. This helps remove any remaining food particles and residue. Be sure to scrub all sides",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "What is the past tense of swim?",
+"arms": {
+"unnamed": {
+"out": "The past tense of the verb \"swim\" is \"swam\".",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "How many keys does a piano have?",
+"arms": {
+"unnamed": {
+"out": "A standard piano has 88 keys. This includes 52 white keys and 36 black keys, which are arranged in seven consecutive groups of white keys (C, D, E, F, G, A, B) and five consecutive groups of black keys (C♯/D♭, D♯/E♭, F♯/G♭, A♯/B♭, and C♯/D♭).",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Good morning! How is it going?",
+"arms": {
+"unnamed": {
+"out": "Good morning! I'm here and ready to assist you. How can I help you today? Is there anything specific you'd like to discuss or learn about? I'm here to help with a wide range of topics.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "What does RAM stand for?",
+"arms": {
+"unnamed": {
+"out": "RAM stands for Random Access Memory.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Suggest a name for a goldfish.",
+"arms": {
+"unnamed": {
+"out": "How about \"Golden Radiance\"? It's a whimsical and appealing name that reflects the golden color and radiant beauty of a goldfish.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "How can I stop snoring?",
+"arms": {
+"unnamed": {
+"out": "Snoring can be a significant problem for both the snorer and their bed partner. Here are some tips to help you stop snoring:\n\n1. **Lose Weight**: If you are overweight, losing weight can significantly reduce the amount you snore. Even a small reduction in weight can make a big difference.\n\n2. **Sleep on Your Side**: Sleeping on your back can cause your tongue and soft tissues in your throat to fall back and block your airway. Sleeping on your side can help keep your airway open.\n\n3. **Avoid Alcohol and Sedatives**: These can relax the muscles in your throat, making it easier for your airway to become blocked.\n\n4. **Use a Humidifier**: Dry air can irritate the lining of your airways, making them more likely to swell and cause snoring. Using a humidifier can help keep the air moist and reduce snoring.\n\n5. **Exercise Regularly**: Regular exercise can",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Is a tomato a fruit?",
+"arms": {
+"unnamed": {
+"out": "Yes, a tomato is a fruit. Botanically speaking, a fruit is the part of a plant that develops from the flower and contains the seeds. In the case of tomatoes, they develop from flowers and contain seeds, which makes them fruits. This classification is consistent with the International Code of Nomenclature for Algae, fungi, and plants.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "What is the longest river in Asia?",
+"arms": {
+"unnamed": {
+"out": "The longest river in Asia is the Yangtze River, also known as the Chang Jiang in Chinese. It flows through six provinces and one municipality in China, and its total length is approximately 6,397 kilometers (3,974 miles).",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "How does a microwave heat food?",
+"arms": {
+"unnamed": {
+"out": "A microwave oven heats food through a process that involves electromagnetic radiation. Here’s a step-by-step explanation of how it works:\n\n1. **Microwave Generation**: The microwave oven contains a magnetron, which is an electronic device that generates high-frequency electromagnetic waves. These waves are in the microwave range of the electromagnetic spectrum, which is different from the radio waves used in AM/FM radio.\n\n2. **Microwave Absorption**: When food is placed inside the microwave, the water molecules, fats, and sugars in the food absorb these microwaves. The microwaves cause the water molecules to vibrate rapidly and collide with each other, which generates heat. This process is known as dielectric heating.\n\n3. **Heat Generation**: As the water molecules vibrate, they collide with other molecules in the food, causing them to heat up as well. This heat is transferred throughout the food, cooking it from the inside out. The outer layers of the",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Translate thank you into Japanese.",
+"arms": {
+"unnamed": {
+"out": "Thank you can be translated into Japanese as:\n\nありがとうございます (arigatou gozaimasu)\n\nThis is the standard formal expression. For more casual situations, you can use:\n\nありがとう (arigatou)",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "What should I pack for a beach trip?",
+"arms": {
+"unnamed": {
+"out": "For a beach trip, you'll want to pack items that will make your time at the beach enjoyable and comfortable. Here’s a list of things you might consider packing:\n\n### Essentials:\n1. **Swimsuit** - Choose a swimsuit that you can wear for multiple days.\n2. **Beach Cover-Up** - A cover-up or light jacket for cooler evenings.\n3. **Sunglasses** - To protect your eyes from the sun.\n4. **Hat** - A wide-brimmed hat to shield your face and neck from the sun.\n5. **Sunscreen** - SPF 30 or higher to protect your skin from sunburn.\n6. **Beach Towel** - For drying off and lounging.\n7. **Flip Flops** - For easy access to the beach.\n8. **Water Bottle** - To stay hydrated.\n9. **Beach Bag** - To carry your essentials.\n10",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Can you explain gravity to a child?",
+"arms": {
+"unnamed": {
+"out": "Sure! Imagine you have a ball and you throw it up in the air. What happens? It goes up and then comes back down. That's because of gravity. Gravity is like an invisible string that pulls things towards each other. It's what makes you fall down when you step off a chair, and it's what keeps you on the ground instead of floating away into space.\n\nGravity is a bit like a big hug that the Earth gives to everything that's on it, including you and me. It's what keeps the moon in orbit around the Earth, and it's what keeps the Earth in orbit around the sun. It's a force that makes things want to move towards each other, and it's what keeps our universe together in a way.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Is 10 pm too late for a snack?",
+"arms": {
+"unnamed": {
+"out": "Whether 10:00 PM is too late for a snack depends on various factors such as your personal schedule, bedtime, and the type of snack you are having. Here are a few considerations:\n\n1. **Personal Schedule**: If you have a late dinner and are feeling hungry, a snack at 10:00 PM might be perfectly fine. However, if you are already in bed and just want to relax, it might be too late.\n\n2. **Bedtime**: If you have a strict bedtime and you are trying to stay up past it, a snack at 10:00 PM might be too late. It's generally recommended to avoid eating close to bedtime, as it can disrupt your sleep.\n\n3. **Type of Snack**: If the snack is light and nutritious, it might be okay to have it at 10:00 PM. However, if it's a heavy, high-fat, or",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Is 130 over 85 high blood pressure?",
+"arms": {
+"unnamed": {
+"out": "To determine if a blood pressure reading of 130/85 is high, we need to understand the typical blood pressure classifications:\n\n- Normal blood pressure is typically defined as less than 120/80 mmHg.\n- Elevated blood pressure is defined as 120-129/80-89 mmHg.\n- Stage 1 hypertension is defined as 130-139/80-89 mmHg.\n- Stage 2 hypertension is defined as 140/90 mmHg and above.\n\nBased on these classifications, a blood pressure reading of 130/85 mmHg falls into the category of Stage 1 hypertension.\n\nSo, yes, 130/85 is considered high blood pressure. It's important to consult with a healthcare professional for a proper diagnosis and advice.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Can a 6 year old learn chess?",
+"arms": {
+"unnamed": {
+"out": "Yes, a 6-year-old can learn chess! In fact, it's a great age to start. Chess is a wonderful game that can help develop critical thinking, strategic planning, and problem-solving skills. It's also a fun way to improve concentration and patience.\n\nHere are a few tips for teaching a young child chess:\n\n1. **Start Simple**: Begin with the basics, such as the rules of the game and the basic pieces (king, queen, rook, bishop, knight, pawn).\n\n2. **Use Visual Aids**: Use chess boards and pieces that are specifically designed for children. These often have larger pieces and a simpler design.\n\n3. **Play Games Together**: Start with simple games where you can guide them and help them make decisions. As they get more comfortable, you can let them make more decisions.\n\n4. **Make it Fun**: Use games and activities that make learning chess enjoyable. You can also introduce them to chess",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Are 2 liters of water a day enough?",
+"arms": {
+"unnamed": {
+"out": "The source does not say.",
+"skills": [
+"sourdough"
+],
+"ok": false
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Is 57 a prime number?",
+"arms": {
+"unnamed": {
+"out": "No, 57 is not a prime number. A prime number is a number greater than 1 that has no positive divisors other than 1 and itself. \n\nTo determine if 57 is a prime number, we can check if it has any divisors other than 1 and 57. \n\n57 can be divided by 3 (and 19), since \\( 57 = 3 \\times 19 \\). Therefore, 57 has divisors other than 1 and 57, making it a composite number, not a prime number.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Em que continente fica o Egito?",
+"arms": {
+"unnamed": {
+"out": "O Egito está localizado no continente África.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Me conta uma curiosidade sobre polvos.",
+"arms": {
+"unnamed": {
+"out": "Claro, aqui está uma curiosidade interessante sobre polvos:\n\nPolvos são conhecidos por serem muito inteligentes e capazes de aprender e lembrar coisas. Eles são capazes de aprender a abrir garrafas de plástico para obter o conteúdo, algo que eles aprendem com base em experiências. \n\nAlém disso, os polvos são capazes de aprender e lembrar rotas e rotas de pescar, o que os ajuda a encontrar o alimento. Eles também podem aprender a evitar predadores e a encontrar novos alimentos.\n\nAlém disso, os polvos são capazes de aprender a usar ferramentas. Eles usam conchas de ostras como ferramentas para abrir conchas de caranguejo. Eles também usam conchas de ostras para proteger suas carcaças quando estão em perigo.\n\nÉ",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Como descasco manga sem sujeira?",
+"arms": {
+"unnamed": {
+"out": "Descascar manga sem sujeira pode ser um desafio, mas aqui estão algumas dicas que podem ajudar:\n\n1. Use um pano macio: Uma boa opção é usar um pano macio e limpo. Você pode usá-lo para descerascar a manga.\n\n2. Use um pano de limpeza: Pano de limpeza é um excelente item para descerascar manga. Ele é geralmente mais macio e eficaz do que um pano de cozinha comum.\n\n3. Use água morna: Encharque o pano com água morna e, em seguida, use-o para descerascar a manga. Isso ajuda a remover a casca sem causar danos à manga.\n\n4. Não use água quente: Evite usar água quente, pois pode causar a manga a se desfazer ou a se quebrar.\n\n",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Quem escreveu Dom Casmurro?",
+"arms": {
+"unnamed": {
+"out": "Dom Casmurro foi escrito por José Escripta de Queiroz, mais conhecido pelo pseudônimo de Machado de Assis.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Quanto é 15 por cento de 80?",
+"arms": {
+"unnamed": {
+"out": "Para calcular 15 por cento de 80, você pode seguir estes passos:\n\n1) Primeiro, converta o percentual em um número decimal. Para isso, divida o percentual por 100. Então, 15% torna-se 15/100 = 0.15.\n\n2) Em seguida, multiplique 80 por 0.15:\n\n   80 * 0.15 = 12\n\nPortanto, 15 por cento de 80 é igual a 12.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Por que o céu fica vermelho no fim da tarde?",
+"arms": {
+"unnamed": {
+"out": "O céu ficar vermelho no fim da tarde é devido à forma como as partículas do ar e as moléculas de ar absorvem e refletem a luz do sol. Aqui está uma explicação mais detalhada:\n\n1. Reflexão da luz: Quando o sol está alto no céu, a luz do sol é direcionada e reflete diretamente para todos os lados. Isso faz com que o céu pareça azul, pois a maioria da luz branca do sol é refletida de volta para o espaço.\n\n2. Absorção e dispersão: Quando o sol começa a se abaixar no horizonte, a luz do sol tem que passar através de mais camadas do ar. Isso significa que a luz do sol tem que atravessar mais partículas do ar e moléculas de ar, o que faz",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Escreve um bilhete de desculpas para a minha irmã.",
+"arms": {
+"unnamed": {
+"out": "Claro, aqui está um exemplo de um bilhete de desculpas:\n\n---\n\nAssunto: Desculpas\n\nQuerida [Nome da Irmã],\n\nEspero que este bilhete encontre você bem. Eu me sinto to escrever para você, mas estou realmente desculpando-me por algo que fiz. Eu sei que não foi nada legal e eu me arrependo profundamente.\n\nEu sei que você deve estar se sentindo triste e frustrada comigo. Eu lamento profundamente por ter feito isso. Eu não quis causar nenhum mal, mas cometeu um erro. Eu me arrependo de tudo o que fiz e peço desculpas por isso.\n\nEu prometo que vou mudar e fazer as coisas certas. Estou determinado a ser melhor e a fazer as coisas certas. Eu lamento muito por ter causado",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Como tiro cheiro de cebola das mãos?",
+"arms": {
+"unnamed": {
+"out": "Existem várias maneiras de eliminar o cheiro de cebola das mãos. Aqui estão algumas opções:\n\n1. Água com sal: Misture água e sal e enxágue as mãos. O sal ajuda a remover a gordura e o cheiro.\n\n2. Água com limão: Misture água e um pouco de limão. O suco do limão ajuda a neutralizar o cheiro.\n\n3. Água com óleo de coco: Misture água e óleo de coco. O óleo de coco ajuda a remover a gordura e o cheiro.\n\n4. Água com bicarbonato de sódio: Misture água e bicarbonato de sódio. O bicarbonato de sódio ajuda a remover a gordura e o cheiro.\n\n5. Água com vinagre: Misture água e vinagre. O",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Qual é o plural de cidadão?",
+"arms": {
+"unnamed": {
+"out": "O plural de cidadão é cidadãos.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Quantos jogadores tem um time de vôlei?",
+"arms": {
+"unnamed": {
+"out": "Um time de vôlei tem geralmente seis jogadores em quadra.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Boa noite, como você está?",
+"arms": {
+"unnamed": {
+"out": "A fonte não diz.",
+"skills": [
+"trilha"
+],
+"ok": false
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "O que significa a sigla CPF?",
+"arms": {
+"unnamed": {
+"out": "A fonte não diz.",
+"skills": [
+"cafeteira"
+],
+"ok": false
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Me dá uma ideia de nome para um gato.",
+"arms": {
+"unnamed": {
+"out": "Claro! Aqui está uma ideia de nome para seu gato: \"Zapata\" (que significa \"pata\" em espanhol). Se você gosta, posso sugerir mais nomes para você.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Como paro de roer unha?",
+"arms": {
+"unnamed": {
+"out": "A roer unha é um hábito que muitas vezes se forma de forma inconsciente. Para parar de roer as unhas, você pode seguir algumas dicas e estratégias:\n\n1. Identifique os fatores que podem estar levando a roer as unhas. Isso pode ser estresse, ansiedade, falta de sono, ou até mesmo uma necessidade de tocar algo com as mãos.\n\n2. Mantenha as mãos ocupadas com atividades que não envolvam roer as unhas. Pode ser útil fazer exercícios de mãos, jogos de tabuleiro, ou até mesmo trabalhos manuais.\n\n3. Use um guardanapo ou um lenço para tocar as mãos quando sentir a necessidade de roer as unhas.\n\n4. Tente relaxar e diminuir o estresse. Pratique técnicas de relaxamento,",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Golfinho é mamífero?",
+"arms": {
+"unnamed": {
+"out": "Não, o golfinho não é um mamífero. Golfinhos pertencem ao grupo dos cetáceos, que são animais aquáticos. Eles são classificados como vertebrados, mas não como mamíferos. Alguns outros cetáceos incluem baleias, orcas e baias.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Qual é a capital da Austrália?",
+"arms": {
+"unnamed": {
+"out": "A capital da Austrália é Canberra.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Como funciona um ímã?",
+"arms": {
+"unnamed": {
+"out": "Um ímã funciona através da magnetização magnética. Aqui estão os principais aspectos:\n\n1. Elementos magnéticos: Os ímãs contêm materiais com性强磁性, como o ferro, o níquel ou o aluníum, que são atraídos por forças magnéticas.\n\n2. Campo magnético: Os ímãs produzem um campo magnético em torno de si mesmos. Este campo é fortemente concentrado nas extremidades do ímã, conhecidas como polos norte e sul.\n\n3. Atração e repulsão: O campo magnético de um ímã atrae outros materiais magnéticos (como o ferro) e repelir materiais magnéticos opostos. Isso ocorre porque os ímãs têm polos magnéticos opostos.\n\n4.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Como se fala bom dia em alemão?",
+"arms": {
+"unnamed": {
+"out": "Bom dia em alemão é \"Guten Tag\".",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "O que levo para um piquenique?",
+"arms": {
+"unnamed": {
+"out": "A fonte não diz.",
+"skills": [
+"cafeteira"
+],
+"ok": false
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Me sugere uma série curta.",
+"arms": {
+"unnamed": {
+"out": "Claro, eu posso sugerir uma série curta! Aqui está uma sugestão:\n\n\"Séries Curta: 'The End of the F*%king World'\"\n\n\"The End of the F*%king World\" é uma série de apenas 3 episódios, lançada em 2017. A série é baseada no romance de David Nicholls e acompanha a história de Aly (Alexis Denisof) e James (Michael Steger), dois adolescentes que se conhecem em um colégio em Londres. A série explora temas como a adolescência, a busca por identidade e a busca por liberdade.\n\nA série é conhecida por sua narrativa inteligente, atuações memoráveis e temas profundos, embora seja uma série curta, ela fornece uma experiência de visualização profunda e envolvente.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Meia-noite é tarde para jantar?",
+"arms": {
+"unnamed": {
+"out": "A fonte não diz.",
+"skills": [
+"condominio"
+],
+"ok": false
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Uma criança de 4 anos já pode andar de bicicleta?",
+"arms": {
+"unnamed": {
+"out": "Sim, é comum que crianças de 4 anos já estejam prontas para aprender a andar de bicicleta. No entanto, é importante que a bicicleta esteja projetada para crianças e que o adulto que a auxilia esteja sempre presente para garantir a segurança da criança. Além disso, a criança deve estar preparada fisicamente e mentalmente para a atividade. É uma ótima maneira de ajudar a criança a se exercitar e a desenvolver habilidades motoras, mas é importante que isso seja feito de forma segura e gradual.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Um gato de 15 anos é idoso?",
+"arms": {
+"unnamed": {
+"out": "Sim, um gato de 15 anos é considerado idoso. Gatos podem viver até 20 anos, então 15 anos é na verdade bem avançado. Gatos nessa idade podem estar na fase final de sua vida adulta. Eles podem ter menos energia e resistência do que quando eram mais jovens, e podem ser mais propensos a doenças e problemas de saúde. Seu necessário que você dê atenção especial a seu gato nessa idade, incluindo cuidados veterinários regulares e uma dieta balanceada.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "37 graus é febre?",
+"arms": {
+"unnamed": {
+"out": "Em geral, 37 graus é considerado a temperatura normal do corpo humano. No entanto, a definição de febre pode variar dependendo da fonte. \n\nEm muitos casos, a temperatura é considerada como febre quando ela excede 37,5°C (99,5°F) ou 38°C (100,4°F) dependendo da região e do contexto. Portanto, 37 graus pode ser considerado um valor normal e não é considerado febre.\n\nSe você está preocupado com a temperatura de alguém, é melhor consultar um médico ou profissional de saúde para obter uma avaliação precisa.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "87 é número primo?",
+"arms": {
+"unnamed": {
+"out": "Não, 87 não é um número primo. Um número primo é aquele que é divisível apenas por 1 e por si mesmo. Vamos verificar a divisibilidade de 87:\n\n- 87 é divisível por 1 e por 87.\n- 87 é também divisível por 3 (a soma dos algarismos é 8 + 7 = 15, que é múltiplo de 3).\n\nPortanto, 87 tem mais divisores além de 1 e 87, então ele não é um número primo.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+}
+]
