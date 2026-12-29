@@ -132,6 +132,8 @@ def main():
     ap.add_argument("--turns", type=int, default=1, help="questions per session")
     ap.add_argument("--jobs", type=int, default=4)
     a = ap.parse_args()
+    if bad := set(a.arms.split(",")) - {"none", "common", "common-ref", "common-index", "common-search", "nskill", "nskill-hook"}:
+        ap.error(f"unknown arms: {', '.join(sorted(bad))}")  # before any question is asked: they cost money
     S, rnd = json.load(open(os.path.join(HERE, a.set), encoding="utf-8")), random.Random(1)
     rows = json.load(open(a.out, encoding="utf-8")) if os.path.exists(a.out) else []
     done, lock = {(r["arm"], r["text"], r["q"]) for r in rows}, threading.Lock()
