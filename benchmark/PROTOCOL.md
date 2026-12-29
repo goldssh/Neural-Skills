@@ -102,7 +102,7 @@ Ten questions per conversation, no user settings, the same tools for every metho
 
 After N the plugin was changed: it sends more passages and tells the agent to look up a missing name before it declines.
 
-Test O, the changed plugin on new questions: 100 that need two passages and 100 ordinary ones. This is the version in this repository, and the one in the README.
+Test O, the changed plugin on new questions: 100 that need two passages and 100 ordinary ones. The search of this version was replaced after the test, see Q.
 
 | bar | result |
 |---|---|
@@ -111,7 +111,20 @@ Test O, the changed plugin on new questions: 100 that need two passages and 100 
 | ordinary, cost at most 70 % of the cheapest | 53, 59 and 63 %, **passed** |
 | two passages, cost at most 85 % | 71, 70 and 89 %, **failed** on Opus |
 
-To run it again: `python benchmark/agent.py OUT.json --model haiku --set agent-ordinary.json --arms common-index,common-search,nskill-hook --turns 10`, then `benchmark/judge.py`. It uses your own Claude Code account.
+The whole gap on two-passage questions came from the 13 of 100 for which the search had left out a passage: with every passage sent, plugin and search were level on Sonnet and Opus. Passages are now chosen one by one, a word already covered counts less for the next, and the hook reads the whole question instead of cutting it after a quotation mark or an initial.
+
+Test Q, the plugin with the new search, on new questions: 200 that need two passages (HotpotQA) and 200 ordinary ones, half without an answer (SQuAD). This is the version in this repository, and the one in the README.
+
+| bar | result |
+|---|---|
+| two passages, against the Agent Skill with search, on each model: lower end above -5 points | Haiku +15.5 [+9.0, +22.0], Sonnet +3.0 [-1.0, +7.5], Opus -0.5 [-3.5, +2.5], **passed** |
+| two passages, mean of the three: lower end above 0 | +6.0 [+2.8, +9.0], **passed**; Haiku carries it, Sonnet and Opus together +1.2 [-1.8, +4.2] |
+| ordinary, mean of the three: lower end above -5 | against the index +0.5 [-1.7, +2.5], against search +1.7 [-0.8, +4.3], **passed** |
+| cost at most 85 % of the cheapest rival, each model and kind | two passages 58, 68 and 78 %, ordinary 49, 57 and 67 %, **passed** |
+
+The Agent Skill with an index was left out of the two-passage questions of Q: in O search was cheaper and more often right than the index on all three models.
+
+To run it again: `python benchmark/agent.py OUT.json --model haiku --set agent-ordinary-2.json --arms common-index,common-search,nskill-hook --turns 10`, then `benchmark/judge.py`. The questions of Q are `agent-ordinary-2` and `-3` and `agent-two-steps-3` to `-6`. It uses your own Claude Code account.
 
 ## A procedure learned from its text and 4 solved examples (research, not in the package)
 

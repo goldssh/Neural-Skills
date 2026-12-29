@@ -41,25 +41,25 @@ python -m nskills export manual.txt manual-plugin --hook
 claude --plugin-dir manual-plugin
 ```
 
-**It gets about as many answers right as an ordinary Agent Skill, and costs less.** On ordinary questions it cost 37 to 47% less than the cheapest Agent Skill on each model:
+**On questions that need two passages, the small Haiku gets many more right with it than with an Agent Skill. Everywhere else it gets about as many right, and it always costs less.**
 
-| 100 ordinary questions | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 |
+| 200 two-passage questions | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 |
 |---|---|---|---|
-| **Neural Skills plugin** | **93% · $0.07** | **96% · $1.09** | **95% · $2.33** |
-| Agent Skill with an index | 91% · $0.14 | 94% · $1.85 | 96% · $3.69 |
-| Agent Skill with search | 93% · $0.16 | 95% · $2.15 | 98% · $4.20 |
+| **Neural Skills plugin** | **88.5% · $0.08** | **90% · $1.33** | **94% · $2.83** |
+| Agent Skill with search | 73% · $0.14 | 87% · $1.96 | 94.5% · $3.63 |
+| Difference (95% interval) | **+15.5** (+9.0 to +22.0) | +3.0 (−1.0 to +7.5) | −0.5 (−3.5 to +2.5) |
 
-Questions that need two passages of the text are harder:
-
-| 100 two-passage questions | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 |
+| 200 ordinary questions | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 |
 |---|---|---|---|
-| **Neural Skills plugin** | **76% · $0.09** | **82% · $1.27** | **90% · $3.23** |
-| Agent Skill with an index | 46% · $0.14 | 86% · $2.31 | 87% · $4.63 |
-| Agent Skill with search | 57% · $0.12 | 89% · $1.81 | 93% · $3.65 |
+| **Neural Skills plugin** | **90.5% · $0.07** | **93.5% · $1.14** | **95.5% · $2.35** |
+| Agent Skill with an index | 87.5% · $0.15 | 94.5% · $2.01 | 96% · $3.49 |
+| Agent Skill with search | 86% · $0.16 | 92.5% · $2.29 | 96% · $4.05 |
 
-- **It does not make a large model smarter.** The accuracy gain on two-passage questions is on Haiku only; on Sonnet and Opus the search skill got 7 and 3 more right.
-- **We missed one goal:** on Opus, two-passage questions saved only 11% (goal: 15%).
-- An earlier version of the plugin failed this same test, 10 points behind. We changed it and tested again on new questions.
+The second number is the cost of 100 questions.
+
+- **Only the gain on Haiku is proven.** On Sonnet and Opus the difference could be chance: read it as a tie, at 22 to 43% less cost than the cheapest Agent Skill.
+- **What changed in this version:** the search used to fill every place with passages about one of the two things asked. Now each passage chosen makes room for what is still missing. In the test before this one, the plugin was 7 points behind on Sonnet and 3 on Opus.
+- **100% is out of reach here.** In the test before this one, 5 of 100 two-passage questions were missed by every model and method. Several of the expected answers are themselves wrong.
 - **The first question is where most of the saving comes from** if your alternative is the whole text inside SKILL.md: later questions cost almost the same on Sonnet and Opus. We measured that with the previous version of the plugin only.
 - **Only tested with English texts here.** The Portuguese version of the plugin has the same rules, but was not measured on large models.
 - The plugin guesses whether a message is about your text. In development it attached passages to about 1 in 7 unrelated messages, which costs a few tokens.
