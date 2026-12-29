@@ -489,7 +489,7 @@ def test_router_lets_the_detector_read_before_a_pick_counts():
 def test_every_shop_that_holds_the_answer_gives_it():
     from types import SimpleNamespace
     e = WordEmbedder()
-    make = lambda t, lang="en": {"manifest": {"language": lang}, "docs": {"mode": "compiled"}, "index": runtime.SemanticIndex(e, [t])}
+    make = lambda t, lang="en": {"manifest": {"language": lang}, "docs": {"mode": "compiled", "text": t}, "index": runtime.SemanticIndex(e, [t])}
     skills = {"barber": make("A cut takes 40 minutes."), "pets": make("A bath takes two hours."), "tax": make("Pay before May."), "pt": make("It takes um dia.", "pt")}
     rt = SimpleNamespace(skills=skills, selector=SimpleNamespace(embedder=lambda: e), accepted={}, _denied=lambda q, n: n == "tax", everyday=lambda x: False, visitor=lambda x, near, slack=0: True, detector=SimpleNamespace(last=-5.0))
     assert set(runtime.Runtime._holder(rt, "How long does it take?", [])) == {"barber", "pets"}  # not the one that holds nothing, nor the one in another language
