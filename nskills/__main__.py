@@ -37,6 +37,7 @@ def main():
     a.add_argument("skills", nargs="+")
     a.add_argument("-q", "--question")
     a.add_argument("--skill")
+    a.add_argument("--only-skills", action="store_true", help="when no skill fits a question, say so; without it the model answers from its own memory")
     sub.add_parser("key").add_argument("keyfile")
     e = sub.add_parser("export")
     e.add_argument("skill")
@@ -109,10 +110,10 @@ def main():
         for q in [a.question] if a.question else (x.strip() for x in sys.stdin):
             if not q:
                 continue
-            r = rt.answer(q, skill=a.skill)
+            r = rt.answer(q, skill=a.skill, only_skills=a.only_skills)
             print(r["out"], flush=True)
             for p in r["parts"]:
-                print(f"[{p['skill'] or 'base model'} | {p['plane']}{' (' + p['why'] + ')' if p.get('why') else ''} | {p['s']:.2f}s | {p['tokens']} tokens in {p['passes']} passes]", file=sys.stderr, flush=True)
+                print(f"[{p['skill'] or ('no skill' if p['plane'] == 'none' else 'NOT FROM YOUR TEXTS: no skill fits, the model answered from memory')} | {p['plane']}{' (' + p['why'] + ')' if p.get('why') else ''} | {p['s']:.2f}s | {p['tokens']} tokens in {p['passes']} passes]", file=sys.stderr, flush=True)
 
 
 if __name__ == "__main__":

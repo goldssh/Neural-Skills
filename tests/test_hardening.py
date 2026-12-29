@@ -199,3 +199,15 @@ def test_numbers_signs_and_negations_are_not_words():
         assert compiler.holds(a, o), (a, o)
     assert compiler.holds("mouse up", "It does not send mouse up.", "Which event is not sent?")
     assert not compiler.agree("-5 degrees", "5 degrees") and not compiler.agree("open", "not open") and compiler.agree("1.000 euros", "1000 euros")
+
+
+def test_what_no_skill_is_for_can_be_kept_from_the_models_memory(rt, tmp_path, monkeypatch):
+    rt.install(pack(tmp_path, {"context/docs.json": J(doc())}))
+    ran = []
+    real = rt.answer_one
+    monkeypatch.setattr(rt, "answer_one", lambda *a: ran.append(a[1]) or real(*a))
+    p = rt.answer("Who painted the Mona Lisa?", only_skills=True)
+    assert p["out"] == "No installed skill is about this question." and p["parts"][0]["plane"] == "none" and ran == []
+    assert rt.answer("Quem pintou a Mona Lisa?", only_skills=True)["out"] == "Nenhuma skill instalada trata dessa pergunta."
+    assert rt.answer("Who painted the Mona Lisa?", max_new=2)["parts"][0]["plane"] == "base" and ran == [None]
+    assert rt.answer("Zorblat?", skill="demo", max_new=2, only_skills=True)["parts"][0]["skill"] == "demo"

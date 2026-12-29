@@ -8,6 +8,7 @@ import collections, functools, hashlib, json, math, os, re, threading, time, typ
 import torch
 import safetensors.torch
 from nskills import context, coverage, decode, detector, nformat, selector, limits
+NO_SKILL = {"en": "No installed skill is about this question.", "pt": "Nenhuma skill instalada trata dessa pergunta."}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASES = {"qwen": ("Qwen/Qwen2.5-1.5B-Instruct", "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"), "qwen3b": ("Qwen/Qwen2.5-3B-Instruct", "aa8e72537993ba99e69dfaafa59ed015b17504d1"), "smol": ("HuggingFaceTB/SmolLM2-1.7B-Instruct", "31b70e2e869a7173562077fd711b654946d38674")}
 
@@ -344,18 +345,19 @@ class Runtime:
                 text = self.tok.decode(out, skip_special_tokens=True) if out else None
         return {"q": q, "skill": name, "plane": "context", "why": None if text else context.NO_ANSWER, "read": "whole" if whole else "parts", "out": text or (context.DENIAL if whole else context.DENIAL_PART)[lang], "s": self._now() - t0, "tokens": len(out), "passes": passes}
 
-    def answer(self, q, use_precise=True, max_new=192, skill=None):
-        """Routes the query, answers every part with the skill it needs, and returns {"out": text, "parts": [...]}. skill: the user names it, no routing."""
+    def answer(self, q, use_precise=True, max_new=192, skill=None, only_skills=False):
+        """Routes the query, answers every part with the skill it needs, and returns {"out": text, "parts": [...]}. skill: the user names it, no routing.
+        only_skills: what no skill is for is not answered from the model's memory."""
         with self.lock:
-            return self._answer(q, use_precise, max_new, skill)
+            return self._answer(q, use_precise, max_new, skill, only_skills)
 
-    def _answer(self, q, use_precise, max_new, skill):
+    def _answer(self, q, use_precise, max_new, skill, only_skills=False):
         self.accepted = {}
         plan = [(q, skill)] if skill else self.selector.plan(q)
         several = [n for n, p in self.accepted if p == q]
         if len(several) > 1:
             plan = [(q, n) for n in several]
-        parts = [self.answer_one(p, n, use_precise, max_new) for p, n in plan]
+        parts = [{"q": p, "skill": None, "plane": "none", "why": "no skill", "out": NO_SKILL[selector.question_language(p) or "en"], "s": 0.0, "tokens": 0, "passes": 0} if only_skills and n is None else self.answer_one(p, n, use_precise, max_new) for p, n in plan]
         self.accepted = {}
         # several skills may be asked the same thing, strongest first: those whose document does not answer are silent when another one does, and one denial is enough
         answered, kept = {p["q"] for p in parts if p.get("why") != context.NO_ANSWER}, []
