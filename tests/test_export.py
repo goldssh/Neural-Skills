@@ -1,5 +1,5 @@
 """Packages as agent skill folders."""
-import json, re, shutil, subprocess, sys
+import json, os, re, shutil, subprocess, sys
 import pytest
 from nskills import export, nformat
 
@@ -49,9 +49,28 @@ def test_a_plugin_brings_the_passages_with_the_question(tmp_path):
     assert json.loads((out / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))["name"] == "demo" and (out / "skills" / "demo" / "SKILL.md").exists()
     cmd = json.loads((out / "hooks" / "hooks.json").read_text(encoding="utf-8"))["hooks"]["UserPromptSubmit"][0]["hooks"][0]["command"]
     assert cmd == 'python "${CLAUDE_PLUGIN_ROOT}/skills/demo/lookup.py" --hook'
-    say = lambda q: subprocess.run([sys.executable, "-I", str(out / "skills" / "demo" / "lookup.py"), "--hook"], input=json.dumps({"prompt": q}).encode(), capture_output=True, check=True).stdout.decode("utf-8")
-    assert "Trechos de" in say("Que horas sai o trem para Évora?") and "sai às 9h" in say("Que horas sai o trem para Évora?")
-    assert say("Que horas sai o trem para Évora?\n\n(Responda em uma frase. A loja 3 e a loja 5 não interessam.)") == say("Que horas sai o trem para Évora?")
+    env = dict(os.environ, CLAUDE_PLUGIN_DATA=str(tmp_path / "data"))
+    event = lambda **e: subprocess.run([sys.executable, "-I", str(out / "skills" / "demo" / "lookup.py"), "--hook"], input=json.dumps(e).encode(), capture_output=True, check=True, env=env).stdout.decode("utf-8")
+    say = lambda q, s="a": event(hook_event_name="UserPromptSubmit", prompt=q, session_id=s)
+    train = "Que horas sai o trem para Évora?"
+    one = say(train)
+    assert "Trechos de" in one and "sai às 9h" in one
+    assert "sai às 9h" not in say(train) and "já foram enviados" in say(train) and "sai às 9h" in say(train, "b")
+    assert "produto31" in say("O que a loja 31 vende, produto31?") and "Mais trechos" in say("O que a loja 22 vende, produto22?")
+    event(hook_event_name="SessionStart", source="compact", session_id="a")
+    assert say(train) == one and "já foram enviados" in say(train, "b")
+    assert say(train + "\n\n(Responda em uma frase. A loja 3 e a loja 5 não interessam.)", "../../c") == one and sorted(f.name for f in (tmp_path / "data").iterdir()) == ["demo-a.sent.json", "demo-b.sent.json", "demo-c.sent.json"]
     assert say("continue") == say("fix the failing test in app.py") == say("/clear") == say("") == ""
+    (tmp_path / "file").write_text("x")
+    env["CLAUDE_PLUGIN_DATA"] = str(tmp_path / "file")  # nowhere to remember: sent each time
+    assert say(train) == say(train) == one
     with pytest.raises(ValueError, match="short"):
         export.export(packed(tmp_path, "Town Pool\n\nA ticket costs 4 dollars.\n"), str(tmp_path / "q"), hook=True)
+
+
+def test_a_plugin_stays_under_what_claude_code_hands_over(tmp_path):
+    text = "Guide\n\n" + "\n\n".join(f"Harbour {i}\n\nThe harbour number {i} has a crane. " + f"Ships wait at quay{i}. " * 300 for i in range(6))
+    out = tmp_path / "p"
+    export.export(packed(tmp_path, text), str(out), hook=True)
+    r = subprocess.run([sys.executable, "-I", str(out / "skills" / "demo" / "lookup.py"), "--hook"], input=json.dumps({"prompt": "Which harbour has a crane and ships at quay3?", "session_id": "x"}).encode(), capture_output=True, check=True, env=dict(os.environ, CLAUDE_PLUGIN_DATA=str(tmp_path / "d"))).stdout.decode("utf-8")
+    assert 5000 < len(r) < 10000
