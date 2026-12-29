@@ -1,0 +1,5802 @@
+[
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)compounds\\ of\\ oxygen(?!\\w)|(?<!\\w)peroxides,\\ chlorates,\\ nitrates,\\ perchlorates,\\ and\\ dichromates(?!\\w)",
+"q": "What other sources of high oxidative potential can add to a fire?",
+"arms": {
+"document+": {
+"out": "Peroxides, chlorates, nitrates, perchlorates, and dichromates can add to a fire as they can donate oxygen to a fire.",
+"s": 1.627,
+"ok": true
+},
+"rag+": {
+"out": "Yes, peroxides, chlorates, nitrates, perchlorates, and dichromates are other sources of high oxidative potential that can add to a fire.",
+"s": 0.817,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, peroxides, chlorates, nitrates, perchlorates, and dichromates are other sources of high oxidative potential that can add to a fire.",
+"s": 0.84,
+"ok": true
+},
+"paragraphs+": {
+"out": "Compounds of oxygen with a high oxidative potential, such as peroxides, chlorates, nitrates, perchlorates, and dichromates, can add to a fire.",
+"s": 0.683,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Avogadro's\\ law(?!\\w)|(?<!\\w)the\\ correct\\ interpretation\\ of\\ water's\\ composition(?!\\w)",
+"q": "What theory was arrived at in 1811 that presented the assumption of diatomic molecules?",
+"arms": {
+"document+": {
+"out": "In 1811, Amedeo Avogadro presented the theory that presented the assumption of diatomic molecules.",
+"s": 1.148,
+"ok": false
+},
+"rag+": {
+"out": "No, Avogadro's hypothesis presented the assumption of diatomic molecules in 1811, not Gay-Lussac and Avogadro.",
+"s": 1.222,
+"ok": false
+},
+"rag3+": {
+"out": "No, Avogadro's hypothesis presented the assumption of diatomic molecules in 1811, as stated in the reference text.",
+"s": 1.213,
+"ok": false
+},
+"paragraphs+": {
+"out": "In 1811, Amedeo Avogadro presented the assumption of diatomic molecules, which was part of the theory that water's composition is two volumes of hydrogen and one volume of oxygen.",
+"s": 1.711,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)simplest(?!\\w)|(?<!\\w)the\\ simplest(?!\\w)",
+"q": "What did Dalton think the atomic ratios were between atoms in compounds?",
+"arms": {
+"document+": {
+"out": "Based on the information provided, John Dalton assumed that the atomic ratios in compounds were the simplest possible, with the atomic mass of oxygen being 8 times that of hydrogen.",
+"s": 2.14,
+"ok": true
+},
+"rag+": {
+"out": "John Dalton assumed that the atomic ratios in compounds were the simplest possible, as stated in the reference text: \"Dalton assumed that all elements were monatomic and that the atoms in compounds would normally have the simplest atomic ratios with respect to one another.\"",
+"s": 2.261,
+"ok": true
+},
+"rag3+": {
+"out": "John Dalton assumed that the atomic ratios between atoms in compounds were the simplest possible, as stated in the reference text.",
+"s": 1.848,
+"ok": true
+},
+"paragraphs+": {
+"out": "Dalton assumed that the atomic ratios in compounds were the simplest, based on the atomic mass of hydrogen being 8 times that of oxygen.",
+"s": 2.15,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)oxides\\ of\\ silicon(?!\\w)|(?<!\\w)silicon(?!\\w)",
+"q": "Granite is made up largely of what chemical compound?",
+"arms": {
+"document+": {
+"out": "Granite is made up largely of oxides of silicon (SiO2).",
+"s": 1.024,
+"ok": true
+},
+"rag+": {
+"out": "Yes, granite is made up largely of the chemical compound silica (SiO2).",
+"s": 1.081,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, granite is largely made up of the chemical compound silica (SiO2).",
+"s": 1.288,
+"ok": false
+},
+"paragraphs+": {
+"out": "Yes, granite is primarily made up of the chemical compound silica (SiO2).",
+"s": 1.384,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)non\\-combustible(?!\\w)|(?<!\\w)non\\-combustible\\ substances\\ that\\ corrode(?!\\w)|(?<!\\w)wood(?!\\w)",
+"q": "What type of combustible materials were considered to have little philogiston?",
+"arms": {
+"document+": {
+"out": "Highly combustible materials that leave little residue, such as wood or coal, were thought to be made mostly of phlogiston.",
+"s": 0.58,
+"ok": true
+},
+"rag+": {
+"out": "Yes, highly combustible materials that leave little residue, such as wood or coal, were considered to have little phlogiston.",
+"s": 0.927,
+"ok": true
+},
+"rag3+": {
+"out": "No, the material does not specifically mention wood or any other combustible material being considered to have little phlogiston. It discusses phlogiston in the context of ancient beliefs about combustion, but does not provide information about the types of materials associated with this concept.",
+"s": 3.181,
+"ok": false
+},
+"paragraphs+": {
+"out": "Based on the information provided, highly combustible materials that leave little residue, such as wood or coal, were considered to have little phlogiston.",
+"s": 1.186,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)special\\ training(?!\\w)|(?<!\\w)special\\ training\\ to\\ ensure\\ that\\ ignition\\ sources\\ are\\ minimized(?!\\w)",
+"q": "To reduce the chances of combustion ___ is required for safely handeling pure O.",
+"arms": {
+"document+": {
+"out": "To reduce the chances of combustion, special training is required for safely handling pure O.",
+"s": 1.089,
+"ok": true
+},
+"rag+": {
+"out": "Yes, to reduce the chances of combustion special training is required for safely handling pure O.",
+"s": 0.895,
+"ok": true
+},
+"rag3+": {
+"out": "To reduce the chances of combustion, special training is required for safely handling pure O₂ systems.",
+"s": 0.996,
+"ok": true
+},
+"paragraphs+": {
+"out": "To reduce the chances of combustion, special training is required for safely handling pure O₂.",
+"s": 1.16,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)HgO(?!\\w)",
+"q": "The symbol for mercuric oxide is?",
+"arms": {
+"document+": {
+"out": "No, the reference text does not contain the symbol for mercuric oxide.",
+"s": 1.126,
+"ok": false
+},
+"rag+": {
+"out": "no, the symbol for mercuric oxide is not provided in the given information.",
+"s": 0.897,
+"ok": false
+},
+"rag3+": {
+"out": "No, the symbol for mercuric oxide is not O. It is HgO.",
+"s": 0.996,
+"ok": true
+},
+"paragraphs+": {
+"out": "The symbol for mercuric oxide is HgO.",
+"s": 0.677,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)8(?!\\w)",
+"q": "The atomic number of the periodic table for oxygen?",
+"arms": {
+"document+": {
+"out": "Yes, the atomic number of oxygen in the periodic table is 8.",
+"s": 1.738,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the atomic number of the periodic table for oxygen is 8.",
+"s": 0.863,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the atomic number of the periodic table for oxygen is 8, as stated in the reference text.",
+"s": 1.389,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, the atomic number of the periodic table for oxygen is 8.",
+"s": 0.711,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)appear\\ to\\ become\\ lighter(?!\\w)|(?<!\\w)appear\\ to\\ become\\ lighter\\ and\\ seem\\ to\\ lose\\ something\\ in\\ the\\ process(?!\\w)|(?<!\\w)become\\ lighter(?!\\w)|(?<!\\w)lighter(?!\\w)",
+"q": "What characteristic due most items display after burning?",
+"arms": {
+"document+": {
+"out": "Combustion hazards exist when concentrated oxidants and fuels are brought into close proximity; an ignition event, such as heat or a spark, is needed to trigger combustion.",
+"s": 0.729,
+"ok": false
+},
+"rag+": {
+"out": "A characteristic that many items display after burning, as mentioned in the reference text, is that they gain overall weight in burning due to the buoyancy of the gaseous combustion products.",
+"s": 2.081,
+"ok": false
+},
+"rag3+": {
+"out": "The characteristic that most items display after burning, as mentioned in the reference text, is that they gain overall weight in burning due to the buoyancy of the gaseous combustion products.",
+"s": 1.903,
+"ok": false
+},
+"paragraphs+": {
+"out": "Highly combustible materials that leave little residue, such as wood or coal, were thought to be made mostly of phlogiston; whereas non-combustible substances that corrode, such as iron, contained very little. Therefore, the characteristic that these items display after burning is that they leave little residue.",
+"s": 1.652,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)photosynthesis(?!\\w)",
+"q": "Oxygen is released in cellular respiration by?",
+"arms": {
+"document+": {
+"out": "Oxygen is released in cellular respiration by the process of photosynthesis, which uses the energy of sunlight to produce oxygen from water.",
+"s": 1.073,
+"ok": true
+},
+"rag+": {
+"out": "Oxygen is released in cellular respiration by photosynthesis, which uses the energy of sunlight to produce oxygen from water.",
+"s": 0.528,
+"ok": true
+},
+"rag3+": {
+"out": "Oxygen is released in cellular respiration by photosynthesis, which uses the energy of sunlight to produce oxygen from water.",
+"s": 0.492,
+"ok": true
+},
+"paragraphs+": {
+"out": "Oxygen is released in cellular respiration by cells during the process of aerobic respiration, where it reacts with glucose to produce energy.",
+"s": 1.928,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is UBV radiation a form of near the surface?",
+"arms": {
+"document+": {
+"out": "UBV radiation is a form of UVB radiation near the surface, where it is a pollutant.",
+"s": 1.436,
+"ok": false
+},
+"rag+": {
+"out": "No, UBV radiation is not a form of oxygen near the surface. It is a form of UVB radiation, which is a pollutant near the surface where it is a by-product of smog.",
+"s": 1.709,
+"ok": false
+},
+"rag3+": {
+"out": "No, UBV radiation is not a form of radiation near the surface; it is a form of UV radiation and is absorbed by ozone (O₃) in the high-altitude ozone layer.",
+"s": 2.136,
+"ok": false
+},
+"paragraphs+": {
+"out": "UBV radiation is a form of UVB radiation near the surface.",
+"s": 0.915,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "During what century did Philo of Pneumatica preform his experiments involving combustion?",
+"arms": {
+"document+": {
+"out": "Philo of Byzantium performed his experiments involving combustion in the 2nd century BCE, which is the late ancient period.",
+"s": 1.616,
+"ok": false
+},
+"rag+": {
+"out": "No, Philo of Byzantium performed his experiments involving combustion in the 2nd century BCE, as stated in the reference text.",
+"s": 1.346,
+"ok": false
+},
+"rag3+": {
+"out": "No, Philo of Byzantium performed his experiments involving combustion in the 2nd century BCE, which is a century before the Leonardo da Vinci's work on combustion.",
+"s": 2.236,
+"ok": false
+},
+"paragraphs+": {
+"out": "Philo of Byzantium performed his experiments involving combustion in the 2nd century BCE.",
+"s": 1.23,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What absorbs UBV rays?",
+"arms": {
+"document+": {
+"out": "The ozone layer absorbs UVB radiation.",
+"s": 0.826,
+"ok": false
+},
+"rag+": {
+"out": "Ozone (O₃) absorbs UVB radiation.",
+"s": 0.864,
+"ok": false
+},
+"rag3+": {
+"out": "Ozone (O₃) absorbs UVB rays.",
+"s": 0.884,
+"ok": false
+},
+"paragraphs+": {
+"out": "The ozone layer absorbs UVB radiation.",
+"s": 0.602,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What does concentrated O allow combustion to do?",
+"arms": {
+"document+": {
+"out": "Concentrated O₂ allows combustion to proceed rapidly and energetically.",
+"s": 0.872,
+"ok": false
+},
+"rag+": {
+"out": "Concentrated O 2 allows combustion to proceed rapidly and energetically.",
+"s": 0.572,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, Concentrated O 2 allows combustion to proceed rapidly and energetically.",
+"s": 0.891,
+"ok": false
+},
+"paragraphs+": {
+"out": "Concentrated oxygen (O2) allows combustion to proceed rapidly and energetically.",
+"s": 0.973,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What element has an atomic symbol of O?",
+"arms": {
+"document+": {
+"out": "Yes, Oxygen has an atomic symbol of O.",
+"s": 0.855,
+"ok": false
+},
+"rag+": {
+"out": "Yes, the element with the atomic symbol O is Oxygen.",
+"s": 0.932,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, the element with the atomic symbol O is Oxygen.",
+"s": 0.874,
+"ok": false
+},
+"paragraphs+": {
+"out": "Yes, the element with an atomic symbol of O is Oxygen.",
+"s": 0.813,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is covalent bond a result of?",
+"arms": {
+"document+": {
+"out": "Covalent bonds are a result of the sequential, low-to-high energy filling of molecular orbitals formed from the atomic orbitals of the individual atoms involved in the bond.",
+"s": 1.582,
+"ok": false
+},
+"rag+": {
+"out": "Yes, the covalent double bond is a result of the filling of molecular orbitals formed from the atomic orbitals of the individual oxygen atoms.",
+"s": 1.066,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, the covalent double bond is a result of the sequential, low-to-high energy filling of orbitals, specifically the σ overlap of the two atomic 2p orbitals along the O-O molecular axis and π overlap of two pairs of atomic 2p orbitals perpendicular to the O-O molecular axis.",
+"s": 1.626,
+"ok": false
+},
+"paragraphs+": {
+"out": "A covalent bond is a result of the sequential, low-to-high energy filling of molecular orbitals formed from the atomic orbitals of the individual atoms involved in the bond.",
+"s": 1.398,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is AlO?",
+"arms": {
+"document+": {
+"out": "No, the given reference does not contain information about AlO.",
+"s": 1.166,
+"ok": true
+},
+"rag+": {
+"out": "No, the material does not say what AlO is.",
+"s": 0.792,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given material does not say what AlO is.",
+"s": 0.841,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given reference text does not contain the answer to \"What is AlO? \".",
+"s": 1.187,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What nationality was Leonardo da Vinci?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not specify Leonardo da Vinci's nationality.",
+"s": 1.165,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference text does not provide information about the nationality of Leonardo da Vinci.",
+"s": 1.172,
+"ok": true
+},
+"rag3+": {
+"out": "No, the reference text does not provide information about the nationality of Leonardo da Vinci.",
+"s": 1.488,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not provide information about the nationality of Leonardo da Vinci.",
+"s": 1.328,
+"ok": true
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who conducted an experiment on August 4, 1774?",
+"arms": {
+"document+": {
+"out": "The reference does not specify who conducted the experiment on August 1, 1774, as it is attributed to Joseph Priestley, but not to a specific individual.",
+"s": 2.203,
+"ok": true
+},
+"rag+": {
+"out": "No, the experiment conducted on August 1, 1774, was not conducted by Joseph Priestley.",
+"s": 1.251,
+"ok": false
+},
+"rag3+": {
+"out": "No, Joseph Priestley did not conduct an experiment on August 4, 1774. The experiment described on August 1, 1774, was conducted by Joseph Priestley.",
+"s": 1.632,
+"ok": false
+},
+"paragraphs+": {
+"out": "Joseph Priestley conducted an experiment on August 1, 1774, focusing sunlight on mercuric oxide (HgO) inside a glass tube, which liberated a gas he named \"dephlogisticated air\".",
+"s": 0.803,
+"ok": false
+}
+}
+},
+{
+"shop": "oxygen",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What can donate dichromates to a fire?",
+"arms": {
+"document+": {
+"out": "Concentrated oxygen promotes rapid combustion and can donate oxygen to a fire, such as in dichromate compounds.",
+"s": 1.657,
+"ok": false
+},
+"rag+": {
+"out": "No, peroxides, chlorates, nitrates, perchlorates, and dichromates can donate oxygen to a fire, not donate dichromates.",
+"s": 0.84,
+"ok": false
+},
+"rag3+": {
+"out": "No, peroxides, chlorates, nitrates, perchlorates, and dichromates do not donate oxygen to a fire; rather, dichromates can be ignited and contribute to combustion when brought into close proximity with concentrated oxidants and fuels.",
+"s": 1.8,
+"ok": false
+},
+"paragraphs+": {
+"out": "Peroxides, chlorates, nitrates, perchlorates, and dichromates can donate oxygen to a fire, not dichromates themselves.",
+"s": 1.074,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Great\\ and\\ General\\ Court\\ of\\ the\\ Massachusetts\\ Bay\\ Colony(?!\\w)|(?<!\\w)Massachusetts\\ Bay\\ Colony(?!\\w)",
+"q": "What organization arranged to founding of school?",
+"arms": {
+"document+": {
+"out": "The Massachusetts legislature arranged to found the school, as it was established originally by the Massachusetts legislature and named for John Harvard, its first benefactor.",
+"s": 1.859,
+"ok": false
+},
+"rag+": {
+"out": "The charter creating the Harvard Corporation was granted in 1650, indicating that the organization that arranged the founding of the school was the General Court.",
+"s": 1.393,
+"ok": false
+},
+"rag3+": {
+"out": "The Association of American Universities arranged the founding of the school, as Harvard was a founding member in 1900.",
+"s": 1.139,
+"ok": false
+},
+"paragraphs+": {
+"out": "The Massachusetts Bay Colony voted to establish the school, and the Great and General Court of the Massachusetts Bay Colony voted to form Harvard in 1636.",
+"s": 1.447,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)It\\ was\\ never\\ affiliated\\ with\\ any\\ particular\\ denomination(?!\\w)|(?<!\\w)never(?!\\w)",
+"q": "Was the school officially associated with any denomination?",
+"arms": {
+"document+": {
+"out": "Yes, the school was never formally affiliated with any denomination, but it primarily trained Congregationalist and Unitarian clergy in its early years.",
+"s": 1.375,
+"ok": true
+},
+"rag+": {
+"out": "No, the school was never formally affiliated with any denomination.",
+"s": 0.705,
+"ok": true
+},
+"rag3+": {
+"out": "No, the school was never officially associated with any denomination.",
+"s": 0.656,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the school was never officially associated with any denomination.",
+"s": 0.736,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)John\\ W\\.\\ Weeks\\ Bridge(?!\\w)|(?<!\\w)The\\ John\\ W\\.\\ Weeks\\ Bridge(?!\\w)",
+"q": "What is the name of the bridge that joins parts of the campus of the Charles River?",
+"arms": {
+"document+": {
+"out": "The name of the bridge that joins parts of the campus of the Charles River is the John W. Weeks Bridge.",
+"s": 0.979,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the name of the bridge that joins parts of the campus of the Charles River is Weeks Bridge.",
+"s": 0.707,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, the name of the bridge that joins parts of the campus of the Charles River is Weeks Bridge.",
+"s": 0.659,
+"ok": false
+},
+"paragraphs+": {
+"out": "Yes, the name of the bridge that joins parts of the campus of the Charles River is the John W. Weeks Bridge.",
+"s": 0.815,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Samuel\\ Webber(?!\\w)",
+"q": "What liberal succeeded Joseph Willard as president?",
+"arms": {
+"document+": {
+"out": "Henry Ware succeeded Joseph Willard as president of Harvard College.",
+"s": 0.863,
+"ok": false
+},
+"rag+": {
+"out": "No, the material does not specify who succeeded Joseph Willard as president of Harvard.",
+"s": 0.739,
+"ok": false
+},
+"rag3+": {
+"out": "No, the passage does not specify a liberal president succeeding Joseph Willard as president.",
+"s": 1.186,
+"ok": false
+},
+"paragraphs+": {
+"out": "Henry Ware succeeded Joseph Willard as president of Harvard.",
+"s": 0.653,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)James\\ Bryant\\ Conant(?!\\w)",
+"q": "Who lead the school back to leading research institution in 2oth century?",
+"arms": {
+"document+": {
+"out": "James Bryant Conant led the school back to leading research institution in the 20th century.",
+"s": 0.899,
+"ok": true
+},
+"rag+": {
+"out": "James Bryant Conant led the school back to leading research institution in the 20th century.",
+"s": 0.48,
+"ok": true
+},
+"rag3+": {
+"out": "James Bryant Conant led the school back to leading research institution in the 20th century.",
+"s": 0.779,
+"ok": true
+},
+"paragraphs+": {
+"out": "James Bryant Conant led the school back to leading a research institution in the 20th century.",
+"s": 0.885,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Charles\\ W\\.\\ Eliot(?!\\w)",
+"q": "What president of the university transformed it into a modern research university?",
+"arms": {
+"document+": {
+"out": "President Charles W. Eliot's long tenure (1869–1909) transformed the college and affiliated professional schools into a modern research university.",
+"s": 0.702,
+"ok": true
+},
+"rag+": {
+"out": "Eliot's long tenure (1869–1909) transformed the college and affiliated professional schools into a modern research university.",
+"s": 0.311,
+"ok": false
+},
+"rag3+": {
+"out": "Eliot's long tenure (1869–1909) transformed the college and affiliated professional schools into a modern research university; therefore, the president who transformed Harvard into a modern research university was Eliot.",
+"s": 1.107,
+"ok": false
+},
+"paragraphs+": {
+"out": "President Charles W. Eliot's long tenure (1869–1909) transformed the college and affiliated professional schools into a modern research university.",
+"s": 0.507,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)English\\ university(?!\\w)|(?<!\\w)English\\ university\\ model(?!\\w)",
+"q": "After what higher learning model was the school designed?",
+"arms": {
+"document+": {
+"out": "Harvard was designed on the English university model.",
+"s": 0.974,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the school was designed on the English university model, as indicated by the reference stating \"It offered a classic curriculum on the English university model\".",
+"s": 1.284,
+"ok": true
+},
+"rag3+": {
+"out": "It was designed on the English university model, as indicated by the reference text mentioning a \"classic curriculum on the English university model\".",
+"s": 1.254,
+"ok": true
+},
+"paragraphs+": {
+"out": "Harvard was designed on the English university model.",
+"s": 0.675,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Harvard(?!\\w)|(?<!\\w)Harvard\\ Library(?!\\w)",
+"q": "What is the worlds largest academic and private library system?",
+"arms": {
+"document+": {
+"out": "The Harvard Library system is the world's largest academic and private library system.",
+"s": 1.061,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the Harvard Library system is the world's largest academic and private library system, comprising 79 individual libraries with over 18 million volumes.",
+"s": 0.8,
+"ok": true
+},
+"rag3+": {
+"out": "The world's largest academic and private library system is the Harvard Library, comprising 79 individual libraries with over 18 million volumes.",
+"s": 0.593,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Harvard Library system is the world's largest academic and private library system.",
+"s": 0.69,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)about\\ four\\ men\\ attending\\ Harvard\\ College\\ for\\ every\\ woman\\ studying\\ at\\ Radcliffe(?!\\w)|(?<!\\w)four\\ men\\ attending\\ Harvard\\ College\\ for\\ every\\ woman(?!\\w)|(?<!\\w)four\\ men\\ attending\\ Harvard\\ College\\ for\\ every\\ woman\\ studying\\ at\\ Radcliffe(?!\\w)",
+"q": "What was the ratio of men to women at Harvard/Radcliffe?",
+"arms": {
+"document+": {
+"out": "At the time of the Radcliffe-Radcliffe merger in 1977, Harvard's undergraduate population was predominantly male, with about four men attending Harvard College for every woman studying at Radcliffe.",
+"s": 1.452,
+"ok": true
+},
+"rag+": {
+"out": "The ratio of men to women at Harvard/Radcliffe was about 4:1, as more than four men attended Harvard College for every woman studying at Radcliffe.",
+"s": 1.288,
+"ok": false
+},
+"rag3+": {
+"out": "The ratio of men to women at Harvard/Radcliffe was about 4:1, as stated in the reference text.",
+"s": 1.212,
+"ok": false
+},
+"paragraphs+": {
+"out": "The undergraduate population at Harvard/Radcliffe remained predominantly male, with about four men attending Harvard College for every woman studying at Radcliffe.",
+"s": 0.61,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)1945(?!\\w)",
+"q": "In what year of 20th century, did Harvard release an important document about education in America?",
+"arms": {
+"document+": {
+"out": "Harvard released an important document about education in America in 1945.",
+"s": 0.954,
+"ok": true
+},
+"rag+": {
+"out": "Yes, Harvard released an important document about education in America in 1945.",
+"s": 0.847,
+"ok": true
+},
+"rag3+": {
+"out": "No, the document about education in America was published in 1945, not by Harvard, as it was the Report mentioned in the third reference that Harvard was a founding member of the Association of American Universities in 1900.",
+"s": 2.001,
+"ok": true
+},
+"paragraphs+": {
+"out": "In 1945, Harvard released an important document about education in America, the Report published in 1945, which was one of the most influential manifestos in the history of American education in the 20th century.",
+"s": 1.52,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When did John of London come to live in Cambridge?",
+"arms": {
+"document+": {
+"out": "No, the reference text does not provide information about when John of London came to live in Cambridge.",
+"s": 1.697,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference does not provide information about John of London coming to live in Cambridge.",
+"s": 1.277,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say when John of London came to live in Cambridge.",
+"s": 1.08,
+"ok": true
+},
+"paragraphs+": {
+"out": "The reference does not provide information about John of London coming to live in Cambridge.",
+"s": 1.052,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What medical school is located in Allston?",
+"arms": {
+"document+": {
+"out": "The medical school located in Allston is the Harvard Business School.",
+"s": 1.072,
+"ok": false
+},
+"rag+": {
+"out": "The Harvard Business School and many of the university's athletics facilities, including Harvard Stadium, are located on a 358-acre (145 ha) campus opposite the Cambridge campus in Allston. Therefore, the medical school located in Allston is not explicitly mentioned, but it could be inferred that the medical school facilities are there.",
+"s": 2.098,
+"ok": true
+},
+"rag3+": {
+"out": "No, the Harvard Business School and athletics facilities are located in Allston, not a medical school.",
+"s": 1.049,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the information does not specify which medical school is located in Allston. It mentions that the Harvard Business School and many of the university's athletics facilities, including Harvard Stadium, are located in Allston, but it does not state which medical school is in that area.",
+"s": 2.191,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What denomination was the Hollis Professor of Divinity connected to?",
+"arms": {
+"document+": {
+"out": "The Hollis Professor of Divinity was not connected to a specific denomination; the position was open to a variety of religious beliefs.",
+"s": 1.736,
+"ok": false
+},
+"rag+": {
+"out": "The Hollis Professor of Divinity was connected to Congregationalist denomination.",
+"s": 0.827,
+"ok": false
+},
+"rag3+": {
+"out": "No, the Hollis Professor of Divinity was not connected to any particular denomination; it was never formally affiliated with any.",
+"s": 1.103,
+"ok": false
+},
+"paragraphs+": {
+"out": "The Hollis Professor of Divinity was connected to Congregationalist churches.",
+"s": 0.808,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How many billionaires are now living in Cambridge?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not specify the number of billionaires living in Cambridge.",
+"s": 1.306,
+"ok": true
+},
+"rag+": {
+"out": "Based on the information provided, there are 62 living billionaires now living in Cambridge, as part of Harvard's alumni.",
+"s": 1.427,
+"ok": false
+},
+"rag3+": {
+"out": "Based on the information provided, there are 62 living billionaires living in Cambridge, as they are part of Harvard's alumni.",
+"s": 1.528,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the given reference text does not provide information about the number of billionaires living in Cambridge.",
+"s": 1.531,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What would it guarantee for Harvard if they attracted wealthy students?",
+"arms": {
+"document+": {
+"out": "If Harvard attracted wealthy students, it would guarantee them an entitlement for the wealthy rather than an opportunity for the talented, according to James Bryant Conant's approach.",
+"s": 2.337,
+"ok": false
+},
+"rag+": {
+"out": "No, the given reference text does not explicitly state what guarantee Harvard would receive if they attracted wealthy students.",
+"s": 1.43,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given materials do not say what guarantee Harvard would have if they attracted wealthy students.",
+"s": 1.388,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the passage does not specify what Harvard would guarantee for the university if it attracted wealthy students.",
+"s": 1.663,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "During what period were women not banned from being admitted to Radcliffe?",
+"arms": {
+"document+": {
+"out": "Women remained segregated at Radcliffe, but more and more took Harvard classes during the period when they were not banned from being admitted to Radcliffe. However, the undergraduate population remained predominantly male, with about four men attending Harvard College for every woman studying at Radcliffe. The admission of women to Harvard College was not banned, but it was not until the merger of Harvard and Radcliffe admissions in 1977 that the proportion of female undergraduates steadily increased.",
+"s": 3.19,
+"ok": false
+},
+"rag+": {
+"out": "No, the reference text does not specify a period during which women were not banned from being admitted to Radcliffe. It only states that women remained segregated at Radcliffe.",
+"s": 1.734,
+"ok": true
+},
+"rag3+": {
+"out": "No, women were not banned from being admitted to Radcliffe, but they were segregated there, as indicated by the reference text stating that women remained segregated at Radcliffe, though more and more took Harvard classes following the merger in 1977.",
+"s": 2.031,
+"ok": false
+},
+"paragraphs+": {
+"out": "Women remained segregated at Radcliffe, but more and more took Harvard classes during the post-World War II period, though they were not banned from being admitted to Radcliffe.",
+"s": 1.179,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Where is the office of Edward Harkness located?",
+"arms": {
+"document+": {
+"out": "The office of Edward Harkness is located in the Harvard Yard, as he made a gift that enabled the creation of the residential houses for undergraduate students.",
+"s": 2.103,
+"ok": false
+},
+"rag+": {
+"out": "No, the information provided does not say where the office of Edward Harkness is located.",
+"s": 0.921,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say where the office of Edward Harkness is located.",
+"s": 0.906,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not provide information about the location of the office of Edward Harkness.",
+"s": 1.295,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When Channing eliminated Christianity from its former position in the curriculum what was allowed instead?",
+"arms": {
+"document+": {
+"out": "Charles W. Eliot, president 1869–1909, eliminated the favored position of Christianity from the curriculum while opening it to student self-direction.",
+"s": 0.593,
+"ok": false
+},
+"rag+": {
+"out": "No, the passage does not specify what was allowed instead of Christianity. It only states that Christianity's favored position was eliminated while the curriculum was opened to student self-direction.",
+"s": 2.086,
+"ok": true
+},
+"rag3+": {
+"out": "No, the passage does not specify what was allowed instead of Christianity in the curriculum.",
+"s": 1.239,
+"ok": true
+},
+"paragraphs+": {
+"out": "Eliot, president 1869–1909, eliminated the favored position of Christianity from the curriculum while opening it to student self-direction. Therefore, instead of Christianity, the curriculum was allowed to be student self-directed.",
+"s": 1.772,
+"ok": false
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What university was John of London an alum of?",
+"arms": {
+"document+": {
+"out": "No, the reference text does not mention John of London as an alumnus of any university.",
+"s": 1.64,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference does not specify that John of London was an alumnus of any university.",
+"s": 1.278,
+"ok": true
+},
+"rag3+": {
+"out": "No, the reference does not provide information about John of London being an alumnus of any university.",
+"s": 1.396,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, John of London was not an alumnus of the University of Cambridge. The reference text states that John of London brought the first printing press to North America, but it does not mention him as an alumnus of the University of Cambridge.",
+"s": 2.788,
+"ok": true
+}
+}
+},
+{
+"shop": "harvard-university",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who went to Radcliffe and was trained there as students in its early days?",
+"arms": {
+"document+": {
+"out": "The question as stated does not have a clear answer based on the provided reference text. The text does not specify who went to Radcliffe and was trained there as students in its early days.",
+"s": 2.193,
+"ok": true
+},
+"rag+": {
+"out": "The early students at Radcliffe, as students in its early days, were trained to become Congregationalist and Unitarian clergy.",
+"s": 1.19,
+"ok": false
+},
+"rag3+": {
+"out": "No, the given reference does not specify which women went to Radcliffe and were trained there as students in its early days.",
+"s": 1.184,
+"ok": true
+},
+"paragraphs+": {
+"out": "The question does not have a clear answer based on the provided reference text. The text does not specify who went to Radcliffe and was trained there in its early days.",
+"s": 1.826,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)between\\ 150,000\\ and\\ 200,000(?!\\w)",
+"q": "What is the estimated death toll for Polish civilians?",
+"arms": {
+"document+": {
+"out": "The estimated death toll for Polish civilians in Warsaw during the Warsaw Uprising ranges from 150,000 to 200,000.",
+"s": 1.496,
+"ok": false
+},
+"rag+": {
+"out": "Yes, the estimated death toll for Polish civilians is between 150,000 and 200,000, as stated in the reference text.",
+"s": 1.108,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the estimated death toll for Polish civilians is between 150,000 and 200,000, as stated in the reference text.",
+"s": 1.061,
+"ok": true
+},
+"paragraphs+": {
+"out": "The estimated death toll for Polish civilians is between 150,000 and 200,000.",
+"s": 0.632,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)1\\ September\\ 1939(?!\\w)|(?<!\\w)September\\ 1939(?!\\w)",
+"q": "When did Germany invade Poland and in doing so start World War II?",
+"arms": {
+"document+": {
+"out": "Germany invaded Poland on 1 September 1939, which in turn started World War II.",
+"s": 1.216,
+"ok": true
+},
+"rag+": {
+"out": "Yes, Germany invaded Poland on 1 September 1939, which began World War II.",
+"s": 0.874,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, Germany invaded Poland on 1 September 1939, which began the Second World War according to the reference text.",
+"s": 1.109,
+"ok": true
+},
+"paragraphs+": {
+"out": "Germany invaded Poland on 1 September 1939, which started the Second World War.",
+"s": 0.83,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)a\\ village(?!\\w)|(?<!\\w)village(?!\\w)",
+"q": "What did Warsz own?",
+"arms": {
+"document+": {
+"out": "Warsz was a 12th/13th-century nobleman who owned a village located at the modern-day site of Mariensztat neighbourhood.",
+"s": 0.677,
+"ok": true
+},
+"rag+": {
+"out": "In 14th-century Warsaw, Warsz was a 12th/13th-century nobleman who owned a village located at the modern-day site of Mariensztat neighbourhood.",
+"s": 0.61,
+"ok": true
+},
+"rag3+": {
+"out": "No, Warsz owned a village located at the modern-day site of Mariensztat neighbourhood, as per the 14th-century information provided, it does not specify what he owned.",
+"s": 1.655,
+"ok": false
+},
+"paragraphs+": {
+"out": "Warsz owned a village located at the modern-day site of Mariensztat neighbourhood.",
+"s": 0.547,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)an\\ Eastern\\ Bloc\\ city(?!\\w)",
+"q": "What were the structures built by the Soviets typical of?",
+"arms": {
+"document+": {
+"out": "The structures built by the Soviets in Warsaw, typical of Eastern Bloc cities, included large prefabricated housing projects and the Palace of Culture and Science.",
+"s": 1.927,
+"ok": false
+},
+"rag+": {
+"out": "The structures built by the Soviets in Warsaw as part of the \"Bricks for Warsaw\" campaign were typical of large prefabricated housing projects and other typical buildings of an Eastern Bloc city, such as the Palace of Culture and Science.",
+"s": 1.484,
+"ok": true
+},
+"rag3+": {
+"out": "The structures built by the Soviets in Warsaw as part of the \"Bricks for Warsaw\" campaign were typical of large prefabricated housing projects and other typical buildings of an Eastern Bloc city, as mentioned in the reference text.",
+"s": 1.836,
+"ok": true
+},
+"paragraphs+": {
+"out": "The structures built by the Soviets in Warsaw as part of the \"Bricks for Warsaw\" campaign were typical of large prefabricated housing projects and other typical buildings of an Eastern Bloc city.",
+"s": 1.544,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)1526(?!\\w)",
+"q": "When was the Masovian Duchy reincorporated into the Polish Crown?",
+"arms": {
+"document+": {
+"out": "The Masovian Duchy was reincorporated into the Polish Crown in 1526.",
+"s": 0.852,
+"ok": true
+},
+"rag+": {
+"out": "The Masovian Duchy was reincorporated into the Polish Crown in 1526, as stated in the reference text.",
+"s": 0.875,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the Masovian Duchy was reincorporated into the Polish Crown in 1526, as stated in the reference text.",
+"s": 0.885,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Masovian Duchy was reincorporated into the Polish Crown in 1526.",
+"s": 0.476,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)1300(?!\\w)",
+"q": "When was the settlement which would become Warsaw established?",
+"arms": {
+"document+": {
+"out": "The settlement which would become Warsaw was established in about 1300.",
+"s": 0.879,
+"ok": true
+},
+"rag+": {
+"out": "The settlement which would become Warsaw was established in about 1300 by the Prince of Płock, Bolesław II of Masovia.",
+"s": 0.869,
+"ok": true
+},
+"rag3+": {
+"out": "The settlement which would become Warsaw was established in the 13th century, as the first historical reference to Warsaw dates back to 1313.",
+"s": 1.303,
+"ok": false
+},
+"paragraphs+": {
+"out": "The settlement which would become Warsaw was established in the 9th/10th century with fortified settlements in Bródno.",
+"s": 1.198,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Economist\\ Intelligence\\ Unit(?!\\w)",
+"q": "Who ranked Warsaw as the 32nd most liveable city in the world?",
+"arms": {
+"document+": {
+"out": "The Economist Intelligence Unit ranked Warsaw as the 32nd most liveable city in the world.",
+"s": 0.627,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference text does not specify which organization ranked Warsaw as the 32nd most liveable city in the world in 2012.",
+"s": 1.192,
+"ok": false
+},
+"rag3+": {
+"out": "No, the Economist Intelligence Unit ranked Warsaw as the 32nd most liveable city in the world, as stated in the reference text.",
+"s": 0.796,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Economist Intelligence Unit ranked Warsaw as the 32nd most liveable city in the world.",
+"s": 0.37,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Jazdów(?!\\w)",
+"q": "What city, raided by clans and dukes, preceded the founding of Warszowa?",
+"arms": {
+"document+": {
+"out": "The city that was raided by clans and dukes and preceded the founding of Warszowa was located in Bródno (9th/10th century) and Jazdów (12th/13th century).",
+"s": 1.195,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference does not explicitly state that Warszowa was preceded by a city that was raided by clans and dukes.",
+"s": 1.451,
+"ok": false
+},
+"rag3+": {
+"out": "No, the reference does not explicitly state which city was raided by clans and dukes to precede the founding of Warszowa.",
+"s": 1.405,
+"ok": false
+},
+"paragraphs+": {
+"out": "The city that was raided by clans and dukes and preceded the founding of Warszowa was Jazdów.",
+"s": 1.182,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Napoleon's(?!\\w)",
+"q": "Whose army liberated Warsaw in 1806?",
+"arms": {
+"document+": {
+"out": "The army that liberated Warsaw in 1806 was the army of Napoleon Bonaparte.",
+"s": 1.375,
+"ok": false
+},
+"rag+": {
+"out": "Yes, Napoleon's army liberated Warsaw in 1806.",
+"s": 0.649,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, Napoleon's army liberated Warsaw in 1806.",
+"s": 0.503,
+"ok": true
+},
+"paragraphs+": {
+"out": "The army of Napoleon Bonaparte liberated Warsaw in 1806.",
+"s": 0.809,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)until\\ 1796(?!\\w)",
+"q": "How long was Warsaw the capital of the Polish-Lithuanian Commonwealth?",
+"arms": {
+"document+": {
+"out": "Warsaw became the capital of the Polish-Lithuanian Commonwealth when King Sigismund III Vasa moved his court from Kraków to Warsaw in 1596, and it remained the capital until 1796 when the city was annexed by the Kingdom of Prussia. Therefore, Warsaw was the capital of the Polish-Lithuanian Commonwealth for approximately 170 years, from 1596 to 1796.",
+"s": 3.925,
+"ok": true
+},
+"rag+": {
+"out": "Warsaw remained the capital of the Polish–Lithuanian Commonwealth until 1796, when it was annexed by the Kingdom of Prussia.",
+"s": 0.412,
+"ok": true
+},
+"rag3+": {
+"out": "Warsaw remained the capital of the Polish–Lithuanian Commonwealth until 1796, which means Warsaw was the capital for 40 years.",
+"s": 1.088,
+"ok": true
+},
+"paragraphs+": {
+"out": "Warsaw remained the capital of the Polish-Lithuanian Commonwealth from 1596 until 1796.",
+"s": 1.033,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What did the Vilnius formally establish in 1573?",
+"arms": {
+"document+": {
+"out": "The Warsaw Confederation, formally establishing religious freedom in the Polish–Lithuanian Commonwealth, was formally established in Warsaw in 1573.",
+"s": 1.379,
+"ok": false
+},
+"rag+": {
+"out": "No, the material does not specify what Vilnius formally established in 1573.",
+"s": 0.918,
+"ok": true
+},
+"rag3+": {
+"out": "No, the material does not specify what Vilnius formally established in 1573.",
+"s": 0.907,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Warsaw Confederation formally established religious freedom in the Polish-Lithuanian Commonwealth in 1573.",
+"s": 1.06,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "what type of housing was erected in the Soviet Union as part of the Bricks for Warsaw process?",
+"arms": {
+"document+": {
+"out": "Large prefabricated housing projects were erected in Warsaw as part of the Bricks for Warsaw process.",
+"s": 0.927,
+"ok": false
+},
+"rag+": {
+"out": "No, the Bricks for Warsaw campaign in Warsaw, not in the Soviet Union, was a large prefabricated housing project to address the housing shortage.",
+"s": 1.417,
+"ok": false
+},
+"rag3+": {
+"out": "No, the large prefabricated housing projects were erected in Warsaw, not in the Soviet Union as part of the Bricks for Warsaw process.",
+"s": 0.733,
+"ok": false
+},
+"paragraphs+": {
+"out": "The type of housing that was erected in Warsaw as part of the Bricks for Warsaw process was large prefabricated housing projects.",
+"s": 0.955,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What exchange in the FMCG is one of the most important for Central and Eastern Europe?",
+"arms": {
+"document+": {
+"out": "Warsaw Stock Exchange is one of the largest and most important in Central and Eastern Europe for FMCG manufacturing.",
+"s": 1.082,
+"ok": false
+},
+"rag+": {
+"out": "No, the Warsaw Stock Exchange is not specifically associated with FMCG manufacturing; it is one of the largest and most important stock exchanges in Central and Eastern Europe.",
+"s": 1.556,
+"ok": true
+},
+"rag3+": {
+"out": "No, the Warsaw Stock Exchange mentioned in the reference text is not related to FMCG but is one of the largest and most important for Central and Eastern Europe.",
+"s": 1.473,
+"ok": false
+},
+"paragraphs+": {
+"out": "The Warsaw Stock Exchange is one of the largest and most important in Central and Eastern Europe for FMCG manufacturing.",
+"s": 0.762,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What city, raided by clans and dukes, preceded the founding of Boleslaw?",
+"arms": {
+"document+": {
+"out": "Jazdów preceded the founding of Warsaw.",
+"s": 0.92,
+"ok": false
+},
+"rag+": {
+"out": "No, the city that was raided by clans and dukes and preceded the founding of Warsaw (Bolesław) was Warszowa, a small fishing village.",
+"s": 1.96,
+"ok": false
+},
+"rag3+": {
+"out": "No, the reference text does not provide information about a city that was raided by clans and dukes preceding the founding of Boleslaw.",
+"s": 1.538,
+"ok": true
+},
+"paragraphs+": {
+"out": "Jazdów preceded the founding of Warsaw, as it was raided by nearby clans and dukes and a new settlement was established on its site.",
+"s": 1.736,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Why did Vilnius become the capital of the Commonwealth?",
+"arms": {
+"document+": {
+"out": "Vilnius did not become the capital of the Commonwealth. The text states that Warsaw became the capital of the Commonwealth and the Crown of the Kingdom of Poland when King Sigismund III Vasa moved his court from Kraków to Warsaw in 1596.",
+"s": 1.67,
+"ok": false
+},
+"rag+": {
+"out": "No, Vilnius did not become the capital of the Commonwealth. The reference text does not mention Vilnius becoming the capital; instead, it states that Warsaw became the capital when King Sigismund III Vasa moved his court from Kraków to Warsaw in 1596.",
+"s": 2.099,
+"ok": true
+},
+"rag3+": {
+"out": "No, Vilnius did not become the capital of the Commonwealth. The reference text does not mention Vilnius becoming the capital; it only states that Warsaw became the capital when King Sigismund III Vasa moved his court from Kraków to Warsaw in 1596.",
+"s": 2.158,
+"ok": true
+},
+"paragraphs+": {
+"out": "Vilnius did not become the capital of the Commonwealth. The text does not mention Vilnius as the capital of the Commonwealth. Warsaw became the capital of the Commonwealth and the Crown of the Kingdom of Poland when King Sigismund III Vasa moved his court from Kraków to Warsaw in 1596.",
+"s": 1.779,
+"ok": true
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When did the Red Army Uprising begin?",
+"arms": {
+"document+": {
+"out": "The Warsaw Uprising began on 1 August 1944.",
+"s": 0.85,
+"ok": false
+},
+"rag+": {
+"out": "No, the Red Army Uprising began on 1 August 1944, as stated in the reference text.",
+"s": 1.114,
+"ok": false
+},
+"rag3+": {
+"out": "No, the Red Army Uprising began on 1 August 1944, as stated in the reference text.",
+"s": 0.984,
+"ok": false
+},
+"paragraphs+": {
+"out": "The Red Army Uprising did not begin in the given reference text. The Warsaw Uprising began on 1 August 1944.",
+"s": 1.399,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How long were the fighters of the German Ghetto Uprising able to hold out?",
+"arms": {
+"document+": {
+"out": "The fighters of the Warsaw Ghetto Uprising were able to hold out for almost a month.",
+"s": 1.022,
+"ok": false
+},
+"rag+": {
+"out": "The fighters of the Warsaw Ghetto Uprising were able to hold out for almost a month.",
+"s": 0.763,
+"ok": false
+},
+"rag3+": {
+"out": "The fighters of the Warsaw Ghetto Uprising were able to hold out for almost a month, as stated in the reference text.",
+"s": 1.147,
+"ok": false
+},
+"paragraphs+": {
+"out": "The fighters of the Warsaw Ghetto Uprising were able to hold out for almost a month, which is 30 days.",
+"s": 1.153,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How long was Warsaw the capital of the Duchy Commonwealth?",
+"arms": {
+"document+": {
+"out": "Warsaw remained the capital of the Polish–Lithuanian Commonwealth until 1796, when it was annexed by the Kingdom of Prussia. Therefore, Warsaw was the capital of the Polish–Lithuanian Commonwealth for 100 years.",
+"s": 1.61,
+"ok": false
+},
+"rag+": {
+"out": "No, the given reference does not specify how long Warsaw was the capital of the Duchy of Warsaw.",
+"s": 1.188,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given reference does not specify how long Warsaw was the capital of the Duchy of Warsaw.",
+"s": 1.263,
+"ok": true
+},
+"paragraphs+": {
+"out": "Warsaw remained the capital of the Polish–Lithuanian Commonwealth until 1796, when it was annexed by the Kingdom of Prussia to become the capital of the province of South Prussia. Therefore, Warsaw was the capital of the Polish–Lithuanian Commonwealth for 41 years.",
+"s": 1.705,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What list was the Soviet Union's Old Town inscribed onto in 1980?",
+"arms": {
+"document+": {
+"out": "No, the Old Town of Warsaw was inscribed onto the UNESCO World Heritage List in 1980, not the Old Town of the Soviet Union.",
+"s": 2.116,
+"ok": false
+},
+"rag+": {
+"out": "No, the Old Town of Warsaw was not inscribed onto any list by the Soviet Union in 1980. The information provided states that Warsaw's historic Old Town was inscribed onto UNESCO's World Heritage list in 1980, not the Soviet Union's.",
+"s": 2.541,
+"ok": false
+},
+"rag3+": {
+"out": "No, the Old Town of Warsaw was inscribed onto the UNESCO World Heritage list in 1980, not the Old Town of the Soviet Union.",
+"s": 1.698,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the Old Town of Warsaw was not inscribed onto a list by the Soviet Union in 1980. It was the UNESCO World Heritage List.",
+"s": 2.035,
+"ok": false
+}
+}
+},
+{
+"shop": "warsaw",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who was Masovia II of Boleslaw?",
+"arms": {
+"document+": {
+"out": "The question does not provide enough information to answer who Masovia II of Boleslaw was. The reference text mentions Bolesław II of Masovia, but it does not identify him as Masovia II.",
+"s": 2.545,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference text does not mention Masovia II of Boleslaw or provide information about him.",
+"s": 1.106,
+"ok": true
+},
+"rag3+": {
+"out": "No, the reference text does not provide information about Masovia II of Bolesław.",
+"s": 1.001,
+"ok": true
+},
+"paragraphs+": {
+"out": "Bolesław II of Masovia refers to a historical figure, but the question asks for a specific person named Masovia II of Bolesław, which does not correspond to any individual mentioned in the provided reference text. Therefore, it does not say.",
+"s": 2.707,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)James\\ Watt(?!\\w)",
+"q": "Who patented a steam engine in 1781?",
+"arms": {
+"document+": {
+"out": "James Watt patented a steam engine that produced continuous rotary motion in 1781.",
+"s": 0.746,
+"ok": true
+},
+"rag+": {
+"out": "Yes, James Watt patented a steam engine that produced continuous rotary motion in 1781.",
+"s": 0.542,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, James Watt patented a steam engine in 1781.",
+"s": 0.484,
+"ok": true
+},
+"paragraphs+": {
+"out": "James Watt patented a steam engine in 1781.",
+"s": 0.479,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)multi\\-stage\\ centrifugal(?!\\w)|(?<!\\w)multi\\-stage\\ centrifugal\\ pumps(?!\\w)",
+"q": "What types of pumps are typically used in industrial boilers?",
+"arms": {
+"document+": {
+"out": "Utility and industrial boilers commonly use multi-stage centrifugal pumps; however, other types are used.",
+"s": 0.525,
+"ok": true
+},
+"rag+": {
+"out": "Yes, multi-stage centrifugal pumps are commonly used in industrial boilers, as stated in the reference text.",
+"s": 1.163,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, multi-stage centrifugal pumps are typically used in industrial boilers.",
+"s": 0.483,
+"ok": true
+},
+"paragraphs+": {
+"out": "Utility and industrial boilers commonly use multi-stage centrifugal pumps; however, other types are used, as mentioned in the reference text.",
+"s": 0.825,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)combustion\\ chamber(?!\\w)",
+"q": "Aside from firebox, what is another name for the space in which combustible material is burned in the engine?",
+"arms": {
+"document+": {
+"out": "The space in which combustible material is burned in the engine, known as the firebox, is also referred to as a combustion chamber.",
+"s": 1.785,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the space in which combustible material is burned in the engine is called a combustion chamber.",
+"s": 0.902,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the space in which combustible material is burned in the engine is called a combustion chamber.",
+"s": 0.959,
+"ok": true
+},
+"paragraphs+": {
+"out": "The space in which combustible material is burned in the engine, known as the firebox, is also called a combustion chamber.",
+"s": 1.472,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Joy(?!\\w)",
+"q": "Along with Stephenson and Walschaerts, what is an example of a simple motion?",
+"arms": {
+"document+": {
+"out": "No, the text does not provide an example of a simple motion alongside Stephenson and Walschaerts.",
+"s": 1.384,
+"ok": false
+},
+"rag+": {
+"out": "Yes, the example of a simple motion along with Stephenson and Walschaerts is the Stephenson, Joy and Walschaerts motions.",
+"s": 1.074,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the example of a simple motion along with Stephenson and Walschaerts is the Joy motion, as mentioned in the reference text.",
+"s": 1.591,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, an example of a simple motion, along with Stephenson and Walschaerts, is the Corliss motion.",
+"s": 1.17,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)1883(?!\\w)",
+"q": "As of what year were 10000 horsepower engines available?",
+"arms": {
+"document+": {
+"out": "The text does not specify a particular year when 10,000 horsepower engines became available. It states that by 1883, engines that could provide 10,000 hp had become feasible, but it does not provide a specific year.",
+"s": 2.526,
+"ok": false
+},
+"rag+": {
+"out": "No, the reference text does not specify the year when 10,000 horsepower engines became available.",
+"s": 1.244,
+"ok": false
+},
+"rag3+": {
+"out": "No, the reference does not specify the year when 10,000 horsepower engines became available; it only mentions that engines capable of 10,000 hp became feasible by 1883.",
+"s": 2.138,
+"ok": false
+},
+"paragraphs+": {
+"out": "According to the reference text, 10,000 hp engines became feasible by 1883.",
+"s": 1.27,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)steam\\ escapes(?!\\w)|(?<!\\w)steam\\ escapes,(?!\\w)|(?<!\\w)the\\ steam\\ escapes(?!\\w)",
+"q": "What happens after the lead melts?",
+"arms": {
+"document+": {
+"out": "After the lead melts in the boiler's firebox, the steam escapes, warning the operators who may then manually suppress the fire.",
+"s": 1.249,
+"ok": true
+},
+"rag+": {
+"out": "After the lead melts, the steam escapes, warning the operators who may then manually suppress the fire.",
+"s": 0.741,
+"ok": true
+},
+"rag3+": {
+"out": "The lead melts and the steam escapes, warning the operators, who may then manually suppress the fire.",
+"s": 0.409,
+"ok": true
+},
+"paragraphs+": {
+"out": "If the water level drops, causing the temperature of the firebox crown to increase significantly, the lead fusible plug melts, allowing steam to escape and warning the operators.",
+"s": 1.583,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)dampening\\ the\\ fire(?!\\w)",
+"q": "What is the escape of the steam unlikely to accomplish in all but the smallest boilers?",
+"arms": {
+"document+": {
+"out": "The escape of the steam in all but the smallest boilers is unlikely to accomplish a significant depressurizing effect.",
+"s": 1.206,
+"ok": false
+},
+"rag+": {
+"out": "Yes, the escape of the steam is unlikely to accomplish dampening the fire in all but the smallest boilers.",
+"s": 0.837,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the escape of the steam is unlikely to accomplish dampening the fire in all but the smallest boilers.",
+"s": 0.864,
+"ok": true
+},
+"paragraphs+": {
+"out": "The escape of steam has little effect on dampening the fire in all but the smallest boilers.",
+"s": 0.976,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)electric(?!\\w)|(?<!\\w)electric\\ heating\\ element(?!\\w)",
+"q": "What type of heating element is often used in toy steam engines?",
+"arms": {
+"document+": {
+"out": "The heat source in toy steam engines is often an electric heating element.",
+"s": 1.058,
+"ok": true
+},
+"rag+": {
+"out": "Yes, an electric heating element is often used in toy steam engines.",
+"s": 0.616,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, an electric heating element is often used in toy steam engines.",
+"s": 0.579,
+"ok": true
+},
+"paragraphs+": {
+"out": "The type of heating element often used in toy steam engines is an electric heating element.",
+"s": 0.76,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Rankine(?!\\w)|(?<!\\w)Rankine\\ cycle(?!\\w)",
+"q": "What ideal thermodynamic cycle analyzes the process by which steam engines work?",
+"arms": {
+"document+": {
+"out": "The ideal thermodynamic cycle used to analyze the process by which steam engines work is called the Rankine cycle.",
+"s": 1.212,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the ideal thermodynamic cycle used to analyze the process by which steam engines work is the Rankine cycle.",
+"s": 1.122,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the ideal thermodynamic cycle used to analyze the process by which steam engines work is the Rankine cycle.",
+"s": 1.04,
+"ok": true
+},
+"paragraphs+": {
+"out": "The ideal thermodynamic cycle used to analyze the process by which steam engines work is called the Rankine cycle.",
+"s": 0.787,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)electric(?!\\w)",
+"q": "Most power of what sort is generated by steam turbines today?",
+"arms": {
+"document+": {
+"out": "Today, most electric power is generated using steam turbines, with 90% of the electric power in the United States produced in this way.",
+"s": 1.712,
+"ok": true
+},
+"rag+": {
+"out": "Today most electric power is provided by steam turbines.",
+"s": 0.321,
+"ok": true
+},
+"rag3+": {
+"out": "Today most power is generated by steam turbines (1).",
+"s": 0.607,
+"ok": false
+},
+"paragraphs+": {
+"out": "Today, most electric power is generated by steam turbines.",
+"s": 0.538,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "In what geographical portion of England is Abercynon located?",
+"arms": {
+"document+": {
+"out": "The reference text does not provide information about the geographical portion of England where Abercynon is located.",
+"s": 1.447,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference text does not specify the geographical portion of England where Abercynon is located.",
+"s": 1.256,
+"ok": true
+},
+"rag3+": {
+"out": "No, the reference text does not specify the geographical portion of England where Abercynon is located.",
+"s": 1.259,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not provide information about the geographical location of Abercynon within England.",
+"s": 1.418,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What device's use represented the last major evolution of the generator?",
+"arms": {
+"document+": {
+"out": "The use of steam turbines represented the last major evolution of the steam engine design.",
+"s": 0.98,
+"ok": false
+},
+"rag+": {
+"out": "No, the use of steam turbines represented the last major evolution of the generator, as indicated by the reference text stating \"Steam turbines virtually replaced reciprocating engines in electricity generating stations early in the 20th century.\"",
+"s": 1.398,
+"ok": false
+},
+"rag3+": {
+"out": "No, the use of steam turbines represented the last major evolution of the generator, as indicated by the reference text.",
+"s": 0.95,
+"ok": false
+},
+"paragraphs+": {
+"out": "The use of steam turbines represented the last major evolution of the generator, as mentioned in the reference text.",
+"s": 1.017,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What was invented in a storage reservoir?",
+"arms": {
+"document+": {
+"out": "No, the reference text does not specify that anything was invented in a storage reservoir.",
+"s": 1.154,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference text does not specify that anything was invented in a storage reservoir.",
+"s": 0.903,
+"ok": true
+},
+"rag3+": {
+"out": "No, the reference text does not specify that anything was invented in a storage reservoir.",
+"s": 0.898,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not specify that anything was invented in a storage reservoir.",
+"s": 1.082,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What percentage of electrical power in the United States is made by generators?",
+"arms": {
+"document+": {
+"out": "90% of the electrical power in the United States is made by generators using steam turbines.",
+"s": 0.915,
+"ok": false
+},
+"rag+": {
+"out": "Yes, 90% of the electric power in the United States is made by generators using a variety of heat sources.",
+"s": 0.729,
+"ok": false
+},
+"rag3+": {
+"out": "No, the reference text does not specify a percentage of electrical power in the United States made by generators, only that 90% of electric power is produced using heat sources, which could include generators.",
+"s": 2.691,
+"ok": true
+},
+"paragraphs+": {
+"out": "90% of electrical power in the United States is made by generators using steam turbines.",
+"s": 0.738,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "At what pressure is nuclear power heated in the Rankine cycle?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not specify the pressure at which nuclear power is heated in the Rankine cycle.",
+"s": 1.717,
+"ok": true
+},
+"rag+": {
+"out": "No, the passage does not specify the pressure at which nuclear power is heated in the Rankine cycle.",
+"s": 1.385,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given reference does not specify the pressure at which nuclear power is heated in the Rankine cycle.",
+"s": 1.371,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not specify the pressure at which nuclear power is heated in the Rankine cycle.",
+"s": 1.521,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What are the stages in an efficiency engine called?",
+"arms": {
+"document+": {
+"out": "The stages in an efficiency engine, specifically in a compound engine, are called expansions.",
+"s": 1.431,
+"ok": false
+},
+"rag+": {
+"out": "These stages in an efficiency engine are called expansions.",
+"s": 0.619,
+"ok": false
+},
+"rag3+": {
+"out": "The stages in an efficiency engine called expansions.",
+"s": 0.409,
+"ok": false
+},
+"paragraphs+": {
+"out": "The stages in an efficiency engine, such as a double or triple expansion engine, are called expansions.",
+"s": 1.19,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the escape of the firebox unlikely to accomplish in all but the smallest boilers?",
+"arms": {
+"document+": {
+"out": "The escape of the firebox is unlikely to accomplish much in all but the smallest boilers, as it has little effect on dampening the fire.",
+"s": 1.209,
+"ok": false
+},
+"rag+": {
+"out": "No, the escape of the firebox steam is unlikely to dampen the fire in all but the smallest boilers.",
+"s": 1.161,
+"ok": false
+},
+"rag3+": {
+"out": "No, the escape of steam from the firebox is unlikely to accomplish dampening the fire in all but the smallest boilers.",
+"s": 1.12,
+"ok": false
+},
+"paragraphs+": {
+"out": "The escape of the firebox is unlikely to accomplish dampening the fire in all but the smallest boilers.",
+"s": 0.884,
+"ok": false
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who described a steam turbine in 1690?",
+"arms": {
+"document+": {
+"out": "Denis Papin, a Huguenot refugee, described a steam turbine in 1690.",
+"s": 0.77,
+"ok": false
+},
+"rag+": {
+"out": "No, the description in 1690 was by Denis Papin, not describing a steam turbine, but rather using a piston to raise weights.",
+"s": 1.462,
+"ok": false
+},
+"rag3+": {
+"out": "No, the description of a steam turbine in 1690 does not appear in the given materials.",
+"s": 1.027,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the passage does not mention anyone describing a steam turbine in 1690.",
+"s": 0.895,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who was the inventor of the vacuum?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not mention the inventor of the vacuum.",
+"s": 1.046,
+"ok": true
+},
+"rag+": {
+"out": "No, the vacuum was not invented by anyone. The description mentions that James Watt's steam engine created a partial vacuum, but it was not invented by him or anyone else.",
+"s": 2.651,
+"ok": false
+},
+"rag3+": {
+"out": "No, the reference text does not mention the inventor of the vacuum.",
+"s": 0.993,
+"ok": true
+},
+"paragraphs+": {
+"out": "The information provided does not specify who the inventor of the vacuum was.",
+"s": 1.222,
+"ok": true
+}
+}
+},
+{
+"shop": "steam-engine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What sort of power is generated by heat sources today?",
+"arms": {
+"document+": {
+"out": "Today, heat sources generate power primarily through steam turbines, which are used in electricity generating stations, accounting for 90% of electric power production in the United States.",
+"s": 2.621,
+"ok": false
+},
+"rag+": {
+"out": "Today, most electric power is generated by heat sources, primarily using steam turbines, as stated in the reference text.",
+"s": 1.405,
+"ok": false
+},
+"rag3+": {
+"out": "Today, most electric power (90%) is generated using heat sources, primarily through steam turbines but also including non-combustion heat sources like solar power, nuclear power, or geothermal energy.",
+"s": 2.187,
+"ok": false
+},
+"paragraphs+": {
+"out": "Steam turbines generate the power today, as they virtually replaced reciprocating engines in electricity generating stations early in the 20th century.",
+"s": 0.98,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Finsteraarhorn(?!\\w)|(?<!\\w)Finsteraarhorn,\\ t(?!\\w)|(?<!\\w)summit\\ of\\ Finsteraarhorn(?!\\w)",
+"q": "Where is the highest point of the Rhine basin?",
+"arms": {
+"document+": {
+"out": "The highest point of the Rhine basin is the summit of Finsteraarhorn, which is 4,274 m (14,022 ft) high.",
+"s": 1.33,
+"ok": true
+},
+"rag+": {
+"out": "The highest point of the Rhine basin, the 4,274 m (14,022 ft) summit of Finsteraarhorn, is contained in the Aare river.",
+"s": 1.029,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given reference does not provide information about the highest point of the Rhine basin.",
+"s": 0.908,
+"ok": false
+},
+"paragraphs+": {
+"out": "The highest point of the Rhine basin is the Finsteraarhorn, which is located at an elevation of 4,274 m (14,022 ft).",
+"s": 1.36,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Dornbirner\\ Ach(?!\\w)|(?<!\\w)The\\ Dornbirner\\ Ach(?!\\w)",
+"q": "What was diverted and now flows parallel to the Rhine?",
+"arms": {
+"document+": {
+"out": "The Dornbirner Ach was diverted and now flows parallel to the Rhine.",
+"s": 0.828,
+"ok": true
+},
+"rag+": {
+"out": "The Dornbirner Ach was diverted and now flows parallel to the Rhine.",
+"s": 0.562,
+"ok": true
+},
+"rag3+": {
+"out": "The Dornbirner Ach was diverted and now flows parallel to the Rhine.",
+"s": 0.469,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Dornbirner Ach was diverted and now flows parallel to the Rhine into the lake.",
+"s": 0.604,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Swiss\\-Austrian(?!\\w)|(?<!\\w)Swiss\\-Austrian\\ border(?!\\w)",
+"q": "Which border does the Rhine flow from the south?",
+"arms": {
+"document+": {
+"out": "The Rhine flows from the south following the Swiss-Austrian border.",
+"s": 0.796,
+"ok": true
+},
+"rag+": {
+"out": "No, the Rhine does not flow from the south into any specific border based on the given information. The information states that the Rhine flows into the North Sea from the Netherlands, but does not mention it flowing from the south.",
+"s": 2.638,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, the Rhine flows from the south into the Swiss-Austrian border.",
+"s": 0.904,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Rhine flows from the south following the Swiss-Austrian border.",
+"s": 0.621,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Old\\ Rhine\\ Bridge(?!\\w)|(?<!\\w)Old\\ Rhine\\ Bridge\\ at\\ Constance(?!\\w)|(?<!\\w)the\\ Old\\ Rhine\\ Bridge\\ at\\ Constance(?!\\w)",
+"q": "Where does the Rhine river's measurement begin?",
+"arms": {
+"document+": {
+"out": "The measurement of the Rhine begins at the Old Rhine Bridge at Constance, which is 0 km on the \"Rhine-kilometer\" scale.",
+"s": 1.901,
+"ok": true
+},
+"rag+": {
+"out": "The Rhine's measurement begins at the Old Rhine Bridge at Constance, which is 0 km.",
+"s": 1.208,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the Rhine river's measurement begins at the Old Rhine Bridge at Constance, which is 0 km.",
+"s": 1.192,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Rhine river's measurement begins at the Old Rhine Bridge at Constance, which is 0 km.",
+"s": 1.25,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)three(?!\\w)|(?<!\\w)three\\ bodies\\ of\\ water(?!\\w)",
+"q": "How many bodies of water makes up Lake Constance?",
+"arms": {
+"document+": {
+"out": "Lake Constance consists of three bodies of water: the Obersee (\"upper lake\"), the Untersee (\"lower lake\"), and a connecting stretch of the Rhine, called the Seerhein (\"Lake Rhine\").",
+"s": 0.582,
+"ok": true
+},
+"rag+": {
+"out": "Lake Constance consists of three bodies of water: the Obersee, the Untersee, and the Seerhein.",
+"s": 0.937,
+"ok": true
+},
+"rag3+": {
+"out": "Lake Constance consists of three bodies of water: the Obersee, the Untersee, and the Seerhein.",
+"s": 0.783,
+"ok": true
+},
+"paragraphs+": {
+"out": "Lake Constance consists of three bodies of water: the Obersee (\"upper lake\"), the Untersee (\"lower lake\"), and a connecting stretch of the Rhine, called the Seerhein (\"Lake Rhine\").",
+"s": 0.522,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Moselle(?!\\w)|(?<!\\w)Neckar(?!\\w)",
+"q": "Which of the tributaries in Germany contributes most?",
+"arms": {
+"document+": {
+"out": "The Moselle tributary in Germany contributes most, with an average discharge of more than 300 m3/s (11,000 cu ft/s).",
+"s": 1.318,
+"ok": true
+},
+"rag+": {
+"out": "The Rhine encounters some more of its main tributaries, such as the Neckar, the Main and, later, the Moselle, which contributes an average discharge of more than 300 m3/s (11,000 cu ft/s). Therefore, the Moselle contributes most.",
+"s": 0.835,
+"ok": true
+},
+"rag3+": {
+"out": "No, the Moselle tributary contributes more discharge (an average of more than 300 m3/s) compared to the Neckar and Main.",
+"s": 1.498,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Moselle tributary contributes most to the Rhine in Germany, with an average discharge of more than 300 m3/s (11,000 cu ft/s).",
+"s": 1.411,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Near\\ Sargans(?!\\w)|(?<!\\w)Sargans(?!\\w)",
+"q": "What is the natural dam that the Rhine flows through?",
+"arms": {
+"document+": {
+"out": "The natural dam that the Rhine flows through is a few meters high and prevents it from flowing into the open Seeztal valley and then through Lake Walen and Lake Zurich into the river Aare, near Sargans.",
+"s": 1.416,
+"ok": true
+},
+"rag+": {
+"out": "No, the Rhine does not flow through a natural dam. According to the reference text, the Rhine flows through a wide glacial alpine valley known as the Rhine Valley.",
+"s": 1.441,
+"ok": false
+},
+"rag3+": {
+"out": "No, the Rhine does not flow through a natural dam; it flows through the High Rhine at the mentioned point where it ends.",
+"s": 1.669,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the Rhine does not flow through a natural dam. The passage does not mention any natural dam that the Rhine flows through.",
+"s": 1.717,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)300\\ m3/s(?!\\w)|(?<!\\w)300\\ m3/s\\ \\(11,000\\ cu\\ ft/s\\)(?!\\w)",
+"q": "What is the average discharge of the Moselle to the Rhine?",
+"arms": {
+"document+": {
+"out": "The average discharge of the Moselle to the Rhine is more than 300 m3/s (11,000 cu ft/s).",
+"s": 0.775,
+"ok": true
+},
+"rag+": {
+"out": "The average discharge of the Moselle to the Rhine is more than 300 m3/s (11,000 cu ft/s).",
+"s": 0.64,
+"ok": true
+},
+"rag3+": {
+"out": "The average discharge of the Moselle to the Rhine is more than 300 m3/s (11,000 cu ft/s), as stated in the given reference.",
+"s": 0.93,
+"ok": true
+},
+"paragraphs+": {
+"out": "The average discharge of the Moselle to the Rhine is more than 300 m3/s (11,000 cu ft/s), as stated in the text.",
+"s": 0.96,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Rhijn(?!\\w)",
+"q": "How was the Dutch name for the Rhine originally spelled?",
+"arms": {
+"document+": {
+"out": "No, the Dutch name for the Rhine originally was spelled \"Rijn\".",
+"s": 0.982,
+"ok": false
+},
+"rag+": {
+"out": "No, the Dutch name for the Rhine originally spelled was Rhijn, formerly also spelled Rhine.",
+"s": 0.949,
+"ok": true
+},
+"rag3+": {
+"out": "The Dutch name for the Rhine, Rijn, was originally spelled Rhijn.",
+"s": 1.049,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the Dutch name for the Rhine, Rijn, was not originally spelled with a diphthong. It was spelled as Rijn, which is similar to the English spelling Rhine.",
+"s": 2.891,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Basel(?!\\w)|(?<!\\w)Basel,\\ leaving\\ Switzerland(?!\\w)",
+"q": "Where is the so-called Rhine Knee?",
+"arms": {
+"document+": {
+"out": "The so-called Rhine Knee is located in the centre of Basel, where the Rhine changes from flowing westward to northward.",
+"s": 1.721,
+"ok": true
+},
+"rag+": {
+"out": "The so-called Rhine Knee is located in the centre of Basel.",
+"s": 0.872,
+"ok": true
+},
+"rag3+": {
+"out": "The Rhine Knee, a major bend where the Rhine changes from West to North, is located in the centre of Basel, the first major city in the course of the stream.",
+"s": 1.177,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Rhine Knee is located in the centre of Basel, where the overall direction of the Rhine changes from West to North.",
+"s": 0.865,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the bend called where the overall direction of the Rhine changes from East to North?",
+"arms": {
+"document+": {
+"out": "The bend where the overall direction of the Rhine changes from East to North is called the Rhine knee at Basel.",
+"s": 1.086,
+"ok": false
+},
+"rag+": {
+"out": "No, the bend where the overall direction of the Rhine changes from West to North is called the \"Rhine knee\", as mentioned in the reference text.",
+"s": 1.46,
+"ok": false
+},
+"rag3+": {
+"out": "No, the bend where the overall direction of the Rhine changes from West to North is called the \"Rhine knee\", as stated in the reference text.",
+"s": 1.44,
+"ok": false
+},
+"paragraphs+": {
+"out": "The bend called where the overall direction of the Rhine changes from East to North is the Rhine knee at Basel.",
+"s": 0.734,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How many bodies of water make up the Rhine?",
+"arms": {
+"document+": {
+"out": "Lake Constance consists of three bodies of water: the Obersee (\"upper lake\"), the Untersee (\"lower lake\"), and a connecting stretch of the Rhine, called the Seerhein (\"Lake Rhine\").",
+"s": 0.588,
+"ok": false
+},
+"rag+": {
+"out": "No, the passage does not specify the number of bodies of water that make up Lake Constance.",
+"s": 1.313,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say how many bodies of water make up the Rhine.",
+"s": 0.814,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Rhine does not make up bodies of water itself, but rather flows through and connects various bodies of water including Lake Walen, Lake Zurich, Lake Constance, and the Aare.",
+"s": 2.657,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the lowest point of the Rhine basin called?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not mention the lowest point of the Rhine basin.",
+"s": 1.053,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not mention the lowest point of the Rhine basin or give it a specific name.",
+"s": 1.165,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say what the lowest point of the Rhine basin is called.",
+"s": 0.874,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the passage does not mention the lowest point of the Rhine basin.",
+"s": 0.825,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Where is the border of Bavaria?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not specify the border of Bavaria.",
+"s": 1.047,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference text does not specify the border of Bavaria.",
+"s": 0.832,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not specify the border of Bavaria.",
+"s": 0.868,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not specify the border of Bavaria. It mentions that Lake Constance's shorelines lie in the German states of Bavaria and Baden-Württemberg, but it does not state where exactly the border of Bavaria is.",
+"s": 2.257,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the last major bend in the Rhine called?",
+"arms": {
+"document+": {
+"out": "The last major bend in the Rhine, where the overall direction of the Rhine changes from West to North, is called the \"Rhine knee\" at Basel.",
+"s": 1.527,
+"ok": false
+},
+"rag+": {
+"out": "The last major bend in the Rhine, where the overall direction changes from West to North, is called the \"Rhine knee\".",
+"s": 1.168,
+"ok": false
+},
+"rag3+": {
+"out": "The last major bend in the Rhine, where the overall direction changes from West to North, is called the \"Rhine knee\".",
+"s": 0.983,
+"ok": false
+},
+"paragraphs+": {
+"out": "The Rhine encounters its most significant bend, known as the \"Rhine knee,\" at Basel, where it changes its overall direction from West to North.",
+"s": 1.829,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What water abruptly falls into the depths due to the greater density of warmer water?",
+"arms": {
+"document+": {
+"out": "The water that abruptly falls into the depths due to the greater density of warmer water is the Rhine water, as it flows near the surface and falls into the depths at the so-called Rheinbrech, the Rhine knee at Basel.",
+"s": 1.917,
+"ok": false
+},
+"rag+": {
+"out": "No, the reference text does not mention water falling into the depths due to the greater density of warmer water. It states the opposite, where cold water falls into the depths because of its greater density compared to warmer water.",
+"s": 2.162,
+"ok": true
+},
+"rag3+": {
+"out": "No, the cold water abruptly falls into the depths due to the greater density of warmer water, as stated in Material 1.",
+"s": 0.977,
+"ok": false
+},
+"paragraphs+": {
+"out": "The Rhine water abruptly falls into the depths due to the greater density of warmer water.",
+"s": 0.71,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the name of natural dam that connects the Rhine Valley?",
+"arms": {
+"document+": {
+"out": "The natural dam that connects the Rhine Valley is only mentioned in the context of the Alpine Rhine, not in relation to the Rhine Valley itself. It does not have a specific name in the given reference text.",
+"s": 2.768,
+"ok": false
+},
+"rag+": {
+"out": "No, the text does not mention a specific name for the natural dam that connects the Rhine Valley.",
+"s": 1.06,
+"ok": true
+},
+"rag3+": {
+"out": "No, the reference text does not mention the name of the natural dam that connects the Rhine Valley.",
+"s": 1.032,
+"ok": true
+},
+"paragraphs+": {
+"out": "The natural dam that connects the Rhine Valley is only mentioned in the context of the Alpine Rhine, not in the Rhine Valley itself. It does not have a specific name in the given reference text.",
+"s": 2.161,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What does the word Seerhein translate to?",
+"arms": {
+"document+": {
+"out": "The word Seerhein translates to \"Lake Rhine\" in English.",
+"s": 1.225,
+"ok": false
+},
+"rag+": {
+"out": "The word Seerhein translates to \"Lake Rhine.\"",
+"s": 0.69,
+"ok": false
+},
+"rag3+": {
+"out": "The word Seerhein translates to \"Rhine Gutter\" in English.",
+"s": 0.838,
+"ok": false
+},
+"paragraphs+": {
+"out": "The word Seerhein translates to \"Lake Rhine\" in English.",
+"s": 0.969,
+"ok": false
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Where is the eastern canal regulation of the Rhine?",
+"arms": {
+"document+": {
+"out": "No, the passage does not specify the exact location of the eastern canal regulation of the Rhine.",
+"s": 1.489,
+"ok": true
+},
+"rag+": {
+"out": "No, the eastern canal regulation of the Rhine is not specified in the given material.",
+"s": 0.919,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given material does not specify the location of the eastern canal regulation of the Rhine.",
+"s": 1.027,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the passage does not specify the exact location of the eastern canal regulation of the Rhine.",
+"s": 1.185,
+"ok": true
+}
+}
+},
+{
+"shop": "rhine",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What lake contains part of the Rhine Falls?",
+"arms": {
+"document+": {
+"out": "Lake Constance contains part of the Rhine Falls.",
+"s": 0.831,
+"ok": false
+},
+"rag+": {
+"out": "No, the reference text does not specify which lake contains the Rhine Falls.",
+"s": 1.119,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say which lake contains part of the Rhine Falls.",
+"s": 0.799,
+"ok": true
+},
+"paragraphs+": {
+"out": "Lake Constance contains part of the Rhine Falls.",
+"s": 0.612,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)force(?!\\w)|(?<!\\w)friction(?!\\w)|(?<!\\w)gravity(?!\\w)",
+"q": "What force acted on bodies to retard their velocity?",
+"arms": {
+"document+": {
+"out": "No, the given reference does not specify a particular force that acts on bodies to retard their velocity. It mentions friction as a force that can slow down objects, but it does not explicitly state that it is the force acting to retard velocity.",
+"s": 3.409,
+"ok": false
+},
+"rag+": {
+"out": "No, the reference text does not specify any force that acted on bodies to retard their velocity.",
+"s": 0.985,
+"ok": false
+},
+"rag3+": {
+"out": "No, the given reference does not specify a particular force that acts on bodies to retard their velocity.",
+"s": 1.104,
+"ok": false
+},
+"paragraphs+": {
+"out": "The force that acted on bodies to retard their velocity was friction.",
+"s": 0.741,
+"ok": true
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)kinematic(?!\\w)|(?<!\\w)kinematic\\ measurements(?!\\w)",
+"q": "What kind of measurements define accelerlations?",
+"arms": {
+"document+": {
+"out": "Accelerations can be defined through kinematic measurements.",
+"s": 0.574,
+"ok": true
+},
+"rag+": {
+"out": "Accelerations can be defined through kinematic measurements.",
+"s": 0.292,
+"ok": true
+},
+"rag3+": {
+"out": "Accelerations can be defined through kinematic measurements.",
+"s": 0.316,
+"ok": true
+},
+"paragraphs+": {
+"out": "F and −F are equal in magnitude and opposite in direction, and these measurements define accelerations.",
+"s": 0.74,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)denoted\\ scalar\\ quantities(?!\\w)|(?<!\\w)scalar\\ quantities(?!\\w)",
+"q": "What physical quantities do not have direction?",
+"arms": {
+"document+": {
+"out": "Physical quantities that do not have direction are scalar quantities.",
+"s": 0.838,
+"ok": false
+},
+"rag+": {
+"out": "Scalar quantities do not have direction.",
+"s": 0.346,
+"ok": false
+},
+"rag3+": {
+"out": "Scalar quantities do not have direction, as stated in the reference text.",
+"s": 0.841,
+"ok": false
+},
+"paragraphs+": {
+"out": "Scalar quantities do not have direction.",
+"s": 0.402,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)unidirectional(?!\\w)|(?<!\\w)unidirectional\\ force(?!\\w)",
+"q": "What kind of force does not exist under Newton's third law?",
+"arms": {
+"document+": {
+"out": "No, there is no kind of force that does not exist under Newton's third law. According to Newton's third law, for every action, there is an equal and opposite reaction, meaning all forces come in pairs.",
+"s": 2.433,
+"ok": false
+},
+"rag+": {
+"out": "No, under Newton's third law, there is no such thing as a unidirectional force or a force that acts on only one body.",
+"s": 0.617,
+"ok": true
+},
+"rag3+": {
+"out": "A force that acts on only one body does not exist under Newton's third law.",
+"s": 0.521,
+"ok": false
+},
+"paragraphs+": {
+"out": "According to Newton's Third Law, a force that acts on only one body does not exist.",
+"s": 1.033,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)weightlessness(?!\\w)",
+"q": "What do astronaughts experience while in free-fall?",
+"arms": {
+"document+": {
+"out": "Astronauts experience weightlessness while in free-fall orbit around the Earth.",
+"s": 1.074,
+"ok": true
+},
+"rag+": {
+"out": "Yes, astronaughts experience weightlessness when in free-fall orbit around the Earth.",
+"s": 0.5,
+"ok": true
+},
+"rag3+": {
+"out": "Astronauts experience weightlessness when in free-fall orbit around the Earth.",
+"s": 0.725,
+"ok": true
+},
+"paragraphs+": {
+"out": "Astronauts experience weightlessness while in free-fall orbit around the Earth.",
+"s": 0.943,
+"ok": true
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)a\\ closed\\ system(?!\\w)|(?<!\\w)a\\ closed\\ system\\ of\\ particles(?!\\w)|(?<!\\w)closed(?!\\w)|(?<!\\w)closed\\ system(?!\\w)|(?<!\\w)closed\\ system\\ of\\ particles(?!\\w)",
+"q": "In what kind of system of particles are there no unbalanced iinternal forces?",
+"arms": {
+"document+": {
+"out": "In a closed system of particles, there are no unbalanced internal forces.",
+"s": 0.92,
+"ok": true
+},
+"rag+": {
+"out": "In a closed system of particles, there are no unbalanced internal forces.",
+"s": 0.599,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, in a closed system of particles, there are no unbalanced internal forces.",
+"s": 0.703,
+"ok": true
+},
+"paragraphs+": {
+"out": "In a closed system of particles, there are no unbalanced internal forces.",
+"s": 0.948,
+"ok": true
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)The\\ rotational\\ inertia\\ of\\ planet\\ Earth(?!\\w)|(?<!\\w)rotational\\ inertia(?!\\w)|(?<!\\w)rotational\\ inertia\\ of\\ planet(?!\\w)|(?<!\\w)rotational\\ inertia\\ of\\ planet\\ Earth(?!\\w)",
+"q": "What makes day length constant on Earth?",
+"arms": {
+"document+": {
+"out": "Earth's rotational inertia makes the length of a day constant.",
+"s": 1.193,
+"ok": true
+},
+"rag+": {
+"out": "The rotational inertia of planet Earth makes the day length constant on Earth.",
+"s": 0.617,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the rotational inertia of planet Earth makes the day length constant on Earth.",
+"s": 0.725,
+"ok": true
+},
+"paragraphs+": {
+"out": "The concept of inertia, which applies equally to constant velocity motion as it does to rest, makes the day length constant on Earth. This is because the Earth's rotation, which is a form of constant velocity motion, is governed by the inertia of the planet itself.",
+"s": 2.988,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)laws\\ of\\ physics(?!\\w)|(?<!\\w)the\\ laws\\ of\\ physics(?!\\w)",
+"q": "What doesn't change from being at rest to movement at a constant velocity?",
+"arms": {
+"document+": {
+"out": "Inertia doesn't change from being at rest to movement at a constant velocity.",
+"s": 0.79,
+"ok": false
+},
+"rag+": {
+"out": "The laws of physics do not change from being at rest to movement at a constant velocity.",
+"s": 0.471,
+"ok": true
+},
+"rag3+": {
+"out": "The laws of physics do not change from being at rest to movement at a constant velocity; this is stated in the reference text.",
+"s": 0.973,
+"ok": true
+},
+"paragraphs+": {
+"out": "The laws of physics do not change from being at rest to movement at a constant velocity.",
+"s": 0.501,
+"ok": true
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)at\\ rest(?!\\w)|(?<!\\w)rest(?!\\w)|(?<!\\w)the\\ vehicle\\ and\\ everything\\ inside\\ of\\ it\\ is\\ at\\ rest:(?!\\w)",
+"q": "What sate are things inside of a moving vehicle as seen by a  person inside the vehicle?",
+"arms": {
+"document+": {
+"out": "Things inside a moving vehicle are seen as being at rest by a person inside the vehicle.",
+"s": 1.396,
+"ok": true
+},
+"rag+": {
+"out": "Yes, things inside the moving vehicle are at rest as seen by a person inside the vehicle.",
+"s": 1.113,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, things inside the moving vehicle appear to be at rest as seen by a person inside the vehicle.",
+"s": 1.288,
+"ok": true
+},
+"paragraphs+": {
+"out": "Things inside a moving vehicle are seen as being at rest by a person inside the vehicle.",
+"s": 1.09,
+"ok": true
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)four(?!\\w)",
+"q": "How many elements did Aristotle believe the terrestrial sphere to be made up of?",
+"arms": {
+"document+": {
+"out": "Aristotle believed the terrestrial sphere to be made up of four elements.",
+"s": 0.927,
+"ok": true
+},
+"rag+": {
+"out": "Aristotle believed the terrestrial sphere to be made up of four elements.",
+"s": 0.69,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, Aristotle believed the terrestrial sphere to be made up of four elements.",
+"s": 0.665,
+"ok": true
+},
+"paragraphs+": {
+"out": "Aristotle believed the terrestrial sphere to be made up of four elements.",
+"s": 0.699,
+"ok": true
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "The second law contradicts what belief?",
+"arms": {
+"document+": {
+"out": "Newton's Second Law contradicts the belief that a net force is required to maintain motion at a constant velocity, as it asserts that acceleration is directly proportional to the net force and inversely proportional to the mass.",
+"s": 2.254,
+"ok": false
+},
+"rag+": {
+"out": "No, the second law does not contradict the belief that a net force is required to keep an object moving with constant velocity; in fact, it asserts the direct proportionality of acceleration to force and the inverse proportionality to mass, which is consistent with this belief.",
+"s": 2.113,
+"ok": false
+},
+"rag3+": {
+"out": "No, the second law does not contradict the belief that a net force is required to keep an object moving with constant velocity; rather, it defines mass in terms of the relationship between force, mass, and acceleration.",
+"s": 2.454,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, Newton's Second Law does not contradict any belief; it asserts a new relationship between force, mass, and acceleration.",
+"s": 1.755,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Newton's Second Law of Motion states what?",
+"arms": {
+"document+": {
+"out": "Newton's Second Law of Motion states that the acceleration of an object is directly proportional to the net force acting on the object and inversely proportional to the mass of the object, mathematically expressed as F = ma, where F is the net force, m is the mass of the object, and a is the acceleration.",
+"s": 4.437,
+"ok": false
+},
+"rag+": {
+"out": "Newton's Second Law of Motion asserts the direct proportionality of acceleration to force and the inverse proportionality of acceleration to mass.",
+"s": 0.59,
+"ok": false
+},
+"rag3+": {
+"out": "Newton's Second Law of Motion states that the acceleration of an object is directly proportional to the net force acting on the object and inversely proportional to the mass of the object.",
+"s": 2.432,
+"ok": false
+},
+"paragraphs+": {
+"out": "Newton's Second Law of Motion states that the acceleration of an object is directly proportional to the net force acting on the object and inversely proportional to the mass of the object, mathematically expressed as F = ma.",
+"s": 2.717,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who used the concept of antiquity in the study of stationary and moving objects?",
+"arms": {
+"document+": {
+"out": "Philosophers in antiquity used the concept of force in the study of stationary and moving objects and simple machines.",
+"s": 0.576,
+"ok": false
+},
+"rag+": {
+"out": "Yes, philosophers in antiquity used the concept of force in the study of stationary and moving objects and simple machines.",
+"s": 0.535,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, philosophers in antiquity used the concept of force in the study of stationary and moving objects and simple machines.",
+"s": 0.478,
+"ok": false
+},
+"paragraphs+": {
+"out": "Philosophers in antiquity used the concept of force in the study of stationary and moving objects and simple machines.",
+"s": 0.357,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Most of the previous understandings about motion and force were corrected by whom?",
+"arms": {
+"document+": {
+"out": "Most of the previous understandings about motion and force were corrected by Galileo Galilei and Sir Isaac Newton.",
+"s": 0.678,
+"ok": false
+},
+"rag+": {
+"out": "Most of the previous understandings about motion and force were corrected by Galileo Galilei and Sir Isaac Newton.",
+"s": 0.478,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, most of the previous understandings about motion and force were corrected by Galileo Galilei and Sir Isaac Newton.",
+"s": 0.557,
+"ok": false
+},
+"paragraphs+": {
+"out": "Most of the previous understandings about motion and force were corrected by Galileo Galilei and Sir Isaac Newton.",
+"s": 0.419,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who provided a discussion on the concept of time as an integral part of Aristotelian cosmology?",
+"arms": {
+"document+": {
+"out": "Aristotle provided a philosophical discussion of the concept of time as an integral part of Aristotelian cosmology.",
+"s": 0.647,
+"ok": false
+},
+"rag+": {
+"out": "No, Aristotle did not provide a discussion on the concept of time as an integral part of Aristotelian cosmology. The reference text does not mention Aristotle's views on time in relation to Aristotelian cosmology.",
+"s": 1.654,
+"ok": true
+},
+"rag3+": {
+"out": "No, Aristotle did not provide a discussion on the concept of time as an integral part of Aristotelian cosmology. The given reference text only mentions Aristotle's discussion on force within the context of Aristotelian cosmology, not time.",
+"s": 1.82,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, Aristotle provided a philosophical discussion of the concept of a force as an integral part of Aristotelian cosmology, not time.",
+"s": 0.645,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "The conceptual definition of pushes and pulls are offered by what?",
+"arms": {
+"document+": {
+"out": "The conceptual definition of pushes and pulls are offered by Newtonian mechanics.",
+"s": 0.777,
+"ok": false
+},
+"rag+": {
+"out": "The conceptual definition of pushes and pulls are offered by forces, as stated in the reference text: \"Since forces are perceived as pushes or pulls, this can provide an intuitive understanding for describing forces.\"",
+"s": 1.389,
+"ok": false
+},
+"rag3+": {
+"out": "The conceptual definition of pushes and pulls are offered by the statement that forces are perceived as pushes or pulls, providing an intuitive understanding for describing forces.",
+"s": 1.047,
+"ok": false
+},
+"paragraphs+": {
+"out": "The conceptual definition of pushes and pulls are offered by Newtonian mechanics.",
+"s": 0.501,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "If an internal force acts on the system, the center of mass will experience what?",
+"arms": {
+"document+": {
+"out": "If an internal force acts on the system, the center of mass will experience an acceleration proportional to the magnitude of the external force divided by the mass of the system.",
+"s": 0.702,
+"ok": false
+},
+"rag+": {
+"out": "No, the given reference does not specify what happens to the center of mass if an internal force acts on the system.",
+"s": 1.435,
+"ok": true
+},
+"rag3+": {
+"out": "No, if an internal force acts on the system, the center of mass will not experience an acceleration; it will depend on the external forces acting on the system.",
+"s": 1.663,
+"ok": false
+},
+"paragraphs+": {
+"out": "If an internal force acts on the system, the center of mass will experience an acceleration proportional to the magnitude of the external force divided by the mass of the system.",
+"s": 0.484,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Newton's Third Law asserts the direct proportionality of acceleration to what?",
+"arms": {
+"document+": {
+"out": "No, Newton's Third Law does not assert the direct proportionality of acceleration to anything. It deals with the action-reaction forces between interacting objects, not with acceleration.",
+"s": 2.104,
+"ok": false
+},
+"rag+": {
+"out": "No, Newton's Third Law does not assert the direct proportionality of acceleration to anything. It discusses symmetry in forces between interacting objects.",
+"s": 1.548,
+"ok": false
+},
+"rag3+": {
+"out": "No, the statement does not say that Newton's Third Law asserts the direct proportionality of acceleration to anything.",
+"s": 0.828,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, Newton's Third Law does not assert the direct proportionality of acceleration; it asserts the direct proportionality of force to the mass of the interacting bodies.",
+"s": 1.598,
+"ok": false
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Newton's Fifth Law is the result of applying symmetry to what?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not mention a \"Newton's Fifth Law\" and focuses on Newton's laws of motion, not a fifth one.",
+"s": 2.395,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not mention Newton's Fifth Law or describe it in relation to applying symmetry to any situation.",
+"s": 1.489,
+"ok": true
+},
+"rag3+": {
+"out": "No, the reference text does not mention Newton's Fifth Law or provide information about it.",
+"s": 1.105,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not mention Newton's Fifth Law or describe it in any way.",
+"s": 1.274,
+"ok": true
+}
+}
+},
+{
+"shop": "force",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Deceleration can be described through what?",
+"arms": {
+"document+": {
+"out": "No, the given reference does not specify how deceleration can be described.",
+"s": 1.19,
+"ok": true
+},
+"rag+": {
+"out": "No, the given reference does not specify how deceleration can be described through kinematic measurements.",
+"s": 1.015,
+"ok": true
+},
+"rag3+": {
+"out": "No, deceleration can be described through kinematic measurements as accelerations can be, as stated in the reference text.",
+"s": 1.232,
+"ok": false
+},
+"paragraphs+": {
+"out": "Deceleration can be described through the application of a force in the opposite direction of motion, as per Newton's Second Law of Motion.",
+"s": 1.59,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)between\\ 1945\\ and\\ 1970(?!\\w)",
+"q": "When was the heyday of secular Arab nationalism?",
+"arms": {
+"document+": {
+"out": "The heyday of secular Arab nationalism was between 1945 and 1970, according to the information provided.",
+"s": 1.289,
+"ok": true
+},
+"rag+": {
+"out": "The heyday of secular Arab nationalism was between 1945 and 1970, according to the reference text.",
+"s": 1.144,
+"ok": true
+},
+"rag3+": {
+"out": "The heyday of secular Arab nationalism was between 1945 and 1970, as stated in the reference text.",
+"s": 1.084,
+"ok": true
+},
+"paragraphs+": {
+"out": "The heyday of secular Arab nationalism was between 1945 and 1970, according to the reference text.",
+"s": 1.128,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Sayyid\\ Abul\\ Ala\\ Maududi(?!\\w)",
+"q": "Who was an important early figure in the Islamic revival in India?",
+"arms": {
+"document+": {
+"out": "Sayyid Abul Ala Maududi was an important early figure in the Islamic revival in India.",
+"s": 0.79,
+"ok": true
+},
+"rag+": {
+"out": "Yes, Sayyid Abul Ala Maududi was an important early figure in the Islamic revival in India.",
+"s": 0.606,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, Sayyid Abul Ala Maududi was an important early figure in the Islamic revival in India.",
+"s": 0.505,
+"ok": true
+},
+"paragraphs+": {
+"out": "Sayyid Abul Ala Maududi was an important early figure in the Islamic revival in India.",
+"s": 0.593,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)sharia(?!\\w)|(?<!\\w)sharia\\ rather\\ than\\ the\\ building\\ of\\ Islamic\\ institutions,(?!\\w)",
+"q": "What did the Salafi movement put emphasis on?",
+"arms": {
+"document+": {
+"out": "The Salafi movement emphasized the emphasis on \"sharia rather than the building of Islamic institutions,\" according to Olivier Roy's argument.",
+"s": 1.469,
+"ok": true
+},
+"rag+": {
+"out": "The Salafi movement emphasized \"sharia rather than the building of Islamic institutions,\" and rejected Shia Islam.",
+"s": 0.793,
+"ok": true
+},
+"rag3+": {
+"out": "The Salafi movement put emphasis on \"sharia rather than the building of Islamic institutions,\" according to the reference text.",
+"s": 0.829,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Salafi movement emphasized the strict adherence to the original practices and beliefs as outlined in the Quran and the Hadith, focusing on \"sharia rather than the building of Islamic institutions.\"",
+"s": 1.965,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Islam(?!\\w)",
+"q": "What do supporters of Islamism believe their views reflect?",
+"arms": {
+"document+": {
+"out": "Supporters of Islamism believe their views reflect Islam, while the contrary idea that Islam is, or can be, apolitical is an error.",
+"s": 0.677,
+"ok": true
+},
+"rag+": {
+"out": "Supporters of Islamism believe their views reflect Islam.",
+"s": 0.517,
+"ok": true
+},
+"rag3+": {
+"out": "Supporters of Islamism believe their views reflect Islam.",
+"s": 0.467,
+"ok": true
+},
+"paragraphs+": {
+"out": "Supporters of Islamism believe their views reflect Islam, while the contrary idea that Islam is, or can be, apolitical is an error.",
+"s": 0.472,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)rhetoric(?!\\w)",
+"q": "What are incompetent government's commitment to social justice limited to?",
+"arms": {
+"document+": {
+"out": "Incompetent, inefficient, or neglectful governments' commitment to social justice is limited to rhetoric, as per the information provided.",
+"s": 1.466,
+"ok": true
+},
+"rag+": {
+"out": "Incompetent government's commitment to social justice is limited to rhetoric.",
+"s": 0.562,
+"ok": true
+},
+"rag3+": {
+"out": "Incompetent government's commitment to social justice is limited to rhetoric.",
+"s": 0.533,
+"ok": true
+},
+"paragraphs+": {
+"out": "Incompetent, inefficient, or neglectful governments' commitment to social justice is limited to rhetoric.",
+"s": 0.73,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)peace(?!\\w)",
+"q": "What relationship with Israel is Sadat for?",
+"arms": {
+"document+": {
+"out": "Sadat's relationship with Israel was one of peace, as he made peace with Israel in 1979.",
+"s": 1.628,
+"ok": true
+},
+"rag+": {
+"out": "No, Sadat's policies included making peace with Israel.",
+"s": 0.726,
+"ok": true
+},
+"rag3+": {
+"out": "No, Sadat made peace with Israel, as stated in the reference text.",
+"s": 1.037,
+"ok": true
+},
+"paragraphs+": {
+"out": "The US spent billions of dollars to aid the mujahideen Muslim Afghanistan enemies of the Soviet Union, and Egyptian President Anwar Sadat, whose policies included opening Egypt to Western investment (infitah); transferring Egypt's allegiance from the Soviet Union to the United States; and making peace with Israel, released Islamists from prison and welcomed exiles in tacit exchange for political support in his struggle against leftists. His \"encouraging of the emergence of the Islamist movement\" was said to have been \"imitated by many other Muslim leaders in the years that followed.\" Sadat's relationship with Israel was one of peace and making peace with it.",
+"s": 1.856,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)considerable\\ impact(?!\\w)|(?<!\\w)experience,\\ ideology,\\ and\\ weapons(?!\\w)",
+"q": "What did the non-Afghan veterans returning home have in addition to their prestige?",
+"arms": {
+"document+": {
+"out": "The non-Afghan veterans returning home had experience, ideology, and weapons in addition to their prestige.",
+"s": 0.972,
+"ok": true
+},
+"rag+": {
+"out": "The non-Afghan veterans returning home had experience, ideology, and weapons in addition to their prestige.",
+"s": 0.938,
+"ok": true
+},
+"rag3+": {
+"out": "The non-Afghan veterans returning home had experience, ideology, and weapons in addition to their prestige.",
+"s": 0.77,
+"ok": true
+},
+"paragraphs+": {
+"out": "The non-Afghan veterans returning home had \"experience, ideology, and weapons\" in addition to their prestige.",
+"s": 1.188,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)making\\ peace\\ with\\ Israel(?!\\w)|(?<!\\w)political\\ support(?!\\w)",
+"q": "What was Sadat seeking by releasing Islamists from prison?",
+"arms": {
+"document+": {
+"out": "Egyptian President Anwar Sadat was seeking to release Islamists from prison as a way to gain political support in his struggle against leftists by encouraging the emergence of the Islamist movement.",
+"s": 2.072,
+"ok": true
+},
+"rag+": {
+"out": "Egyptian President Anwar Sadat released Islamists from prison in a \"gentlemen's agreement\" to gain their political support in his struggle against leftists.",
+"s": 1.337,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, Sadat was seeking to release Islamists from prison as a tacit exchange for political support in his struggle against leftists.",
+"s": 1.139,
+"ok": true
+},
+"paragraphs+": {
+"out": "Egyptian President Anwar Sadat released Islamists from prison in exchange for political support in his struggle against leftists.",
+"s": 0.809,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)The\\ Reconstruction\\ of\\ Religious\\ Thought\\ in\\ Islam(?!\\w)",
+"q": "What book was Iqbal's seven English lectures published as?",
+"arms": {
+"document+": {
+"out": "Iqbal's seven English lectures were published as a book titled \"The Reconstruction of Religious Thought in Islam.\"",
+"s": 1.142,
+"ok": true
+},
+"rag+": {
+"out": "Iqbal's seven English lectures were published as a book titled \"The Reconstruction of Religious Thought in Islam\" by Oxford University Press in 1934.",
+"s": 1.265,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, Iqbal's seven English lectures were published as a book titled \"The Reconstruction of Religious Thought in Islam\" by Oxford University Press in 1934.",
+"s": 1.398,
+"ok": true
+},
+"paragraphs+": {
+"out": "Iqbal's seven English lectures were published as a book titled \"The Reconstruction of Religious Thought in Islam.\"",
+"s": 0.968,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)nationalist\\ differences(?!\\w)",
+"q": "When Iqbal promoted ideas of greater Islamic political unity, what did he encourage ending?",
+"arms": {
+"document+": {
+"out": "When Iqbal promoted ideas of greater Islamic political unity, he encouraged ending nationalist differences.",
+"s": 0.908,
+"ok": true
+},
+"rag+": {
+"out": "No, Iqbal did not encourage the ending of nationalist differences when promoting ideas of greater Islamic political unity.",
+"s": 1.002,
+"ok": true
+},
+"rag3+": {
+"out": "No, Iqbal did not specify ending nationalist differences when promoting ideas of greater Islamic political unity.",
+"s": 1.027,
+"ok": false
+},
+"paragraphs+": {
+"out": "When Iqbal promoted ideas of greater Islamic political unity, he encouraged the shedding of nationalist differences.",
+"s": 0.646,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What was Sadat not seeking by releasing Islamists from prison?",
+"arms": {
+"document+": {
+"out": "No, Sadat was not seeking to release Islamists from prison to oppose leftist/communist/nationalist insurgents. According to the reference text, Sadat released Islamists from prison and welcomed their exiles in exchange for political support in his struggle against leftists.",
+"s": 2.231,
+"ok": false
+},
+"rag+": {
+"out": "No, Sadat was not seeking to release Islamists from prison for the purpose of supporting their political support in his struggle against leftists. The given reference does not specify what Sadat was not seeking.",
+"s": 2.035,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given reference does not specify what Sadat was not seeking by releasing Islamists from prison.",
+"s": 1.003,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, Sadat was seeking to release Islamists from prison as part of an agreement to gain political support from them.",
+"s": 1.508,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When Iqbal promoted ideas of greater Islamic political unity, what did he discourage ending?",
+"arms": {
+"document+": {
+"out": "When Iqbal promoted ideas of greater Islamic political unity, he discouraged ending nationalist differences.",
+"s": 0.931,
+"ok": false
+},
+"rag+": {
+"out": "No, Iqbal did not discourage the ending of nationalist differences when promoting ideas of greater Islamic political unity.",
+"s": 1.2,
+"ok": false
+},
+"rag3+": {
+"out": "No, Iqbal did not discourage shedding nationalist differences when promoting ideas of greater Islamic political unity; instead, he called for the shedding of nationalist differences.",
+"s": 1.803,
+"ok": false
+},
+"paragraphs+": {
+"out": "When Iqbal promoted ideas of greater Islamic political unity, he discouraged ending nationalist differences.",
+"s": 0.921,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who did the US refuse aid to, to fight against the Soviet Union?",
+"arms": {
+"document+": {
+"out": "No, the text does not specify who the US refused aid to in Afghanistan to fight the Soviet Union. It mentions the US spent billions of dollars to aid the mujahideen, but does not detail who was refused aid.",
+"s": 3.261,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference text does not specify who the US refused aid to in Afghanistan to fight against the Soviet Union.",
+"s": 1.465,
+"ok": true
+},
+"rag3+": {
+"out": "No, the US did not refuse aid to any specific group to fight against the Soviet Union. The reference text mentions the US aiding the mujahideen, but does not indicate refusal of aid to any other group.",
+"s": 2.48,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not mention the US refusing aid to anyone to fight against the Soviet Union. It discusses the US spending billions of dollars to aid the mujahideen in Afghanistan, but does not state that the US refused aid to any particular group.",
+"s": 2.955,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What does Salafism in its harshest form discourage its followers to view the religion of others with?",
+"arms": {
+"document+": {
+"out": "Salafism in its harshest form discourages its followers to view the religion of others with \"hatred for their religion, for Allah's sake.\"",
+"s": 1.379,
+"ok": false
+},
+"rag+": {
+"out": "No, Salafism in its harshest form does not explicitly discourage its followers to view the religion of others with any particular stance, but it does reject Shia Islam and can lead to declaring other Muslims as kuffar (non-believers) based on political or religious disagreements, as argued by radical Islamist organizations.",
+"s": 3.224,
+"ok": false
+},
+"rag3+": {
+"out": "No, Salafism in its harshest form discourages its followers to view the religion of others with tolerance and acceptance; instead, it promotes a view that is critical and often hostile towards other religious beliefs, including Shia Islam.",
+"s": 2.191,
+"ok": false
+},
+"paragraphs+": {
+"out": "Salafism in its harshest form discourages its followers to view the religion of others with hate, and to \"always oppose\" infidels \"in every way.\"",
+"s": 1.179,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "The Muslim Brotherhood's competence does not compare against what type of local governments?",
+"arms": {
+"document+": {
+"out": "The Muslim Brotherhood's competence does not compare against incompetent, inefficient, or neglectful governments whose commitment to social justice is limited to rhetoric.",
+"s": 0.662,
+"ok": false
+},
+"rag+": {
+"out": "No, the passage does not specify a comparison of the Muslim Brotherhood's competence against any particular type of local governments.",
+"s": 1.328,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given reference does not specify a comparison with the competence of local governments.",
+"s": 1.118,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Muslim Brotherhood's competence does not compare against the harshest form of the strict, conservative Saudi-based Wahhabism or Salafism, as mentioned in the reference text.",
+"s": 1.399,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What goal does Islamism not have when it comes to society and government?",
+"arms": {
+"document+": {
+"out": "Islamism does not have the goal of opposing the implementation of Islamic values in all spheres of life when it comes to society and government.",
+"s": 1.73,
+"ok": false
+},
+"rag+": {
+"out": "No, the given reference does not specify a goal that Islamism does not have when it comes forgets to mention a specific goal it does not have.",
+"s": 2.006,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given reference does not specify a goal that Islamism does not have when it comes to society and government.",
+"s": 1.361,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given reference text does not specify a goal that Islamism does not have when it comes to society and government.",
+"s": 1.487,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What don't progressive moderates of Islam seek to separate?",
+"arms": {
+"document+": {
+"out": "Progressive moderates of Islam do not seek to separate religion from politics.",
+"s": 1.167,
+"ok": false
+},
+"rag+": {
+"out": "No, progressive moderates of Islam seek to separate religion from politics, as stated in the reference text.",
+"s": 1.034,
+"ok": false
+},
+"rag3+": {
+"out": "No, the progressive moderates of Islam seek to separate religion from politics, not from life.",
+"s": 0.997,
+"ok": false
+},
+"paragraphs+": {
+"out": "Progressive moderates of Islam seek to separate religion from politics, as indicated by the passage which states that they seek to \"separate religion from politics\" from those who believe in Islamism.",
+"s": 2.114,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What does a writer for the International Crisis Group think the concept of political Islam is not a creation of?",
+"arms": {
+"document+": {
+"out": "According to the writer for the International Crisis Group, the concept of \"political Islam\" is not a creation of Americans but rather a historical fluke, as it was not the dominant view among Muslims during the \"short-lived era of the heyday of secular Arab nationalism between 1945 and 1970.\"",
+"s": 2.483,
+"ok": false
+},
+"rag+": {
+"out": "No, the writer for the International Crisis Group does not specify that the concept of political Islam is not a creation of anyone. Instead, they state that the concept of \"political Islam\" is a creation of Americans to explain the Iranian Islamic Revolution and that apolitical Islam was a historical fluke.",
+"s": 2.004,
+"ok": true
+},
+"rag3+": {
+"out": "A writer for the International Crisis Group thinks the concept of \"political Islam\" is not a creation of Americans; they attribute it to the Iranian Islamic Revolution and the \"apolitical Islam\" which was a historical fluke of the \"short-lived era of the heyday of secular Arab nationalism between 1945 and 1970\".",
+"s": 2.15,
+"ok": false
+},
+"paragraphs+": {
+"out": "A writer for the International Crisis Group thinks the concept of \"political Islam\" is a creation of Americans to explain the Iranian Islamic Revolution and apolitical Islam was a historical fluke of the \"short-lived era of the heyday of secular Arab nationalism between 1945 and 1970\", and it is quietist/non-political Islam, not Islamism, that requires explanation.",
+"s": 0.961,
+"ok": false
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who is the President of Afghanistan?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not mention the President of Afghanistan.",
+"s": 1.061,
+"ok": true
+},
+"rag+": {
+"out": "No, the passage does not mention the President of Afghanistan.",
+"s": 0.77,
+"ok": true
+},
+"rag3+": {
+"out": "No, the passage does not provide information about the President of Afghanistan.",
+"s": 0.849,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the passage does not mention the President of Afghanistan.",
+"s": 0.817,
+"ok": true
+}
+}
+},
+{
+"shop": "islamism",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the goal of non-Islamist groups like Hezbollah and Hamas?",
+"arms": {
+"document+": {
+"out": "The goal of non-Islamist groups like Hezbollah and Hamas, which participate in democratic and political process as well as armed attacks, is to participate in the political process and seek to abolish the state of Israel.",
+"s": 2.211,
+"ok": false
+},
+"rag+": {
+"out": "No, the reference text does not specify the goals of non-Islamist groups like Hezbollah and Hamas.",
+"s": 1.104,
+"ok": true
+},
+"rag3+": {
+"out": "No, the goal of non-Islamist groups like Hezbollah and Hamas, as described in the reference text, is to participate in democratic and political processes as well as armed attacks, seeking to abolish the state of Israel.",
+"s": 1.532,
+"ok": false
+},
+"paragraphs+": {
+"out": "The goal of non-Islamist groups like Hezbollah and Hamas is to participate in democratic and political processes while seeking to abolish the state of Israel through armed attacks.",
+"s": 1.62,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Sonderungsverbot(?!\\w)",
+"q": "What is the German term for segregating students based on their parents' wealth?",
+"arms": {
+"document+": {
+"out": "The German term for segregating students based on their parents' wealth is \"Sonderungsverbot\".",
+"s": 1.075,
+"ok": true
+},
+"rag+": {
+"out": "No, the German term for segregating students based on their parents' wealth is \"Sonderungsverbot\".",
+"s": 0.922,
+"ok": true
+},
+"rag3+": {
+"out": "The German term for segregating students based on their parents' wealth, as mentioned in the reference text, is \"Sonderungsverbot\".",
+"s": 1.275,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the German term for segregating students based on their parents' wealth is \"Sonderungsverbot\".",
+"s": 0.955,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)scoil\\ phríobháideach(?!\\w)",
+"q": "What is the Irish term for private schools?",
+"arms": {
+"document+": {
+"out": "The Irish term for private schools is \"scoil phríobháideach\".",
+"s": 1.067,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the Irish term for private schools is \"scoil phríobháideach\".",
+"s": 0.873,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the Irish term for private schools is \"scoil phríobháideach\".",
+"s": 0.837,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Irish term for private schools is \"scoil phríobháideach\".",
+"s": 0.817,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)a\\ certain\\ number\\ of\\ teacher's\\ salaries\\ are\\ paid\\ by\\ the\\ State(?!\\w)|(?<!\\w)certain\\ number\\ of\\ teacher's\\ salaries\\ are\\ paid\\ by\\ the\\ State(?!\\w)|(?<!\\w)teacher's\\ salaries\\ are\\ paid\\ by\\ the\\ State(?!\\w)",
+"q": "How do private schools in Ireland differ from most?",
+"arms": {
+"document+": {
+"out": "Private schools in Ireland differ from most in that a certain number of teachers' salaries are paid by the State, and fees are paid by the school to employ additional teachers. Additionally, while they are fee-paying schools, many also offer boarding facilities, and fees can be significantly higher, ranging up to €25,000 per year.",
+"s": 4.194,
+"ok": false
+},
+"rag+": {
+"out": "Private schools in Ireland differ from most in that they are unusual as a certain number of teacher's salaries are paid by the State.",
+"s": 0.91,
+"ok": true
+},
+"rag3+": {
+"out": "Private schools in Ireland differ from most in that they often serve as boarding schools, unlike in Australia where they are generally more expensive than public schools.",
+"s": 1.777,
+"ok": false
+},
+"paragraphs+": {
+"out": "Private schools in Ireland, while fee-paying, are unusual as a certain number of teacher's salaries are paid by the State, and they must still meet state requirements such as working towards the Junior Certificate and Leaving Certificate. Additionally, many private schools in Ireland also serve as boarding schools.",
+"s": 2.872,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)secondary\\ or\\ post\\-secondary(?!\\w)|(?<!\\w)vocational(?!\\w)|(?<!\\w)vocational\\ schools(?!\\w)",
+"q": "What types of schools are most ergänzungsschulen?",
+"arms": {
+"document+": {
+"out": "Ergänzungsschulen are primarily secondary or post-secondary (non-tertiary) schools that are run by private individuals, private organizations, or rarely, religious groups and offer a type of education which is not available at public schools. Most of these schools are vocational schools.",
+"s": 1.133,
+"ok": false
+},
+"rag+": {
+"out": "Ergänzungsschulen are typically secondary or post-secondary (non-tertiary) schools run by private individuals, private organizations, or rarely, religious groups. Therefore, the answer is that they are secondary or post-secondary schools.",
+"s": 1.618,
+"ok": true
+},
+"rag3+": {
+"out": "No, the description provided does not specify ergänzungsschulen as a type of school, it talks about ersatzschulen which are typically viewed as 'elite schools'.",
+"s": 1.934,
+"ok": false
+},
+"paragraphs+": {
+"out": "Ergänzungsschulen are primarily secondary or post-secondary (non-tertiary) schools that offer a type of education not available at public schools, with most of these schools being vocational schools.",
+"s": 1.831,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)expulsion(?!\\w)|(?<!\\w)offer\\ a\\ higher\\ quality\\ of\\ education(?!\\w)",
+"q": "What power is available to Australian private schools but generally not present in public schools?",
+"arms": {
+"document+": {
+"out": "Yes, the power of expulsion is available to private schools in Australia but generally not present in public schools.",
+"s": 1.501,
+"ok": true
+},
+"rag+": {
+"out": "Private schools in Australia retain the right to select their students, which is not a power generally present in public schools.",
+"s": 1.083,
+"ok": false
+},
+"rag3+": {
+"out": "Private schools in Australia are not administered by local, state or national governments, which is a power available to them but generally not present in public schools.",
+"s": 1.185,
+"ok": false
+},
+"paragraphs+": {
+"out": "The power of expulsion is available to Australian private schools but generally not present in public schools.",
+"s": 0.57,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)€25,000(?!\\w)|(?<!\\w)€25,000\\ per\\ year(?!\\w)",
+"q": "What might the fees to attend an Irish boarding school rise to?",
+"arms": {
+"document+": {
+"out": "The fees to attend an Irish boarding school might rise to €25,000 annually, depending on additional services provided.",
+"s": 1.312,
+"ok": true
+},
+"rag+": {
+"out": "The fees to attend an Irish boarding school might rise up to €25,000 per year.",
+"s": 0.608,
+"ok": true
+},
+"rag3+": {
+"out": "The fees to attend an Irish boarding school might rise to €25,000 per year, as stated in the reference text.",
+"s": 1.122,
+"ok": true
+},
+"paragraphs+": {
+"out": "The fees to attend an Irish boarding school might rise up to €25,000 per year.",
+"s": 0.61,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)peer\\ tuitions(?!\\w)|(?<!\\w)peer\\ tuitions\\ and\\ the\\ school's\\ financial\\ endowment(?!\\w)",
+"q": "Along with location, endowment and the willingness of parents to pay, what factor influences private school tuition?",
+"arms": {
+"document+": {
+"out": "Tuition at private secondary schools varies from school to school and depends on many factors, including the location of the school, the willingness of parents to pay, peer tuitions and the school's financial endowment. Therefore, in addition to location, endowment, and the willingness of parents to pay, peer tuitions and the school's financial endowment influence private school tuition.",
+"s": 1.915,
+"ok": true
+},
+"rag+": {
+"out": "Along with location, endowment and the willingness of parents to pay, peer tuitions also influence private school tuition.",
+"s": 0.839,
+"ok": true
+},
+"rag3+": {
+"out": "Along with location, endowment and the willingness of parents to pay, peer tuitions also influence private school tuition.",
+"s": 0.788,
+"ok": true
+},
+"paragraphs+": {
+"out": "Tuition at private secondary schools varies and is influenced by many factors including the location of the school, the willingness of parents to pay, peer tuitions, and the school's financial endowment.",
+"s": 1.542,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)0\\.5(?!\\w)|(?<!\\w)0\\.5%(?!\\w)|(?<!\\w)6\\.1(?!\\w)",
+"q": "In 1992, what percentage of East German students attended private schools?",
+"arms": {
+"document+": {
+"out": "No, the reference text does not provide the specific percentage of East German students attending private schools in 1992.",
+"s": 1.831,
+"ok": false
+},
+"rag+": {
+"out": "No, the reference does not provide the specific percentage of East German students attending private schools in 1992.",
+"s": 1.672,
+"ok": false
+},
+"rag3+": {
+"out": "No, the reference does not provide the specific percentage of East German students attending private schools in 1992.",
+"s": 1.659,
+"ok": false
+},
+"paragraphs+": {
+"out": "In 1992, 0.5% of students in the former East Germany attended private schools.",
+"s": 1.457,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)very\\ low(?!\\w)|(?<!\\w)very\\ low\\ tuition\\ fees(?!\\w)",
+"q": "How does the level of tuition in German private schools compare to private schools in other Western European countries?",
+"arms": {
+"document+": {
+"out": "The level of tuition in German private schools is generally lower compared to private schools in other Western European countries, as German private schools are often subsidized with public funds, potentially reaching up to 100% of personnel expenditures.",
+"s": 3.161,
+"ok": false
+},
+"rag+": {
+"out": "No, the reference text does not provide a direct comparison of the level of tuition in German private schools to private schools in other Western European countries.",
+"s": 1.7,
+"ok": false
+},
+"rag3+": {
+"out": "No, the reference text does not provide a direct comparison between the level of tuition in German private schools and private schools in other Western European countries.",
+"s": 2.004,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the reference text does not provide a direct comparison of the level of tuition in German private schools to private schools in other Western European countries.",
+"s": 1.805,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)\\$45,000(?!\\w)|(?<!\\w)more\\ than\\ \\$45,000(?!\\w)",
+"q": "What is the yearly cost of some notable prep schools in New England?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not specify the yearly cost of some notable prep schools in New England.",
+"s": 1.328,
+"ok": false
+},
+"rag+": {
+"out": "No, the yearly cost of some notable prep schools in New England ranges from $0 (at tuition-free schools) to more than $45,000, as stated in the reference text.",
+"s": 2.226,
+"ok": true
+},
+"rag3+": {
+"out": "No, the yearly cost of some notable prep schools in New England can range from over $45,000 to up to $25,000 per year, as stated in the reference text.",
+"s": 2.634,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not provide specific yearly costs for notable prep schools in New England.",
+"s": 1.514,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How are public schools funded?",
+"arms": {
+"document+": {
+"out": "Public schools are funded through mandatory taxation and not through tuition fees.",
+"s": 1.484,
+"ok": false
+},
+"rag+": {
+"out": "Public schools in the context provided are funded through mandatory taxation and not directly through public funding as private schools are.",
+"s": 2.074,
+"ok": false
+},
+"rag3+": {
+"out": "Public schools are funded through mandatory taxation, as they rely on government funding.",
+"s": 1.457,
+"ok": false
+},
+"paragraphs+": {
+"out": "Public schools are funded through mandatory taxation and not by tuition fees.",
+"s": 1.429,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What method do Muslim run schools use in their curriculum?",
+"arms": {
+"document+": {
+"out": "The reference provided does not specify the method or curriculum used by Muslim-run schools.",
+"s": 1.676,
+"ok": true
+},
+"rag+": {
+"out": "No, the given materials do not specify the method used by Muslim-run schools in their curriculum.",
+"s": 1.643,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given materials do not say anything about the method Muslim-run schools use in their curriculum.",
+"s": 1.493,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not provide information about the curriculum methods used by Muslim-run schools.",
+"s": 1.793,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What percentage of students in Grundgesetz attended private schools in 2008?",
+"arms": {
+"document+": {
+"out": "According to the information provided, in 2008, 7.8% of pupils in Germany attended private schools, as indicated by the increase from 6.1% in 1992 to 7.8% in 2008.",
+"s": 3.56,
+"ok": false
+},
+"rag+": {
+"out": "No, the passage does not specify the percentage of students in Grundgesetz (Germany's constitution) that attended private schools in 2008. It only mentions that the percentage of pupils in such schools in Germany increased from 6.1% to 7.8% between 1992 and 2008, including a rise from 0.5% to 6.1% in the former GDR.",
+"s": 2.85,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not specify the percentage of students in Grundgesetz (likely referring to primary or secondary schools) who attended private schools in 2008.",
+"s": 2.05,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not provide the specific percentage of students in Grundgesetz (German Basic Law) who attended private schools in 2008.",
+"s": 1.923,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What denomination insists that students must also be a member of the founding church?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not specify any denomination that insists students must also be members of the founding church.",
+"s": 1.844,
+"ok": true
+},
+"rag+": {
+"out": "No, the given material does not specify any denomination that insists that students must also be a member of the founding church.",
+"s": 1.176,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given material does not specify any denomination that insists that students must also be a member of the founding church.",
+"s": 1.126,
+"ok": true
+},
+"paragraphs+": {
+"out": "The information does not specify any denomination that insists that students must also be a member of the founding church.",
+"s": 1.043,
+"ok": true
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the term private school restricted to in the US?",
+"arms": {
+"document+": {
+"out": "The term \"private school\" is generally restricted to primary and secondary educational levels in the United Kingdom and several other Commonwealth countries including Australia and Canada.",
+"s": 1.339,
+"ok": false
+},
+"rag+": {
+"out": "In the United States, the term \"private school\" is generally restricted to primary and secondary educational levels; it is almost never used of universities and other tertiary institutions.",
+"s": 1.178,
+"ok": false
+},
+"rag3+": {
+"out": "No, the term \"private school\" in the US is not restricted to \"unaided independent school.\" According to the reference, in the US, private schools are called denominational or affiliated schools, and they can be either unaided or aided.",
+"s": 3.758,
+"ok": false
+},
+"paragraphs+": {
+"out": "The term private school is generally restricted to primary and secondary educational levels in the United States.",
+"s": 1.081,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the tuititon used for at military academies?",
+"arms": {
+"document+": {
+"out": "At military academies, high tuition is used to pay higher salaries for the best teachers and also to provide enriched learning environments, including a low student to teacher ratio, small class sizes and services, such as libraries, science laboratories and computers.",
+"s": 1.251,
+"ok": false
+},
+"rag+": {
+"out": "No, the information provided does not specify the use of tuition fees at military academies.",
+"s": 1.415,
+"ok": true
+},
+"rag3+": {
+"out": "No, the provided information does not specify the use of tuition fees at military academies.",
+"s": 1.305,
+"ok": true
+},
+"paragraphs+": {
+"out": "At military academies, high tuition is used to pay higher salaries for the best teachers and also to provide enriched learning environments, including a low student to teacher ratio, small class sizes and services such as libraries, science laboratories and computers.",
+"s": 1.195,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "For what certificate does the legislature conduct examinations?",
+"arms": {
+"document+": {
+"out": "The legislature does not conduct examinations for any specific certificate; the examinations mentioned are conducted by various Examination Boards, such as the CBSE and the CISCE, for school leaving certificates.",
+"s": 2.487,
+"ok": false
+},
+"rag+": {
+"out": "No, the legislature does not conduct examinations for any certificate according to the provided reference.",
+"s": 1.487,
+"ok": false
+},
+"rag3+": {
+"out": "No, the given materials do not specify which certificate's examination the legislature conducts.",
+"s": 1.374,
+"ok": true
+},
+"paragraphs+": {
+"out": "The legislature does not conduct examinations for any specific certificate according to the provided information.",
+"s": 1.386,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What three churches have colleges in Sydney?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not mention any churches having colleges in Sydney.",
+"s": 1.468,
+"ok": true
+},
+"rag+": {
+"out": "The three churches that have colleges in Sydney mentioned are the Society of Jesus, Congregation of Christian Brothers, and Roman Catholic Church.",
+"s": 1.575,
+"ok": false
+},
+"rag3+": {
+"out": "No, the provided information does not specifically mention three churches that have colleges in Sydney. It lists several Catholic schools but does not name the churches directly.",
+"s": 2.319,
+"ok": true
+},
+"paragraphs+": {
+"out": "St Joseph's College, St Gregory's College and St Aloysius' College (Sydney) have colleges in Sydney, as mentioned in the reference text.",
+"s": 1.717,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What term does the UK, Australia and Canada always use when referring to universities?",
+"arms": {
+"document+": {
+"out": "No, the term \"private school\" is not used in the UK, Australia, and Canada when referring to universities.",
+"s": 2.025,
+"ok": false
+},
+"rag+": {
+"out": "No, the term used in the UK, Australia, and Canada for universities is not restricted; it is the same as for other tertiary institutions.",
+"s": 2.185,
+"ok": false
+},
+"rag3+": {
+"out": "No, the term used in the UK, Australia, and Canada for universities is not restricted; it is \"universities\" and not \"prep schools\" as mentioned in the reference text.",
+"s": 2.989,
+"ok": false
+},
+"paragraphs+": {
+"out": "The term \"private schools\" is generally restricted in the UK, Australia, and Canada to refer to primary and secondary educational levels and is almost never used for universities and other tertiary institutions.",
+"s": 2.252,
+"ok": false
+}
+}
+},
+{
+"shop": "private-school",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "In what article does it give Gleichschaltung the right to create private schools?",
+"arms": {
+"document+": {
+"out": "No, the information does not specify an article in the Grundgesetz that gives the right to create private schools, but rather discusses the protection of private schools in Germany.",
+"s": 2.55,
+"ok": true
+},
+"rag+": {
+"out": "No, the article does not specify that Article 7, Paragraph 4 of the Grundgesetz gives the right to create private schools. It only mentions that this article provides the right to create private schools but does not detail its article number.",
+"s": 2.63,
+"ok": true
+},
+"rag3+": {
+"out": "No, the reference text does not specify that Article 7, Paragraph 4 of the Grundgesetz gives the right to create private schools; it states that the right to create private schools is in Article 7, Paragraph 4 of the Grundgesetz but does not mention Gleichschaltung.",
+"s": 2.502,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the article does not specify which article gives the right to create private schools in Germany. It mentions that the right is in Article 7, Paragraph 4 of the Grundgesetz, but does not state which event this protection is specifically meant to prevent.",
+"s": 3.171,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Baillie\\-PSW(?!\\w)|(?<!\\w)Baillie\\-PSW,(?!\\w)",
+"q": "What is the name of one impressive continuation of the Fermat primality test?",
+"arms": {
+"document+": {
+"out": "One impressive continuation of the Fermat primality test is the Baillie-PSW test.",
+"s": 1.108,
+"ok": true
+},
+"rag+": {
+"out": "The name of one impressive continuation of the Fermat primality test is the Miller-Rabin test.",
+"s": 0.864,
+"ok": false
+},
+"rag3+": {
+"out": "The name of one impressive continuation of the Fermat primality test is the Miller-Rabin test.",
+"s": 0.785,
+"ok": false
+},
+"paragraphs+": {
+"out": "The name of one impressive continuation of the Fermat primality test is the Baillie-PSW test.",
+"s": 0.868,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)itself(?!\\w)",
+"q": "What is the only divisor besides 1 that a prime number can have?",
+"arms": {
+"document+": {
+"out": "Yes, the only divisor besides 1 that a prime number can have is itself.",
+"s": 0.978,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the only divisor besides 1 that a prime number can have is the number itself.",
+"s": 0.856,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the only divisor besides 1 that a prime number can have is the number itself.",
+"s": 0.825,
+"ok": true
+},
+"paragraphs+": {
+"out": "A prime number can only have the divisor 1 besides itself.",
+"s": 1.22,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)primality(?!\\w)",
+"q": "What is the name of the property that designates a number as being prime or not?",
+"arms": {
+"document+": {
+"out": "The property of being prime or not is called primality.",
+"s": 0.906,
+"ok": true
+},
+"rag+": {
+"out": "The property that designates a number as being prime or not is called primality.",
+"s": 0.74,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the name of the property that designates a number as being prime or not is primality.",
+"s": 0.774,
+"ok": true
+},
+"paragraphs+": {
+"out": "The property that designates a number as being prime or not is called primality.",
+"s": 0.574,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Miller\\-Rabin(?!\\w)|(?<!\\w)Solovay\\-Strassen\\ tests(?!\\w)",
+"q": "What is the name of another compelling continuation of the Fermat primality test?",
+"arms": {
+"document+": {
+"out": "The name of another compelling continuation of the Fermat primality test is the Baillie-PSW test.",
+"s": 1.151,
+"ok": false
+},
+"rag+": {
+"out": "The name of another compelling continuation of the Fermat primality test is the Baillie-PSW test.",
+"s": 0.805,
+"ok": false
+},
+"rag3+": {
+"out": "The name of another compelling continuation of the Fermat primality test is the Baillie-PSW test.",
+"s": 0.782,
+"ok": false
+},
+"paragraphs+": {
+"out": "The name of another compelling continuation of the Fermat primality test is the Baillie-PSW test.",
+"s": 0.849,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)10,006,721(?!\\w)|(?<!\\w)primes\\ up\\ to\\ 10,006,721(?!\\w)",
+"q": "How many primes were included in Derrick Norman Lehmer's list of prime numbers?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not specify the exact number of primes included in Derrick Norman Lehmer's list.",
+"s": 1.742,
+"ok": false
+},
+"rag+": {
+"out": "No, the reference text does not provide the specific number of primes included in Derrick Norman Lehmer's list of primes up to 10,006,721.",
+"s": 1.482,
+"ok": false
+},
+"rag3+": {
+"out": "No, the reference text does not provide the specific number of primes included in Derrick Norman Lehmer's list of prime numbers up to 10,006,721.",
+"s": 1.577,
+"ok": false
+},
+"paragraphs+": {
+"out": "Derrick Norman Lehmer's list of primes up to 10,006,721 included 10,006,721 primes.",
+"s": 1.001,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Euclid's\\ Elements(?!\\w)",
+"q": "What work from around 300 BC has significant theorems about prime numbers?",
+"arms": {
+"document+": {
+"out": "Yes, Euclid's Elements around 300 BC has significant theorems about prime numbers.",
+"s": 1.097,
+"ok": true
+},
+"rag+": {
+"out": "Euclid's Elements (circa 300 BC) has significant theorems about prime numbers, including the infinitude of primes and the fundamental theorem of arithmetic.",
+"s": 0.692,
+"ok": true
+},
+"rag3+": {
+"out": "Euclid's Elements (circa 300 BC) has significant theorems about prime numbers, including the infinitude of primes and the fundamental theorem of arithmetic.",
+"s": 0.694,
+"ok": true
+},
+"paragraphs+": {
+"out": "Euclid's Elements from around 300 BC has significant theorems about prime numbers, including the infinitude of primes and the fundamental theorem of arithmetic.",
+"s": 0.75,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)1(?!\\w)|(?<!\\w)eliminate\\ all\\ multiples\\ of\\ 1(?!\\w)|(?<!\\w)eliminate\\ all\\ multiples\\ of\\ 1\\ \\(that\\ is,\\ all\\ other\\ numbers\\)\\ and\\ produce\\ as\\ output\\ only\\ the\\ single\\ number\\ 1\\.(?!\\w)|(?<!\\w)only\\ the\\ single\\ number\\ 1(?!\\w)",
+"q": "If 1 were to be considered as prime what would the sieve of Eratosthenes yield for all other numbers?",
+"arms": {
+"document+": {
+"out": "No, if 1 were considered a prime number, the sieve of Eratosthenes would not work correctly as it would eliminate all numbers other than 1, resulting in only 1 as its output.",
+"s": 2.498,
+"ok": true
+},
+"rag+": {
+"out": "Yes, if 1 were to be considered as prime, the sieve of Eratosthenes would yield only the single number 1 for all other numbers.",
+"s": 1.254,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, if 1 were to be considered as prime, the sieve of Eratosthenes would yield only the single number 1 for all other numbers.",
+"s": 1.217,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the sieve of Eratosthenes, if 1 were considered a prime, would yield only the single number 1 as output, as it would eliminate all other numbers and leave only 1.",
+"s": 2.383,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Carmichael(?!\\w)|(?<!\\w)Carmichael\\ numbers(?!\\w)|(?<!\\w)composite\\ numbers\\ \\(the\\ Carmichael\\ numbers\\)(?!\\w)",
+"q": "What type of numbers demonstrate a flaw with the Fermat primality test?",
+"arms": {
+"document+": {
+"out": "Carmichael numbers demonstrate a flaw with the Fermat primality test.",
+"s": 0.974,
+"ok": true
+},
+"rag+": {
+"out": "Composite numbers, particularly the Carmichael numbers, demonstrate a flaw with the Fermat primality test.",
+"s": 1.029,
+"ok": true
+},
+"rag3+": {
+"out": "Composite numbers, particularly the Carmichael numbers, demonstrate a flaw with the Fermat primality test.",
+"s": 1.038,
+"ok": true
+},
+"paragraphs+": {
+"out": "Carmichael numbers demonstrate a flaw with the Fermat primality test.",
+"s": 0.692,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)compute\\ primes(?!\\w)",
+"q": "What does the Sieve of Eratosthenes do?",
+"arms": {
+"document+": {
+"out": "The Sieve of Eratosthenes is a simple method to compute primes, although it is not practical for large numbers due to its inefficiency. It works by creating a list of all numbers up to a given limit and then iteratively marking the multiples of each prime number starting from 2. The numbers that remain unmarked at the end of the process are the prime numbers.",
+"s": 5.596,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the Sieve of Eratosthenes is a method to compute primes, although it does not consider 1 as a prime, which can lead to incorrect results for large primes.",
+"s": 2.317,
+"ok": true
+},
+"rag3+": {
+"out": "The Sieve of Eratosthenes is a method to compute primes, although it does not work correctly if 1 is considered a prime, as it would eliminate all multiples of 1 and produce only the number 1 as output.",
+"s": 2.262,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Sieve of Eratosthenes, attributed to Eratosthenes, is a simple method to compute primes, although the large primes found today with computers are not generated this way. It works by iteratively marking the multiples of each prime number starting from 2, leaving the unmarked numbers as primes.",
+"s": 2.572,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)two(?!\\w)|(?<!\\w)two\\ main\\ classes(?!\\w)",
+"q": "How many modern types of primality tests for general numbers n are there?",
+"arms": {
+"document+": {
+"out": "There are two main classes of modern primality tests for general numbers n: probabilistic (or \"Monte Carlo\") and deterministic algorithms.",
+"s": 1.428,
+"ok": true
+},
+"rag+": {
+"out": "Yes, there are two main types of modern primality tests for general numbers n: probabilistic (or \"Monte Carlo\") and deterministic algorithms.",
+"s": 1.435,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, there are two main types of modern primality tests for general numbers n: probabilistic (or \"Monte Carlo\") and deterministic algorithms.",
+"s": 1.304,
+"ok": true
+},
+"paragraphs+": {
+"out": "There are two main types of modern primality tests for general numbers n: probabilistic (or \"Monte Carlo\") and deterministic algorithms.",
+"s": 1.263,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What type of behavior in chosens is it possible to determine?",
+"arms": {
+"document+": {
+"out": "No, the given text does not discuss chosen behavior in any context, hence it does not say.",
+"s": 1.837,
+"ok": true
+},
+"rag+": {
+"out": "No, the given reference does not specify that it is possible to determine the behavior in chosen sets. It only mentions that the distribution of primes can be modelled in the large.",
+"s": 2.654,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given material does not specifically state that it is possible to determine the statistical behavior of primes in the large.",
+"s": 1.683,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given reference does not specify or describe the behavior in chosen integers that can be determined.",
+"s": 1.872,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the name of the supposition that any number larger than 1 can be represented as the sum of two primes?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not mention a specific supposition about the representation of numbers larger than 1 as the sum of two primes. The closest related information is the Goldbach's conjecture, but it is stated as a question about even integers greater than 2, not a generalization for all numbers larger than 1.",
+"s": 4.77,
+"ok": true
+},
+"rag+": {
+"out": "No, the supposition that any number larger than 1 can be represented as the sum of two primes is Goldbach's conjecture.",
+"s": 0.808,
+"ok": false
+},
+"rag3+": {
+"out": "No, the supposition that any number larger than 1 can be represented as the sum of two primes is not mentioned in the given reference. The reference discusses Goldbach's conjecture specifically.",
+"s": 1.518,
+"ok": true
+},
+"paragraphs+": {
+"out": "Goldbach's conjecture is the supposition that any even integer greater than 2 can be expressed as the sum of two primes.",
+"s": 0.844,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the name of one algorithm useful for conveniently testing the primality of decimal digits?",
+"arms": {
+"document+": {
+"out": "The name of one algorithm useful for conveniently testing the primality of decimal digits is the Miller–Rabin primality test.",
+"s": 0.95,
+"ok": false
+},
+"rag+": {
+"out": "No, the Fermat primality test is a probabilistic algorithm, not a deterministic one that tests the primality of decimal digits conveniently.",
+"s": 1.518,
+"ok": false
+},
+"rag3+": {
+"out": "No, the reference text does not mention any specific algorithm useful for conveniently testing the primality of decimal digits; it only discusses trial division as the most basic method.",
+"s": 1.865,
+"ok": true
+},
+"paragraphs+": {
+"out": "The name of one algorithm useful for conveniently testing the primality of decimal digits is the Miller–Rabin primality test.",
+"s": 0.801,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What does the Sieve of Euclid do?",
+"arms": {
+"document+": {
+"out": "The Sieve of Euclid does not exist; the Sieve of Eratosthenes is the method attributed to Eratosthenes for finding prime numbers.",
+"s": 2.058,
+"ok": false
+},
+"rag+": {
+"out": "No, the Sieve of Euclid does not exist; the reference is about the Sieve of Eratosthenes, which is a method to find prime numbers, not a sieve created by Euclid.",
+"s": 2.634,
+"ok": false
+},
+"rag3+": {
+"out": "No, the Sieve of Euclid does not exist. The reference text discusses the Sieve of Eratosthenes, not the Sieve of Euclid.",
+"s": 1.817,
+"ok": false
+},
+"paragraphs+": {
+"out": "The Sieve of Euclid does not exist; the Sieve of Eratosthenes is the method attributed to Eratosthenes for finding prime numbers, not Euclid.",
+"s": 2.08,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What can any number larger than 6 can be represented as?",
+"arms": {
+"document+": {
+"out": "No, the given information does not specify how any number larger than 6 can be represented. It discusses properties of prime numbers and methods to test their primality, but does not provide a general representation for numbers larger than 6.",
+"s": 4.233,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not specify what any number larger than 6 can be represented as.",
+"s": 1.145,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given reference does not provide information on what any number larger than 6 can be represented as.",
+"s": 1.24,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given reference text does not explicitly state that any number larger than 6 can be represented as a product of primes. It mentions that any integer greater than 1 can be expressed as a product of primes, but it does not specify that all numbers larger than 6 can be represented in this way.",
+"s": 3.411,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What must the integer m be greater than or equal to when performing trial division?",
+"arms": {
+"document+": {
+"out": "The integer m must be greater than or equal to 2 when performing trial division.",
+"s": 1.6,
+"ok": false
+},
+"rag+": {
+"out": "When performing trial division, the integer m must be greater than or equal to 2.",
+"s": 1.321,
+"ok": false
+},
+"rag3+": {
+"out": "No, the reference text does not specify a minimum value that m must be greater than or equal to when performing trial division.",
+"s": 1.698,
+"ok": true
+},
+"paragraphs+": {
+"out": "The integer m must be greater than or equal to 2 when performing trial division.",
+"s": 1.254,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "If 15 were to be considered as prime what would the sieve of Eratosthenes yield for all other numbers?",
+"arms": {
+"document+": {
+"out": "No, if 1 were considered a prime, the sieve of Eratosthenes would not work correctly. It would eliminate all numbers except 1, resulting in no other numbers as output.",
+"s": 2.499,
+"ok": false
+},
+"rag+": {
+"out": "No, the sieve of Eratosthenes, if 1 were considered a prime, would eliminate all multiples of 1 (which are all other numbers) and produce only the single number 1 as output.",
+"s": 2.054,
+"ok": false
+},
+"rag3+": {
+"out": "No, the sieve of Eratosthenes would eliminate all multiples of 15 and produce all other numbers as non-prime, essentially leaving only 15 itself as the only number in the output.",
+"s": 2.599,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the sieve of Eratosthenes would eliminate all multiples of 15 (and thus all other numbers) and produce only the single number 15 as output.",
+"s": 2.019,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Besides the analytic property of Goldbach's conjecture, what other property of Goldbach's conjecture does number theory focus on?",
+"arms": {
+"document+": {
+"out": "No, the passage does not specify other properties of Goldbach's conjecture that number theory focuses on besides its analytic property. It mainly discusses the conjecture itself and related topics.",
+"s": 3.373,
+"ok": true
+},
+"rag+": {
+"out": "No, number theory does not focus on other properties of Goldbach's conjecture besides its analytic aspect, such as the conjecture that every even integer greater than 2 can be expressed as the sum of two primes.",
+"s": 2.508,
+"ok": false
+},
+"rag3+": {
+"out": "No, number theory does not focus on the analytic property of Goldbach's conjecture; it focuses on the conjecture itself, which is about the representation of even integers as the sum of two primes.",
+"s": 2.863,
+"ok": false
+},
+"paragraphs+": {
+"out": "Number theory focuses on the property of Goldbach's conjecture that it remains unproven despite extensive mathematical scrutiny, and whether every even integer greater than 2 can be expressed as the sum of two primes.",
+"s": 2.255,
+"ok": false
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Of what form do Euler numbers take?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not specify the form Euler numbers take.",
+"s": 1.529,
+"ok": true
+},
+"rag+": {
+"out": "No, the passage does not specify the form of Euler numbers.",
+"s": 1.215,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given reference does not specify the form that Euler numbers take.",
+"s": 1.274,
+"ok": true
+},
+"paragraphs+": {
+"out": "The given text does not say anything about Euler numbers or their form.",
+"s": 1.275,
+"ok": true
+}
+}
+},
+{
+"shop": "prime-number",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When using a probalistic primality, how is the probability that the number is composite expressed mathematically?",
+"arms": {
+"document+": {
+"out": "When using a probabilistic primality test, the probability that the number is composite is expressed mathematically as 1/(1-p)^n, where p is the probability that a random test fails for a composite number, and n is the number of tests that pass.",
+"s": 3.918,
+"ok": false
+},
+"rag+": {
+"out": "Yes, the probability that the number is composite when using a probabilistic primality test is expressed mathematically as 1/(1-p)^n, where n is the number of tests and p is the probability that a composite number passes the test.",
+"s": 3.222,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, the probability that the number is composite mathematically is expressed as 1/(1-p)^n, where n is the number of tests and p is the probability that a composite number passes the test.",
+"s": 2.743,
+"ok": false
+},
+"paragraphs+": {
+"out": "When using a probabilistic primality test, the probability that a given number is composite, after repeating the test n times and passing every time, is 1/(1-p)^n, where p is the probability of the test passing for a composite number.",
+"s": 3.386,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Shiphrah\\ and\\ Puah(?!\\w)",
+"q": "What two women were defying the pharaoh in the story from the book of Exodus?",
+"arms": {
+"document+": {
+"out": "No, the passage does not specify two women but mentions Shiphrah and Puah as the women who were defying the pharaoh in the story from the book of Exodus.",
+"s": 1.951,
+"ok": false
+},
+"rag+": {
+"out": "Yes, Shiphrah and Puah were the two women defying the pharaoh in the story from the book of Exodus.",
+"s": 0.944,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, Shiphrah and Puah were the two women defying the pharaoh in the story from the book of Exodus.",
+"s": 0.951,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, Shiphrah and Puah were the two women defying the pharaoh in the story from the book of Exodus.",
+"s": 1.172,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)voluminous(?!\\w)|(?<!\\w)voluminous\\ literature(?!\\w)",
+"q": "How much literature has been written regarding civil disobedience?",
+"arms": {
+"document+": {
+"out": "Based on the information provided, it does not say how much literature has been written regarding civil disobedience.",
+"s": 1.29,
+"ok": false
+},
+"rag+": {
+"out": "No, the reference material does not provide information on how much literature has been written regarding civil disobedience.",
+"s": 1.07,
+"ok": false
+},
+"rag3+": {
+"out": "No, the given reference does not say how much literature has been written regarding civil disobedience.",
+"s": 0.943,
+"ok": false
+},
+"paragraphs+": {
+"out": "The passage does not provide a specific number of literary works written regarding civil disobedience.",
+"s": 1.461,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)She\\ gives\\ a\\ stirring\\ speech(?!\\w)|(?<!\\w)She\\ gives\\ a\\ stirring\\ speech\\ in\\ which\\ she\\ tells\\ him\\ that\\ she\\ must\\ obey\\ her\\ conscience\\ rather\\ than\\ human\\ law(?!\\w)|(?<!\\w)a\\ stirring\\ speech(?!\\w)|(?<!\\w)obey\\ her\\ conscience\\ rather\\ than\\ human\\ law(?!\\w)",
+"q": "How was the civil disobedience shown in Antigone?",
+"arms": {
+"document+": {
+"out": "In Antigone, civil disobedience is shown through Antigone's defiance against King Creon's decree, as she chooses to bury her brother Polynices despite the law forbidding it, stating that she must obey her conscience rather than human law.",
+"s": 3.339,
+"ok": true
+},
+"rag+": {
+"out": "In Sophocles' play Antigone, Antigone shows civil disobedience by defying Creon, the King of Thebes, to give her brother Polynices a proper burial, despite Creon's decree prohibiting it.",
+"s": 2.157,
+"ok": false
+},
+"rag3+": {
+"out": "In Sophocles' play Antigone, civil disobedience was shown through Antigone's defiance against Creon's decree, which attempted to prevent her from giving her brother Polynices a proper burial.",
+"s": 2.007,
+"ok": false
+},
+"paragraphs+": {
+"out": "In Sophocles' play Antigone, Antigone defies Creon, the King of Thebes, by burying her brother Polynices despite his decree forbidding it, which shows an early form of civil disobedience.",
+"s": 2.298,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Civil\\ disobedience(?!\\w)",
+"q": "What is it called when people in society rebel against laws they think are unfair?",
+"arms": {
+"document+": {
+"out": "It is called civil disobedience.",
+"s": 0.926,
+"ok": true
+},
+"rag+": {
+"out": "Civil disobedience is the term used when people in society rebel against laws they think are unfair.",
+"s": 0.921,
+"ok": true
+},
+"rag3+": {
+"out": "It is called civil disobedience, as stated in the reference text which explains that civil disobedience is one of the ways people rebel against unfair laws.",
+"s": 2.356,
+"ok": true
+},
+"paragraphs+": {
+"out": "It is called civil disobedience.",
+"s": 0.791,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)a\\ maze\\ of\\ semantical\\ problems\\ and\\ grammatical\\ niceties(?!\\w)|(?<!\\w)impossible(?!\\w)",
+"q": "Le Grande also wrote that defining the term civil disobedience so difficult it could be described as?",
+"arms": {
+"document+": {
+"out": "Le Grande also wrote that defining the term civil disobedience so difficult it could be described as a \"maze of semantical problems and grammatical niceties.\"",
+"s": 1.096,
+"ok": false
+},
+"rag+": {
+"out": "Le Grande also wrote that defining the term civil disobedience so difficult it could be described as extremely difficult, if not impossible.",
+"s": 0.577,
+"ok": true
+},
+"rag3+": {
+"out": "No, the reference does not provide information about Le Grande or the difficulty in defining civil disobedience.",
+"s": 1.473,
+"ok": false
+},
+"paragraphs+": {
+"out": "Le Grande also wrote that defining the term civil disobedience is so difficult it could be described as a maze of semantical problems and grammatical niceties.",
+"s": 0.826,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)German\\ citizens\\ when\\ Hitler's\\ secret\\ police\\ demanded\\ to\\ know\\ if\\ they\\ were\\ hiding\\ a\\ Jew\\ in\\ their\\ house(?!\\w)|(?<!\\w)the\\ dilemma\\ faced\\ by\\ German\\ citizens(?!\\w)|(?<!\\w)the\\ dilemma\\ faced\\ by\\ German\\ citizens\\ when\\ Hitler's\\ secret\\ police\\ demanded\\ to\\ know\\ if\\ they\\ were\\ hiding\\ a\\ Jew\\ in\\ their\\ house(?!\\w)",
+"q": "What dilemma is a good example of moral civil disobedience?",
+"arms": {
+"document+": {
+"out": "A good example of moral civil disobedience is the dilemma faced by German citizens when Hitler's secret police demanded to know if they were hiding a Jew in their house, as noted in the \"A Primer for Prospective Jurors\" publication.",
+"s": 1.43,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference text does not provide an example of a dilemma that is a good example of moral civil disobedience.",
+"s": 1.191,
+"ok": false
+},
+"rag3+": {
+"out": "No, the given reference text does not provide a specific example of moral civil disobedience.",
+"s": 1.032,
+"ok": false
+},
+"paragraphs+": {
+"out": "The dilemma faced by German citizens when Hitler's secret police demanded to know if they were hiding a Jew in their house is a good example of moral civil disobedience, as it involves refusing to comply with a direct order that conflicts with moral principles, even if it means facing the consequences.",
+"s": 2.135,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Brownlee(?!\\w)",
+"q": "Who claims that public companies can also be part of civil disobedience?",
+"arms": {
+"document+": {
+"out": "No, the passage does not mention anyone claiming that public companies can also be part of civil disobedience.",
+"s": 1.501,
+"ok": false
+},
+"rag+": {
+"out": "Brownlee claims that disobedience in opposition to the decisions of non-governmental agencies such as trade unions, banks, and private universities can be justified if it reflects \"a larger challenge to the legal system that permits those decisions to be taken\".",
+"s": 0.763,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given reference text does not claim that public companies can also be part of civil disobedience.",
+"s": 1.013,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the reference material does not claim that public companies can also be part of civil disobedience.",
+"s": 1.013,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)civil\\ disobedience\\ is\\ only\\ justified\\ against\\ governmental\\ entities(?!\\w)|(?<!\\w)civil\\ disobedience\\ is\\ only\\ justified\\ against\\ governmental\\ entities\\.(?!\\w)|(?<!\\w)only\\ justified\\ against\\ governmental\\ entities(?!\\w)|(?<!\\w)that\\ civil\\ disobedience\\ is\\ only\\ justified\\ against\\ governmental\\ entities(?!\\w)",
+"q": "What do some theories claim about civil disobedience?",
+"arms": {
+"document+": {
+"out": "Some theories of civil disobedience hold that civil disobedience is only justified against governmental entities, but Brownlee argues that disobedience in opposition to the decisions of non-governmental agencies such as trade unions, banks, and private universities can be justified if it reflects \"a larger challenge to the legal system that permits those decisions to be taken.\"",
+"s": 1.249,
+"ok": true
+},
+"rag+": {
+"out": "Some theories of civil disobedience hold that civil disobedience is only justified against governmental entities.",
+"s": 0.385,
+"ok": true
+},
+"rag3+": {
+"out": "Some theories of civil disobedience hold that civil disobedience is only justified against governmental entities.",
+"s": 0.35,
+"ok": true
+},
+"paragraphs+": {
+"out": "Some theories of civil disobedience hold that civil disobedience is only justified against governmental entities.",
+"s": 0.489,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)Ferenc\\ Deák(?!\\w)",
+"q": "The Hungarians performed this civil disobedience under the direction of what person?",
+"arms": {
+"document+": {
+"out": "The Hungarians under Ferenc Deák directed revolutionary civil disobedience against the Austrian government.",
+"s": 0.7,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the Hungarians performed this civil disobedience under the direction of Ferenc Deák.",
+"s": 0.723,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the Hungarians performed this civil disobedience under the direction of Ferenc Deák.",
+"s": 0.655,
+"ok": true
+},
+"paragraphs+": {
+"out": "The Hungarians performed this civil disobedience under the direction of Ferenc Deák.",
+"s": 0.592,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)after\\ the\\ end\\ of\\ the\\ Mexican\\ War(?!\\w)|(?<!\\w)after\\ the\\ end\\ of\\ the\\ Mexican\\ War\\.(?!\\w)|(?<!\\w)end\\ of\\ the\\ Mexican\\ War(?!\\w)",
+"q": "When was Thoreau's essay published?",
+"arms": {
+"document+": {
+"out": "Thoreau's essay was not published until after the end of the Mexican War.",
+"s": 0.74,
+"ok": true
+},
+"rag+": {
+"out": "No, Thoreau's essay was not published until after the end of the Mexican War, as stated in the reference text.",
+"s": 1.09,
+"ok": true
+},
+"rag3+": {
+"out": "No, the material does not specify the exact year when Thoreau's essay was published.",
+"s": 1.066,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, Thoreau's essay was not published when he was arrested. It was published after the Mexican War ended.",
+"s": 1.379,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What was the government the final judge of?",
+"arms": {
+"document+": {
+"out": "The government was the final judge of right and wrong according to Thoreau's political philosophy, as individuals are the final judges of their own conscience.",
+"s": 2.089,
+"ok": false
+},
+"rag+": {
+"out": "No, the government is not the final judge of right and wrong according to the reference text.",
+"s": 1.182,
+"ok": false
+},
+"rag3+": {
+"out": "No, the government was not the final judge of right and wrong as stated in the reference text, which attributes that role to the individual.",
+"s": 1.747,
+"ok": false
+},
+"paragraphs+": {
+"out": "The government was not the final judge of right and wrong according to Thoreau's political philosophy. Instead, the individual is the final judge of right and wrong.",
+"s": 1.423,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What dilemma is a good example of perjury?",
+"arms": {
+"document+": {
+"out": "A good example of perjury, as suggested, is when a lawyer assists in fabricating evidence or committing perjury to help a client overcome legal obstacles to securing their natural rights, though this is a hypothetical scenario and not a specific example from the text provided.",
+"s": 2.763,
+"ok": false
+},
+"rag+": {
+"out": "No, the example of perjury given in the reference text is not about a specific dilemma but rather a hypothetical situation involving German citizens and the dilemma they faced in hiding Jews. It does not provide an example of perjury itself.",
+"s": 3.24,
+"ok": true
+},
+"rag3+": {
+"out": "No, the reference text does not provide an example of perjury but rather discusses the dilemma faced by German citizens regarding hiding Jews, which is not perjury but a form of civil disobedience.",
+"s": 2.504,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not provide an example of perjury as a good example of civil disobedience.",
+"s": 1.426,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is one thing that rebellion must have in Black's Law Dictionary?",
+"arms": {
+"document+": {
+"out": "In Black's Law Dictionary, rebellion must have the characteristic of non-violence, as it includes non-violence in its definition of civil disobedience.",
+"s": 1.949,
+"ok": false
+},
+"rag+": {
+"out": "No, Black's Law Dictionary does not mention rebellion as a thing that must be present.",
+"s": 1.387,
+"ok": true
+},
+"rag3+": {
+"out": "No, non-violence is one thing that must be in Black's Law Dictionary according to the given reference.",
+"s": 1.181,
+"ok": false
+},
+"paragraphs+": {
+"out": "Non-violence is one thing that rebellion must have in Black's Law Dictionary according to the given reference.",
+"s": 0.973,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Why does Sophocles defy Creon in the play?",
+"arms": {
+"document+": {
+"out": "Sophocles' character Antigone defies Creon because she believes she must obey her conscience rather than human law, as she tells Creon in a stirring speech.",
+"s": 2.039,
+"ok": false
+},
+"rag+": {
+"out": "Sophocles' character Antigone defies Creon in the play because she believes it is her duty to give her brother Polynices a proper burial, despite Creon's decree that only her brother Eteocles can be buried.",
+"s": 2.678,
+"ok": false
+},
+"rag3+": {
+"out": "Sophocles' character Antigone defies Creon in the play because she believes in giving her brother Polynices a proper burial, despite Creon's decree that only her brother Eteocles can be buried.",
+"s": 2.337,
+"ok": false
+},
+"paragraphs+": {
+"out": "Yes, Sophocles defies Creon in the play Antigone because Creon, the current King of Thebes, tries to stop Antigone from giving her brother Polynices a proper burial, which goes against Antigone's belief in the divine laws.",
+"s": 2.342,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who's will may elite politicians follow according to the government?",
+"arms": {
+"document+": {
+"out": "According to Thoreau's political philosophy, elite politicians may follow the will of the majority, but this does not necessarily make it right. Thoreau argues that even if a government expresses the will of the majority, it may still be wrong, as the majority may not always be right.",
+"s": 3.426,
+"ok": false
+},
+"rag+": {
+"out": "No, according to the passage, elite politicians may follow the will of the majority, not just elite politicians.",
+"s": 1.532,
+"ok": false
+},
+"rag3+": {
+"out": "No, the government may express the will of elite politicians rather than the will of the majority, as stated in the reference text.",
+"s": 1.495,
+"ok": false
+},
+"paragraphs+": {
+"out": "According to the passage, Thoreau suggests that even if government expresses the will of the majority, it may also express the will of elite politicians.",
+"s": 1.878,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What would Henry David Thoreau quote to audiences in India?",
+"arms": {
+"document+": {
+"out": "Henry David Thoreau would quote Shelley's \"The Mask of Anarchy\" to audiences in India, among other places, to express the principle of nonviolent protest.",
+"s": 2.149,
+"ok": false
+},
+"rag+": {
+"out": "No, Thoreau does not quote Shelley's Masque of Anarchy to audiences in India; it is Gandhi who would often quote Shelley's Masque of Anarchy to vast audiences during the campaign for a free India.",
+"s": 1.206,
+"ok": false
+},
+"rag3+": {
+"out": "No, the material does not specify what Henry David Thoreau would quote to audiences in India; it only mentions Gandhi quoting Shelley's \"Masque of Anarchy.\"",
+"s": 1.814,
+"ok": true
+},
+"paragraphs+": {
+"out": "Henry David Thoreau would quote Percy Shelley's \"The Mask of Anarchy\" to audiences in India.",
+"s": 1.248,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What was the taxman's political philosophy?",
+"arms": {
+"document+": {
+"out": "The taxman who arrested Thoreau, when confused about how to handle his refusal to pay, was advised by Thoreau to \"Resign,\" suggesting the taxman held a political philosophy that individuals should not be agents of injustice and that Thoreau's refusal to pay was a choice that should be confronted.",
+"s": 3.984,
+"ok": false
+},
+"rag+": {
+"out": "No, the taxman's political philosophy is not explicitly described in the given material.",
+"s": 0.939,
+"ok": true
+},
+"rag3+": {
+"out": "No, the reference text does not provide information about the taxman's political philosophy.",
+"s": 0.964,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not provide information about the taxman's political philosophy.",
+"s": 1.033,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When is civil disobedience justified against certain groups according to trade unions?",
+"arms": {
+"document+": {
+"out": "According to the information provided, civil disobedience is not specifically justified against groups such as trade unions. The text states that some theories hold that civil disobedience is only justified against governmental entities, and does not mention trade unions as a specific group for civil disobedience.",
+"s": 3.055,
+"ok": true
+},
+"rag+": {
+"out": "No, according to the information provided, civil disobedience is not specifically justified against trade unions or any other non-governmental agencies for that matter; it can be justified against governmental entities or decisions reflecting a larger challenge to the legal system.",
+"s": 2.688,
+"ok": true
+},
+"rag3+": {
+"out": "No, according to the given material, civil disobedience is justified against governmental entities, not trade unions.",
+"s": 1.354,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the passage does not specify when civil disobedience is justified against certain groups according to trade unions.",
+"s": 1.249,
+"ok": true
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What did tax collectors try to prevent from being installed in the Temple?",
+"arms": {
+"document+": {
+"out": "Tax collectors tried to prevent the installation of pagan images in the Temple in Jerusalem.",
+"s": 0.889,
+"ok": false
+},
+"rag+": {
+"out": "No, the material does not specifically state what tax collectors tried to prevent from being installed in the Temple.",
+"s": 1.233,
+"ok": true
+},
+"rag3+": {
+"out": "No, the material does not specifically state what tax collectors tried to prevent from being installed in the Temple.",
+"s": 1.155,
+"ok": true
+},
+"paragraphs+": {
+"out": "Based on the information provided, tax collectors did not try to prevent anything from being installed in the Temple. The passage states that \"Unarmed Jews gathered in the streets to prevent the installation of pagan images in the Temple in Jerusalem,\" which indicates it was the Jews who were preventing the installation, not the tax collectors.",
+"s": 3.492,
+"ok": false
+}
+}
+},
+{
+"shop": "civil-disobedience",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "In what other way can disobedience be applied to international organizations and governments?",
+"arms": {
+"document+": {
+"out": "Some theories of civil disobedience hold that civil disobedience is only justified against governmental entities, but can be justified against non-governmental agencies such as trade unions, banks, and private universities if it reflects a larger challenge to the legal system that permits those decisions to be taken.",
+"s": 1.554,
+"ok": false
+},
+"rag+": {
+"out": "Revolutionary civil disobedience can be applied to international organizations and governments, as it involves an active attempt to overthrow a government or change cultural traditions, social customs, religious beliefs, etc., which implies sweeping and widespread change to a section of the social fabric.",
+"s": 1.596,
+"ok": false
+},
+"rag3+": {
+"out": "No, the given material does not specifically mention other ways disobedience can be applied to international organizations and governments beyond civil disobedience.",
+"s": 1.474,
+"ok": true
+},
+"paragraphs+": {
+"out": "Civil disobedience can be applied to international organizations and governments, as evidenced by historical examples such as the 1919 Egyptian Revolution against British occupation, the American Civil Rights Movement, and the 2004 Orange Revolution in Ukraine, among others.",
+"s": 2.533,
+"ok": false
+}
+}
+}
+]

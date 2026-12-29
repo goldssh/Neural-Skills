@@ -64,19 +64,26 @@ Every bar below was fixed before its run, each run was made once, and failures a
 | Neural Skills, named | 97.5 | 88.3 | 97.5 |
 | Neural Skills, none named | 97.5 | 78.3 | 75.0 |
 | Agent Skill, new wording, measured afterwards | 100 | 66.7 | 95.0 |
-| RAG, 3 passages | 95.0 | 71.7 | 82.5 |
+| RAG, 3 sentences | 95.0 | 71.7 | 82.5 |
 | RAG, 8 sentences | 100 | 63.3 | 75.0 |
 | document | 95.0 | 58.3 | 80.0 |
 | document and solved examples | 95.0 | 66.7 | 57.5 |
+| the model alone | 15.0 | 16.7 | 35.0 |
+| *measured afterwards with the wording of the Agent Skill:* | | | |
+| document+ | 90.0 | 61.7 | 95.0 |
+| rag+, 8 sentences | 90.0 | 58.3 | 95.0 |
+| rag3+, 3 sentences | 87.5 | 68.3 | 95.0 |
+| paragraphs+, 3 paragraphs | 82.5 | 55.0 | 95.0 |
 
-- Named skill above every rival, 95 % interval of the paired difference above 0: **passed.** Agent Skill +9.3 [2.9, 16.4], RAG with 3 passages +12.1 [5.0, 20.0], RAG with 8 sentences +16.4 [9.3, 23.6], document +18.6 [11.4, 25.7], document and examples +21.4 [12.9, 29.3].
+- Named skill above every registered rival, 95 % interval of the paired difference above 0: **passed.** RAG with 3 sentences +12.1 [5.0, 19.3], RAG with 8 sentences +16.4 [9.3, 23.6], document +18.6 [11.4, 25.7], document and examples +21.4 [13.6, 29.3].
+- Not a bar, measured afterwards on questions already used: Agent Skill in its new wording +9.3 [2.9, 16.4], and the four arms with + between +12.1 [5.0, 19.3] and +19.3 [11.4, 27.1].
 - None named: at least 85 % of the unanswerable declined (75.0) and at most 2 of 50 everyday questions waking a skill (6): **both failed.**
 
 ## Small model, SQuAD 2.0 (`squad2.json`, 100 answerable and 100 unanswerable)
 
-Neural Skills named 75 and 50; none named 72 and 18; Agent Skill 70 and 12; RAG with 3 passages 68 and 44; RAG with 8 sentences 70 and 29; document 65 and 17; document and examples 75 and 12; the model alone 24 and 12.
+Neural Skills named 75 and 50; none named 72 and 18; Agent Skill 70 and 12; RAG with 3 sentences 68 and 44; RAG with 8 sentences 70 and 29; document 65 and 17; document and examples 75 and 12; the model alone 24 and 12. With the wording of the Agent Skill, measured afterwards: document 73 and 29, RAG with 8 sentences 75 and 48, with 3 sentences 66 and 50, with 3 paragraphs 77 and 33.
 
-- Above every rival with an interval above 0: **failed**, +6.5 [-1.5, +14.5] over RAG with 3 passages.
+- Above every rival with an interval above 0: **failed**, +6.5 [-1.5, +14.5] over RAG with 3 sentences. Against the strongest rival measured since, RAG with 8 sentences and the new wording, it is a tie: +1.0 [-5.5, +8.0].
 - At least 80 and 60: **failed**, 75 and 50.
 
 ## Large models in Claude Code
@@ -89,6 +96,7 @@ Ten questions per conversation, no user settings, the same tools for every metho
 | | cost at most 60 % of the cheapest | 61, 65 and 78 % (Haiku, Sonnet, Opus), **failed** |
 | L, each passage sent once, 90 questions | accuracy as in K | -0.4 [-2.6, +2.2], **passed** |
 | | cost at most 70 %, upper end below 80 % | 47, 48 and 60 %, **passed** |
+| | reported, no bar: questions after the first against the whole text from the cache | 74, 94 and 98 % of its cost: almost no saving on Sonnet and Opus |
 | N, questions that need two passages, 100 | accuracy as in K | -10.3 [-18.7, -2.7], **failed** |
 | | cost as in L | 48, 56 and 70 % [60, 80], **failed** on Opus |
 

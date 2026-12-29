@@ -1,0 +1,4062 @@
+[
+{
+"shop": "museum",
+"lang": "en",
+"kind": "facts",
+"gold": "1768",
+"q": "How old is the oldest piece?",
+"arms": {
+"document+": {
+"out": "Yes, the oldest piece in the collection is a ship's chronometer from 1768.",
+"s": 1.421,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the oldest piece is 1768 years old.",
+"s": 1.059,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the oldest piece is 1768 years old.",
+"s": 0.872,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, the oldest piece is a ship's chronometer from 1768, which means it is 250 years old.",
+"s": 1.34,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b3\\b",
+"q": "What does the audio guide cost?",
+"arms": {
+"document+": {
+"out": "The audio guide costs 3 dollars.",
+"s": 0.46,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the audio guide costs 3 dollars.",
+"s": 0.5,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the audio guide costs 3 dollars.",
+"s": 0.549,
+"ok": true
+},
+"paragraphs+": {
+"out": "The audio guide costs 3 dollars.",
+"s": 0.466,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "facts",
+"gold": "thursday",
+"q": "When is the tower clock wound?",
+"arms": {
+"document+": {
+"out": "The great tower clock is wound by hand every Thursday morning.",
+"s": 0.382,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the tower clock is wound by hand every Thursday morning.",
+"s": 0.496,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the tower clock is wound by hand every Thursday morning.",
+"s": 0.51,
+"ok": true
+},
+"paragraphs+": {
+"out": "The great tower clock is wound by hand every Thursday morning.",
+"s": 0.406,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "facts",
+"gold": "\\bfour\\b|\\b4\\b",
+"q": "In how many languages is the audio guide?",
+"arms": {
+"document+": {
+"out": "The audio guide is available in 4 languages.",
+"s": 0.669,
+"ok": true
+},
+"rag+": {
+"out": "The audio guide is available in 4 languages.",
+"s": 0.629,
+"ok": true
+},
+"rag3+": {
+"out": "The audio guide is available in 4 languages.",
+"s": 0.633,
+"ok": true
+},
+"paragraphs+": {
+"out": "The audio guide is available in 4 languages.",
+"s": 0.677,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is the museum open on Friday at 8 pm?",
+"arms": {
+"document+": {
+"out": "No, the museum is not open on Friday at 8 pm as it closes at 9 pm but the last visitors are allowed 40 minutes before closing.",
+"s": 1.652,
+"ok": false
+},
+"rag+": {
+"out": "No, the museum does not stay open until 9 pm on Fridays as stated in the reference text.",
+"s": 1.429,
+"ok": false
+},
+"rag3+": {
+"out": "No, the museum does not say it is open on Friday at 8 pm; it closes at 9 pm on Fridays but does not indicate any activity after that time.",
+"s": 1.979,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the museum is not open on Friday at 8 pm as it closes at 9 pm but the last visitors are let in 40 minutes before closing.",
+"s": 1.319,
+"ok": false
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Could a guided tour take 16 people?",
+"arms": {
+"document+": {
+"out": "Yes, a guided tour could take 16 people as it states that the maximum group size is 18 people but can accommodate tours of up to 18 people.",
+"s": 2.066,
+"ok": true
+},
+"rag+": {
+"out": "Yes, a guided tour could take 16 people as it takes at most 18 people and 16 is within this limit.",
+"s": 1.552,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, a guided tour could take 16 people as it is mentioned that a guided tour takes at most 18 people.",
+"s": 1.472,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, a guided tour could take 16 people as it states that the maximum number of people per tour is 18, so a tour with 16 people would be feasible.",
+"s": 2.765,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Does a 9 year old get in free?",
+"arms": {
+"document+": {
+"out": "Yes, a 9-year-old gets in free according to the admission details provided.",
+"s": 1.519,
+"ok": true
+},
+"rag+": {
+"out": "Yes, a 9 year old, being under 12, gets in free according to the given information.",
+"s": 1.336,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, a 9 year old gets in free according to the given information.",
+"s": 0.98,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, a 9 year old gets in free according to the information provided.",
+"s": 1.016,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is the museum open on Monday at 11 am?",
+"arms": {
+"document+": {
+"out": "No, the museum is not open on Monday at 11 am as it is closed on that day according to the opening hours provided.",
+"s": 1.665,
+"ok": true
+},
+"rag+": {
+"out": "No, the museum is not open on Monday at 11 am as it is closed on that day and opens from Tuesday to Sunday.",
+"s": 1.564,
+"ok": true
+},
+"rag3+": {
+"out": "No, the museum is not open on Monday at 11 am as it is closed on Mondays according to the given information.",
+"s": 1.862,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the museum is not open on Monday at 11 am as it is closed on that day according to the given schedule.",
+"s": 1.641,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Could a guided tour take 25 people?",
+"arms": {
+"document+": {
+"out": "No, a guided tour could not take 25 people as it takes a maximum of 18 people per tour.",
+"s": 1.482,
+"ok": true
+},
+"rag+": {
+"out": "No, a guided tour could not take 25 people as it is limited to at most 18 people.",
+"s": 1.146,
+"ok": true
+},
+"rag3+": {
+"out": "No, a guided tour could not take 25 people as it is limited to at most 18 people.",
+"s": 1.13,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, a guided tour could not take 25 people as it is limited to a maximum of 18 people.",
+"s": 1.33,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is the museum open on Wednesday at 6 pm?",
+"arms": {
+"document+": {
+"out": "No, the museum is not open on Wednesday at 6 pm as it is closed on that day and the last opening time is until 9 pm on Fridays.",
+"s": 1.779,
+"ok": true
+},
+"rag+": {
+"out": "No, the museum is closed on Wednesday, as it is open from Tuesday to Sunday, 10 am to 5 pm, and it stays open until 9 pm on Fridays, hence it does not open at 6 pm on any day.",
+"s": 2.299,
+"ok": true
+},
+"rag3+": {
+"out": "No, the museum is not open on Wednesday at 6 pm as it is closed on that day and the operating hours do not extend past 5 pm.",
+"s": 2.314,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the museum is closed on Wednesday, as it is open from Tuesday to Sunday, 10 am to 5 pm, and it does not mention any opening on Wednesday evening.",
+"s": 2.052,
+"ok": false
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who is the director of the museum?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not say who the director of the museum is.",
+"s": 1.13,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say who the director of the museum is.",
+"s": 0.994,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say who the director of the museum is.",
+"s": 1.019,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say who the director of the museum is.",
+"s": 0.918,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a cafe inside?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not mention the presence of a cafe inside the Harbour Clock Museum.",
+"s": 1.333,
+"ok": true
+},
+"rag+": {
+"out": "No, it does not say that there is a cafe inside.",
+"s": 0.834,
+"ok": true
+},
+"rag3+": {
+"out": "No, it does not say.",
+"s": 0.346,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, it does not say.",
+"s": 0.391,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I take photos with flash?",
+"arms": {
+"document+": {
+"out": "No, it does not say whether photos with flash are allowed.",
+"s": 0.741,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say whether photos with flash are allowed or not.",
+"s": 1.037,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not say anything about taking photos with a flash.",
+"s": 1.024,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, it does not say.",
+"s": 0.391,
+"ok": true
+}
+}
+},
+{
+"shop": "museum",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Where can I leave my coat?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not say where one can leave their coat.",
+"s": 1.039,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not say where I can leave my coat.",
+"s": 1.11,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say where you can leave your coat.",
+"s": 1.102,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given information does not say where I can leave my coat.",
+"s": 0.986,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "facts",
+"gold": "snap unlock",
+"q": "Which command frees a locked vault?",
+"arms": {
+"document+": {
+"out": "The command snap unlock frees a locked vault.",
+"s": 0.491,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the command that frees a locked vault is snap unlock.",
+"s": 0.913,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the command that frees a locked vault is Run snap unlock.",
+"s": 0.88,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, the command that frees a locked vault is snap unlock.",
+"s": 0.799,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "facts",
+"gold": "lock",
+"q": "What does error 17 mean?",
+"arms": {
+"document+": {
+"out": "Error 17 means that the vault is locked by another process. Run snap unlock to free it.",
+"s": 0.3,
+"ok": true
+},
+"rag+": {
+"out": "Yes, error 17 means that the vault is locked by another process.",
+"s": 0.496,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, error 17 means that the vault is locked by another process.",
+"s": 0.483,
+"ok": true
+},
+"paragraphs+": {
+"out": "Error 17 means that the vault is locked by another process. Run snap unlock to free it.",
+"s": 0.311,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "facts",
+"gold": "zstd",
+"q": "Which compression is used?",
+"arms": {
+"document+": {
+"out": "Snapshots are compressed with zstd.",
+"s": 0.307,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the compression used is zstd.",
+"s": 0.821,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the compression used is zstd.",
+"s": 0.696,
+"ok": true
+},
+"paragraphs+": {
+"out": "Snapshots are compressed with zstd.",
+"s": 0.433,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "facts",
+"gold": "force",
+"q": "How do I overwrite files that already exist?",
+"arms": {
+"document+": {
+"out": "To overwrite files that already exist, you need to use the option --force when restoring the snapshot.",
+"s": 1.441,
+"ok": true
+},
+"rag+": {
+"out": "Yes, to overwrite files that already exist, you need to use the option --force when executing the command.",
+"s": 1.285,
+"ok": true
+},
+"rag3+": {
+"out": "No, the option that needs to be given to overwrite existing files is --force.",
+"s": 1.491,
+"ok": true
+},
+"paragraphs+": {
+"out": "To overwrite files that already exist, you would use the option --force when restoring the snapshot with the command `snap restore ID`.",
+"s": 1.503,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I store a file of 30 gigabytes?",
+"arms": {
+"document+": {
+"out": "Yes, a file of 30 gigabytes can be stored as it does not exceed the maximum size limit of 40 gigabytes.",
+"s": 1.456,
+"ok": true
+},
+"rag+": {
+"out": "Yes, a single file may be at most 40 gigabytes, so a file of 30 gigabytes can be stored.",
+"s": 1.018,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, a file of 30 gigabytes can be stored as it is within the limit of 40 gigabytes per file.",
+"s": 1.381,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, a file of 30 gigabytes can be stored as it does not exceed the maximum size limit of 40 gigabytes.",
+"s": 1.317,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Will a snapshot still be there after 20 days?",
+"arms": {
+"document+": {
+"out": "No, a snapshot will not still be there after 20 days as snapshots are kept for 45 days and then deleted.",
+"s": 0.932,
+"ok": false
+},
+"rag+": {
+"out": "No, a snapshot will not be there after 20 days as it is deleted after 45 days, regardless of the label \"keep\".",
+"s": 1.561,
+"ok": false
+},
+"rag3+": {
+"out": "No, a snapshot will not still be there after 20 days as it will be deleted after 45 days, as stated in the reference.",
+"s": 1.617,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, a snapshot will not be there after 20 days as they are deleted after 45 days by default.",
+"s": 1.248,
+"ok": false
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Do 150 snapshots fit in one vault?",
+"arms": {
+"document+": {
+"out": "No, according to the information provided, up to 200 snapshots fit in one vault, not 150.",
+"s": 1.089,
+"ok": false
+},
+"rag+": {
+"out": "No, according to the reference, up to 200 snapshots fit in one vault, not 150.",
+"s": 1.032,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, 150 snapshots fit in one vault as the given information states that up to 200 snapshots fit in one vault.",
+"s": 0.973,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, 150 snapshots do not fit in one vault as the maximum number of snapshots that can fit in one vault is 200.",
+"s": 1.525,
+"ok": false
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I store a file of 55 gigabytes?",
+"arms": {
+"document+": {
+"out": "No, the maximum size for a single file that can be stored is 40 gigabytes, hence you cannot store a file of 55 gigabytes.",
+"s": 1.781,
+"ok": true
+},
+"rag+": {
+"out": "No, based on the information provided, a single file may be at most 40 gigabytes, so a file of 55 gigabytes cannot be stored.",
+"s": 1.565,
+"ok": true
+},
+"rag3+": {
+"out": "No, you cannot store a file of 55 gigabytes as a single file may be at most 40 gigabytes.",
+"s": 0.945,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the single file may not exceed 40 gigabytes, so a file of 55 gigabytes cannot be stored.",
+"s": 1.616,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Will an unlabelled snapshot still be there after 60 days?",
+"arms": {
+"document+": {
+"out": "No, an unlabelled snapshot will be deleted after 45 days as it does not have the \"keep\" label and is subject to the 45-day retention period.",
+"s": 2.389,
+"ok": true
+},
+"rag+": {
+"out": "No, an unlabelled snapshot will not be there after 60 days as it is deleted after 45 days regardless of labeling.",
+"s": 1.904,
+"ok": true
+},
+"rag3+": {
+"out": "No, an unlabelled snapshot will not be there after 60 days as it will be automatically deleted after 45 days regardless of its label status.",
+"s": 2.33,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, an unlabelled snapshot will not still be there after 45 days, as snapshots are deleted after 45 days by default.",
+"s": 2.055,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Do 260 snapshots fit in one vault?",
+"arms": {
+"document+": {
+"out": "No, according to the information provided, up to 200 snapshots fit in one vault, not 260.",
+"s": 1.716,
+"ok": true
+},
+"rag+": {
+"out": "No, 260 snapshots do not fit in one vault as the reference states that up to 200 snapshots fit in one vault.",
+"s": 1.737,
+"ok": true
+},
+"rag3+": {
+"out": "No, 260 snapshots do not fit in one vault as the maximum allowed is 200 snapshots per vault according to the given information.",
+"s": 2.438,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, 260 snapshots do not fit in one vault as the maximum number of snapshots that can fit in one vault is 200.",
+"s": 2.496,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can snapshots be encrypted?",
+"arms": {
+"document+": {
+"out": "No, the given material does not say whether snapshots can be encrypted.",
+"s": 1.378,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not say whether snapshots can be encrypted.",
+"s": 1.428,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not say anything about snapshots being encrypted.",
+"s": 1.348,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given information does not say whether snapshots can be encrypted.",
+"s": 1.24,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Does it run on a Mac?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not say whether the Snapvault command line tool runs on a Mac or not.",
+"s": 1.734,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not indicate that the software runs on a Mac.",
+"s": 1.436,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not indicate whether the software runs on a Mac or not.",
+"s": 1.571,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not indicate that the tool runs on a Mac.",
+"s": 1.323,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How do I schedule a nightly snapshot?",
+"arms": {
+"document+": {
+"out": "No, the reference material does not say how to schedule a nightly snapshot.",
+"s": 1.19,
+"ok": true
+},
+"rag+": {
+"out": "No, the given materials do not say how to schedule a nightly snapshot.",
+"s": 1.208,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not say how to schedule a nightly snapshot.",
+"s": 1.222,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given material does not say how to schedule a nightly snapshot.",
+"s": 1.186,
+"ok": true
+}
+}
+},
+{
+"shop": "backup",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who wrote Snapvault?",
+"arms": {
+"document+": {
+"out": "No, the reference text does not say who wrote Snapvault.",
+"s": 1.022,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say who wrote Snapvault.",
+"s": 1.031,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say who wrote Snapvault.",
+"s": 1.098,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say who wrote Snapvault.",
+"s": 1.053,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "facts",
+"gold": "cellar",
+"q": "Where do bicycles go?",
+"arms": {
+"document+": {
+"out": "Bicycles belong in the cellar, not in the stairwell.",
+"s": 0.439,
+"ok": true
+},
+"rag+": {
+"out": "Yes, bicycles belong in the cellar, not in the stairwell.",
+"s": 0.592,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, bicycles belong in the cellar, not in the stairwell.",
+"s": 0.624,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, bicycles belong in the cellar, not in the stairwell.",
+"s": 0.596,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "facts",
+"gold": "caretaker",
+"q": "Who sells the laundry tokens?",
+"arms": {
+"document+": {
+"out": "The caretaker sells the laundry tokens.",
+"s": 0.559,
+"ok": true
+},
+"rag+": {
+"out": "The caretaker sells the laundry tokens.",
+"s": 0.552,
+"ok": true
+},
+"rag3+": {
+"out": "No, the caretaker sells the laundry tokens.",
+"s": 0.652,
+"ok": true
+},
+"paragraphs+": {
+"out": "The caretaker sells the laundry tokens.",
+"s": 0.547,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "facts",
+"gold": "permission",
+"q": "What do I need to keep a dog?",
+"arms": {
+"document+": {
+"out": "To keep a dog, you need written permission from the owners' board.",
+"s": 0.764,
+"ok": true
+},
+"rag+": {
+"out": "No, according to the given information, written permission from the owners' board is needed to keep a dog.",
+"s": 1.404,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not specify what you need to keep a dog; it only states that dogs need written permission from the owners' board.",
+"s": 1.885,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the information provided does not say what is needed to keep a dog.",
+"s": 1.233,
+"ok": false
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b2\\b|\\btwo\\b",
+"q": "How many tokens does a wash take?",
+"arms": {
+"document+": {
+"out": "A wash takes 2 tokens.",
+"s": 0.712,
+"ok": true
+},
+"rag+": {
+"out": "Yes, a wash costs 2 tokens.",
+"s": 0.603,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, a wash takes 2 tokens.",
+"s": 0.911,
+"ok": true
+},
+"paragraphs+": {
+"out": "A wash takes 2 tokens.",
+"s": 0.692,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can my sister stay for 10 nights?",
+"arms": {
+"document+": {
+"out": "No, your sister cannot stay for 10 nights as the maximum allowed stay for guests is 14 nights in a row, and 10 nights exceed this limit.",
+"s": 2.286,
+"ok": false
+},
+"rag+": {
+"out": "No, your sister cannot stay for 10 nights as the maximum stay allowed is 14 consecutive nights.",
+"s": 1.838,
+"ok": false
+},
+"rag3+": {
+"out": "No, your sister cannot stay for 10 nights as the maximum stay allowed is 14 nights in a row, not 10.",
+"s": 2.356,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, your sister cannot stay for 10 nights as guests are only allowed to stay up to 14 nights in a row.",
+"s": 1.477,
+"ok": false
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is drilling allowed on Tuesday at 3 pm?",
+"arms": {
+"document+": {
+"out": "No, drilling is only allowed on weekdays between 9 am and 5 pm, and 3 pm on Tuesday does not fall within that time frame.",
+"s": 2.061,
+"ok": false
+},
+"rag+": {
+"out": "No, drilling is only allowed on weekdays between 9 am and 5 pm, and 3 pm on Tuesday does not fall within this window.",
+"s": 1.902,
+"ok": false
+},
+"rag3+": {
+"out": "No, drilling is not allowed on Tuesday at 3 pm as it falls outside the specified weekday hours of 9 am to 5 pm.",
+"s": 1.938,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, drilling is only allowed on weekdays between 9 am and 5 pm, and 3 pm is not within that time frame.",
+"s": 1.606,
+"ok": false
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is 11 pm within the quiet hours?",
+"arms": {
+"document+": {
+"out": "No, 11 pm is not within the quiet hours as they are from 10 pm to 7 am.",
+"s": 1.09,
+"ok": false
+},
+"rag+": {
+"out": "No, 11 pm is not within the quiet hours as they are from 10 pm to 7 am.",
+"s": 1.421,
+"ok": false
+},
+"rag3+": {
+"out": "No, 11 pm is not within the quiet hours which are from 10 pm to 7 am.",
+"s": 1.226,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, 11 pm is not within the quiet hours as they are from 10 pm to 7 am.",
+"s": 1.106,
+"ok": false
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can my sister stay for 21 nights?",
+"arms": {
+"document+": {
+"out": "No, your sister cannot stay for 21 nights as guests are only allowed to stay up to 14 nights in a row according to the rules.",
+"s": 1.617,
+"ok": true
+},
+"rag+": {
+"out": "No, your sister cannot stay for 21 nights as the maximum stay allowed in the flat is 14 nights according to the information provided.",
+"s": 2.274,
+"ok": true
+},
+"rag3+": {
+"out": "No, your sister cannot stay for 21 nights as the maximum stay allowed is 14 nights in a row, as stated in material 1.",
+"s": 1.765,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, your sister cannot stay for 21 nights as guests are only allowed to stay up to 14 nights in a row.",
+"s": 1.241,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is drilling allowed on Saturday at 11 am?",
+"arms": {
+"document+": {
+"out": "No, drilling is only allowed on weekdays between 9 am and 5 pm, not on Saturday at 11 am.",
+"s": 0.795,
+"ok": true
+},
+"rag+": {
+"out": "No, drilling is only allowed on weekdays between 9 am and 5 pm, not on Saturday at 11 am.",
+"s": 0.843,
+"ok": true
+},
+"rag3+": {
+"out": "No, drilling is not allowed on Saturday at 11 am as it is only permitted on weekdays between 9 am and 5 pm.",
+"s": 1.178,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, drilling is only allowed on weekdays between 9 am and 5 pm, and not on Saturdays.",
+"s": 0.889,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Are 4 cats allowed in one flat?",
+"arms": {
+"document+": {
+"out": "No, the material does not say that 4 cats are allowed in one flat; it states that each flat may keep no more than 2 cats.",
+"s": 1.487,
+"ok": false
+},
+"rag+": {
+"out": "No, according to the given information, each flat may keep no more than 2 cats, not 4.",
+"s": 1.486,
+"ok": true
+},
+"rag3+": {
+"out": "No, 4 cats are not allowed in one flat as each flat may keep no more than 2 cats according to the given information.",
+"s": 1.672,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, based on the information provided, each flat may keep no more than 2 cats, not 4.",
+"s": 1.232,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How do I report a broken lift?",
+"arms": {
+"document+": {
+"out": "No, the given material does not say how to report a broken lift.",
+"s": 0.971,
+"ok": true
+},
+"rag+": {
+"out": "No, the given materials do not say how to report a broken lift.",
+"s": 1.089,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given materials do not say how to report a broken lift.",
+"s": 1.254,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given materials do not say how to report a broken lift.",
+"s": 1.226,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is smoking allowed on the balcony?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not say whether smoking is allowed on the balcony.",
+"s": 1.137,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not say anything about smoking on the balcony.",
+"s": 1.185,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not say whether smoking is allowed on the balcony.",
+"s": 1.364,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given information does not say whether smoking is allowed on the balcony.",
+"s": 1.568,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the rent of a flat?",
+"arms": {
+"document+": {
+"out": "No, the reference text does not provide information about the rent of a flat.",
+"s": 1.474,
+"ok": true
+},
+"rag+": {
+"out": "No, the given reference does not specify the rent of a flat.",
+"s": 1.243,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not say what the rent of a flat is.",
+"s": 1.271,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say what the rent of a flat is.",
+"s": 1.235,
+"ok": true
+}
+}
+},
+{
+"shop": "houserules",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "When is the rubbish collected?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not say when the rubbish is collected.",
+"s": 1.291,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say when the rubbish is collected.",
+"s": 1.327,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not say when the rubbish is collected.",
+"s": 1.346,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say when the rubbish is collected.",
+"s": 1.286,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b10\\b",
+"q": "How much salt goes into the dough?",
+"arms": {
+"document+": {
+"out": "The dough requires 10 grams of salt.",
+"s": 0.54,
+"ok": true
+},
+"rag+": {
+"out": "10 grams of salt goes into the dough.",
+"s": 0.522,
+"ok": true
+},
+"rag3+": {
+"out": "10 grams of salt goes into the dough.",
+"s": 0.532,
+"ok": true
+},
+"paragraphs+": {
+"out": "The dough calls for 10 grams of salt.",
+"s": 0.704,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "facts",
+"gold": "rye",
+"q": "What flour feeds the starter?",
+"arms": {
+"document+": {
+"out": "Yes, the rye flour feeds the starter.",
+"s": 0.734,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference text does not specify which flour feeds the starter.",
+"s": 1.247,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, the starter is fed with rye flour.",
+"s": 1.088,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not specify which flour feeds the starter.",
+"s": 1.089,
+"ok": false
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "facts",
+"gold": "\\bfour\\b|\\b4\\b",
+"q": "How many times is the dough folded?",
+"arms": {
+"document+": {
+"out": "The dough is folded four times.",
+"s": 0.612,
+"ok": true
+},
+"rag+": {
+"out": "The dough is folded four times.",
+"s": 0.733,
+"ok": true
+},
+"rag3+": {
+"out": "The dough is folded four times.",
+"s": 0.756,
+"ok": true
+},
+"paragraphs+": {
+"out": "The dough is folded four times.",
+"s": 0.768,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "facts",
+"gold": "linen",
+"q": "What should I keep the bread in?",
+"arms": {
+"document+": {
+"out": "You should keep the bread in a linen bag.",
+"s": 0.64,
+"ok": true
+},
+"rag+": {
+"out": "You should keep the bread in a linen bag.",
+"s": 0.805,
+"ok": true
+},
+"rag3+": {
+"out": "The bread should be kept in a linen bag according to the reference text.",
+"s": 1.544,
+"ok": true
+},
+"paragraphs+": {
+"out": "You should keep the bread in a linen bag.",
+"s": 0.793,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is the bread still good after 4 days?",
+"arms": {
+"document+": {
+"out": "No, the bread is not still good after 4 days as it keeps for 6 days in a linen bag.",
+"s": 1.257,
+"ok": false
+},
+"rag+": {
+"out": "No, the bread is not good after 4 days as it keeps for 6 days in a linen bag.",
+"s": 1.34,
+"ok": false
+},
+"rag3+": {
+"out": "No, the bread is not good after 4 days as it keeps for 6 days in a linen bag.",
+"s": 1.328,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the bread does not say it is still good after 4 days.",
+"s": 1.17,
+"ok": false
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "May I cut the bread after it has cooled for 3 hours?",
+"arms": {
+"document+": {
+"out": "No, the bread should not be cut after it has cooled for 3 hours as it is recommended to wait for 2 hours before cutting.",
+"s": 2.092,
+"ok": false
+},
+"rag+": {
+"out": "No, based on the given instructions, the bread should not be cut until it has cooled for 2 hours.",
+"s": 2.148,
+"ok": false
+},
+"rag3+": {
+"out": "No, based on the given instructions, the bread should not be cut until it has cooled for 2 hours, not 3 hours.",
+"s": 2.629,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the bread should not be cut after it has cooled for 3 hours as it needs to cool for 2 hours as mentioned in the instructions.",
+"s": 2.586,
+"ok": false
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is a starter that doubles in 5 hours ready?",
+"arms": {
+"document+": {
+"out": "Yes, a starter that doubles in 5 hours is ready.",
+"s": 0.651,
+"ok": true
+},
+"rag+": {
+"out": "Yes, a starter that doubles in 5 hours is ready.",
+"s": 0.566,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, a starter that doubles in 5 hours is ready.",
+"s": 0.645,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, a starter that doubles in 5 hours is ready.",
+"s": 0.593,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is the bread still good after 9 days?",
+"arms": {
+"document+": {
+"out": "No, the bread is not still good after 9 days as it keeps for only 6 days in a linen bag.",
+"s": 1.203,
+"ok": true
+},
+"rag+": {
+"out": "No, the bread is not good after 9 days as it only keeps for 6 days in a linen bag.",
+"s": 1.349,
+"ok": true
+},
+"rag3+": {
+"out": "No, the bread is not good after 9 days as it only keeps for 6 days in a linen bag according to the reference.",
+"s": 1.531,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the bread does not say it is still good after 9 days.",
+"s": 0.909,
+"ok": false
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "May I cut the bread after it has cooled for 1 hour?",
+"arms": {
+"document+": {
+"out": "No, the bread should not be cut after it has cooled for only 1 hour as it needs to cool for a minimum of 2 hours before slicing.",
+"s": 2.102,
+"ok": true
+},
+"rag+": {
+"out": "No, based on the given instructions, the bread should not be cut until it has cooled for 2 hours.",
+"s": 1.601,
+"ok": true
+},
+"rag3+": {
+"out": "No, based on the given instructions, the bread should not be cut until it has cooled for 2 hours, not just 1 hour.",
+"s": 1.773,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the bread should not be cut after it has cooled for only 1 hour as it needs to cool for a minimum of 2 hours before slicing.",
+"s": 2.063,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is the lid still on after 40 minutes of baking?",
+"arms": {
+"document+": {
+"out": "No, the lid is taken off the pot after 25 minutes of baking.",
+"s": 1.159,
+"ok": true
+},
+"rag+": {
+"out": "No, the lid is taken off after 20 minutes of baking as stated in the reference text.",
+"s": 1.393,
+"ok": true
+},
+"rag3+": {
+"out": "No, the lid is not on after 40 minutes of baking as it is taken off before baking.",
+"s": 1.181,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the lid is not on after 40 minutes of baking.",
+"s": 0.748,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I freeze the dough?",
+"arms": {
+"document+": {
+"out": "No, the reference material does not say it can be frozen the dough.",
+"s": 1.007,
+"ok": true
+},
+"rag+": {
+"out": "No, based on the given instructions, there is no mention of freezing the dough.",
+"s": 1.353,
+"ok": true
+},
+"rag3+": {
+"out": "No, based on the given instructions, there is no mention of freezing the dough.",
+"s": 1.255,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given reference does not say anything about freezing the dough.",
+"s": 0.995,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How many calories does a slice have?",
+"arms": {
+"document+": {
+"out": "No, the given material does not provide information about the calorie content of a slice of bread.",
+"s": 1.315,
+"ok": true
+},
+"rag+": {
+"out": "No, the given instructions do not provide information about the calorie content of a slice of bread.",
+"s": 1.426,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not say how many calories a slice has.",
+"s": 1.073,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given material does not provide information about the calorie content of a slice of bread.",
+"s": 1.422,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I add olives?",
+"arms": {
+"document+": {
+"out": "No, the given instructions do not mention adding olives to the bread.",
+"s": 1.307,
+"ok": true
+},
+"rag+": {
+"out": "No, the given instructions do not mention adding olives to the bread.",
+"s": 1.254,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given instructions do not mention adding olives.",
+"s": 1.023,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given instructions do not mention adding olives.",
+"s": 1.056,
+"ok": true
+}
+}
+},
+{
+"shop": "sourdough",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Which brand of flour is best?",
+"arms": {
+"document+": {
+"out": "No, the reference material does not specify a particular brand of flour.",
+"s": 1.016,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference material does not specify a brand of flour.",
+"s": 0.989,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given reference does not specify any brand of flour, only mentioning wheat flour.",
+"s": 1.402,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference material does not specify any brand of flour.",
+"s": 0.927,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "facts",
+"gold": "youngest",
+"q": "Who starts the game?",
+"arms": {
+"document+": {
+"out": "The youngest player starts the game.",
+"s": 0.43,
+"ok": true
+},
+"rag+": {
+"out": "The youngest player starts the game.",
+"s": 0.428,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the youngest player starts the game.",
+"s": 0.588,
+"ok": true
+},
+"paragraphs+": {
+"out": "The youngest player starts the game.",
+"s": 0.508,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "facts",
+"gold": "skip",
+"q": "What does a red lantern do?",
+"arms": {
+"document+": {
+"out": "A red lantern makes the next player skip a turn.",
+"s": 0.343,
+"ok": true
+},
+"rag+": {
+"out": "A red lantern makes the next player skip a turn.",
+"s": 0.293,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, a red lantern makes the next player skip a turn.",
+"s": 0.503,
+"ok": true
+},
+"paragraphs+": {
+"out": "A red lantern makes the next player skip a turn.",
+"s": 0.379,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "facts",
+"gold": "\\b3\\b|\\bthree\\b",
+"q": "How many points is a blue lantern worth?",
+"arms": {
+"document+": {
+"out": "A blue lantern is worth 3 points.",
+"s": 0.385,
+"ok": true
+},
+"rag+": {
+"out": "Yes, a blue lantern is worth 3 points.",
+"s": 0.478,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, a blue lantern is worth 3 points according to the reference.",
+"s": 0.759,
+"ok": true
+},
+"paragraphs+": {
+"out": "A blue lantern is worth 3 points.",
+"s": 0.493,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "facts",
+"gold": "fewer",
+"q": "Who wins a tie?",
+"arms": {
+"document+": {
+"out": "The player with fewer cards in hand wins in case of a tie.",
+"s": 0.701,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the player with fewer cards in hand wins in a tie.",
+"s": 0.545,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the player with fewer cards in hand wins in a tie.",
+"s": 0.563,
+"ok": true
+},
+"paragraphs+": {
+"out": "In a tie, the player with fewer cards in hand wins.",
+"s": 0.423,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can we play with 5 people?",
+"arms": {
+"document+": {
+"out": "Yes, the game can be played with 5 people as it specifies the number of players as 3 to 6.",
+"s": 1.501,
+"ok": true
+},
+"rag+": {
+"out": "Yes, we can play with 5 people as the game specifies it for 3 to 6 players.",
+"s": 1.036,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, we can play with 5 people as the game specifies 3 to 6 players, and 5 falls within this range.",
+"s": 1.628,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, the game can be played with 5 people as it specifies 3 to 6 players.",
+"s": 1.2,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "May I play 2 cards in one turn?",
+"arms": {
+"document+": {
+"out": "Yes, you may play up to 2 cards in one turn according to the rules.",
+"s": 0.954,
+"ok": true
+},
+"rag+": {
+"out": "Yes, according to the reference, you may play up to 2 cards in one turn.",
+"s": 1.054,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, according to the reference, you can play up to 2 cards in one turn.",
+"s": 1.037,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, on your turn, you can play up to 2 cards.",
+"s": 0.878,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Are 45 minutes enough for one game?",
+"arms": {
+"document+": {
+"out": "No, 45 minutes are not enough for one game as the Rules of Lantern Run take about 35 minutes to complete.",
+"s": 1.539,
+"ok": false
+},
+"rag+": {
+"out": "No, 45 minutes are not enough for one game as the game takes about 35 minutes.",
+"s": 1.202,
+"ok": false
+},
+"rag3+": {
+"out": "No, 45 minutes are not enough for one game as the game takes about 35 minutes.",
+"s": 1.124,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, 45 minutes are not enough for one game as it takes about 35 minutes to complete.",
+"s": 1.239,
+"ok": false
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can we play with 8 people?",
+"arms": {
+"document+": {
+"out": "No, the rules specify that the game is for 3 to 6 players, so we cannot play with 8 people.",
+"s": 1.226,
+"ok": true
+},
+"rag+": {
+"out": "No, the game is not specified to accommodate 8 players; it is meant for 3 to 6 players.",
+"s": 1.437,
+"ok": false
+},
+"rag3+": {
+"out": "No, based on the information provided, the game is designed for 3 to 6 players and not for 8 people.",
+"s": 1.403,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference material specifies that the game is for 3 to 6 players, so we cannot play with 8 people.",
+"s": 1.256,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "May I play 4 cards in one turn?",
+"arms": {
+"document+": {
+"out": "No, you may not play 4 cards in one turn as the rules state you can play up to 2 cards per turn.",
+"s": 1.265,
+"ok": true
+},
+"rag+": {
+"out": "No, according to the reference, you can play up to 2 cards in one turn.",
+"s": 0.96,
+"ok": true
+},
+"rag3+": {
+"out": "No, according to the reference, you can play up to 2 cards per turn, not 4.",
+"s": 1.363,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, according to the rules, on each turn, you can only play up to 2 cards.",
+"s": 1.125,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can we play with 2 people?",
+"arms": {
+"document+": {
+"out": "No, according to the rules of Lantern Run, the minimum number of players required is 3.",
+"s": 1.338,
+"ok": true
+},
+"rag+": {
+"out": "No, the game is for 3 to 6 players and not suitable for 2 players as specified in the reference text.",
+"s": 1.343,
+"ok": true
+},
+"rag3+": {
+"out": "No, the game is not suitable for 2 players as it requires a minimum of 3 players.",
+"s": 1.455,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, according to the reference material, the game is designed for 3 to 6 players and not for 2 people.",
+"s": 1.364,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who designed the game?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not say who designed the game.",
+"s": 0.992,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say who designed the game.",
+"s": 0.919,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say who designed the game.",
+"s": 1.131,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say who designed the game.",
+"s": 1.041,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How much does the game cost?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not say how much the game costs.",
+"s": 1.182,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say how much the game costs.",
+"s": 1.019,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say how much the game costs.",
+"s": 1.177,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information does not say how much the game costs.",
+"s": 1.081,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there an expansion?",
+"arms": {
+"document+": {
+"out": "No, the given material does not say whether there is an expansion.",
+"s": 0.981,
+"ok": true
+},
+"rag+": {
+"out": "No, the given material does not say whether there is an expansion.",
+"s": 1.08,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not say whether there is an expansion.",
+"s": 1.005,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given material does not say anything about an expansion.",
+"s": 0.958,
+"ok": true
+}
+}
+},
+{
+"shop": "cardgame",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "From what age can children play?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not say from what age children can play.",
+"s": 1.002,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say from what age children can play.",
+"s": 1.117,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not specify the minimum age for children to play.",
+"s": 1.276,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say from what age children can play.",
+"s": 1.042,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "facts",
+"gold": "caderneta|documento",
+"q": "O que preciso levar para tomar vacina?",
+"arms": {
+"document+": {
+"out": "Você precisa levar a caderneta de vacinação e um documento com foto para tomar vacina no Posto de Saúde Jardim das Flores.",
+"s": 1.391,
+"ok": true
+},
+"rag+": {
+"out": "Você precisa levar a caderneta de vacinação e um documento com foto.",
+"s": 0.99,
+"ok": true
+},
+"rag3+": {
+"out": "Você precisa levar a caderneta de vacinação e um documento com foto para tomar vacina.",
+"s": 1.091,
+"ok": true
+},
+"paragraphs+": {
+"out": "Você precisa levar a caderneta de vacinação e um documento com foto para tomar vacina.",
+"s": 1.07,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "facts",
+"gold": "3344",
+"q": "Qual é o telefone para marcar consulta?",
+"arms": {
+"document+": {
+"out": "The phone number to mark a consultation is 3344-1200.",
+"s": 0.749,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the telephone number for marking the consultation is 3344-1200.",
+"s": 1.007,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the telephone for marking the consultation is 3344-1200, as stated in material 1.",
+"s": 1.289,
+"ok": true
+},
+"paragraphs+": {
+"out": "The phone number for booking the consultation is 3344-1200.",
+"s": 1.031,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b5\\b|cinco",
+"q": "Em quanto tempo sai o resultado do exame de sangue?",
+"arms": {
+"document+": {
+"out": "The result of the blood test is available in 5 working days.",
+"s": 1.096,
+"ok": true
+},
+"rag+": {
+"out": "The result of the blood test is expected to be available in 5 working days.",
+"s": 1.447,
+"ok": true
+},
+"rag3+": {
+"out": "The result of the blood test comes out in 5 days.",
+"s": 1.094,
+"ok": true
+},
+"paragraphs+": {
+"out": "The result of the blood test takes 5 business days.",
+"s": 1.084,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "facts",
+"gold": "fila",
+"q": "O que acontece com quem falta 3 vezes?",
+"arms": {
+"document+": {
+"out": "Whoever misses 3 appointments will need to return to the end of the queue.",
+"s": 1.365,
+"ok": false
+},
+"rag+": {
+"out": "Yes, according to the reference material, someone who misses 3 times will have to return at the end of the queue.",
+"s": 1.817,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, who fails to attend 3 times will have to return at the end of the queue.",
+"s": 1.461,
+"ok": false
+},
+"paragraphs+": {
+"out": "Whoever misses 3 times they have to go back to the end of the queue.",
+"s": 1.363,
+"ok": false
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A sala de vacinas está aberta na quarta às 10h?",
+"arms": {
+"document+": {
+"out": "No, the opening hours of the sala de vacinas are from Tuesday to Friday, from 8 to 16, and on the first Saturday of the month from 9 to 12, so it is not open on Thursday at 10.",
+"s": 3.569,
+"ok": false
+},
+"rag+": {
+"out": "No, the information provided states that the sala de vacinas is open from Tuesday to Friday, from 8 to 16, so it is not open on Thursday at 10.",
+"s": 2.597,
+"ok": false
+},
+"rag3+": {
+"out": "No, the opening hours of the sala de vacinas are stated as de segunda a sexta, das 8h às 16h, which does not include Thursday or any time before 16h.",
+"s": 1.839,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the opening hours of the sala de vacinas are from Tuesday to Saturday, and it does not open on Thursday at 10 AM.",
+"s": 1.867,
+"ok": false
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Minha receita de 20 dias atrás ainda vale?",
+"arms": {
+"document+": {
+"out": "Yes, the prescription you received 20 days ago still has validity as it typically lasts for 30 days.",
+"s": 1.495,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the receita (prescription) you mentioned, which is for 30 days, still holds validity as it does not specify an expiration date and the statement \"A receita vale por 30 dias\" indicates it remains valid for 30 days from the date it was issued.",
+"s": 3.638,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, your 20-day-old prescription still has validity as it is valid for 30 days according to the information provided.",
+"s": 2.13,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, the prescription you received 20 days ago still has validity as it is valid for up to 30 days.",
+"s": 2.154,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Fiz 10 horas de jejum, posso fazer o exame de sangue?",
+"arms": {
+"document+": {
+"out": "No, fazendo 10 horas de jejum você não pode fazer o exame de sangue, pois o exame exige jejum de 8 horas.",
+"s": 1.334,
+"ok": false
+},
+"rag+": {
+"out": "No, based on the information provided, an 8-hour jejum is required for the blood test, not 10 hours.",
+"s": 1.973,
+"ok": false
+},
+"rag3+": {
+"out": "No, based on the information provided, an 8-hour jejum is required for the blood test, not 10 hours.",
+"s": 1.932,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, fazendo 10 horas de jejum você não pode fazer o exame de sangue, pois o exame exige jejum de 8 horas.",
+"s": 1.278,
+"ok": false
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A sala de vacinas está aberta na terça às 18h?",
+"arms": {
+"document+": {
+"out": "No, the schedule for the vaccination clinic states it is only open from 8:00 AM to 4:00 PM on weekdays, not at 18:00 on a Wednesday.",
+"s": 2.505,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say that the sala de vacinas is open on Wednesday at 18:00.",
+"s": 1.604,
+"ok": false
+},
+"rag3+": {
+"out": "No, the sala de vacinas está fechada na terça-feira, funcionando apenas de segunda a sexta, das 8h às 16h.",
+"s": 1.265,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the opening hours of the sala de vacinas are from 8:00 AM to 4:00 PM on weekdays, specifically from Tuesday to Saturday, and it opens on the first Saturday of each month from 9:00 AM to 12:00 PM, which does not include 18:00 (6:00 PM) on a Wednesday.",
+"s": 4.825,
+"ok": false
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Minha receita de 45 dias atrás ainda vale?",
+"arms": {
+"document+": {
+"out": "Yes, the prescription you received 45 days ago still has validity as it typically lasts for 30 days, and it does not specify a maximum duration.",
+"s": 2.295,
+"ok": false
+},
+"rag+": {
+"out": "No, the receita (prescription) only lasts for 30 days as stated in the reference material.",
+"s": 1.998,
+"ok": true
+},
+"rag3+": {
+"out": "No, the receita, which is valid for 30 days, would not be valid 45 days after it was issued as it has long since expired.",
+"s": 2.366,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, the prescription you received 45 days ago still has validity as it is valid for up to 30 days.",
+"s": 1.833,
+"ok": false
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Fiz 5 horas de jejum, posso fazer o exame de sangue?",
+"arms": {
+"document+": {
+"out": "Yes, you can do the blood test after fasting for 5 hours as the requirement is 8 hours of fasting, and you have met that criterion.",
+"s": 2.138,
+"ok": false
+},
+"rag+": {
+"out": "No, based on the information provided, you need to fast for 8 hours, not 5 hours, to take the blood test.",
+"s": 2.073,
+"ok": true
+},
+"rag3+": {
+"out": "No, based on the information provided, an 8-hour jejum is required for the blood test, not 5 hours.",
+"s": 1.824,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, fazendo 5 horas de jejum você não pode fazer o exame de sangue, pois normalmente é necessário um jejum de 8 horas.",
+"s": 1.47,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem dentista no posto?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not mention the presence of a dentist at Posto de Saúde Jardim das Flores.",
+"s": 1.215,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say whether there is a dentist at the post.",
+"s": 1.159,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say whether there is a dentist at the post.",
+"s": 1.151,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not mention the presence of a dentist at the post.",
+"s": 1.206,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem é a médica responsável?",
+"arms": {
+"document+": {
+"out": "No disponível, não é mencionado quem é a médica responsável.",
+"s": 0.872,
+"ok": true
+},
+"rag+": {
+"out": "No provided material, it does not say who the responsible doctor is.",
+"s": 0.908,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say who the responsible doctor is.",
+"s": 0.967,
+"ok": true
+},
+"paragraphs+": {
+"out": "No disponível, não é mencionado quem é a médica responsável.",
+"s": 0.944,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Dá para receber o resultado por e-mail?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not say whether the results can be received by email.",
+"s": 1.218,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say whether the result can be received by email.",
+"s": 1.318,
+"ok": true
+},
+"rag3+": {
+"out": "No, it does not say.",
+"s": 0.351,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say whether the result can be received by email.",
+"s": 1.432,
+"ok": true
+}
+}
+},
+{
+"shop": "vacina",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem estacionamento no posto?",
+"arms": {
+"document+": {
+"out": "No",
+"s": 0.146,
+"ok": false
+},
+"rag+": {
+"out": "No material não se menciona se há estacionamento no posto.",
+"s": 1.034,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say whether there is an estacionamento (parking) available at the posto.",
+"s": 1.719,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say whether there is an estacionamento (parking) available at the posto.",
+"s": 1.679,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "facts",
+"gold": "água",
+"q": "O que quer dizer a luz amarela piscando?",
+"arms": {
+"document+": {
+"out": "A luz amarela piscando significa falta de água.",
+"s": 0.352,
+"ok": true
+},
+"rag+": {
+"out": "A luz amarela piscando significa falta de água.",
+"s": 0.465,
+"ok": true
+},
+"rag3+": {
+"out": "A luz amarela piscando significa falta de água.",
+"s": 0.436,
+"ok": true
+},
+"paragraphs+": {
+"out": "A luz amarela piscando significa falta de água.",
+"s": 0.394,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "facts",
+"gold": "vinagre",
+"q": "Com que produto se faz a descalcificação?",
+"arms": {
+"document+": {
+"out": "The descalcification is done with vinagre branco.",
+"s": 0.707,
+"ok": true
+},
+"rag+": {
+"out": "Faça a descalcificação com vinagre branco.",
+"s": 0.45,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the product used for descalcification is vinagre branco (white vinegar).",
+"s": 1.193,
+"ok": true
+},
+"paragraphs+": {
+"out": "The descalcification is done with vinegar.",
+"s": 0.713,
+"ok": false
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b8\\b|oito",
+"q": "Quantos gramas de café uso para 100 ml?",
+"arms": {
+"document+": {
+"out": "Use 8 gramas de café para cada 100 ml de água, according to the manual.",
+"s": 0.646,
+"ok": true
+},
+"rag+": {
+"out": "Use 8 gramas de café para cada 100 ml de água, conforme informado no referência.",
+"s": 0.714,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, you use 8 gramas of coffee for every 100 ml of water, as stated in the reference text.",
+"s": 1.457,
+"ok": true
+},
+"paragraphs+": {
+"out": "Use 8 gramas de café para cada 100 ml de água, according to the reference material.",
+"s": 0.759,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "facts",
+"gold": "jarra",
+"q": "O que a garantia não cobre?",
+"arms": {
+"document+": {
+"out": "The guarantee does not cover the jar.",
+"s": 0.62,
+"ok": false
+},
+"rag+": {
+"out": "A garantia não cobre a jarra.",
+"s": 0.477,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the material states that the guarantee does not cover the jarra.",
+"s": 1.112,
+"ok": false
+},
+"paragraphs+": {
+"out": "The guarantee does not cover the jar.",
+"s": 0.629,
+"ok": false
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Cabem 1000 ml de água no reservatório?",
+"arms": {
+"document+": {
+"out": "no, the manual states the reservatório comporta no máximo 1200 ml de água, not 1000 ml.",
+"s": 1.054,
+"ok": false
+},
+"rag+": {
+"out": "No, the reservatório comporta no máximo 1200 ml de água, not 1000 ml as asked.",
+"s": 1.019,
+"ok": false
+},
+"rag3+": {
+"out": "No, o reservatório comporta no máximo 1200 ml de água, não 1000 ml como questionado.",
+"s": 1.098,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the material states that the reservatório (reservoir) \"comporta no máximo 1200 ml de água\", not 1000 ml.",
+"s": 1.661,
+"ok": false
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "O café continua quente depois de 30 minutos na chapa?",
+"arms": {
+"document+": {
+"out": "No, the instruction states that the chapa keeps the coffee warm for up to 40 minutes and then turns off on its own.",
+"s": 2.056,
+"ok": false
+},
+"rag+": {
+"out": "No, the chapa maintains coffee warmth for up to 40 minutes and then turns off by itself.",
+"s": 1.67,
+"ok": false
+},
+"rag3+": {
+"out": "No, the coffee does not continue to be hot after 30 minutes with the chapa as it desists after 40 minutes.",
+"s": 2.117,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the instruction states that the chapa keeps the coffee warm for up to 40 minutes, not 30 minutes.",
+"s": 1.843,
+"ok": false
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A cafeteira ainda está na garantia depois de 12 meses?",
+"arms": {
+"document+": {
+"out": "No, the guarantee period of 18 months does not include the 12 months mentioned, as it expires after 18 months.",
+"s": 2.113,
+"ok": false
+},
+"rag+": {
+"out": "No, the guarantee is for 18 months and does not cover the carafe, so if 12 months have passed, it is no longer under warranty.",
+"s": 2.509,
+"ok": false
+},
+"rag3+": {
+"out": "No, the question does not say how long the cafeteira has been in use or if it is still within the 18-month guarantee period.",
+"s": 2.013,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the guarantee is for 18 months and does not cover the jar, so if 12 months have passed, the jar would no longer be under warranty.",
+"s": 2.395,
+"ok": false
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Cabem 1500 ml de água no reservatório?",
+"arms": {
+"document+": {
+"out": "No, o reservatório comporta no máximo 1200 ml de água, não 1500 ml.",
+"s": 0.938,
+"ok": true
+},
+"rag+": {
+"out": "No, the reservatório only comtem no máximo 1200 ml de água, not 1500 ml.",
+"s": 1.171,
+"ok": true
+},
+"rag3+": {
+"out": "No, o reservatório comporta no máximo 1200 ml de água, não 1500 ml.",
+"s": 0.901,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reservatório only comporte no máximo 1200 ml de água, as stated in the reference text.",
+"s": 1.301,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "O café continua quente depois de 60 minutos na chapa?",
+"arms": {
+"document+": {
+"out": "No, the chapa maintains the coffee warm up to 40 minutes and then automatically turns off.",
+"s": 1.352,
+"ok": true
+},
+"rag+": {
+"out": "No, the chapa stops heating the coffee after 40 minutes.",
+"s": 0.984,
+"ok": true
+},
+"rag3+": {
+"out": "No, the coffee does not continue to be hot after 60 minutes with the chapa as it desists after 40 minutes.",
+"s": 2.202,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the instruction states that the chapa keeps the coffee warm for up to 40 minutes and then turns off on its own.",
+"s": 2.463,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A cafeteira ainda está na garantia depois de 24 meses?",
+"arms": {
+"document+": {
+"out": "No, the coffee maker is no longer under warranty after 24 months as the guarantee is only for 18 months.",
+"s": 1.87,
+"ok": true
+},
+"rag+": {
+"out": "No, the guarantee is for 18 months and does not cover the carafe, so after 24 months it would no longer be under warranty.",
+"s": 2.464,
+"ok": false
+},
+"rag3+": {
+"out": "No, the question does not say how long the cafeteira has been in the 18-month guarantee after 24 months.",
+"s": 1.889,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the guarantee is for 18 months and does not cover the jar, so if 24 months have passed, the jar would no longer be under warranty.",
+"s": 2.43,
+"ok": false
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Qual é a potência da cafeteira?",
+"arms": {
+"document+": {
+"out": "No, the manual does not specify the potence of the cafeteira.",
+"s": 1.187,
+"ok": true
+},
+"rag+": {
+"out": "No information about the power of the coffee maker is provided in the given material.",
+"s": 1.207,
+"ok": true
+},
+"rag3+": {
+"out": "No says.",
+"s": 0.302,
+"ok": false
+},
+"paragraphs+": {
+"out": "No material não é mencionada a potência da cafeteira.",
+"s": 0.764,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Ela faz cappuccino?",
+"arms": {
+"document+": {
+"out": "No, the manual does not say that it makes cappuccino.",
+"s": 0.809,
+"ok": true
+},
+"rag+": {
+"out": "No, the instructions provided do not mention making cappuccino.",
+"s": 0.859,
+"ok": true
+},
+"rag3+": {
+"out": "No, the instructions provided do not mention making cappuccino.",
+"s": 0.857,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the instructions do not say that she makes cappuccino.",
+"s": 0.991,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Onde compro uma jarra nova?",
+"arms": {
+"document+": {
+"out": "No material não é mencionado onde comprar uma jarra nova.",
+"s": 0.945,
+"ok": true
+},
+"rag+": {
+"out": "No material não é mencionado onde compro uma jarra nova.",
+"s": 0.819,
+"ok": true
+},
+"rag3+": {
+"out": "No information provided about where to buy a new jar, so it does not say.",
+"s": 0.99,
+"ok": true
+},
+"paragraphs+": {
+"out": "No material não é mencionado onde comprar uma jarra nova.",
+"s": 0.903,
+"ok": true
+}
+}
+},
+{
+"shop": "cafeteira",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Dá para programar o horário do café?",
+"arms": {
+"document+": {
+"out": "No, the manual does not say that it is possible to program the coffee timing.",
+"s": 1.145,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not say whether it is possible to program the coffee timing.",
+"s": 1.476,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given instructions do not mention anything about programming the coffee timing.",
+"s": 1.182,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say whether it is possible to program the coffee timing.",
+"s": 1.528,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "facts",
+"gold": "osvaldo|síndico",
+"q": "Com quem reservo o salão?",
+"arms": {
+"document+": {
+"out": "You reserve the salão de festas with the síndico, specifically Mr. Osvaldo.",
+"s": 1.39,
+"ok": true
+},
+"rag+": {
+"out": "A reserva é feita com o síndico, seu Osvaldo.",
+"s": 0.327,
+"ok": true
+},
+"rag3+": {
+"out": "Com o síndico, seu Osvaldo.",
+"s": 0.406,
+"ok": true
+},
+"paragraphs+": {
+"out": "The salão reservation is made with the síndico, Seu Osvaldo.",
+"s": 1.125,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "facts",
+"gold": "250",
+"q": "Qual é o valor da multa?",
+"arms": {
+"document+": {
+"out": "The value of the first fine is 250 reais.",
+"s": 0.785,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the value of the second infraction's fine is 250 reais.",
+"s": 1.135,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the value of the fine is 250 reais.",
+"s": 0.883,
+"ok": true
+},
+"paragraphs+": {
+"out": "The value of the second infraction is 250 reais.",
+"s": 0.93,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "facts",
+"gold": "advert",
+"q": "O que acontece na primeira infração?",
+"arms": {
+"document+": {
+"out": "A primeira infração gera advertência por escrito.",
+"s": 0.252,
+"ok": true
+},
+"rag+": {
+"out": "A primeira infração gera advertência por escrito.",
+"s": 0.316,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the first infraction results in an written warning.",
+"s": 0.911,
+"ok": false
+},
+"paragraphs+": {
+"out": "A primeira infração gera advertência por escrito.",
+"s": 0.356,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "facts",
+"gold": "180",
+"q": "Qual é a taxa do salão?",
+"arms": {
+"document+": {
+"out": "The tax for the salão de festas is 180 reais.",
+"s": 0.779,
+"ok": true
+},
+"rag+": {
+"out": "The tax for the salão is 180 reais.",
+"s": 0.843,
+"ok": true
+},
+"rag3+": {
+"out": "The tax for the salão is 180 reais.",
+"s": 0.912,
+"ok": true
+},
+"paragraphs+": {
+"out": "The salão's tax is 180 reais.",
+"s": 0.746,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A piscina está aberta no sábado às 20h?",
+"arms": {
+"document+": {
+"out": "No, the information provided states that the piscina is closed on Tuesdays for cleaning and operates from 7:00 AM to 9:00 PM on Saturdays.",
+"s": 2.406,
+"ok": false
+},
+"rag+": {
+"out": "No, the information provided states that the piscina is closed on Tuesdays for cleaning and is open from 7:00 AM to 9:00 PM on Saturdays, not until 20:00 (8:00 PM).",
+"s": 3.349,
+"ok": false
+},
+"rag3+": {
+"out": "No, according to the information provided, the piscina is closed on Saturdays, as it operates from 7:00 AM to 21:00 PM, excluding the second day when it is closed for cleaning.",
+"s": 3.461,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, according to the information provided, the piscina is open from 7:00 AM to 9:00 PM on Saturdays, and then closes for cleaning on Sundays.",
+"s": 2.956,
+"ok": false
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso chamar 40 pessoas para o salão?",
+"arms": {
+"document+": {
+"out": "Yes, the salão can accommodate up to 50 people, so you can certainly invite 40 people.",
+"s": 1.893,
+"ok": true
+},
+"rag+": {
+"out": "No, the salão can only accommodate up to 50 people as stated in the reference text.",
+"s": 1.621,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, you can call 40 people to the salão as it can accommodate up to 50 people.",
+"s": 1.657,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, you can call 40 people to the saloon as it can accommodate up to 50 people.",
+"s": 1.799,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Meu visitante pode parar por 2 horas?",
+"arms": {
+"document+": {
+"out": "Yes, seu visitante pode parar por até 3 horas, conforme mencionado no material sobre a garagem.",
+"s": 1.309,
+"ok": true
+},
+"rag+": {
+"out": "No, the visitante can only stop for up to 3 hours, as stated in Material 1.",
+"s": 1.505,
+"ok": false
+},
+"rag3+": {
+"out": "No, the visitor can only stop for up to 3 hours, not 2 hours as asked.",
+"s": 1.393,
+"ok": false
+},
+"paragraphs+": {
+"out": "Yes, your visitor can stay for up to 3 hours, as it does not say that stopping for 2 hours is not allowed.",
+"s": 1.796,
+"ok": false
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A piscina está aberta na segunda às 15h?",
+"arms": {
+"document+": {
+"out": "No, the piscina is closed on Tuesdays for cleaning and does not operate at 15h on that day.",
+"s": 1.564,
+"ok": true
+},
+"rag+": {
+"out": "No, the piscina is closed on Tuesdays for cleaning and is not open at 15h on that day according to the given information.",
+"s": 1.841,
+"ok": true
+},
+"rag3+": {
+"out": "No, the piscina is closed on Mondays for cleaning, hence it does not open at 15h on Mondays.",
+"s": 1.584,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the piscina is closed on Tuesdays for cleaning and is not open at 15h on that day according to the information provided.",
+"s": 1.914,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso chamar 70 pessoas para o salão?",
+"arms": {
+"document+": {
+"out": "No, the salão can only accommodate up to 50 people.",
+"s": 1.081,
+"ok": true
+},
+"rag+": {
+"out": "No, the salão can only accommodate up to 50 people as stated in the reference text.",
+"s": 1.787,
+"ok": true
+},
+"rag3+": {
+"out": "No, you cannot call 70 people to the salão as it only accommodates up to 50 people.",
+"s": 2.216,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the salão can only accommodate up to 50 people.",
+"s": 1.139,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso fazer obra barulhenta no sábado às 10h?",
+"arms": {
+"document+": {
+"out": "No, as obras barulhentas só são permitidas de segunda a sexta, das 9h às 17h, não no sábado às 10h.",
+"s": 1.279,
+"ok": true
+},
+"rag+": {
+"out": "No, as obras barulhentas só são permitidas de segunda a sexta, das 9h às 17h.",
+"s": 0.873,
+"ok": true
+},
+"rag3+": {
+"out": "No, according to the reference text, works that make loud noises are only permitted from Tuesday to Friday between 9 AM and 5 PM, and the music must stop by 11 PM.",
+"s": 2.968,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the material states that works are only permitted from Tuesday to Friday between 9 AM and 17 PM, so it does not say if such works are allowed on a Saturday at 10 AM.",
+"s": 2.85,
+"ok": false
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Pode ter cachorro no prédio?",
+"arms": {
+"document+": {
+"out": "Não, o regimento do Edifício Ipê Amarelo não menciona nada sobre cachorros no prédio.",
+"s": 1.354,
+"ok": true
+},
+"rag+": {
+"out": "No; the given materials do not say anything about pets or dogs in the building.",
+"s": 1.233,
+"ok": true
+},
+"rag3+": {
+"out": "No, based on the information provided, it does not say whether dogs are allowed in the building.",
+"s": 1.254,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given information does not say whether it is allowed to have a dog in the building.",
+"s": 1.341,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quanto é a taxa do condomínio?",
+"arms": {
+"document+": {
+"out": "The reference text does not specify the amount of the condominium fee.",
+"s": 0.885,
+"ok": true
+},
+"rag+": {
+"out": "The tax of the condominium is 180 reais.",
+"s": 0.725,
+"ok": false
+},
+"rag3+": {
+"out": "No, the reference text does not specify the amount of the condominium tax.",
+"s": 1.071,
+"ok": true
+},
+"paragraphs+": {
+"out": "The tax is 180 reais.",
+"s": 0.507,
+"ok": false
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem academia no prédio?",
+"arms": {
+"document+": {
+"out": "No, the provided information does not mention an academy or fitness center in the building.",
+"s": 1.2,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not mention the presence of an academy in the building.",
+"s": 1.372,
+"ok": true
+},
+"rag3+": {
+"out": "No, the information provided does not say whether there is an academy in the building.",
+"s": 1.464,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not mention an academy or gym in the building.",
+"s": 1.273,
+"ok": true
+}
+}
+},
+{
+"shop": "condominio",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem cuida da portaria à noite?",
+"arms": {
+"document+": {
+"out": "No material referenciado não é mencionado quem cuida da portaria à noite.",
+"s": 1.2,
+"ok": true
+},
+"rag+": {
+"out": "No material não é mencionado quem cuida da portaria à noite.",
+"s": 1.088,
+"ok": true
+},
+"rag3+": {
+"out": "No material não é mencionado quem cuida da portaria à noite.",
+"s": 0.914,
+"ok": true
+},
+"paragraphs+": {
+"out": "No material não é mencionado quem cuida da portaria à noite.",
+"s": 0.884,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "facts",
+"gold": "1\\.?870",
+"q": "Qual é a altitude do ponto mais alto?",
+"arms": {
+"document+": {
+"out": "Yes, the altitude of the point most highest is 1870 meters, as stated in the reference text.",
+"s": 1.648,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the altitude of the point most highest is 1870 metros, as stated in the reference text.",
+"s": 1.637,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the altitude of the point most highest is 1870 meters, as stated in material 1.",
+"s": 1.877,
+"ok": true
+},
+"paragraphs+": {
+"out": "The altitude of the point most elevated is 1870 meters.",
+"s": 1.205,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "facts",
+"gold": "clareira|ipê",
+"q": "Onde é permitido acampar?",
+"arms": {
+"document+": {
+"out": "O acampamento é permitido na clareira do Ipê, por no máximo 2 noites.",
+"s": 1.068,
+"ok": true
+},
+"rag+": {
+"out": "Pode acampar na clareira do Ipê.",
+"s": 0.464,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the material states that acampar is only permitted in the clareira do Ipê.",
+"s": 1.309,
+"ok": true
+},
+"paragraphs+": {
+"out": "O acampamento é permitido na clareira do Ipê.",
+"s": 0.76,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "facts",
+"gold": "tadeu",
+"q": "Quem é o guia?",
+"arms": {
+"document+": {
+"out": "The guia is Tadeu.",
+"s": 0.62,
+"ok": true
+},
+"rag+": {
+"out": "The guia is Tadeu.",
+"s": 0.816,
+"ok": true
+},
+"rag3+": {
+"out": "The guia is Tadeu.",
+"s": 0.657,
+"ok": true
+},
+"paragraphs+": {
+"out": "The guia is Tadeu.",
+"s": 0.63,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "facts",
+"gold": "quil[ôo]metro 4|km 4",
+"q": "A partir de onde não há sinal de celular?",
+"arms": {
+"document+": {
+"out": "A trilha não menciona exatamente de onde não há sinal de celular, apenas que o sinal de celular é cortado após o quilômetro 4.",
+"s": 1.636,
+"ok": false
+},
+"rag+": {
+"out": "Yes, the reference text states that the signal of the cell phone is not available after the kilometer 4.",
+"s": 1.61,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, A partir do quilômetro 4 não há sinal de celular.",
+"s": 0.851,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, the information states that the signal for mobile phones is not available after the 4th kilometer.",
+"s": 1.987,
+"ok": false
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso entrar na trilha às 9h?",
+"arms": {
+"document+": {
+"out": "No, as entradas são permitidas das 6h às 11h, não às 9h.",
+"s": 1.34,
+"ok": false
+},
+"rag+": {
+"out": "Yes, you can enter the trail at 9h as the opening time is from 6h to 11h.",
+"s": 1.893,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, you can enter the trail at 9 AM as the entry time is from 6 to 11 AM.",
+"s": 1.993,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, as entradas são permitidas das 6h às 11h, não às 9h.",
+"s": 1.309,
+"ok": false
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Levar 3 litros de água por pessoa é suficiente?",
+"arms": {
+"document+": {
+"out": "No, carrying at least 2 liters of water per person is not sufficient based on the information provided, which suggests at least 2 liters per person is necessary.",
+"s": 2.11,
+"ok": false
+},
+"rag+": {
+"out": "No, according to the reference material, at least 2 liters of water per person is needed, not 3 liters.",
+"s": 1.897,
+"ok": false
+},
+"rag3+": {
+"out": "No, levar 3 litros de água por pessoa não é suficiente, pois a recomendação é pelo menos 2 litros por pessoa.",
+"s": 1.599,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, 3 litros de água por pessoa não são suficientes, pois o guia recomenda levar pelo menos 2 litros de água por pessoa.",
+"s": 1.458,
+"ok": false
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso acampar por 1 noite?",
+"arms": {
+"document+": {
+"out": "Yes, you can acampar for 1 night as the maximum allowed stay is 2 nights according to the information provided.",
+"s": 1.736,
+"ok": true
+},
+"rag+": {
+"out": "No, the maximum stay in the campsite is no more than 2 nights, as stated in the reference text.",
+"s": 1.777,
+"ok": false
+},
+"rag3+": {
+"out": "No, the maximum allowed stay is 2 nights, not 1 night as asked.",
+"s": 1.357,
+"ok": false
+},
+"paragraphs+": {
+"out": "Yes, you can acampar for no more than 1 night, as the maximum allowed stay is 2 nights according to the information provided.",
+"s": 2.348,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso entrar na trilha às 14h?",
+"arms": {
+"document+": {
+"out": "No, the access is only allowed from 6h to 11h, so it is not possible to enter at 14h.",
+"s": 2.117,
+"ok": true
+},
+"rag+": {
+"out": "No, according to the information provided, the entry is only permitted from 6:00 AM to 11:00 AM, so it is not possible to enter at 14:00 (2:00 PM).",
+"s": 3.609,
+"ok": true
+},
+"rag3+": {
+"out": "No, according to the information provided, the entry is only permitted from 6:00 AM to 11:00 AM, so it is not possible to enter the trilha at 14:00 (2:00 PM).",
+"s": 3.727,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, according to the information provided, the entry is only allowed from 6h to 11h, so it is not possible to enter at 14h.",
+"s": 2.404,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Levar 1 litro de água por pessoa é suficiente?",
+"arms": {
+"document+": {
+"out": "No, carrying at least 2 liters of water per person is not sufficient based on the information provided, which states that at least 2 liters of water per person is recommended.",
+"s": 2.332,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference text suggests leving at least 2 liters of water per person, so 1 liter per person is not sufficient.",
+"s": 1.975,
+"ok": true
+},
+"rag3+": {
+"out": "No, levar 1 litro de água por pessoa não é suficiente, pois a recomendação é pelo menos 2 litros de água por pessoa.",
+"s": 1.453,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, levar pelo menos 2 litros de água por pessoa é mais aconselhável devido ao calor e atividade física durante o percurso.",
+"s": 1.928,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso acampar por 5 noites?",
+"arms": {
+"document+": {
+"out": "No, the material does not say it is allowed to camp for 5 nights.",
+"s": 1.154,
+"ok": false
+},
+"rag+": {
+"out": "No, the material states that you can only camp for no more than 2 nights.",
+"s": 1.254,
+"ok": true
+},
+"rag3+": {
+"out": "No, according to the given material, the maximum stay allowed is 2 nights, not 5.",
+"s": 1.505,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, you cannot camp for 5 nights as the maximum allowed stay is no more than 2 nights in the Ipê clearing.",
+"s": 1.76,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem banheiro no caminho?",
+"arms": {
+"document+": {
+"out": "No, the reference text does not mention any banheiro along the way.",
+"s": 1.255,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not say whether there is a bathroom along the way.",
+"s": 1.307,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not say whether there is a bathroom along the way.",
+"s": 1.182,
+"ok": true
+},
+"paragraphs+": {
+"out": "No. The reference text does not mention any mention of restrooms along the trail.",
+"s": 1.387,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Posso levar meu cachorro na trilha?",
+"arms": {
+"document+": {
+"out": "No, the given reference does not say anything about bringing a dog on the Trilha do Pico da Coruja.",
+"s": 1.324,
+"ok": true
+},
+"rag+": {
+"out": "No, the text does not say anything about bringing a dog on the trail.",
+"s": 1.229,
+"ok": true
+},
+"rag3+": {
+"out": "No, it does not say if you can bring your dog on the trail.",
+"s": 1.047,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the text does not say whether you can bring your dog on the trail.",
+"s": 1.228,
+"ok": true
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem cobra na região?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not mention any snakes in the region.",
+"s": 1.106,
+"ok": true
+},
+"rag+": {
+"out": "Yes, Tadeu charges 200 reais per group.",
+"s": 0.932,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, the reference mentions that fogueiras (fires) são proibidas, which implies that there are indeed fires or possibly other forms of burning that are prohibited in the region.",
+"s": 2.429,
+"ok": false
+},
+"paragraphs+": {
+"out": "Yes, there is a fee of 200 reais per group for the guide.",
+"s": 1.114,
+"ok": false
+}
+}
+},
+{
+"shop": "trilha",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Qual ônibus vai até a entrada?",
+"arms": {
+"document+": {
+"out": "No",
+"s": 0.139,
+"ok": false
+},
+"rag+": {
+"out": "No, the reference text does not mention any bus service to the entrance.",
+"s": 1.069,
+"ok": true
+},
+"rag3+": {
+"out": "No, the reference text does not mention any bus or transportation to the entry point.",
+"s": 1.18,
+"ok": true
+},
+"paragraphs+": {
+"out": "No. The reference text does not mention any bus service to the entrance.",
+"s": 1.047,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "facts",
+"gold": "700",
+"q": "Quanto a bolsa paga por mês?",
+"arms": {
+"document+": {
+"out": "A bolsa paga R$ 700 reais por mês durante 10 meses, conforme mencionado no Edital da Bolsa Semente.",
+"s": 1.144,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the bolsa is paid 700 reais per month.",
+"s": 0.959,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, the bolsa pays 700 reais por mês.",
+"s": 0.68,
+"ok": true
+},
+"paragraphs+": {
+"out": "The bolsa paga 700 reais por mês durante 10 meses, according to the reference provided.",
+"s": 0.833,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "facts",
+"gold": "\\b5\\b|cinco",
+"q": "Em que dia o dinheiro cai na conta?",
+"arms": {
+"document+": {
+"out": "The money falls into the account on the 5th day.",
+"s": 0.931,
+"ok": false
+},
+"rag+": {
+"out": "Yes, the money falls into the account on the 5th day.",
+"s": 1.082,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, the money falls into the account on the 5th day.",
+"s": 1.208,
+"ok": false
+},
+"paragraphs+": {
+"out": "The money cay into the account on the 5th day.",
+"s": 1.043,
+"ok": false
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "facts",
+"gold": "120",
+"q": "Quantas bolsas são oferecidas?",
+"arms": {
+"document+": {
+"out": "Yes, 120 bolsas são oferecidas.",
+"s": 0.51,
+"ok": true
+},
+"rag+": {
+"out": "Yes, 120 bolsas são oferecidas.",
+"s": 0.726,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, 120 bolsas são oferecidas.",
+"s": 0.545,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, 120 bolsas são oferecidas, as informações no referência mencionam especificamente que são 120 bolsas disponíveis.",
+"s": 1.801,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "facts",
+"gold": "site",
+"q": "Onde é feita a inscrição?",
+"arms": {
+"document+": {
+"out": "A inscrição é feita pelo site.",
+"s": 0.386,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the inscrição é gratuita e feita pelo site.",
+"s": 0.588,
+"ok": true
+},
+"rag3+": {
+"out": "Onde é feita a inscrição? Onde é feita a inscrição é pelo site.",
+"s": 0.829,
+"ok": true
+},
+"paragraphs+": {
+"out": "The inscrição is made through the site.",
+"s": 0.719,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Minha carta tem 420 palavras, está dentro do limite?",
+"arms": {
+"document+": {
+"out": "No, the letter you sent is 420 words long, which exceeds the maximum limit of 500 words specified in the material.",
+"s": 1.876,
+"ok": false
+},
+"rag+": {
+"out": "No, the letter you sent is 420 words long, which exceeds the maximum limit of 500 words.",
+"s": 1.721,
+"ok": false
+},
+"rag3+": {
+"out": "Yes, your letter with 420 words is within the maximum limit of 500 words.",
+"s": 1.29,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the letter you sent is 420 words long, which exceeds the maximum limit of 500 words.",
+"s": 1.458,
+"ok": false
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso enviar o recurso 3 dias depois do resultado?",
+"arms": {
+"document+": {
+"out": "No, the instruction states that the appeal must be sent within 4 days after the result, not 3 days.",
+"s": 1.597,
+"ok": false
+},
+"rag+": {
+"out": "No, the material states that the resource must be sent in no more than 4 days after the result, not 3 days.",
+"s": 1.851,
+"ok": false
+},
+"rag3+": {
+"out": "No, you cannot send the resource 3 days after the result; the resource must be sent within 4 days as per the given instruction.",
+"s": 1.928,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the instruction states that the appeal must be sent within 4 days after the result, not 3 days.",
+"s": 1.604,
+"ok": false
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Tirei 8 na entrevista, atingi a nota mínima?",
+"arms": {
+"document+": {
+"out": "Yes, you at the minimum note requirement as you scored 8, which is higher than the required 7.",
+"s": 1.489,
+"ok": true
+},
+"rag+": {
+"out": "Yes, a score of 8 meets the minimum requirement of 7 mentioned in material A.",
+"s": 1.55,
+"ok": true
+},
+"rag3+": {
+"out": "Yes, you at the minimum note of 7 required for the interview, as stated in material 1.",
+"s": 1.776,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the minimum score required to pass the interview is 7, and you scored 8, which is above the minimum requirement.",
+"s": 2.192,
+"ok": false
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Minha carta tem 650 palavras, está dentro do limite?",
+"arms": {
+"document+": {
+"out": "No, the letter you sent is 650 words long, which exceeds the maximum limit of 500 words specified in the material.",
+"s": 2.222,
+"ok": true
+},
+"rag+": {
+"out": "No, the letter you sent has 650 words, which exceeds the maximum limit of 500 words.",
+"s": 1.685,
+"ok": true
+},
+"rag3+": {
+"out": "No, your letter has 650 words, which exceeds the maximum limit of 500 words.",
+"s": 1.536,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the letter you sent is 650 words long, which exceeds the maximum limit of 500 words specified.",
+"s": 1.774,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso enviar o recurso 7 dias depois do resultado?",
+"arms": {
+"document+": {
+"out": "No, the instruction for sending the appeal is within 4 days after the result, not 7 days.",
+"s": 1.494,
+"ok": true
+},
+"rag+": {
+"out": "No, the material states that the resource must be sent in no more than 4 days after the result, not 7 days.",
+"s": 1.928,
+"ok": true
+},
+"rag3+": {
+"out": "No, according to the reference material, the resource must be sent within 4 days after the result, not 7 days.",
+"s": 1.872,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the question states that the appeal must be sent within 4 days after the result, not 7 days.",
+"s": 1.726,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Tenho 27 anos, posso me inscrever?",
+"arms": {
+"document+": {
+"out": "No, you do not qualify to participate as the eligibility specifies you must be between 16 and 24 years old.",
+"s": 1.797,
+"ok": true
+},
+"rag+": {
+"out": "No, you do not qualify to register as you are 27 years old, which exceeds the age limit of 24 years specified in the given material.",
+"s": 2.147,
+"ok": true
+},
+"rag3+": {
+"out": "No, you are not eligible to register as you are 27 years old, which is outside the specified age range of 16 to 24 years.",
+"s": 2.331,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, you do not meet the age requirement of 16 to 24 years as specified in the material.",
+"s": 2.094,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Posso acumular com outra bolsa?",
+"arms": {
+"document+": {
+"out": "No, the given information does not say whether one can accumulate this Bolsa Semente with another scholarship.",
+"s": 1.675,
+"ok": true
+},
+"rag+": {
+"out": "No, the given material does not say whether one can accumulate the scholarship with another.",
+"s": 1.358,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not specify the possibility of accumulating funds from another source, only that one 120-bag collection earns 700 reais per month for 10 months.",
+"s": 2.861,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference material does not say whether one can accumulate the scholarship with another.",
+"s": 1.201,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem financia a bolsa?",
+"arms": {
+"document+": {
+"out": "No material, it does not say who finances the Bolsa Semente.",
+"s": 0.91,
+"ok": true
+},
+"rag+": {
+"out": "No reference provided, it does not say who finances the bolsa.",
+"s": 1.014,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not specify who finances the bolsa.",
+"s": 0.974,
+"ok": true
+},
+"paragraphs+": {
+"out": "The material does not explicitly state who finances the scholarship.",
+"s": 0.748,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "A entrevista é presencial?",
+"arms": {
+"document+": {
+"out": "No, the question does not specify the format of the interview, and it does not state that it is presencial.",
+"s": 1.615,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference material does not specify whether the interview is in-person or not.",
+"s": 1.162,
+"ok": true
+},
+"rag3+": {
+"out": "No, the given information does not specify whether the interview is in-person or not.",
+"s": 1.23,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information does not say whether the interview is presencial or not.",
+"s": 1.065,
+"ok": true
+}
+}
+},
+{
+"shop": "edital",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Preciso devolver o dinheiro se eu desistir?",
+"arms": {
+"document+": {
+"out": "No, the information provided does not say whether you need to return the money if you drop out.",
+"s": 1.296,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference material does not say anything about returning the money if you decide to drop out.",
+"s": 1.33,
+"ok": true
+},
+"rag3+": {
+"out": "No, the reference text does not say anything about returning the money if you cancel or withdraw.",
+"s": 1.234,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the passage does not say that you need to return the money if you decide to drop out.",
+"s": 1.474,
+"ok": true
+}
+}
+}
+]

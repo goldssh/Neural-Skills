@@ -22,15 +22,15 @@ Real answers from the [example](examples/bike-shop.txt) in this repository. The 
 
 ### On a small local model
 
-![On a small local model, all questions: Neural Skills 93.6%, Agent Skill 84.3%, RAG with 3 passages 81.4%, RAG with 8 sentences 77.1%, whole document 75.0%. Encyclopedia: 62.5, 41.0, 56.0, 49.5 and 41.0%](docs/local-en.svg)
+![On a small local model, all questions: Neural Skills 93.6%, Agent Skill 84.3%, best RAG 81.4%, best document 79.3%, model alone 21.4%. Encyclopedia: 62.5, 41.0, 61.5, 51.0 and 18.0%](docs/local-en.svg)
 
-The gain comes from **applying rules** ("can I cancel 2 days before?" when the text says "up to 5 days before") and from **admitting that the text does not say**. For plain facts, every method does well.
+The gain comes from **applying rules** ("can I cancel 2 days before?" when the text says "up to 5 days before"). For plain facts, and for admitting that the text does not say, a well-instructed Agent Skill does about as well.
 
 What to know about this test:
 
-- **On the encyclopedia questions we missed both of our goals.** We are 6.5 points ahead of the best RAG, but that is within the margin of error (−1.5 to +14.5). Of our 25 wrong answers to questions that had one, 15 were "the source does not say" when the text did say it.
+- **On the encyclopedia questions we only tie with a good RAG** (+1.0 point, margin −5.5 to +8.0), and we missed both of our goals. Of our 25 wrong answers to questions that had one, 15 were "the source does not say" when the text did say it.
 - The 10 short texts and their questions were written by the same AI that helped build the project. The encyclopedia questions (SQuAD 2.0) were written by other people.
-- **Correction:** earlier versions of this page showed the Agent Skill far lower. Our test gave it numbered instructions, and the small model often answered with just the number of an instruction. With better instructions it rises from 58% to 81% on one of our sets. Those old numbers are withdrawn.
+- **Correction:** earlier versions of this page showed the Agent Skill far lower. Our test gave it numbered instructions, and the small model often answered with just the number of an instruction. With better instructions it rises from 58% to 81% on one of our sets. Those old numbers are withdrawn, and the other methods were measured again with the same instructions.
 
 ### In Claude Code, with large models
 
@@ -60,6 +60,9 @@ Questions that need two passages of the text are harder:
 - **It does not make a large model smarter.** The accuracy gain on two-passage questions is on Haiku only; on Sonnet and Opus the search skill got 7 and 3 more right.
 - **We missed one goal:** on Opus, two-passage questions saved only 11% (goal: 15%).
 - An earlier version of the plugin failed this same test, 10 points behind. We changed it and tested again on new questions.
+- **The first question is where most of the saving comes from** if your alternative is the whole text inside SKILL.md: later questions cost almost the same on Sonnet and Opus. We measured that with the previous version of the plugin only.
+- **Only tested with English texts here.** The Portuguese version of the plugin has the same rules, but was not measured on large models.
+- The plugin guesses whether a message is about your text. In development it attached passages to about 1 in 7 unrelated messages, which costs a few tokens.
 - The questions were written by other people. Costs are the estimate Claude Code prints, with 10 questions per conversation.
 
 <details>
@@ -164,7 +167,7 @@ python -m nskills ask bike-shop.nskill --skill bike-shop -q "How much does a ful
 |---|---|
 | `compile TEXT OUTPUT --name NAME` | builds the package |
 | `ask PACKAGE... --skill NAME -q "QUESTION"` | asks a question; without `--skill`, it picks by itself (see [above](#asking-without-naming-the-skill-experimental)), and `--only-skills` keeps it from answering from memory; without `-q`, the model stays loaded and answers one question per line |
-| `export TEXT-OR-PACKAGE FOLDER --hook` | makes a Claude Code plugin from a long text (above 6,000 characters); without `--hook`, an ordinary skill folder |
+| `export TEXT-OR-PACKAGE FOLDER --hook` | makes a Claude Code plugin from a long text (above 6,000 characters); run it on the kind of system that will use it; without `--hook`, an ordinary skill folder |
 | `verify PACKAGE` | checks that the package is intact and says who signed it, if anyone |
 | `key FILE`, `sign PACKAGE FILE` | optional: make a private key and sign a package with it (needs `pip install cryptography`) |
 | `inspect PACKAGE` | shows the package's data |

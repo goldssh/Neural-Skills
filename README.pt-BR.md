@@ -22,15 +22,15 @@ Saídas reais do [exemplo](examples/oficina.txt) deste repositório. O texto nã
 
 ### No modelo pequeno, local
 
-![No modelo pequeno, todas as perguntas: Neural Skills 93,6%, Agent Skill 84,3%, RAG com 3 trechos 81,4%, RAG com 8 frases 77,1%, documento inteiro 75,0%. Enciclopédia: 62,5, 41,0, 56,0, 49,5 e 41,0%](docs/local-pt.svg)
+![No modelo pequeno, todas as perguntas: Neural Skills 93,6%, Agent Skill 84,3%, melhor RAG 81,4%, melhor documento 79,3%, modelo sozinho 21,4%. Enciclopédia: 62,5, 41,0, 61,5, 51,0 e 18,0%](docs/local-pt.svg)
 
-A vantagem vem de **aplicar regras** ("posso cancelar 2 dias antes?" quando o texto diz "até 5 dias antes") e de **admitir que o texto não diz**. Em fatos simples, todos os métodos vão bem.
+A vantagem vem de **aplicar regras** ("posso cancelar 2 dias antes?" quando o texto diz "até 5 dias antes"). Em fatos simples, e em admitir que o texto não diz, uma Agent Skill bem instruída vai praticamente igual.
 
 O que você precisa saber sobre esta prova:
 
-- **Nas perguntas de enciclopédia, falhamos nas nossas duas metas.** Ficamos 6,5 pontos acima do melhor RAG, mas isso cabe na margem de erro (−1,5 a +14,5). Dos nossos 25 erros em perguntas com resposta, 15 foram "a fonte não diz" quando o texto dizia.
+- **Nas perguntas de enciclopédia, só empatamos com um bom RAG** (+1,0 ponto, margem de −5,5 a +8,0), e falhamos nas nossas duas metas. Dos nossos 25 erros em perguntas com resposta, 15 foram "a fonte não diz" quando o texto dizia.
 - Os 10 textos curtos e as perguntas deles foram escritos pela mesma IA que ajudou a construir o projeto. As perguntas de enciclopédia (SQuAD 2.0) são de outras pessoas.
-- **Correção:** versões antigas desta página mostravam a Agent Skill bem pior. O nosso teste dava a ela instruções numeradas, e o modelo pequeno muitas vezes respondia só o número de uma instrução. Com instruções melhores, ela sobe de 58% para 81% em um dos nossos conjuntos. Aqueles números foram retirados.
+- **Correção:** versões antigas desta página mostravam a Agent Skill bem pior. O nosso teste dava a ela instruções numeradas, e o modelo pequeno muitas vezes respondia só o número de uma instrução. Com instruções melhores, ela sobe de 58% para 81% em um dos nossos conjuntos. Aqueles números foram retirados, e os outros métodos foram medidos de novo com as mesmas instruções.
 
 ### No Claude Code, com modelos grandes
 
@@ -60,6 +60,9 @@ Perguntas que precisam de dois trechos do texto são mais difíceis:
 - **Ele não deixa um modelo grande mais inteligente.** O ganho de acerto nas perguntas de dois trechos é só no Haiku; no Sonnet e no Opus, a skill com busca acertou 7 e 3 a mais.
 - **Falhamos em uma meta:** no Opus, as perguntas de dois trechos economizaram só 11% (meta: 15%).
 - Uma versão anterior do plugin falhou nesta mesma prova, 10 pontos atrás. Nós a mudamos e testamos de novo com perguntas novas.
+- **A maior parte da economia vem da primeira pergunta** quando a alternativa é o texto inteiro no SKILL.md: as seguintes custam quase o mesmo no Sonnet e no Opus. Medimos isso só com a versão anterior do plugin.
+- **Aqui só testamos textos em inglês.** A versão em português do plugin tem as mesmas regras, mas não foi medida em modelos grandes.
+- O plugin adivinha se a mensagem é sobre o seu texto. No desenvolvimento, ele juntou trechos a cerca de 1 em cada 7 mensagens sem relação, o que gasta alguns tokens.
 - As perguntas são de outras pessoas. Os custos são a estimativa que o Claude Code mostra, com 10 perguntas por conversa.
 
 <details>
@@ -162,7 +165,7 @@ python -m nskills ask oficina.nskill --skill oficina -q "Quanto custa a revisão
 |---|---|
 | `compile TEXTO SAIDA --name NOME` | cria o pacote |
 | `ask PACOTE... --skill NOME -q "PERGUNTA"` | pergunta; sem `--skill`, escolhe sozinho (veja [acima](#perguntar-sem-dizer-qual-skill-experimental)), e `--only-skills` impede que responda de memória; sem `-q`, o modelo fica carregado e responde uma pergunta por linha |
-| `export TEXTO-OU-PACOTE PASTA --hook` | faz um plugin do Claude Code a partir de um texto longo (acima de 6.000 caracteres); sem `--hook`, uma pasta de skill comum |
+| `export TEXTO-OU-PACOTE PASTA --hook` | faz um plugin do Claude Code a partir de um texto longo (acima de 6.000 caracteres); rode no mesmo tipo de sistema que vai usá-lo; sem `--hook`, uma pasta de skill comum |
 | `verify PACOTE` | confere se o pacote está íntegro e diz quem assinou, se alguém assinou |
 | `key ARQUIVO`, `sign PACOTE ARQUIVO` | opcional: cria uma chave privada e assina um pacote com ela (precisa de `pip install cryptography`) |
 | `inspect PACOTE` | mostra os dados do pacote |
