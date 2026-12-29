@@ -2,3 +2,6 @@ Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibab
 
 Built with Qwen. detector.safetensors holds low-rank weights trained on top of Qwen/Qwen2.5-3B-Instruct
 (revision aa8e72537993ba99e69dfaafa59ed015b17504d1). It is a modified, derived work, for non-commercial use only.
+
+Part of its training examples come from the training file of SQuAD 2.0 (Rajpurkar et al., https://rajpurkar.github.io/SQuAD-explorer/),
+licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Those texts are not distributed here.
