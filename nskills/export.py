@@ -3,17 +3,18 @@ A short text goes into SKILL.md whole. Of a long one the agent sees the headings
 import json, os, re, secrets, unicodedata
 from nskills import nformat, selector, source
 
+PY = "python" if os.name == "nt" else "python3"  # Linux often has no "python", and on Windows "python3" can be a link to the store: export on the kind of system that will use the skill
 SHORT = 6000  # characters: below, a tool call costs more than the text itself
 BODY = {"en": ("Use it for every question about: {topics}.", "Answer only from the text of this skill. Compare numbers, days, hours and conditions exactly, and read exceptions before you say yes or no. "
                "If the text does not give the answer, say that the source does not say it, and add nothing from general knowledge.",
                " Pass the full question as the argument: the skill then opens with the passages that answer it.",
                "The passages of the text that fit the question best:", "The text is long, do not open text.json whole. If the passages above are about the thing asked and the detail is not in them, the source does not say it: answer at once. "
-               "Only if they are about something else, or none are shown, run `python \"{folder}/lookup.py\" \"other words for it\"` once, in the language of the text. Sections of the text:"),
+               "Only if they are about something else, or none are shown, run `{py} \"{folder}/lookup.py\" \"other words for it\"` once, in the language of the text. Sections of the text:"),
         "pt": ("Use para toda pergunta sobre: {topics}.", "Responda só pelo texto desta skill. Compare números, dias, horários e condições com exatidão, e leia as exceções antes de dizer sim ou não. "
                "Se o texto não dá a resposta, diga que a fonte não diz, e não acrescente nada de conhecimento geral.",
                " Passe a pergunta inteira como argumento: a skill já abre com os trechos que respondem.",
                "Os trechos do texto que mais combinam com a pergunta:", "O texto é longo, não abra text.json inteiro. Se os trechos acima são sobre o assunto perguntado e o detalhe não está neles, a fonte não diz: responda logo. "
-               "Só se forem sobre outra coisa, ou se nenhum aparecer, rode `python \"{folder}/lookup.py\" \"outras palavras\"` uma vez, no idioma do texto. Seções do texto:")}
+               "Só se forem sobre outra coisa, ou se nenhum aparecer, rode `{py} \"{folder}/lookup.py\" \"outras palavras\"` uma vez, no idioma do texto. Seções do texto:")}
 # Claude Code runs a ```! block when the skill opens and puts its output there: the passages arrive without another round. The question is data for the shell only inside
 # a quoted here-document; its end mark is random, so no question can close it. Other agents see the block as text and run lookup.py themselves.
 HOOK = {"en": ("Passages of \"{title}\" (skill {name}, already looked up) that fit the message best. If the question is about this text, answer only from them; compare numbers, days, hours and conditions exactly, and read exceptions before you say yes or no. Some questions need two passages: if one is missing, because these name the person, place or work the question leads to but do not describe it, or describe only one of the two things compared, open the skill with the missing name before you answer. "
@@ -25,7 +26,7 @@ HOOK = {"en": ("Passages of \"{title}\" (skill {name}, already looked up) that f
                "Mais trechos de \"{title}\", com as mesmas regras. Os enviados antes nesta conversa também valem.",
                "Os trechos de \"{title}\" que mais combinam com esta mensagem já foram enviados nesta conversa. Se você não os vê mais, abra a skill {name}.")}
 OPEN = """```!
-python "${{CLAUDE_SKILL_DIR}}/lookup.py" - <<'{mark}'
+{py} "${{CLAUDE_SKILL_DIR}}/lookup.py" - <<'{mark}'
 $ARGUMENTS
 {mark}
 ```"""
@@ -171,14 +172,14 @@ def export(path, folder, hook=False):
     if whole:
         body, extra = text.strip(), ""
     else:
-        body = fit + "\n\n" + OPEN.format(mark="Q" + secrets.token_hex(12)) + "\n\n" + long.format(folder="${CLAUDE_SKILL_DIR}") + "\n\n" + "\n".join("- " + t for t in topics)
-        extra = "allowed-tools: Bash(python:*)\n"
+        body = fit + "\n\n" + OPEN.format(py=PY, mark="Q" + secrets.token_hex(12)) + "\n\n" + long.format(py=PY, folder="${CLAUDE_SKILL_DIR}") + "\n\n" + "\n".join("- " + t for t in topics)
+        extra = f"allowed-tools: Bash({PY}:*)\n"
     if hook and whole:
         raise ValueError("the text is short and goes into SKILL.md whole: export it without the hook")
     os.makedirs(folder)
     if hook:
         for name, o in ((".claude-plugin/plugin.json", {"name": m["name"], "version": m["version"], "description": about[:300]}),
-                        ("hooks/hooks.json", {"hooks": {e: [{"hooks": [{"type": "command", "command": f'python "${{CLAUDE_PLUGIN_ROOT}}/skills/{m["name"]}/lookup.py" --hook', "timeout": 20}]}] for e in ("UserPromptSubmit", "SessionStart")}})):
+                        ("hooks/hooks.json", {"hooks": {e: [{"hooks": [{"type": "command", "command": f'{PY} "${{CLAUDE_PLUGIN_ROOT}}/skills/{m["name"]}/lookup.py" --hook', "timeout": 20}]}] for e in ("UserPromptSubmit", "SessionStart")}})):
             os.makedirs(os.path.dirname(os.path.join(folder, name)))
             with open(os.path.join(folder, name), "w", encoding="utf-8", newline="\n") as f:
                 json.dump(o, f, ensure_ascii=False, indent=1)
