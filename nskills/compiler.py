@@ -85,6 +85,7 @@ def holds(a, o, q=""):
     return negated(q) or not first or not re.search(rf"(?:{_NOT.pattern})(?:\s+\w+)?\s+{re.escape(first[0])}\b", o, re.I)
 
 
+FEW = 10        # below this many checked questions a text is not compiled
 ENOUGH = 64     # checked questions: the selector finds 87.9 % of the human questions with 60 of them and with 144 (src/r14_sel.py)
 JUDGE = ("Question: {q}\nCorrect answer: {a}\nStudent's reply: {o}\n\nDoes the student's reply give the correct answer? Other wording and extra true detail are fine; a different fact, number or name, or a reply that does not answer, is wrong. "
          "Reply with one word, yes or no.")
@@ -135,9 +136,12 @@ def synthesize(tok, model, title, paras, lang, index, rounds=3, fill=True):
         plan = [(i, STYLES[(i + r) % len(STYLES)]) for r in range(len(STYLES)) for i in range(len(P))][:max(60, len(P))]
         random.Random(0).shuffle(plan)  # whatever is asked before the stop comes from all over the document
     step = len(plan) if fill else 16
-    for k in range(0, len(plan), step):
-        ask([(i, None, ASK.format(title=title, text=P[i], lang=LANG[lang], style=s)) for i, s in plan[k:k + step]])
-        if not fill and len(good) >= ENOUGH:
+    for _ in range(1 if fill else 3):  # the questions are sampled: a short text that gave too few gets new ones on the next pass
+        for k in range(0, len(plan), step):
+            ask([(i, None, ASK.format(title=title, text=P[i], lang=LANG[lang], style=s)) for i, s in plan[k:k + step]])
+            if not fill and len(good) >= ENOUGH:
+                break
+        if len(good) >= FEW:
             break
     for _ in range(rounds if fill else 0):  # statements that got few questions are asked about one by one
         n = collections.Counter(x["support"] for x in good)
@@ -274,7 +278,7 @@ def compile_txt(path, out_path, name, base="qwen3b", seed=0, steps=200, version=
     index = runtime.SemanticIndex(embed, sents)
     qa, counts = synthesize(tok, model, title, paras, lang, index, **({} if plane == "weights" else {"rounds": 1, "fill": False}))
     random.Random(seed).shuffle(qa)
-    if sum(x["a"] is not None for x in qa) < (20 if plane == "weights" else 10):
+    if sum(x["a"] is not None for x in qa) < (20 if plane == "weights" else FEW):
         raise RuntimeError(f"too few checked questions to compile a skill: {counts}")
     json.dump(qa, open(os.path.join(work, "qa.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     neg = json.load(open(os.path.join(HERE, "negatives.json"), encoding="utf-8"))

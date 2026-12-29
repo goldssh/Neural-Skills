@@ -539,7 +539,8 @@ def test_limits_reads_and_compares_values():
     assert c("Do quiet hours apply at 6 am?", "Quiet hours are from 10 pm to 7 am.") == ("06:00 is inside 22:00 to 07:00.", True)
     assert [c(q, "Laptops are not allowed between noon and 2 pm.")[1] for q in ("Can I use my laptop at 1 pm?", "Can I use my laptop at 3 pm?")] == [False, True]
     assert c("Can a 16 year old go in?", "Children under 14 may only go in with a parent.") == ("16 years is more than 14 years.", None)
-    assert c("Is it covered after 90 days?", "All work has a 60-day warranty.") == ("90 days is more than 60 days.", None)
+    assert c("Is it covered after 90 days?", "All work has a 60-day warranty.") == ("90 days is more than 60 days.", False)
+    assert c("Is it covered after 90 days?", "Repairs and returns: 60 days.") == ("90 days is more than 60 days.", None)
     assert c("Can I bring 12 people?", "A ticket costs 9 dollars.")[0] == ""  # nothing to compare with
     assert limits.source("The shop closes at 6 pm.", ["Bikes cost 9 dollars.", "The shop closes at 6 pm on Mondays."]) == "The shop closes at 6 pm on Mondays."
     assert limits.source("Dragons sleep at noon.", ["Bikes cost 9 dollars."]) is None
@@ -629,3 +630,41 @@ def test_validator_tells_bad_luck_from_a_bad_package():
     ok = validator.plausible
     assert ok(16, 20) and ok(13, 20) and not ok(12, 20) and not ok(0, 2)
     assert ok(0, 0)  # nothing was asked, so nothing speaks against it
+
+
+@pytest.mark.parametrize("q,rule,lang,yes", [
+    ("Is the coffee maker still under warranty after 24 months?", "The warranty is 18 months and does not cover the jug.", "en", False),
+    ("Is the kettle still under guarantee after 10 months?", "It has a 12-month guarantee.", "en", True),
+    ("A cafeteira ainda está na garantia depois de 24 meses?", "A garantia é de 18 meses e não cobre a jarra.", "pt", False),
+    ("Can I move my ticket after 80 days?", "Tickets are not refunded, but they can be moved to another night within 60 days.", "en", False),
+    ("A piscina está aberta no sábado às 20h?", "A piscina funciona das 7h às 21h, menos na segunda, quando fecha para limpeza.", "pt", True),
+    ("May a 9 year old paddle?", "Children under 7 may not paddle, not even in a double kayak.", "en", True),
+    ("May a 5 year old paddle?", "Children under 7 may not paddle, not even in a double kayak.", "en", False),
+    ("Uma mulher pode doar 70 dias depois da última doação?", "Mulheres podem doar a cada 90 dias, até 3 vezes por ano.", "pt", False),
+    ("Quem fez tatuagem há 5 meses pode doar?", "Quem fez tatuagem espera 12 meses.", "pt", False),
+    ("Can I give blood again after 70 days?", "Men can give blood every 60 days.", "en", True),
+    ("A piscina está aberta na segunda às 10h?", "A piscina funciona das 7h às 21h, menos na segunda, quando fecha para limpeza.", "pt", False)])
+def test_a_not_beside_another_fact_does_not_hide_the_limit(q, rule, lang, yes):
+    assert limits.compare(q, rule, lang)[1] is yes
+
+
+def test_a_not_beside_the_number_is_left_to_the_model():
+    assert limits.compare("Can I bring a bag of 10 kg?", "Bags may not weigh up to 12 kg.", "en")[1] is None
+
+
+def test_a_rule_about_company_is_not_a_rule_about_age():
+    assert limits.compare("Can a 5 year old swim?", "Children under 7 may not swim without an adult.", "en")[1] is None
+
+
+def test_a_text_with_too_few_questions_is_asked_again(monkeypatch):
+    """The first pass over a short text can keep fewer than ten questions; the compiler must not give up on it."""
+    calls, n = [], iter(range(10**6))
+    def generate(tok, model, users, max_new, sample, *a):
+        if max_new == 420:
+            calls.append(len(users))
+            return [f"Q: What is the price of item {next(n)}? | A: 5 dollars" if i == 0 else "" for i in range(len(users))]
+        return ["5 dollars" if max_new == 40 else "" for _ in users]
+    monkeypatch.setattr(compiler, "_generate", generate)
+    monkeypatch.setattr(compiler, "FEW", 2)
+    _, counts = compiler.synthesize(None, None, "Shop", [["An item costs 5 dollars."]], "en", None, rounds=1, fill=False)
+    assert counts["kept"] == len(calls) == 2

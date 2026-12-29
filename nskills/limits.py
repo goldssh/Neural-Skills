@@ -80,7 +80,7 @@ def day_of(q, lang):
 
 def shut(t, lang):
     """Days the sentence names only to say that they are closed: "does not open on Mondays"."""
-    return [i for i, d in enumerate(DAYS[lang]) if re.search(rf"(?:closed|not open|{'no' if lang == 'en' else 'nem'} \w+|não abre|não funciona|fechad[oa]|except|exceto)(?: all day)?(?: on| at| for| na| no| nas| nos| às| aos| em)? (?:every |toda |todo )?{d}", t.lower())]
+    return [i for i, d in enumerate(DAYS[lang]) if re.search(rf"(?:closed|not open|{'no' if lang == 'en' else 'nem'} \w+|não abre|não funciona|fechad[oa]|except|exceto|menos)(?: all day)?(?: on| at| for| na| no| nas| nos| às| aos| em)? (?:every |toda |todo )?{d}", t.lower())]
 
 
 def named_days(t, day, lang):
@@ -116,19 +116,26 @@ def _ends(q, rule):
     return list(dict.fromkeys(ends))
 
 
-_MAX = r"up to|at most|no more than|maximum of|max\.?|within|until|valid for|last for|kept for|keep [\w ]{0,20}for|até|no máximo|máximo de|dentro de|por até|val\w+ por|guard\w+ [\w ]{0,20}por"
+_MAX = r"up to|at most|no more than|maximum of|max\.?|within|until|valid for|last for|kept for|keep [\w ]{0,20}for|até|no máximo|máximo de|dentro de|por até|val\w+ por|garantia (?:é )?de|(?:guarantee|warranty)(?: is| lasts)?(?: of| for)?|guard\w+ [\w ]{0,20}por"
 _MIN = r"at least|minimum of|minimum|from|pelo menos|no mínimo|mínimo de|mínimo|a partir d[eao]s?"
 _TWIST = r"\bnot\b|n't|\bwithout\b|\bhave to\b|\bneed|\bmust\b|\bpay|\bcost|\bextra\b|\bfee\b|\bcharge|\btoo\b|\blate\b|\bfine\b|\bexpire|\bnão\b|\bsem\b|\bprecis|\bpag|\bcust|\bmulta|\btaxa|\btarde\b|\bcobr|\bvence"
 
 
 def bound(q, rule):
     """+1 when the one value of the rule is the most that is allowed, -1 when it is the least, None when the wording does not say or the question turns it around ("without", "do I have to")."""
-    if re.search(_TWIST, re.sub(r"free of charge|sem custo|de graça", "", q.lower())) or re.search(r"\bnot\b|n't|\bexcept|\bonly\b|\bnão\b|\bexceto|\bsó\b", rule.lower()):
+    if re.search(_TWIST, re.sub(r"free of charge|sem custo|de graça", "", q.lower())):
         return None
+    if re.search(r"\b(?:can|may|could|allowed|pode|posso|podem|podemos)\b", q.lower()):
+        if not re.search(r"\bwithout\b|\bsem\b", rule.lower()) and re.search(r"\bunder (?:the age of )?\d+ (?:years? )?(?:old )?(?:may not|can ?not|can't|are not allowed)|\bmenores de \d+ (?:anos )?não podem", rule.lower()):
+            return -1  # "children under 7 may not"
+    if re.search(r"\bexcept|\bonly\b|\bexceto|\bsó\b", rule.lower()) or re.search(r"\bnot\b|n't|\bnão\b", " ".join(c for c in re.split(r"[,;]\s|\.\s|\b(?:and|but|e|mas)\b", rule.lower()) if re.search(r"\d", c))):
+        return None  # "18 months and does not cover the jug": only a "not" beside the number turns the rule around
+    if re.search(r"\b(?:can|may|pode|posso|podem)\b", q.lower()) and re.search(r"\b(?:can|may|podem?)\b[^.]*\b(?:every|a cada) \d+|\b(?:waits?|esperam?|aguardam?)(?: at least| pelo menos)? \d+", rule.lower()):
+        return -1  # "can give blood every 60 days", "wait 12 months"
     number = r"\s+(?:the\s+|as\s+|às\s+|o\s+)?\d[\d.,:h]*"
     if m := re.search(rf"\b(?:{_MAX}){number}([^.]*)", rule.lower()):  # "up to 5 days before" means 5 or more
         return -1 if re.match(r"\s*\w+\s+(?:before|ahead|in advance|antes|de antecedência)", m[1]) else 1
-    return -1 if re.search(rf"\b(?:{_MIN}){number}|\d\s*\w*\s*(?:or more|or older|ou mais)", rule.lower()) else None
+    return -1 if re.search(rf"\b(?:{_MIN}){number}|\d\s*\w*\s*(?:or more|or older|ou mais)", rule.lower()) else 1 if re.search(r"\d[\d.,]*[ -]\w+ (?:guarantee|warranty)\b", rule.lower()) else None
 
 
 def compare(q, rule, lang):
