@@ -3,7 +3,7 @@ import json, os, shutil, subprocess, sys
 import numpy as np, pytest, torch
 from safetensors.torch import save
 from test_hardening import J, SEL, doc, pack, rt  # noqa: F401 (fixtures)
-from test_nskills import MAN, tiny, tok  # noqa: F401 (fixtures)
+from test_nskills import MAN, WordEmbedder, tiny, tok  # noqa: F401 (fixtures)
 from nskills import compiler, export, limits, nformat, runtime, selector
 
 
@@ -45,6 +45,17 @@ def test_answers_that_differ_in_the_word_that_matters_do_not_agree():
         assert not compiler.agree(a, b), (a, b)
     for a, b in (("the red car", "red car"), ("wash the filter", "the filter must be washed"), ("3 vezes", "até 3 vezes"), ("No", "No"), ("15 dollars", "$15"), ("na recepção", "recepção")):
         assert compiler.agree(a, b), (a, b)
+
+
+def test_a_second_reader_removes_questions_that_the_text_does_answer(monkeypatch):
+    paras = [["Zorblat weighs 14 kilos.", "Its keeper is Mirna."]]
+
+    def model_says(tok, model, users, max_new, sample, bs=16):  # it overlooks the keeper when it reads again
+        return ["Q: How old is Zorblat today?\nQ: Who is the keeper of Zorblat?\n" if "curious reader" in u else "".join(f"Q: What does Zorblat weigh, case {k}? | A: 14 kilos\n" for k in range(9)) if "Write 8" in u else "14 kilos" if "weigh, case" in u else "NOT GIVEN" for u in users]
+    monkeypatch.setattr(compiler, "_generate", model_says)
+    for told, want in ((None, {"How old is Zorblat today?", "Who is the keeper of Zorblat?"}), (lambda q: "keeper" in q, {"How old is Zorblat today?"})):
+        qa, n = compiler.synthesize(None, None, "Zorblat", paras, "en", runtime.SemanticIndex(WordEmbedder(), paras[0]), rounds=1, fill=False, told=told)
+        assert {x["q"] for x in qa if x["a"] is None} == want
 
 
 # ---- packages

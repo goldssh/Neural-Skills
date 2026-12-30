@@ -7,7 +7,7 @@ usage: python -m nskills compile SOURCE.txt OUT.nskill --name NAME
 """
 import collections, hashlib, json, os, random, re, time
 import torch
-from nskills import context, coverage, nformat, runtime, selector, source
+from nskills import context, coverage, detector, nformat, runtime, selector, source
 HERE = os.path.dirname(os.path.abspath(__file__))
 SYSTEM = ("Answer the question from the source '{title}'. First quote the sentence of the source that decides the answer, then end with 'Answer: <short answer>'. "
           "If the source does not give the information, end with '{unknown}'. Use the language of the question.")
@@ -128,8 +128,9 @@ def _generate(tok, model, users, max_new, sample, bs=16, system=None):
     return out if sample else [o for _, o in sorted(zip(order, out))]
 
 
-def synthesize(tok, model, title, paras, lang, index, rounds=3, fill=True):
-    """-> [{"q", "a", "support"}] checked pairs (a None = not in the source), counts. index: SemanticIndex over the statements."""
+def synthesize(tok, model, title, paras, lang, index, rounds=3, fill=True, told=None):
+    """told: a second reader with other training; a question that it finds answered in the text is not used as an example of a missing answer.
+    -> [{"q", "a", "support"}] checked pairs (a None = not in the source), counts. index: SemanticIndex over the statements."""
     P, sents = [" ".join(p) for p in paras], [s for p in paras for s in p]
     raw, good, seen = {}, [], set()
 
@@ -169,7 +170,7 @@ def synthesize(tok, model, title, paras, lang, index, rounds=3, fill=True):
     where = {s: i for i, p in enumerate(paras) for s in p}
     views = [[P[where[index.top(q, 1)[0]]] for q in ns], ["\n".join(index.top(q, 6)) for q in ns]]
     no = [["NOT GIVEN" in b.upper() for b in _generate(tok, model, [READ.format(title=title, text=t, q=q) for q, t in zip(ns, v)], 24, False, 16)] for v in views]
-    none = [q for q, a, b in zip(ns, *no) if a and b]
+    none = [q for q, a, b in zip(ns, *no) if a and b and not (told and told(q))]
     random.Random(0).shuffle(none)
     good += [{"q": q, "a": None, "support": None} for q in none[:max(1, kept // 4)]]  # at most a fifth of the examples: a skill that mostly denies is useless
     return good, {"generated": len(raw), "kept": kept, "unanswerable_generated": len(ns), "unanswerable_checked": len(none), "unanswerable_kept": len(good) - kept}
@@ -290,7 +291,10 @@ def compile_txt(path, out_path, name, base="qwen3b", seed=0, steps=200, version=
     sents = [s for p in paras for s in p]
     embed = embed or selector.Embedder()
     index = runtime.SemanticIndex(embed, sents)
-    qa, counts = synthesize(tok, model, title, paras, lang, index, **({} if plane == "weights" else {"rounds": 1, "fill": False}))
+    # The model that writes the questions also checks them, so it misses its own mistakes: 18 of 181 "not in the text" were in the text. The detector throws out 12 of these 18, and 39 of the 163 good ones.
+    det, text = detector.load(model, tok, runtime.BASES[base]), "\n".join(" ".join(p) for p in paras)
+    docs = {"statements": sents, "passages": [len(p) for p in paras], "text": text, "tokens": len(tok(text, add_special_tokens=False)["input_ids"])}
+    qa, counts = synthesize(tok, model, title, paras, lang, index, told=det and (lambda q: not det(name, *context.parts(tok, docs, index, q))), **({} if plane == "weights" else {"rounds": 1, "fill": False}))
     random.Random(seed).shuffle(qa)
     if sum(x["a"] is not None for x in qa) < (20 if plane == "weights" else FEW):
         raise RuntimeError(f"too few checked questions to compile a skill: {counts}")
@@ -304,8 +308,7 @@ def compile_txt(path, out_path, name, base="qwen3b", seed=0, steps=200, version=
         h = max(8, len(qa) // 8)
         sel = fit(qa[h:], qa[:h])
         hold = [x for x in qa if x["a"] is None or len(_norm(x["a"])) <= 4][:40]  # it compares words, which only judges short answers; it tests the answers, not the selector, which knows these questions
-        text = "\n".join(" ".join(p) for p in paras)
-        docs = {"mode": "compiled", "title": title, "statements": sents, "passages": [len(p) for p in paras], "text": text, "tokens": len(tok(text, add_special_tokens=False)["input_ids"]), "rules": [], "demos": "", "retrieval": "semantic"}
+        docs = {"mode": "compiled", "title": title, **docs, "rules": [], "demos": "", "retrieval": "semantic"}
         man.update(system_prompt=context.SYSTEM, source=src, adapter=None, compiler={"kind": "txt", "plane": plane, "seed": seed, "questions": counts, "seconds": round(time.time() - t0)})
         return nformat.pack(out_path, man, {"context/docs.json": J(docs), "context/source.json": J({"text": txt}), "context/drafts.json": J(sorted(set(sents))), "selector/selector.json": J(sel), "validation/selfcheck.json": J(hold)})
     system = SYSTEM.format(title=title, unknown=UNKNOWN[lang])
