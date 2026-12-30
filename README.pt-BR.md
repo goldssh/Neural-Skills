@@ -107,8 +107,8 @@ Se você não disser qual skill quer, o programa lê as 4 mais próximas e respo
 
 ```console
 > python -m nskills ask barbearia.nskill petshop.nskill -q "Quanto tempo leva?"
-petshop: O banho leva 1 hora.
-barbearia: 30 minutos
+petshop: O serviço leva cerca de duas horas.
+barbearia: Meia hora.
 ```
 
 **Uma meta cumprida, outra não.** Recusou 90% das perguntas sem resposta (meta: 85%). Mas 4 de 40 perguntas do dia a dia, como "conta uma piada", ainda ativaram uma skill (meta: no máximo 1). Use `--skill NOME` sempre que souber qual quer, ou acrescente `--only-skills`.

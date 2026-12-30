@@ -107,11 +107,11 @@ If you do not say which skill you want, the runtime reads the 4 closest ones and
 
 ```console
 > python -m nskills ask barbearia.nskill petshop.nskill -q "Quanto tempo leva?"
-petshop: O banho leva 1 hora.
-barbearia: 30 minutos
+petshop: O serviço leva cerca de duas horas.
+barbearia: Meia hora.
 ```
 
-(The question is "How long does it take?". The pet shop says a bath takes 1 hour; the barber shop says 30 minutes.)
+(The question is "How long does it take?". The pet shop says about two hours; the barber shop says half an hour.)
 
 **One goal met, one missed.** It declined 90% of the questions with no answer (goal: 85%). But 4 of 40 everyday questions, such as "tell me a joke", still woke a skill (goal: 1 at most). Use `--skill NAME` whenever you know which one you want, or add `--only-skills`.
 
