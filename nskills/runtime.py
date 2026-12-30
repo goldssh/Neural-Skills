@@ -127,7 +127,7 @@ class Runtime:
         if not trained and not self.gate and self.tok.chat_template:
             self.detector = detector.Asker(self.model, self.tok, self.base_id)
         if trained:  # its scores are what the routing was fitted on
-            self.selector.check, self.everyday, self.visitor = self._holder, selector.everyday_filter(), selector.visitor_reader()
+            self.selector.check, self.asked = self._holder, selector.asked_reader()
 
     @property
     def active(self):
@@ -136,11 +136,9 @@ class Runtime:
         return o[1] if o and o[0] is self.me else None
 
     def _holder(self, q, picks):
-        """Routing for compiled documents: of the nearest ones, the first the detector accepts. If it accepts none, the nearest or a pick of the selector that has a word in common
-        with the question stays, so that a question about a document that does not answer it meets a denial instead of the bare model. An everyday question needs a sure detector.
-        A visitor's question "How long does it take?" may be answered by several shops: all of the nearest that hold an answer give theirs.
-        A visitor's question ("Do you take cards?") names no subject, so no selector picks it: it goes to the nearest document,
-        those in the language of the question first: two shops may say the same in two languages.
+        """Routing for compiled documents. A question meant for a skill goes to the nearest ones that the detector accepts; several shops may answer "How long does it take?", so all that hold an answer
+        give theirs. If none is accepted, the nearest answers with a denial. Any other question wakes a skill only when the detector is sure.
+        Documents in the language of the question come first: two shops may say the same in two languages.
         shortcut: one compiled document per question, split two needs into two questions; upgrade when mixed questions are measured."""
         pool = {n: s for n, s in self.skills.items() if s["docs"].get("mode") == "compiled" and s["index"]}
         if not pool:
@@ -148,22 +146,20 @@ class Runtime:
         x = self.selector.embedder()([q])[0]
         sim = {n: float((s["index"].x @ x).max()) for n, s in pool.items()}
         near = sorted(pool, key=lambda n: -sim[n])
-        top, shared = sim[near[0]], {n for n in near[:context.SHORTLIST] if selector.shares_word(q, [pool[n]["docs"].get("title") or "", pool[n]["docs"]["text"]])}
-        visitor = self.visitor(x, top) or self.visitor(x, top, 1.0) and bool(shared)
-        everyday = self.everyday(x) and not visitor
-        lang = selector.question_language(q) if visitor else None
+        words = [selector.shares_word(q, [pool[n]["docs"].get("title") or "", pool[n]["docs"]["text"]]) for n in near[:context.SHORTLIST]]
+        asked = self.asked(x, sim[near[0]], words[0], any(words))
+        lang = selector.question_language(q) if asked else None
         if lang:
             near.sort(key=lambda n: pool[n]["manifest"].get("language", "en") != lang)
         for n in near[:context.SHORTLIST]:
-            if visitor and self.accepted and lang and pool[n]["manifest"].get("language", "en") != lang:
+            if self.accepted and lang and pool[n]["manifest"].get("language", "en") != lang:
                 break
-            if not self._denied(q, n) and not (everyday and self.detector.last > -context.SURE):
+            if not self._denied(q, n) and (asked or self.detector.last <= -context.SURE):
                 self.accepted[n, q] = self.detector.last
-                if not visitor:
+                if not asked:
                     break
-        if held := [n for n, p in self.accepted if p == q]:
-            return [p for p in picks if p not in pool] + held
-        return [p for p in picks if p not in pool] + ([n for n in near if n in shared and n in picks] or [n for n in near[:1] if n in shared] or (near if self.visitor(x, top, -0.5) else []))[:1]
+        held = [n for n, p in self.accepted if p == q] or (near[:1] if asked else [])
+        return [p for p in picks if p not in pool] + held
 
     def _denied(self, q, name):
         """Does the detector find no answer in this document? A question about a limit is read in several wordings, the surest one counts and stays in detector.last."""

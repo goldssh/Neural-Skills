@@ -9,7 +9,7 @@ Conferido em 29 de dezembro de 2026 nas fontes ligadas aqui. Isto não é orient
 | código, gráficos, documentação | trabalho próprio | [CC BY-NC-SA 4.0](../LICENSE) | não comercial, com crédito, mesma licença. Não é uma licença de código aberto no sentido da [OSI](https://opensource.org/osd) |
 | `nskills/detector/` | pesos treinados sobre o Qwen2.5-3B-Instruct; exemplos do SQuAD 2.0 e de 250 documentos (abaixo) | [Qwen Research License](../nskills/detector/LICENSE) | só uso não comercial, seja qual for a licença do resto |
 | `nskills/probe.json` | um vetor para o Qwen2.5-1.5B (Apache 2.0) e outro para o Qwen2.5-3B (Qwen Research License) | a do modelo | o vetor do 3B é não comercial |
-| `nskills/everyday.json`, `visitor.json` | 384 números cada, ajustados com perguntas próprias e perguntas escritas pelo Qwen2.5-3B | a do código | – |
+| `nskills/asked.json` | 384 números, ajustados com perguntas próprias, [RepLiQA](https://huggingface.co/datasets/ServiceNow/repliqa) (CC BY 4.0) e [OpenAssistant oasst1](https://huggingface.co/datasets/OpenAssistant/oasst1) (Apache 2.0) | a do código | o crédito é dado aqui |
 | textos de terceiros em `benchmark/` | SQuAD 2.0, HotpotQA | CC BY-SA 4.0 | veja [benchmark/NOTICE.md](../benchmark/NOTICE.md) |
 | Qwen2.5-3B, multilingual-e5-small | baixados por você, fora deste repositório | [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE), [MIT](https://huggingface.co/intfloat/multilingual-e5-small) | – |
 

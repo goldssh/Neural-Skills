@@ -462,22 +462,21 @@ def test_router_lets_the_detector_read_before_a_pick_counts():
     e = WordEmbedder()
     make = lambda *s, lang="en": {"manifest": {"language": lang}, "docs": {"mode": "compiled", "text": " ".join(s)}, "index": runtime.SemanticIndex(e, list(s))}
     skills = {"pump": make("The pump runs at 40 bar."), "valve": make("The valve of the pump is red."), "tax": make("Pay before May."), "rules": {"docs": {}, "index": None}}
-    holds, small = {("pump", "What bar does the pump run at?")}, [False, False]
-    rt = SimpleNamespace(skills=skills, selector=SimpleNamespace(embedder=lambda: e), accepted={}, _denied=lambda q, n: (n, q) not in holds, everyday=lambda x: small[0], visitor=lambda x, near, slack=0: small[1], detector=SimpleNamespace(last=-1.0))
+    holds, asked = {("pump", "What bar does the pump run at?")}, [True]
+    rt = SimpleNamespace(skills=skills, selector=SimpleNamespace(embedder=lambda: e), accepted={}, _denied=lambda q, n: (n, q) not in holds, asked=lambda x, near, word, any_word: asked[0], detector=SimpleNamespace(last=-1.0))
     def route(q, picks):
         rt.accepted = {}
         return runtime.Runtime._holder(rt, q, picks)
     assert route("What bar does the pump run at?", ["valve"]) == ["pump"] and list(rt.accepted) == [("pump", "What bar does the pump run at?")]  # a wrong pick is corrected
-    assert route("What does the pump cost?", ["tax", "pump"]) == ["pump"]  # nobody holds it: one denial by the nearest pick, not the bare model
-    assert route("Hello there", []) == []  # everyday question: the bare model
+    assert route("What does the pump cost?", ["tax", "pump"]) == ["valve"]  # nobody holds it: one denial by the nearest, not the bare model
     assert route("What bar does the pump run at?", ["rules", "valve"]) == ["rules", "pump"]  # skills without a compiled document are not touched
-    small[0] = True  # the shared filter reads the question as everyday
-    assert route("What does the pump cost?", ["tax", "pump"]) == ["pump"]  # it names the pump: a denial, not the bare model
-    assert route("Why is the sky blue?", ["tax"]) == []  # a pick without a word in common is not enough
-    assert route("What does the pump run on?", ["rules"])[0] == "rules" and not rt.accepted
+    asked[0] = False  # the reader takes the question for small talk or general knowledge: only a sure detector wakes a skill, a pick or a shared word does not
+    assert route("What does the pump cost?", ["tax", "pump"]) == []
+    assert route("What bar does the pump run at?", ["pump"]) == []
+    assert route("What does the pump run on?", ["rules"]) == ["rules"] and not rt.accepted
     rt.detector.last = -4.0
     assert route("What bar does the pump run at?", []) == ["pump"]
-    small[1] = True  # a visitor's question: the nearest document takes it although no selector picked it and the everyday filter objects
+    asked[0] = True  # a visitor's question: the nearest document takes it although no selector picked it
     assert route("How many bar at night?", []) == ["pump"]
     skills["bomba"] = make("A bomba opera a 40 bar at night, how many.", lang="pt")  # nearest by words, but in the other language
     assert route("How many bar at night?", []) == ["pump"]
@@ -491,7 +490,7 @@ def test_every_shop_that_holds_the_answer_gives_it():
     e = WordEmbedder()
     make = lambda t, lang="en": {"manifest": {"language": lang}, "docs": {"mode": "compiled", "text": t}, "index": runtime.SemanticIndex(e, [t])}
     skills = {"barber": make("A cut takes 40 minutes."), "pets": make("A bath takes two hours."), "tax": make("Pay before May."), "pt": make("It takes um dia.", "pt")}
-    rt = SimpleNamespace(skills=skills, selector=SimpleNamespace(embedder=lambda: e), accepted={}, _denied=lambda q, n: n == "tax", everyday=lambda x: False, visitor=lambda x, near, slack=0: True, detector=SimpleNamespace(last=-5.0))
+    rt = SimpleNamespace(skills=skills, selector=SimpleNamespace(embedder=lambda: e), accepted={}, _denied=lambda q, n: n == "tax", asked=lambda *_: True, detector=SimpleNamespace(last=-5.0))
     assert set(runtime.Runtime._holder(rt, "How long does it take?", [])) == {"barber", "pets"}  # not the one that holds nothing, nor the one in another language
     rt = SimpleNamespace(accepted={}, selector=SimpleNamespace(), answer_one=lambda q, n, *_: {"q": q, "skill": n, "why": None, "out": n.upper()})
     rt.selector.plan = lambda q: rt.accepted.update({("barber", q): -1, ("pets", q): -1}) or [(q, "barber")]
@@ -569,7 +568,7 @@ def test_a_visitors_question_reaches_the_only_shop_and_others_do_not():
     e = selector.Embedder()
     _, paras, _ = source.read(open(os.path.join(ROOT, "examples", "bike-shop.txt"), encoding="utf-8").read())
     shop = {"manifest": {"language": "en"}, "docs": {"mode": "compiled", "text": " ".join(s for p in paras for s in p)}, "index": runtime.SemanticIndex(e, [s for p in paras for s in p])}
-    rt = SimpleNamespace(skills={"shop": shop}, selector=SimpleNamespace(embedder=lambda: e), accepted={}, _denied=lambda q, n: True, everyday=selector.everyday_filter(), visitor=selector.visitor_reader(), detector=SimpleNamespace(last=9.0))
+    rt = SimpleNamespace(skills={"shop": shop}, selector=SimpleNamespace(embedder=lambda: e), accepted={}, _denied=lambda q, n: True, asked=selector.asked_reader(), detector=SimpleNamespace(last=9.0))
     route = lambda q: runtime.Runtime._holder(rt, q, [])
     for q in ("Does the shop take credit cards?", "Does the shop sell new bikes?", "Who owns the shop?"):
         assert route(q) == ["shop"], q
@@ -577,12 +576,12 @@ def test_a_visitors_question_reaches_the_only_shop_and_others_do_not():
         assert route(q) == [], q
 
 
-def test_everyday_filter_knows_both_languages():
+def test_the_question_reader_knows_both_languages():
     if not os.path.isdir(selector.EMBEDDERS["multilingual-e5-small"]["path"]):
         pytest.skip("the search model is not on this disk")
-    f, e = selector.everyday_filter(), selector.Embedder()
-    assert all(f(x) for x in e(["What is the capital of Chile?", "Como faço um bolo de laranja?", "Tell me a joke about cows."]))
-    assert not any(f(x) for x in e(["Which command line option sets the cache folder?", "Qual opção define a pasta do cache no arquivo de configuração?"]))
+    f, e = selector.asked_reader(), selector.Embedder()
+    assert not any(f(x, .84, False, False) for x in e(["What is the capital of Chile?", "Como faço um bolo de laranja?", "Tell me a joke about cows."]))
+    assert all(f(x, .86, False, False) for x in e(["Do you take cards?", "Vocês aceitam cartão?", "How late are you open on Sundays?", "Até que horas abre no domingo?"]))
 
 
 def test_table_columns_without_values_are_kept():

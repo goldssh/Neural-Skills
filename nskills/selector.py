@@ -28,20 +28,14 @@ class Embedder:
 
 
 
-def everyday_filter():
-    """-> f(embedding of a question) = True for small talk and general knowledge. One filter for all skills, fitted on questions about public documents against
-    everyday ones in English and Portuguese (src/r15_every.py); a skill's own classifier has seen too few Portuguese ones to tell."""
+def asked_reader():
+    """-> f(embedding of a question, similarity of the nearest statement, does the nearest text share a word with it, does any near one) = True if the question is meant for a skill:
+    a visitor's "Do you take cards?" or one about the text. False for small talk and general knowledge. Fitted on own visitor questions and RepLiQA (CC BY 4.0) against everyday questions
+    by people (OpenAssistant, Apache 2.0) and own ones, in English and Portuguese (research files r21_reader.py)."""
     import numpy as np  # here, not above: `export` must run on Python alone
-    f = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "everyday.json"), encoding="utf-8"))
-    return lambda x: float(np.dot(f["coef"], x)) + f["intercept"] < f["threshold"]
-
-
-def visitor_reader():
-    """-> f(embedding of a question, similarity of the nearest statement) = True for the question of a visitor or customer who names no subject ("Do you take cards?").
-    To the everyday filter it looks like small talk; it belongs to the nearest skill. Fitted by src/r16_every.py."""
-    import numpy as np  # here, not above: `export` must run on Python alone
-    f = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "visitor.json"), encoding="utf-8"))
-    return lambda x, near, slack=0.0: float(np.dot(f["coef"], x)) + f["near"] * near + f["intercept"] >= f["threshold"] - slack
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "asked.json"), encoding="utf-8") as o:
+        f = json.load(o)
+    return lambda x, near, word, any_word: float(np.dot(f["coef"], x)) + f["near"] * near + f["word"] * word + f["any_word"] * any_word + f["intercept"] >= 0
 
 
 PT = frozenset("o os um uma da dos das na nas em para pra por que qual quais quando quanto quanta quantos quantas como onde quem são tem posso pode podem vocês você eu meu minha se com ao vou preciso precisa".split())
