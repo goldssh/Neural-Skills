@@ -197,6 +197,10 @@ All training texts and questions of the detector were compared with every publis
 
 In a later test, a session without the handbook found its rules in another file on the same disk. From then on every session is locked into its own folder and each call is logged. The sessions of the tables above were not. The plugin answered there in 1.0 to 1.2 turns on average, almost always without any tool, so it cannot have gained from this. A rival could have.
 
+## The question tables and the present plugin
+
+The tables of 200 ordinary and 200 two-passage questions were measured before the plugin told tasks from questions. Compared offline, the plugin of that time and the present one hand over the same text for 392 of these 400 questions. The other 8 have no question mark; they now count as tasks and get more passages. They were not asked again.
+
 ## Programming tasks in Claude Code
 
 25 small Python functions whose rules stand only in a company handbook of 58,000 characters (`coding/`). A task counts when the written code gives the right result on every hidden case. The bars were written before the first session.
@@ -234,6 +238,7 @@ Everything was frozen and the bars were written before the single run. `document
 - No skill named, at most 3 points below named: **failed**, 10.0 below.
 - New choice minus old, lower end of the interval above -3: **failed**, -6.0 [-10.0, -2.7]. All but one of the lost questions have no answer in the text: 25 of 40 declined by a skill, 33 before. The others get a reply of the plain model, marked as not from the texts, and count as wrong here.
 - Skill named, at least 90 %: **passed.**
+- Counted afterwards, not a bar: 13 of the 15 missed questions without an answer went to the plain model (before: 5 of 7). With `--only-skills` these are declined, which would give 38 of 40 with either choice.
 
 **The clean detector** is trained by `training/train_detector.py` on RepLiQA only. Mean of answerable questions accepted and unanswerable ones declined, on texts neither detector had seen:
 

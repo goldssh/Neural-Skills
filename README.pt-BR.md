@@ -2,7 +2,7 @@
 
 [English](README.md) | **Português**
 
-**Transforme um arquivo de texto em uma skill que o seu modelo local instala, usa e remove. Quando a resposta não está no texto, ela diz que não sabe.**
+**Transforme um arquivo de texto em uma skill que o seu modelo local instala, usa e remove. Diga qual skill quer, e ela avisa quando a resposta não está no texto.**
 
 ![Status: experimental](https://img.shields.io/badge/status-experimental-orange) ![Python 3.12](https://img.shields.io/badge/python-3.12-blue) ![Modelo: Qwen2.5-3B](https://img.shields.io/badge/modelo-Qwen2.5--3B-blue) [![Licença: CC BY-NC-SA 4.0](https://img.shields.io/badge/licen%C3%A7a-CC%20BY--NC--SA%204.0-lightgrey)](LICENSE)
 
@@ -74,6 +74,7 @@ O segundo número é o custo de 100 perguntas.
 - **A maior parte da economia vem da primeira pergunta** quando a alternativa é o texto inteiro no SKILL.md: as seguintes custam quase o mesmo no Sonnet e no Opus. Medimos isso só com a versão anterior do plugin.
 - **Aqui só testamos textos em inglês.** A versão em português do plugin tem as mesmas regras, mas não foi medida em modelos grandes.
 - O plugin adivinha se a mensagem é sobre o seu texto. No desenvolvimento, ele juntou trechos a cerca de 1 em cada 7 mensagens sem relação, o que gasta alguns tokens.
+- Estas tabelas foram medidas antes de o plugin tratar tarefas de um jeito e perguntas de outro. 392 das 400 perguntas ainda recebem exatamente os mesmos trechos; as outras 8 não têm ponto de interrogação e agora recebem mais.
 - As perguntas são de outras pessoas. Os custos são a estimativa que o Claude Code mostra, com 10 perguntas por conversa.
 
 #### Tarefas de programação
@@ -133,7 +134,7 @@ Medido com 10 skills instaladas, 150 perguntas sobre elas e 200 perguntas do dia
 | o texto não tem a resposta: uma skill avisa | **25 de 40** | 33 de 40 |
 | todas as 150 perguntas | 81,3% | 87,3% |
 
-**Uma meta cumprida, duas não.** As perguntas do dia a dia agora ficam em paz. Mas uma pergunta como "Vocês pintam paredes?" não mostra que é para a marcenaria. Se o texto não fala disso, o modelo comum costuma responder de memória. O programa marca essa resposta com `NOT FROM YOUR TEXTS` (não veio dos seus textos). No total, fica 10 pontos abaixo de dizer a skill (meta: no máximo 3) e 6 abaixo do jeito antigo de escolher.
+**Uma meta cumprida, duas não.** As perguntas do dia a dia agora ficam em paz. Mas uma pergunta como "Vocês pintam paredes?" não mostra que é para a marcenaria. Se o texto não fala disso, o modelo comum costuma responder de memória. O programa marca essa resposta com `NOT FROM YOUR TEXTS` (não veio dos seus textos); o aviso sai pela saída de erros, então um script que lê só a resposta não o vê. No total, fica 10 pontos abaixo de dizer a skill (meta: no máximo 3) e 6 abaixo do jeito antigo de escolher.
 
 Use `--skill NOME` sempre que souber qual quer. Com `--only-skills`, o programa diz que nenhuma skill serve, em vez de responder de memória.
 

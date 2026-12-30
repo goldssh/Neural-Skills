@@ -2,7 +2,7 @@
 
 **English** | [Português](README.pt-BR.md)
 
-**Turn a text file into a skill that your local model can install, use and remove. When the answer is not in the text, it says so.**
+**Turn a text file into a skill that your local model can install, use and remove. Name the skill, and it tells you when the answer is not in the text.**
 
 ![Status: experimental](https://img.shields.io/badge/status-experimental-orange) ![Python 3.12](https://img.shields.io/badge/python-3.12-blue) ![Model: Qwen2.5-3B](https://img.shields.io/badge/model-Qwen2.5--3B-blue) [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)](LICENSE)
 
@@ -74,6 +74,7 @@ The second number is the cost of 100 questions.
 - **The first question is where most of the saving comes from** if your alternative is the whole text inside SKILL.md: later questions cost almost the same on Sonnet and Opus. We measured that with the previous version of the plugin only.
 - **Only tested with English texts here.** The Portuguese version of the plugin has the same rules, but was not measured on large models.
 - The plugin guesses whether a message is about your text. In development it attached passages to about 1 in 7 unrelated messages, which costs a few tokens.
+- These tables were measured before the plugin learned to treat tasks unlike questions. 392 of the 400 questions still get exactly the same passages; the other 8 have no question mark and now get more.
 - The questions were written by other people. Costs are the estimate Claude Code prints, with 10 questions per conversation.
 
 #### Programming tasks
@@ -135,7 +136,7 @@ Measured with 10 skills installed, 150 questions about them, and 200 everyday qu
 | the text has no answer: a skill says so | **25 of 40** | 33 of 40 |
 | all 150 questions | 81.3% | 87.3% |
 
-**One goal met, two missed.** Everyday questions are now left alone. But a question like "Do you iron shirts?" does not show that it is meant for the laundromat. If the text does not mention it, the plain model often replies from memory. The program marks such a reply as `NOT FROM YOUR TEXTS`. All in all it is 10 points below naming the skill (goal: 3 at most) and 6 below the old way of choosing.
+**One goal met, two missed.** Everyday questions are now left alone. But a question like "Do you iron shirts?" does not show that it is meant for the laundromat. If the text does not mention it, the plain model often replies from memory. The program marks such a reply as `NOT FROM YOUR TEXTS`; the mark goes to the error output, so a script that reads only the answer does not see it. All in all it is 10 points below naming the skill (goal: 3 at most) and 6 below the old way of choosing.
 
 Use `--skill NAME` whenever you know which one you want. With `--only-skills`, the program says that no skill fits instead of answering from memory.
 
