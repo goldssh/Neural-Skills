@@ -229,7 +229,7 @@ Everything was frozen and the bars were written before the single run. `document
 | in % | skill named | no skill named | everyday questions that woke a skill |
 |---|---|---|---|
 | old choice | 91.3 | 87.3 | 23 of 200 |
-| **new choice (this version)** | 91.3 | 81.3 | **4 of 200** |
+| **new choice of that day (replaced, see the next section)** | 91.3 | 81.3 | **4 of 200** |
 | new choice with the clean detector | 91.3 | 80.7 | 4 of 200 |
 | Agent Skill, given the right text | 85.3 | – | – |
 | best RAG, given the right text | 78.0 | – | – |
@@ -251,3 +251,24 @@ Everything was frozen and the bars were written before the single run. `document
 - All three together not more than 3 points worse: **passed**, +4.6 (+2.2 to +7.0). QASPER alone and the short texts: **passed.**
 - Against it: on 60 long packages used in development it was 5.2 points worse (-8.5 to -1.9).
 - It is not part of this version.
+
+## The automatic choice looks at the text (30 December 2026)
+
+The choice above lost questions that no text answers. The present one adds a reading of the model's inner state while the nearest text is in view. It was fitted on earlier sets, on RepLiQA and on questions by people (Doc2Dial, two offices). Code, questions and bars were fixed before the single run. `documents7.json` holds 10 new texts and 150 questions by the same AI as the project; `everyday7.json` holds 200 questions by people (Dolly in English, Aya in Portuguese).
+
+| | facts | limits | no answer | all | everyday questions that woke a skill |
+|---|---|---|---|---|---|
+| skill named | 46 of 50 | 50 of 60 | 40 of 40 | 90.7 % | – |
+| **no skill named, this version** | 45 | 50 | 37 | 88.0 % | **2 of 200** |
+| no skill named, choice of the section above | 45 | 49 | 31 | 83.3 % | 4 of 200 |
+| no skill named, old choice | 45 | 50 | 36 | 87.3 % | 20 of 200 |
+| Agent Skill, given the right text | 49 | 45 | 32 | 84.0 % | – |
+| best RAG, given the right text | 46 | 37 | 37 | 80.0 % | – |
+
+- At most 5 of 200 everyday questions wake a skill: **passed.**
+- No skill named, at most 3 points below named: **passed**, 2.7 below. One more lost question would have failed it.
+- This choice minus each earlier one, lower end of the interval above -3: **passed**, +4.7 [0.7, 9.3] and +0.7 [0.0, 2.0].
+- Skill named, at least 90 %: **passed**, by one question.
+- First messages by people to two offices that took no part in the fitting, share sent to a skill not more than 2 points below the choice of the section above: **passed**, 104 of 104 for both. A test where both reach the ceiling cannot show a gain. Everyday questions woken there: 9 of 400, before 19.
+- **Fault of the test:** one of the two offices first ran without any text, because no document had the 8 questions the rule asked for. That was seen from a printed time of 0 ms. The repair, 6 questions per document, was written down before it was run; the bar stayed.
+- Not bars, skill named: minus the Agent Skill +6.7 [-0.7, 14.7], which this set alone does not prove; minus RAG +10.7 [3.3, 18.7].

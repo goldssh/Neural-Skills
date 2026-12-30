@@ -33,11 +33,12 @@ Real answers from the [example](examples/bike-shop.txt) in this repository. The 
 |---|---|---|
 | 150 questions on short texts (95% interval) | **+15.3** (+10.7 to +20.0) | **+16.7** (+12.0 to +22.0) |
 | 150 other questions, on 10 newer short texts | **+6.0** (+2.7 to +9.3) | **+13.3** (+6.7 to +20.7) |
+| 150 more, on the 10 newest short texts | +6.7 (−0.7 to +14.7) | **+10.7** (+3.3 to +18.7) |
 | 800 questions on 40 encyclopedia articles | **+30.8** (+27.4 to +34.1) | **+14.6** (+11.1 to +18.0) |
 
 What to know about this test:
 
-- **The gain depends on the texts.** On the newest 10 texts it got 91.3% right, the Agent Skill 85.3% and RAG 78.0%. There the Agent Skill found all 50 facts and Neural Skills 48.
+- **The gain depends on the texts.** On the newest 10 texts it got 90.7% right, the Agent Skill 84.0% and RAG 80.0%. There the lead over the Agent Skill could still be chance, and the Agent Skill found more facts: 49 of 50 against 46.
 - **Finding a fact that is in the text is a tie** with the Agent Skill: 94% each on short texts, 70% against 68% on the encyclopedia.
 - The 10 short texts and their questions were written by the same AI that helped build the project. The encyclopedia questions (SQuAD 2.0) were written by other people.
 - The detector was trained on other SQuAD articles, so the encyclopedia is a kind of text it has practised on. On a different kind of prose the gain may be smaller. No article is shared between training and test. Two of the 800 questions also appear in training, about other articles; without all the questions that resemble a training one, the gain over RAG stays (+15.4) and the gain over the Agent Skill falls to +25.1.
@@ -108,7 +109,7 @@ This chart was made before the present way of choosing a skill by itself; for th
 What this version adds:
 
 - **A new detector** that decides whether the text answers the question: on the encyclopedia, 71.9% right against 63.5% before.
-- **Far fewer interruptions** when no skill is named: 4 of 200 everyday questions wake a skill, instead of 23. This has [a price](#asking-without-naming-the-skill-experimental).
+- **Far fewer interruptions** when no skill is named: 2 of 200 everyday questions wake a skill, instead of 20, with [as many right answers as before](#asking-without-naming-the-skill-experimental).
 - **More rules compared by code**: guarantees, "every 60 days", "under 7 may not", exceptions, and opening hours.
 - **The compiler** accepts short texts that it used to refuse.
 - **The Claude Code plugin** finds both passages when a question needs two.
@@ -117,7 +118,7 @@ With the skill named, short texts did not get measurably better (+1 question of 
 
 ### Asking without naming the skill (experimental)
 
-If you do not say which skill you want, the runtime reads the 4 closest ones and answers with the one that holds the answer. If several do, each gives its own, with its name in front.
+If you do not say which skill you want, the runtime first decides whether the question is about one of your texts at all. If it is, it reads the 4 closest ones and answers with the one that holds the answer. If several do, each gives its own, with its name in front.
 
 ```console
 > python -m nskills ask barbearia.nskill petshop.nskill -q "Quanto tempo leva?"
@@ -127,16 +128,20 @@ barbearia: Meia hora.
 
 (The question is "How long does it take?". The pet shop says about two hours; the barber shop says half an hour.)
 
-Measured with 10 skills installed, 150 questions about them, and 200 everyday questions that people really typed:
+Measured with 10 new skills installed, 150 questions about them, and 200 everyday questions that people really typed:
 
-| | now | before this change |
+| | now | old way of choosing |
 |---|---|---|
-| everyday questions that woke a skill (goal: 5 at most) | **4 of 200** | 23 of 200 |
-| the text has the answer: right | 97 of 110 | 98 of 110 |
-| the text has no answer: a skill says so | **25 of 40** | 33 of 40 |
-| all 150 questions | 81.3% | 87.3% |
+| everyday questions that woke a skill (goal: 5 at most) | **2 of 200** | 20 of 200 |
+| the text has the answer: right | 95 of 110 | 95 of 110 |
+| the text has no answer: a skill says so | 37 of 40 | 36 of 40 |
+| all 150 questions | 88.0% | 87.3% |
 
-**One goal met, two missed.** Everyday questions are now left alone. But a question like "Do you iron shirts?" does not show that it is meant for the laundromat. If the text does not mention it, the plain model often replies from memory. The program marks such a reply as `NOT FROM YOUR TEXTS`; the mark goes to the error output, so a script that reads only the answer does not see it. All in all it is 10 points below naming the skill (goal: 3 at most) and 6 below the old way of choosing.
+With the skill named, the same questions got 90.7%, so choosing by itself costs 2.7 points (goal: 3 at most). **All five goals of this test were met, some of them narrowly.** The gain is in the everyday questions; in right answers it is a tie with the old way.
+
+- **Questions by other people:** 104 first messages to two public offices (Doc2Dial) all reached a skill, 98 of them the right document. With those texts installed, 1.5 and 3% of the everyday questions woke a skill.
+- **It still goes wrong when a question hides its subject.** "What happens if I am out?" was meant for the veg box and went to the theatre group. "Who directs?" was answered by the plain model.
+- When the plain model answers, the program marks the reply as `NOT FROM YOUR TEXTS`. The mark goes to the error output, so a script that reads only the answer does not see it.
 
 Use `--skill NAME` whenever you know which one you want. With `--only-skills`, the program says that no skill fits instead of answering from memory.
 
@@ -238,6 +243,7 @@ Copyright (c) 2026 goldssh. The code, charts and documentation are under **[CC B
 The source is available for non-commercial use. The full text in [LICENSE](LICENSE) is what counts. These parts have their own licenses:
 
 - `nskills/detector/` is derived from Qwen2.5-3B-Instruct and follows the **Qwen Research License**, for non-commercial use only. The text is in `nskills/detector/LICENSE`.
+- `nskills/about.json` was fitted on the inner states of Qwen2.5-3B-Instruct and follows the same **Qwen Research License**.
 - The sets `squad2.json` and `agent-*.json` in `benchmark/` hold text and questions of SQuAD 2.0 and HotpotQA, both under **CC BY-SA 4.0**, cut and rearranged. So do `articles40.json` and the results made from it.
 - The detector was trained on **SQuAD 2.0** (CC BY-SA 4.0) and on 250 manuals, skills and text files of programs on the author's machine. About four in five are MIT or Apache 2.0. **The others have no license we could find, or a copyleft one, or all rights reserved.** Those texts are not distributed here, and whether they bind the weights is an open legal question.
 - The downloaded models follow their own licenses: Qwen Research License (Qwen2.5-3B) and MIT (multilingual-e5-small).

@@ -33,11 +33,12 @@ Saídas reais do [exemplo](examples/oficina.txt) deste repositório. O texto nã
 |---|---|---|
 | 150 perguntas em textos curtos (intervalo de 95%) | **+15,3** (+10,7 a +20,0) | **+16,7** (+12,0 a +22,0) |
 | 150 outras perguntas, em 10 textos curtos mais novos | **+6,0** (+2,7 a +9,3) | **+13,3** (+6,7 a +20,7) |
+| Mais 150, nos 10 textos curtos mais recentes | +6,7 (−0,7 a +14,7) | **+10,7** (+3,3 a +18,7) |
 | 800 perguntas em 40 artigos de enciclopédia | **+30,8** (+27,4 a +34,1) | **+14,6** (+11,1 a +18,0) |
 
 O que você precisa saber sobre esta prova:
 
-- **A vantagem depende dos textos.** Nos 10 textos mais novos ele acertou 91,3%, a Agent Skill 85,3% e o RAG 78,0%. Ali a Agent Skill achou os 50 fatos, e o Neural Skills, 48.
+- **A vantagem depende dos textos.** Nos 10 textos mais recentes ele acertou 90,7%, a Agent Skill 84,0% e o RAG 80,0%. Ali a vantagem sobre a Agent Skill ainda pode ser acaso, e a Agent Skill achou mais fatos: 49 de 50, contra 46.
 - **Achar um fato que está no texto é empate** com a Agent Skill: 94% cada nos textos curtos, 70% contra 68% na enciclopédia.
 - Os 10 textos curtos e as perguntas deles foram escritos pela mesma IA que ajudou a construir o projeto. As perguntas de enciclopédia (SQuAD 2.0) são de outras pessoas.
 - O detector foi treinado com outros artigos do SQuAD, então enciclopédia é um tipo de texto que ele já praticou. Em outro tipo de prosa, a vantagem pode ser menor. Nenhum artigo se repete entre o treino e a prova. Duas das 800 perguntas também aparecem no treino, sobre outros artigos; sem todas as perguntas parecidas com alguma do treino, a vantagem sobre o RAG se mantém (+15,4) e a vantagem sobre a Agent Skill cai para +25,1.
@@ -108,7 +109,7 @@ Este gráfico foi feito antes do jeito atual de escolher a skill sozinho; sobre 
 O que esta versão acrescenta:
 
 - **Um detector novo**, que decide se o texto responde à pergunta: na enciclopédia, 71,9% de acertos contra 63,5% antes.
-- **Muito menos intromissão** quando você não diz a skill: 4 de 200 perguntas do dia a dia ativam uma skill, em vez de 23. Isso tem [um preço](#perguntar-sem-dizer-qual-skill-experimental).
+- **Muito menos intromissão** quando você não diz a skill: 2 de 200 perguntas do dia a dia ativam uma skill, em vez de 20, com [tantos acertos quanto antes](#perguntar-sem-dizer-qual-skill-experimental).
 - **Mais regras comparadas por código**: garantias, "a cada 60 dias", "menores de 7 não podem", exceções e horários de funcionamento.
 - **O compilador** aceita textos curtos que antes recusava.
 - **O plugin do Claude Code** acha os dois trechos quando a pergunta precisa de dois.
@@ -117,7 +118,7 @@ Dizendo a skill, os textos curtos não melhoraram de forma mensurável (+1 pergu
 
 ### Perguntar sem dizer qual skill (experimental)
 
-Se você não disser qual skill quer, o programa lê as 4 mais próximas e responde com a que tem a resposta. Se várias tiverem, cada uma dá a sua, com o nome na frente.
+Se você não disser qual skill quer, o programa primeiro decide se a pergunta é sobre algum dos seus textos. Se for, lê os 4 mais próximos e responde com o que tem a resposta. Se vários tiverem, cada um dá a sua, com o nome na frente.
 
 ```console
 > python -m nskills ask barbearia.nskill petshop.nskill -q "Quanto tempo leva?"
@@ -125,16 +126,20 @@ petshop: O serviço leva cerca de duas horas.
 barbearia: Meia hora.
 ```
 
-Medido com 10 skills instaladas, 150 perguntas sobre elas e 200 perguntas do dia a dia digitadas por pessoas de verdade:
+Medido com 10 skills novas instaladas, 150 perguntas sobre elas e 200 perguntas do dia a dia digitadas por pessoas de verdade:
 
-| | agora | antes desta mudança |
+| | agora | jeito antigo de escolher |
 |---|---|---|
-| perguntas do dia a dia que ativaram uma skill (meta: no máximo 5) | **4 de 200** | 23 de 200 |
-| o texto tem a resposta: acertos | 97 de 110 | 98 de 110 |
-| o texto não tem a resposta: uma skill avisa | **25 de 40** | 33 de 40 |
-| todas as 150 perguntas | 81,3% | 87,3% |
+| perguntas do dia a dia que ativaram uma skill (meta: no máximo 5) | **2 de 200** | 20 de 200 |
+| o texto tem a resposta: acertos | 95 de 110 | 95 de 110 |
+| o texto não tem a resposta: uma skill avisa | 37 de 40 | 36 de 40 |
+| todas as 150 perguntas | 88,0% | 87,3% |
 
-**Uma meta cumprida, duas não.** As perguntas do dia a dia agora ficam em paz. Mas uma pergunta como "Vocês pintam paredes?" não mostra que é para a marcenaria. Se o texto não fala disso, o modelo comum costuma responder de memória. O programa marca essa resposta com `NOT FROM YOUR TEXTS` (não veio dos seus textos); o aviso sai pela saída de erros, então um script que lê só a resposta não o vê. No total, fica 10 pontos abaixo de dizer a skill (meta: no máximo 3) e 6 abaixo do jeito antigo de escolher.
+Dizendo a skill, as mesmas perguntas tiveram 90,7%, então escolher sozinho custa 2,7 pontos (meta: no máximo 3). **As cinco metas desta prova foram cumpridas, algumas por pouco.** O ganho está nas perguntas do dia a dia; em acertos, é empate com o jeito antigo.
+
+- **Perguntas de outras pessoas:** 104 primeiras mensagens a dois órgãos públicos (Doc2Dial, em inglês) chegaram todas a uma skill, 98 delas ao documento certo. Com esses textos instalados, 1,5 e 3% das perguntas do dia a dia ativaram uma skill.
+- **Ainda erra quando a pergunta esconde o assunto.** "O que preciso levar?" era para o curso de costura e foi para o cineclube.
+- Quando o modelo comum responde, o programa marca a resposta com `NOT FROM YOUR TEXTS` (não veio dos seus textos). O aviso sai pela saída de erros, então um script que lê só a resposta não o vê.
 
 Use `--skill NOME` sempre que souber qual quer. Com `--only-skills`, o programa diz que nenhuma skill serve, em vez de responder de memória.
 
@@ -236,6 +241,7 @@ Copyright (c) 2026 goldssh. O código, os gráficos e a documentação usam a **
 O código é aberto para uso não comercial. O texto completo em [LICENSE](LICENSE) é o que vale. As partes abaixo têm licença própria:
 
 - `nskills/detector/` é derivado do Qwen2.5-3B-Instruct e segue a **Qwen Research License**, só para uso não comercial. O texto está em `nskills/detector/LICENSE`.
+- `nskills/about.json` foi ajustado sobre os estados internos do Qwen2.5-3B-Instruct e segue a mesma **Qwen Research License**.
 - Os conjuntos `squad2.json` e `agent-*.json` em `benchmark/` têm texto e perguntas do SQuAD 2.0 e do HotpotQA, ambos sob **CC BY-SA 4.0**, recortados e reorganizados. O mesmo vale para `articles40.json` e os resultados feitos com ele.
 - O detector foi treinado com o **SQuAD 2.0** (CC BY-SA 4.0) e com 250 manuais, skills e arquivos de texto de programas da máquina do autor. Cerca de quatro em cada cinco são MIT ou Apache 2.0. **Os outros não têm licença que encontrássemos, ou têm uma copyleft, ou reservam todos os direitos.** Esses textos não são distribuídos aqui, e se eles obrigam os pesos a algo é uma questão jurídica em aberto.
 - Os modelos baixados seguem as próprias licenças: Qwen Research License (Qwen2.5-3B) e MIT (multilingual-e5-small).

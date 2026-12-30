@@ -10,7 +10,8 @@ Conferido em 29 de dezembro de 2026 nas fontes ligadas aqui. Isto não é orient
 | `nskills/detector/` | pesos treinados sobre o Qwen2.5-3B-Instruct; exemplos do SQuAD 2.0 e de 250 documentos (abaixo) | [Qwen Research License](../nskills/detector/LICENSE) | só uso não comercial, seja qual for a licença do resto |
 | `nskills/probe.json` | um vetor para o Qwen2.5-1.5B (Apache 2.0) e outro para o Qwen2.5-3B (Qwen Research License) | a do modelo | o vetor do 3B é não comercial |
 | `nskills/asked.json` | 384 números, ajustados com perguntas próprias, [RepLiQA](https://huggingface.co/datasets/ServiceNow/repliqa) (CC BY 4.0) e [OpenAssistant oasst1](https://huggingface.co/datasets/OpenAssistant/oasst1) (Apache 2.0) | a do código | o crédito é dado aqui |
-| textos de terceiros em `benchmark/` | SQuAD 2.0, HotpotQA | CC BY-SA 4.0 | veja [benchmark/NOTICE.md](../benchmark/NOTICE.md) |
+| `nskills/about.json` | 2.048 números, ajustados sobre estados internos do Qwen2.5-3B-Instruct, com perguntas próprias, [RepLiQA](https://huggingface.co/datasets/ServiceNow/repliqa) (CC BY 4.0), [Doc2Dial](https://doc2dial.github.io/) (IBM Research, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)) e [OpenAssistant oasst1](https://huggingface.co/datasets/OpenAssistant/oasst1) (Apache 2.0) | [Qwen Research License](../nskills/detector/LICENSE) | só uso não comercial; o crédito é dado aqui |
+| textos de terceiros em `benchmark/` | SQuAD 2.0, HotpotQA, RepLiQA, QASPER, OpenAssistant, Dolly, Aya, Doc2Dial | a licença de cada fonte | veja [benchmark/NOTICE.md](../benchmark/NOTICE.md) |
 | Qwen2.5-3B, multilingual-e5-small | baixados por você, fora deste repositório | [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE), [MIT](https://huggingface.co/intfloat/multilingual-e5-small) | – |
 
 Built with Qwen.

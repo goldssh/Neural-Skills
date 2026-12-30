@@ -13,7 +13,7 @@
 | SmolLM2-1.7B-Instruct | the same | opens |
 | other chat models with a template | the same | not tried |
 | Claude Haiku, Sonnet and Opus 5.5 | the plugin or skill folder from `export`, in Claude Code | measured, English texts |
-| GPT, Gemini and others | the folder from `export` without `--hook` is an ordinary Agent Skill (`SKILL.md` and a Python script) | not tried |
+| GPT, Gemini and others | the folder from `export` without `--hook` is an ordinary Agent Skill (`SKILL.md` and a Python script). [Codex](https://developers.openai.com/codex/skills) and [Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md) both look for it in `.agents/skills/NAME/` of your project | not tried |
 
 The plugin with `--hook` uses hooks of Claude Code and is for Claude Code only. No weights go to a closed model: it receives chosen passages of the text and rules for using them.
 

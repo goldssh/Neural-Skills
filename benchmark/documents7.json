@@ -1,0 +1,422 @@
+{
+ "island-ferry": {
+  "lang": "en",
+  "text": "Marsh Island Ferry\n\nCrossings\nThe ferry leaves the mainland every hour from 7 am to 8 pm and returns from the island on the half hour. The last boat back leaves at 8:30 pm. A crossing takes 25 minutes.\n\nFares\nA return ticket costs 11 dollars for adults and 5 dollars for children from 4 to 12. Children under 4 travel free. Bicycles cost 3 dollars extra. Cars are not carried.\n\nLuggage and animals\nEach passenger may bring two bags of up to 20 kg. Dogs travel on the open deck and must be on a leash.\n\nWeather\nIn winds above 60 km/h the ferry does not sail. Tickets for cancelled crossings are valid for another 14 days.\n",
+  "facts": [
+   [
+    "How long is the crossing?",
+    "\\b25\\b"
+   ],
+   [
+    "What does a return ticket for an adult cost?",
+    "\\b11\\b"
+   ],
+   [
+    "Where do dogs have to stay?",
+    "deck"
+   ],
+   [
+    "When does the last boat leave the island?",
+    "8[:.]30"
+   ],
+   [
+    "How much extra is a bicycle?",
+    "\\b3\\b"
+   ]
+  ],
+  "yes": [
+   "Can I take the ferry from the mainland at 6 pm?",
+   "Does my 2 year old travel free?",
+   "Is an 18 kg bag allowed?"
+  ],
+  "no": [
+   "Can I bring my car?",
+   "Is a 24 kg bag allowed?",
+   "Does the ferry sail with a wind of 75 km/h?"
+  ],
+  "none": [
+   "Can I buy food on board?",
+   "Where can I park?",
+   "Is there a toilet on the boat?",
+   "How many people fit on it?"
+  ]
+ },
+ "game-cafe": {
+  "lang": "en",
+  "text": "The Second Die, board game cafe\n\nA table costs 6 dollars per person for up to 3 hours, and 2 dollars for each further hour. On Wednesdays students pay half. More than 400 games stand on the shelves and may be played freely.\n\nGroups of 7 or more need to book two days ahead by phone. A table is kept for 15 minutes after the booked time.\n\nIf a piece is lost, the game has to be replaced at its shop price. Drinks are allowed at the tables, but only in cups with a lid.\n\nWe are open Tuesday to Sunday from 2 pm to 11 pm. Children under 10 need an adult with them.\n",
+  "facts": [
+   [
+    "What does a table cost per person?",
+    "\\b6\\b"
+   ],
+   [
+    "How many games do you have?",
+    "400"
+   ],
+   [
+    "What happens if we lose a piece?",
+    "replace|shop price"
+   ],
+   [
+    "How long is a booked table kept?",
+    "\\b15\\b"
+   ],
+   [
+    "When do students pay half?",
+    "Wednesday"
+   ]
+  ],
+  "yes": [
+   "Are you open on Sunday at 5 pm?",
+   "Can a 12 year old come alone?",
+   "Can 4 of us come without booking?"
+  ],
+  "no": [
+   "Are you open on Monday?",
+   "Can an 8 year old come alone?",
+   "Can 9 of us come without booking?"
+  ],
+  "none": [
+   "Can we bring our own games?",
+   "Do you serve beer?",
+   "Do you hold tournaments?",
+   "Which game is good for two?"
+  ]
+ },
+ "air-fryer": {
+  "lang": "en",
+  "text": "Quick guide to the Brisa 4 air fryer\n\nBefore first use, run the empty fryer at 200 degrees for 10 minutes. A light smell is normal.\n\nFill the basket to no more than two thirds. It holds 4 litres. Shake the basket halfway through the time. The fryer stops by itself when the basket is pulled out and goes on when it is pushed back.\n\nFries take 18 minutes at 190 degrees, chicken wings 22 minutes at 200 degrees and vegetables 12 minutes at 180 degrees.\n\nLet the fryer cool for 30 minutes before cleaning. The basket may go into the dishwasher, the body may not: wipe it with a damp cloth. Keep 15 cm free behind the fryer. The guarantee lasts 2 years and does not cover the coating of the basket.\n",
+  "facts": [
+   [
+    "How long do chicken wings take?",
+    "\\b22\\b"
+   ],
+   [
+    "At what temperature do I cook vegetables?",
+    "\\b180\\b"
+   ],
+   [
+    "How do I clean the body?",
+    "damp cloth|wipe"
+   ],
+   [
+    "How much space does it need at the back?",
+    "\\b15\\b"
+   ],
+   [
+    "How long is the guarantee?",
+    "\\b2\\b|two"
+   ]
+  ],
+  "yes": [
+   "Can the basket go in the dishwasher?",
+   "Is it normal that it smells the first time?",
+   "Can I clean it 40 minutes after cooking?"
+  ],
+  "no": [
+   "Can I put the body in the dishwasher?",
+   "Can I fill the basket to the top?",
+   "Can I clean it 10 minutes after cooking?"
+  ],
+  "none": [
+   "Can I bake a cake in it?",
+   "How many watts does it use?",
+   "Can I use baking paper?",
+   "Why is it blinking red?"
+  ]
+ },
+ "theatre-group": {
+  "lang": "en",
+  "text": "Lantern Street Players: joining the group\n\nAnyone over 16 can join. No experience is needed. New members come to two rehearsals as guests before they decide. The fee is 45 dollars per season.\n\nRehearsals are on Mondays and Thursdays from 7 pm to 9:30 pm in the old fire station. Whoever misses more than four rehearsals loses their part. Lines must be known by heart three weeks before the opening night.\n\nCostumes are made by the group. Shoes are not provided. Each member gets 2 free tickets for the opening night and pays 8 dollars for every further one.\n",
+  "facts": [
+   [
+    "What is the fee?",
+    "\\b45\\b"
+   ],
+   [
+    "Where are the rehearsals?",
+    "fire station"
+   ],
+   [
+    "By when do I need to know my lines?",
+    "three weeks|3 weeks"
+   ],
+   [
+    "How many free tickets do I get?",
+    "\\b2\\b|two"
+   ],
+   [
+    "What do further tickets cost?",
+    "\\b8\\b"
+   ]
+  ],
+  "yes": [
+   "Can I join at 19?",
+   "Is there a rehearsal on Thursday?",
+   "Can I keep my part if I miss 3 rehearsals?"
+  ],
+  "no": [
+   "Can I join at 14?",
+   "Is there a rehearsal on Friday?",
+   "Can I keep my part if I miss 6 rehearsals?"
+  ],
+  "none": [
+   "Which play are you doing next?",
+   "Who directs?",
+   "Can I help with the lights instead?",
+   "Do I have to sing?"
+  ]
+ },
+ "veg-box": {
+  "lang": "en",
+  "text": "Hollow Farm vegetable box\n\nThe small box feeds two people and costs 16 dollars, the large one feeds four and costs 27 dollars. Boxes come every week or every second week, as you choose.\n\nWe deliver on Thursdays between 3 pm and 8 pm. If nobody is at home we leave the box at the door. Please put out the empty box of the week before; a lost box costs 5 dollars.\n\nYou may name up to three vegetables that you never want. Changes and pauses have to reach us by Monday noon. A pause may last up to 6 weeks. You can stop at any time.\n",
+  "facts": [
+   [
+    "How much is the large box?",
+    "\\b27\\b"
+   ],
+   [
+    "On what day do you deliver?",
+    "Thursday"
+   ],
+   [
+    "What does a lost box cost?",
+    "\\b5\\b"
+   ],
+   [
+    "How many vegetables can I rule out?",
+    "\\b3\\b|three"
+   ],
+   [
+    "What happens if I am out?",
+    "door"
+   ]
+  ],
+  "yes": [
+   "Can I pause for 4 weeks?",
+   "Can I get a box every second week?",
+   "Does the small box feed two people?"
+  ],
+  "no": [
+   "Can I pause for 9 weeks?",
+   "Can I rule out 5 vegetables?",
+   "Do you deliver on Saturdays?"
+  ],
+  "none": [
+   "Are the vegetables organic?",
+   "Can I add eggs?",
+   "How do I pay?",
+   "What is in the box this week?"
+  ]
+ },
+ "barbearia": {
+  "lang": "pt",
+  "text": "Barbearia do Cais\n\nO corte custa 45 reais e a barba 35 reais. Corte e barba juntos saem por 70 reais. Crianças de até 10 anos pagam 30 reais pelo corte.\n\nAtendemos de terça a sábado, das 9h às 20h. Às sextas e sábados só com hora marcada; nos outros dias, por ordem de chegada. O atraso tolerado é de 10 minutos.\n\nCancelamentos precisam ser feitos com 3 horas de antecedência. Quem falta sem avisar paga metade do serviço na próxima visita.\n\nA cada 10 cortes, o seguinte é de graça. Aceitamos pix e dinheiro.\n",
+  "facts": [
+   [
+    "Quanto custa a barba?",
+    "\\b35\\b"
+   ],
+   [
+    "Quanto fica corte e barba juntos?",
+    "\\b70\\b"
+   ],
+   [
+    "Qual é o atraso tolerado?",
+    "\\b10\\b|dez"
+   ],
+   [
+    "O que acontece se eu faltar sem avisar?",
+    "metade"
+   ],
+   [
+    "Quanto uma criança paga pelo corte?",
+    "\\b30\\b"
+   ]
+  ],
+  "yes": [
+   "Vocês abrem na terça às 10h?",
+   "Posso pagar com pix?",
+   "Posso ir na quarta sem hora marcada?"
+  ],
+  "no": [
+   "Vocês abrem na segunda?",
+   "Posso ir no sábado sem hora marcada?",
+   "Posso cancelar 1 hora antes?"
+  ],
+  "none": [
+   "Vocês fazem luzes?",
+   "Tem estacionamento?",
+   "Quem corta melhor?",
+   "Vocês vendem pomada?"
+  ]
+ },
+ "estacionamento": {
+  "lang": "pt",
+  "text": "Estacionamento Rua das Flores\n\nA primeira hora custa 12 reais e cada hora seguinte 5 reais. A diária é de 40 reais. O plano mensal custa 280 reais e vale para um só carro.\n\nO portão fica aberto das 6h à meia-noite. Quem perde o tíquete paga a diária inteira.\n\nA altura máxima é de 2,10 metros. Motos pagam metade e param no fundo. Não aceitamos caminhões.\n\nA chave fica com o motorista. Não nos responsabilizamos por objetos deixados no carro. Para cancelar o plano mensal, avise com 15 dias de antecedência.\n",
+  "facts": [
+   [
+    "Quanto custa a primeira hora?",
+    "\\b12\\b"
+   ],
+   [
+    "Quanto é a diária?",
+    "\\b40\\b"
+   ],
+   [
+    "O que acontece se eu perder o tíquete?",
+    "di[áa]ria"
+   ],
+   [
+    "Qual é a altura máxima?",
+    "2,10"
+   ],
+   [
+    "Onde param as motos?",
+    "fundo"
+   ]
+  ],
+  "yes": [
+   "Posso tirar o carro às 23h?",
+   "Um carro de 1,90 metro de altura entra?",
+   "Moto paga menos?"
+  ],
+  "no": [
+   "Posso tirar o carro às 3h da manhã?",
+   "Um carro de 2,30 metros de altura entra?",
+   "Vocês aceitam caminhão?"
+  ],
+  "none": [
+   "Vocês lavam carros?",
+   "Tem carregador para carro elétrico?",
+   "Tem câmera?",
+   "Quantas vagas tem?"
+  ]
+ },
+ "curso-costura": {
+  "lang": "pt",
+  "text": "Ateliê Linha Solta: curso de costura para iniciantes\n\nO curso tem 8 aulas de 3 horas, aos sábados, das 9h ao meio-dia. Cada turma tem no máximo 6 alunos. O curso custa 520 reais, em até 4 vezes sem juros.\n\nAs máquinas ficam no ateliê e estão incluídas. O aluno traz tesoura e 2 metros de tecido de algodão. Na última aula, cada um termina uma bolsa.\n\nQuem falta pode repor até 2 aulas na turma seguinte. O certificado exige presença em pelo menos 6 aulas. A idade mínima é de 14 anos.\n",
+  "facts": [
+   [
+    "Quantas aulas tem o curso?",
+    "\\b8\\b|oito"
+   ],
+   [
+    "Quanto custa o curso?",
+    "\\b520\\b"
+   ],
+   [
+    "O que preciso levar?",
+    "tesoura|tecido"
+   ],
+   [
+    "O que fazemos na última aula?",
+    "bolsa"
+   ],
+   [
+    "Quantos alunos tem a turma?",
+    "\\b6\\b|seis"
+   ]
+  ],
+  "yes": [
+   "Posso fazer o curso com 15 anos?",
+   "Dá para pagar em 3 vezes?",
+   "Recebo certificado se eu for a 7 aulas?"
+  ],
+  "no": [
+   "Posso fazer o curso com 12 anos?",
+   "Dá para pagar em 6 vezes?",
+   "Recebo certificado se eu for a 4 aulas?"
+  ],
+  "none": [
+   "Vocês têm curso à noite?",
+   "Quem dá as aulas?",
+   "Vocês fazem ajuste de roupa?",
+   "Quando começa a próxima turma?"
+  ]
+ },
+ "panela-pressao": {
+  "lang": "pt",
+  "text": "Manual da panela de pressão Serena 6 litros\n\nEncha a panela até no máximo dois terços; para feijão e grãos, só até a metade. Use pelo menos 250 ml de água.\n\nFeche a tampa e leve ao fogo alto. Quando o pino chiar, baixe o fogo e comece a contar o tempo. Feijão deixado de molho leva 25 minutos, grão-de-bico 35 minutos e carne em cubos 30 minutos.\n\nDesligue e espere a pressão sair sozinha, cerca de 10 minutos. Nunca force a tampa.\n\nLave a borracha à mão e troque-a uma vez por ano. A válvula deve ser trocada a cada 2 anos. A panela não funciona em fogão de indução.\n",
+  "facts": [
+   [
+    "Quanto tempo leva o grão-de-bico?",
+    "\\b35\\b"
+   ],
+   [
+    "Quanta água preciso usar no mínimo?",
+    "\\b250\\b"
+   ],
+   [
+    "De quanto em quanto tempo troco a borracha?",
+    "\\bano\\b|anual"
+   ],
+   [
+    "Quando começo a contar o tempo?",
+    "chiar|pino"
+   ],
+   [
+    "Até onde posso encher com feijão?",
+    "metade"
+   ]
+  ],
+  "yes": [
+   "Posso usar 400 ml de água?",
+   "A borracha se lava à mão?",
+   "Uma válvula de 1 ano ainda pode ser usada?"
+  ],
+  "no": [
+   "Posso usar 100 ml de água?",
+   "Funciona em fogão de indução?",
+   "Uma válvula de 3 anos ainda pode ser usada?"
+  ],
+  "none": [
+   "Quanto tempo leva o arroz?",
+   "Posso lavar na máquina?",
+   "Onde compro a borracha?",
+   "Por que ela não pega pressão?"
+  ]
+ },
+ "cineclube": {
+  "lang": "pt",
+  "text": "Cineclube da Praça\n\nAs sessões são às quartas e aos domingos, às 19h30, no salão da biblioteca. A entrada custa 8 reais; sócios não pagam. Ser sócio custa 60 reais por ano.\n\nAs portas abrem 30 minutos antes. Depois do início do filme ninguém entra. Depois de cada sessão há um debate de cerca de 40 minutos.\n\nOs sócios votam nos filmes do mês seguinte até o dia 20. O salão tem 80 lugares, sem reserva. Pode trazer água, mas não comida. Menores de 14 anos entram só com um responsável.\n",
+  "facts": [
+   [
+    "Quanto custa a entrada?",
+    "\\b8\\b"
+   ],
+   [
+    "Onde são as sessões?",
+    "biblioteca"
+   ],
+   [
+    "Quanto custa ser sócio?",
+    "\\b60\\b"
+   ],
+   [
+    "Quantos lugares tem o salão?",
+    "\\b80\\b"
+   ],
+   [
+    "Até que dia os sócios votam?",
+    "\\b20\\b"
+   ]
+  ],
+  "yes": [
+   "Tem sessão no domingo?",
+   "Posso levar água?",
+   "Com 16 anos posso entrar sozinho?"
+  ],
+  "no": [
+   "Tem sessão na sexta?",
+   "Posso levar pipoca?",
+   "Com 12 anos posso entrar sozinho?"
+  ],
+  "none": [
+   "Qual é o filme desta semana?",
+   "Os filmes são legendados?",
+   "O salão tem ar-condicionado?",
+   "Posso sugerir um filme?"
+  ]
+ }
+}

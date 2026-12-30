@@ -5,3 +5,6 @@ Built with Qwen. detector.safetensors holds low-rank weights trained on top of Q
 
 Part of its training examples come from the training file of SQuAD 2.0 (Rajpurkar et al., https://rajpurkar.github.io/SQuAD-explorer/),
 licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Those texts are not distributed here.
+
+../about.json holds a linear reading fitted on the inner states of the same model and revision. It is a derived work under the same agreement, for non-commercial use only.
+Its fitting questions come from this project, RepLiQA (ServiceNow, CC BY 4.0), Doc2Dial (IBM Research, CC BY 3.0) and OpenAssistant oasst1 (Apache 2.0). Those texts are not distributed with it.
