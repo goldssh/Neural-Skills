@@ -23,6 +23,18 @@ def test_a_rule_is_compared_with_the_value_it_is_about(q, rule, want, lang):
     assert limits.compare(q, rule, lang)[1] is want
 
 
+HOURS = {"pt": "Atendemos de segunda a sexta das 8h às 19h e aos sábados das 8h às 13h.", "en": "We are open Monday to Friday from 8 am to 7 pm and on Saturdays from 9 am to 1 pm.", "short": "Open Tuesday to Friday, 8 am to 7 pm, Saturday 9 am to 1 pm."}
+
+
+@pytest.mark.parametrize("q, rule, want", [
+    ("Vocês atendem no sábado às 10h?", "pt", True), ("Vocês atendem no sábado às 15h?", "pt", False), ("Vocês atendem na terça às 18h?", "pt", True), ("Vocês atendem no domingo às 10h?", "pt", False),
+    ("Are you open on Saturday at 10 am?", "en", True), ("Are you open on Tuesday at 3 pm?", "en", True), ("Are you open on Saturday at 3 pm?", "en", False), ("Are you open on Sunday at 10 am?", "en", False),
+    ("Are you open on Saturday at 10 am?", "short", True), ("Are you open on Monday at 10 am?", "short", False),
+    ("Can I come on Thursday at 5 pm?", "Lessons are on Tuesday and Thursday from 4 pm to 8 pm.", True), ("Can I come on Wednesday at 5 pm?", "Lessons are on Tuesday and Thursday from 4 pm to 8 pm.", False)])
+def test_hours_of_other_days_in_the_same_sentence_are_kept_apart(q, rule, want):
+    assert limits.compare(q, HOURS.get(rule, rule), "pt" if rule == "pt" else "en")[1] is want
+
+
 def test_a_second_copy_is_not_a_monday():
     assert limits.day_of("Posso pedir a segunda via em 5 dias?", "pt") is None and limits.day_of("Abre na segunda às 9h?", "pt") == 0 and limits.day_of("Posso ir na quinta-feira?", "pt") == 3
 

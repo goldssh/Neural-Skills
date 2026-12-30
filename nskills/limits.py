@@ -125,11 +125,32 @@ def named_days(t, day, lang):
     return [i for i, d in enumerate(D) if re.search(rf"\b{d}{_NTH}", re.sub(span, " ", t.lower())) and (i == day or i not in shut(t, lang))] + ([5, 6] if re.search(r"weekend|fi(?:m|ns) de semana", t.lower()) else [])
 
 
+def _spans(t, lang):
+    """The days of each "Monday to Friday" in the text."""
+    D = DAYS[lang]
+    return [{(D.index(a) + i) % 7 for i in range((D.index(b) - D.index(a)) % 7 + 1)} for a, b in re.findall(rf"\b({'|'.join(D)})(?:s|-feira)?\s+(?:to|through|a|à|até)\s+({'|'.join(D)})", t.lower())]
+
+
+def _clauses(rule, lang):
+    """The sentences of the rule, cut again where the hours of other days begin: "Monday to Friday from 8 am to 7 pm | and on Saturdays from 9 am to 1 pm"."""
+    out, day = [], rf"(?:(?:and|but|e|mas)\s+)?(?:(?:on|at|from|aos?|às?|nos?|nas?|de|da)\s+)?(?:(?:the|os|as)\s+)?(?:{'|'.join(DAYS[lang])}|weekend|fi(?:m|ns) de semana)[^,;]*\d"
+    for t in re.split(r"(?<=[.!?])\s+", rule):
+        at = 0
+        for m in re.finditer(rf"[,;]?\s+(?={day})", t, re.I):
+            if re.search(r"\d", t[at:m.start()]):  # not yet in "on Tuesday | and Thursday from 4 pm": the first part has no hours of its own
+                out.append(t[at:m.start()])
+                at = m.end()
+        out.append(t[at:])
+    return out
+
+
 def own_day(q, rule, lang):
     """-> (the sentences of the rule for the day asked about, the general ones). "On Thursdays it stays open until 8 pm" comes before the general hours on a Thursday and is left out on any other day."""
-    S, day = re.split(r"(?<=[.!?])\s+", rule), day_of(q, lang)
+    S, day = _clauses(rule, lang), day_of(q, lang)
     if day is None:
         return rule, ""
+    if any(day in d for t in S for d in _spans(t, lang)):  # "Monday to Thursday until 6 pm, Friday to Saturday until 9 pm"
+        S = [t for t in S if not (P := _spans(t, lang)) or any(day in d for d in P)]
     single = lambda t: named_days(t, day, lang)
     own, general = [t for t in S if day in single(t)], [t for t in S if not single(t)]
     return (" ".join(own), " ".join(general)) if own else (" ".join(general), "")
@@ -199,7 +220,7 @@ def compare(q, rule, lang):
         if re.search(r"weekend|weekday|fi(?:m|ns) de semana|dias? úte?i", low):
             closed |= day > 4 and not re.search(r"weekend|fi(?:m|ns) de semana", low)
             out.append(f"{d.capitalize()} is a {'weekend day' if day > 4 else 'weekday'}." if en else f"{d.capitalize()} é {'fim de semana' if day > 4 else 'dia útil'}.")
-    ends, span = _ends(q, own), r"\b(from|between|das|de|entre)\b.*\b(to|and|às|a|e|until|até)\b"
+    ends, span = _ends(q, own), r"\b(from|between|das|de|entre)\b.*\b(to|and|às|a|e|until|até)\b|\d\s*(?:[ap]\.?m\.?|h\d*)?\s*(?:to|until|às|a|até|-|–)\s*\d"
     if kind == "clock" and len(ends) == 1 and re.search(r"\b(until|closes?|até|fecha(?:mos|m)?)\b", low) and (start := _ends(q, general)):
         ends = [start[0], ends[0]]  # that day only closes at another hour
         low = general.lower()
