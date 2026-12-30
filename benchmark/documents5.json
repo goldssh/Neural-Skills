@@ -1,0 +1,422 @@
+{
+"escape-room": {
+"lang": "en",
+"text": "Locked Attic Escape Room\n\nBooking\nTeams have 2 to 6 players. A game costs 24 dollars per player on weekdays and 29 dollars on weekends. Book on our website and pay at the door.\n\nThe game\nYou have 60 minutes to get out. Each team may ask for 3 hints; a fourth one adds 5 minutes to your time. Phones stay in the lockers.\n\nAge\nPlayers must be at least 10 years old. Anyone younger than 14 needs an adult in the room.\n\nChanges\nYou can change the date for free until 48 hours before the game. Teams that arrive more than 15 minutes late lose their slot.",
+"facts": [
+[
+"How long do we have to get out?",
+"(?<!\\w)(?:60|one\\ hour)(?!\\w)"
+],
+[
+"What does a player pay on a Saturday?",
+"(?<!\\w)(?:29)(?!\\w)"
+],
+[
+"Where do the phones stay?",
+"(?<!\\w)(?:lockers|locker)(?!\\w)"
+],
+[
+"What happens if we ask for a fourth hint?",
+"(?<!\\w)(?:5\\ minutes|five\\ minutes)(?!\\w)"
+],
+[
+"Where do I book?",
+"(?<!\\w)(?:website)(?!\\w)"
+]
+],
+"yes": [
+"Can a team of 5 play?",
+"Can a 12 year old play?",
+"Can I change the date for free 3 days before the game?"
+],
+"no": [
+"Can a team of 8 play?",
+"Can an 8 year old play?",
+"We are 25 minutes late, do we keep our slot?"
+],
+"none": [
+"Is the room wheelchair accessible?",
+"What is the story of the game?",
+"How many teams get out in time?",
+"Do you sell gift cards?"
+]
+},
+"coworking": {
+"lang": "en",
+"text": "Harbor Desk Coworking\n\nPlans\nA day pass costs 19 dollars. The monthly plan costs 210 dollars and includes 8 hours of meeting room. Extra meeting room time costs 12 dollars per hour.\n\nAccess\nDay pass holders can come in from 8 am to 6 pm. Monthly members have a key card and can enter at any time, also on Sundays.\n\nHouse rules\nCalls are taken in the phone booths, for no longer than 30 minutes each. Dogs under 15 kg are welcome on Fridays. Printing is free up to 50 pages a month.\n\nLeaving\nThe monthly plan can be cancelled with 14 days of notice.",
+"facts": [
+[
+"What does a day pass cost?",
+"(?<!\\w)(?:19)(?!\\w)"
+],
+[
+"How many hours of meeting room does the monthly plan include?",
+"(?<!\\w)(?:8|eight)(?!\\w)"
+],
+[
+"Where should I take a call?",
+"(?<!\\w)(?:phone\\ booth|phone\\ booths)(?!\\w)"
+],
+[
+"On which day are dogs welcome?",
+"(?<!\\w)(?:friday|fridays)(?!\\w)"
+],
+[
+"How much notice do I give to cancel the plan?",
+"(?<!\\w)(?:14)(?!\\w)"
+]
+],
+"yes": [
+"I have a day pass, can I come in at 9 am?",
+"Can I print 30 pages this month for free?",
+"Can I bring a dog that weighs 9 kg on Friday?"
+],
+"no": [
+"I have a day pass, can I stay until 8 pm?",
+"Are 80 printed pages a month free?",
+"Can I talk in a phone booth for 50 minutes?"
+],
+"none": [
+"Is there a kitchen?",
+"How fast is the internet?",
+"Do you have a shower?",
+"Can I use the address for my company?"
+]
+},
+"bee-keeping": {
+"lang": "en",
+"text": "Starting with Bees\n\nThe hive\nPut the hive in a dry spot that gets morning sun, with the entrance facing south-east. Leave at least 3 meters between the hive and a path.\n\nInspection\nOpen the hive every 10 days from April to July. Only open it when the air is warmer than 14 degrees and there is no rain. An inspection should not last longer than 20 minutes.\n\nFeeding\nIn autumn a colony needs 15 kg of stores for the winter. Feed sugar syrup made of 3 parts sugar and 2 parts water. Stop feeding when the frost comes.\n\nHoney\nHarvest when 80 percent of the cells are capped. In the first year, leave all the honey to the bees.",
+"facts": [
+[
+"Which direction should the entrance face?",
+"(?<!\\w)(?:south\\-east|southeast|south\\ east)(?!\\w)"
+],
+[
+"How much food does a colony need for the winter?",
+"(?<!\\w)(?:15\\ kg|15)(?!\\w)"
+],
+[
+"What is the syrup made of?",
+"(?<!\\w)(?:sugar|3\\ parts\\ sugar)(?!\\w)"
+],
+[
+"Who gets the honey in the first year?",
+"(?<!\\w)(?:bees|the\\ bees)(?!\\w)"
+],
+[
+"How often do I open the hive in May?",
+"(?<!\\w)(?:10\\ days|ten\\ days)(?!\\w)"
+]
+],
+"yes": [
+"Is 5 meters between the hive and a path enough?",
+"Can I open the hive at 18 degrees without rain?",
+"Can I harvest when 90 percent of the cells are capped?"
+],
+"no": [
+"Is 1 meter between the hive and a path enough?",
+"Can I open the hive when it is 9 degrees?",
+"Is an inspection of 45 minutes fine?"
+],
+"none": [
+"What does a hive cost?",
+"How do I treat a sting?",
+"How many bees live in a colony?",
+"Do I need a licence to keep bees?"
+]
+},
+"parcel-locker": {
+"lang": "en",
+"text": "Parcel Lockers: How They Work\n\nCollecting\nWe send you a code by text message. Type it on the screen and the door opens. Parcels wait 4 days in the locker and then go back to the sender.\n\nSending\nThe largest box takes parcels of up to 60 cm. The weight limit is 20 kg. Print the label at home or scan the code on your phone.\n\nPrices\nA small parcel costs 4 dollars and a large one costs 9 dollars. Insurance covers up to 100 dollars; for more than that, buy the extra cover for 3 dollars.\n\nProblems\nIf the door does not open, call the number on the locker. Claims must reach us within 30 days of the shipping date.",
+"facts": [
+[
+"How do I get the code?",
+"(?<!\\w)(?:text\\ message|text|sms)(?!\\w)"
+],
+[
+"What happens to a parcel that nobody collects?",
+"(?<!\\w)(?:back\\ to\\ the\\ sender|sender)(?!\\w)"
+],
+[
+"How much is a large parcel?",
+"(?<!\\w)(?:9|nine)(?!\\w)"
+],
+[
+"What does the extra cover cost?",
+"(?<!\\w)(?:3|three)(?!\\w)"
+],
+[
+"What do I do if the door stays shut?",
+"(?<!\\w)(?:call)(?!\\w)"
+]
+],
+"yes": [
+"Can I send a parcel that weighs 12 kg?",
+"Can I still collect my parcel after 3 days?",
+"Can I make a claim 20 days after shipping?"
+],
+"no": [
+"Can I send a parcel that weighs 26 kg?",
+"Can I send a box of 85 cm?",
+"Can I make a claim 45 days after shipping?"
+],
+"none": [
+"Can I send a parcel abroad?",
+"Where is the nearest locker?",
+"May I send batteries?",
+"Can someone else collect my parcel?"
+]
+},
+"night-train": {
+"lang": "en",
+"text": "Night Train Guide\n\nBeds\nA bed in a shared cabin costs 49 euros, a private cabin costs 139 euros. Breakfast is included in both.\n\nBoarding\nBoarding starts 40 minutes before departure. The doors close 5 minutes before departure. The train leaves at 9:20 pm and arrives at 7:45 am.\n\nLuggage\nEach traveler can take 2 suitcases of up to 25 kg each. Bicycles need a reservation and cost 10 euros.\n\nChildren\nChildren under 6 travel free if they share a bed with an adult. Travelers under 16 may not travel alone.\n\nRefunds\nWe refund 80 percent if you cancel at least 7 days before departure.",
+"facts": [
+[
+"What does a private cabin cost?",
+"(?<!\\w)(?:139)(?!\\w)"
+],
+[
+"When does the train arrive?",
+"(?<!\\w)(?:7:45)(?!\\w)"
+],
+[
+"What do I pay for a bicycle?",
+"(?<!\\w)(?:10)(?!\\w)"
+],
+[
+"What is included in the price of a bed?",
+"(?<!\\w)(?:breakfast)(?!\\w)"
+],
+[
+"How much of the price do I get back if I cancel in time?",
+"(?<!\\w)(?:80)(?!\\w)"
+]
+],
+"yes": [
+"Can a 17 year old travel alone?",
+"Can I bring a suitcase that weighs 20 kg?",
+"Do I get a refund if I cancel 10 days before departure?"
+],
+"no": [
+"Can a 13 year old travel alone?",
+"Can I bring 4 suitcases?",
+"Can I board 2 minutes before departure?"
+],
+"none": [
+"Is there wifi on the train?",
+"Can I bring my cat?",
+"Do the cabins have a shower?",
+"Which cities does the train stop in?"
+]
+},
+"compost-program": {
+"lang": "en",
+"text": "City Compost Program\n\nWhat goes in\nPut fruit, vegetables, coffee grounds and eggshells in the green bin. Meat, oil and plastic bags do not belong there.\n\nCollection\nWe empty the green bin every Wednesday. Put it on the street after 6 pm on Tuesday. Bins heavier than 40 kg are not collected.\n\nGetting compost\nResidents get up to 3 free bags of compost a year. Every additional bag costs 5 dollars. Pick them up at the depot on Mill Road.\n\nNew bins\nA broken bin is replaced free of charge within 10 working days. A second bin costs 35 dollars.",
+"facts": [
+[
+"When is the green bin emptied?",
+"(?<!\\w)(?:wednesday)(?!\\w)"
+],
+[
+"Where do I pick up compost?",
+"(?<!\\w)(?:mill\\ road|depot)(?!\\w)"
+],
+[
+"What does a second bin cost?",
+"(?<!\\w)(?:35)(?!\\w)"
+],
+[
+"On which day do I put the green bin on the street?",
+"(?<!\\w)(?:tuesday)(?!\\w)"
+],
+[
+"How much is an additional bag of compost?",
+"(?<!\\w)(?:5|five)(?!\\w)"
+]
+],
+"yes": [
+"Can I get 2 free bags of compost this year?",
+"Will you collect a bin of 30 kg?",
+"Can I put the bin on the street at 8 pm on Tuesday?"
+],
+"no": [
+"Are 6 bags of compost a year free?",
+"Will you collect a bin of 55 kg?",
+"Can I put the bin on the street at 2 pm on Tuesday?"
+],
+"none": [
+"Can I compost dog waste?",
+"What size is the green bin?",
+"Who pays for the program?",
+"Do you collect old furniture?"
+]
+},
+"academia": {
+"lang": "pt",
+"text": "Academia Corpo Ativo\n\nPlanos\nO plano mensal custa 119 reais e o anual custa 89 reais por mês. A matrícula custa 40 reais e é grátis no plano anual.\n\nHorários\nAbrimos de segunda a sexta das 6h às 23h, no sábado das 8h às 16h. No domingo não abrimos.\n\nRegras\nLeve uma toalha. Quem tem menos de 16 anos só treina com autorização dos pais. A idade mínima é 13 anos. Cada pessoa pode ficar no máximo 30 minutos na esteira quando há fila.\n\nTrancar o plano\nO plano anual pode ser trancado por até 60 dias por ano. Para cancelar, avise com 30 dias de antecedência.",
+"facts": [
+[
+"Quanto custa o plano mensal?",
+"(?<!\\w)(?:119)(?!\\w)"
+],
+[
+"O que preciso levar?",
+"(?<!\\w)(?:toalha)(?!\\w)"
+],
+[
+"Quanto é a matrícula no plano anual?",
+"(?<!\\w)(?:grátis|gratuita|nada)(?!\\w)"
+],
+[
+"Que horas fecha no sábado?",
+"(?<!\\w)(?:16h|16|16:00)(?!\\w)"
+],
+[
+"Quem precisa de autorização dos pais?",
+"(?<!\\w)(?:16)(?!\\w)"
+]
+],
+"yes": [
+"Um adolescente de 14 anos pode treinar?",
+"Posso trancar o plano anual por 45 dias?",
+"A academia está aberta na quarta às 22h?"
+],
+"no": [
+"Uma criança de 11 anos pode treinar?",
+"Posso trancar o plano anual por 90 dias?",
+"A academia está aberta no sábado às 18h?"
+],
+"none": [
+"Tem piscina?",
+"Vocês têm aula de dança?",
+"Tem estacionamento?",
+"Quanto custa um personal trainer?"
+]
+},
+"creche-pet": {
+"lang": "pt",
+"text": "Creche Focinho Feliz\n\nDiária\nA diária custa 65 reais. O pacote com 10 diárias custa 550 reais e vale por 90 dias.\n\nEntrada e saída\nRecebemos os cachorros das 7h às 10h. A saída é até as 19h; depois disso cobramos 20 reais por hora de atraso.\n\nQuem pode ficar\nAceitamos cachorros a partir de 4 meses, com vacina de raiva e V10 em dia. Machos com mais de 1 ano precisam ser castrados. O peso máximo é de 35 kg.\n\nAlimentação\nA ração vem de casa, em potes com o nome do cachorro. Damos remédio com receita, sem custo.",
+"facts": [
+[
+"Quanto custa uma diária?",
+"(?<!\\w)(?:65)(?!\\w)"
+],
+[
+"Quais vacinas o cachorro precisa ter?",
+"(?<!\\w)(?:raiva|v10)(?!\\w)"
+],
+[
+"Quanto é cobrado por hora de atraso?",
+"(?<!\\w)(?:20)(?!\\w)"
+],
+[
+"Quem traz a ração?",
+"(?<!\\w)(?:casa|dono)(?!\\w)"
+],
+[
+"Por quanto tempo vale o pacote de 10 diárias?",
+"(?<!\\w)(?:90)(?!\\w)"
+]
+],
+"yes": [
+"Um cachorro de 6 meses pode ficar?",
+"Um cachorro de 28 kg pode ficar?",
+"Posso usar o pacote depois de 60 dias?"
+],
+"no": [
+"Um filhote de 2 meses pode ficar?",
+"Um cachorro de 44 kg pode ficar?",
+"Posso usar o pacote depois de 120 dias?"
+],
+"none": [
+"Vocês aceitam gatos?",
+"Vocês dão banho?",
+"Os cachorros dormem aí?",
+"Tem câmera para eu ver o cachorro?"
+]
+},
+"passaporte": {
+"lang": "pt",
+"text": "Balcão do Cidadão: Segunda Via da Carteira\n\nComo pedir\nAgende pelo aplicativo e traga certidão de nascimento e uma foto. A taxa é de 52 reais. A primeira via é gratuita.\n\nPrazos\nA carteira fica pronta em 12 dias úteis. No serviço urgente ela sai em 3 dias e a taxa sobe para 110 reais. Documentos não retirados em 6 meses são destruídos.\n\nAtendimento\nAtendemos de segunda a sexta, das 8h30 às 16h30. Chegue 10 minutos antes; com mais de 20 minutos de atraso o horário é cancelado.\n\nQuem retira\nOutra pessoa pode retirar com procuração. Menores de 12 anos devem vir com um responsável.",
+"facts": [
+[
+"Quanto é a taxa da segunda via?",
+"(?<!\\w)(?:52)(?!\\w)"
+],
+[
+"Que documentos eu trago?",
+"(?<!\\w)(?:certidão|certidão\\ de\\ nascimento|foto)(?!\\w)"
+],
+[
+"Em quanto tempo sai no serviço urgente?",
+"(?<!\\w)(?:3\\ dias|três\\ dias|3)(?!\\w)"
+],
+[
+"Quanto custa a primeira via?",
+"(?<!\\w)(?:gratuita|grátis|nada)(?!\\w)"
+],
+[
+"O que outra pessoa precisa para retirar?",
+"(?<!\\w)(?:procuração)(?!\\w)"
+]
+],
+"yes": [
+"Cheguei 15 minutos atrasado, meu horário ainda vale?",
+"Posso retirar a carteira depois de 4 meses?",
+"Vocês atendem na terça às 15h?"
+],
+"no": [
+"Cheguei 35 minutos atrasado, meu horário ainda vale?",
+"Posso retirar a carteira depois de 8 meses?",
+"Vocês atendem na sexta às 17h30?"
+],
+"none": [
+"Qual é o endereço do balcão?",
+"Posso pagar com cartão?",
+"A carteira vale em outros países?",
+"Preciso fazer a foto de óculos?"
+]
+},
+"horta-escola": {
+"lang": "pt",
+"text": "Horta da Escola: Combinados\n\nRega\nRegamos os canteiros duas vezes por dia, antes das 9h e depois das 17h. Cada canteiro recebe 4 litros de água.\n\nPlantio\nA alface fica pronta em 45 dias e a cenoura em 90 dias. Deixe 25 cm entre um pé de alface e outro. O adubo é composto feito na própria escola.\n\nTurmas\nCada turma cuida de 2 canteiros. Podem entrar no máximo 12 alunos por vez, sempre com a professora. O uso de luvas é obrigatório.\n\nColheita\nA colheita é na sexta-feira. Metade vai para a cozinha da escola e metade para as famílias.",
+"facts": [
+[
+"Quanta água cada canteiro recebe?",
+"(?<!\\w)(?:4|quatro)(?!\\w)"
+],
+[
+"Em quanto tempo a cenoura fica pronta?",
+"(?<!\\w)(?:90)(?!\\w)"
+],
+[
+"Que dia é a colheita?",
+"(?<!\\w)(?:sexta|sexta\\-feira)(?!\\w)"
+],
+[
+"De onde vem o adubo?",
+"(?<!\\w)(?:escola|composto)(?!\\w)"
+],
+[
+"O que é obrigatório usar?",
+"(?<!\\w)(?:luvas)(?!\\w)"
+]
+],
+"yes": [
+"Podem entrar 10 alunos de uma vez?",
+"Posso regar às 18h?",
+"Já posso colher a alface depois de 50 dias?"
+],
+"no": [
+"Podem entrar 20 alunos de uma vez?",
+"Posso regar às 13h?",
+"Já posso colher a cenoura depois de 60 dias?"
+],
+"none": [
+"Plantamos tomate também?",
+"Quem comprou as sementes?",
+"O que fazemos com as pragas?",
+"A horta funciona nas férias?"
+]
+}
+}

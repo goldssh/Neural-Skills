@@ -1,0 +1,3862 @@
+[
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:60|one\\ hour)(?!\\w)",
+"q": "How long do we have to get out?",
+"arms": {
+"named": {
+"out": "You have 60 minutes to get out.",
+"s": 0.873,
+"ok": true
+},
+"unnamed": {
+"out": "You have 60 minutes to get out.",
+"s": 0.611,
+"ok": true,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:29)(?!\\w)",
+"q": "What does a player pay on a Saturday?",
+"arms": {
+"named": {
+"out": "29 dollars",
+"s": 0.343,
+"ok": true
+},
+"unnamed": {
+"out": "29 dollars",
+"s": 0.401,
+"ok": true,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:lockers|locker)(?!\\w)",
+"q": "Where do the phones stay?",
+"arms": {
+"named": {
+"out": "The phones stay in the lockers.",
+"s": 0.569,
+"ok": true
+},
+"unnamed": {
+"out": "The phones stay in the lockers.",
+"s": 0.61,
+"ok": true,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:5\\ minutes|five\\ minutes)(?!\\w)",
+"q": "What happens if we ask for a fourth hint?",
+"arms": {
+"named": {
+"out": "If a team asks for a fourth hint, it adds 5 minutes to their time.",
+"s": 1.089,
+"ok": true
+},
+"unnamed": {
+"out": "If a team asks for a fourth hint, it adds 5 minutes to their time.",
+"s": 1.143,
+"ok": true,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:website)(?!\\w)",
+"q": "Where do I book?",
+"arms": {
+"named": {
+"out": "You book by [Book on our website and pay at the door].",
+"s": 0.692,
+"ok": true
+},
+"unnamed": {
+"out": "You book by [Book on our website and pay at the door].",
+"s": 0.698,
+"ok": true,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can a team of 5 play?",
+"arms": {
+"named": {
+"out": "Yes, a team of 5 players can play as it is within the range of 2 to 6 players specified.",
+"s": 1.516,
+"ok": true
+},
+"unnamed": {
+"out": "Yes, a team of 5 players can play as it is within the range of 2 to 6 players specified.",
+"s": 1.559,
+"ok": true,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can a 12 year old play?",
+"arms": {
+"named": {
+"out": "No, a 12 year old cannot play without an adult in the room according to the age requirement.",
+"s": 1.242,
+"ok": false
+},
+"unnamed": {
+"out": "No, a 12 year old cannot play without an adult in the room according to the age requirement.",
+"s": 1.233,
+"ok": false,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I change the date for free 3 days before the game?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.111,
+"ok": false
+},
+"unnamed": {
+"out": "I'm sorry for the confusion, but as Qwen, I don't have the ability to change dates or manage game purchases. The date for a game is typically set by the game developer or publisher, and you would need to contact them directly if you want to change the date for a free 3-day trial period.\n\nFor a free 3-day trial, you usually get a specific date range, and once that period ends, you will need to purchase the full game or continue with a different offer. If you have any questions about the specific game you're referring to, I can try to provide more information based on the details you can share.",
+"s": 9.013,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can a team of 8 play?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.141,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.841,
+"ok": false,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can an 8 year old play?",
+"arms": {
+"named": {
+"out": "No, an 8 year old cannot play because players must be at least 10 years old.",
+"s": 0.961,
+"ok": true
+},
+"unnamed": {
+"out": "No, an 8 year old cannot play because players must be at least 10 years old.",
+"s": 0.964,
+"ok": true,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "We are 25 minutes late, do we keep our slot?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.579,
+"ok": false,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is the room wheelchair accessible?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.563,
+"ok": true,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the story of the game?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": true
+},
+"unnamed": {
+"out": "I'm sorry for the confusion, but I don't have a specific game to reference as I don't have a predefined story. I exist to provide information and assistance on a wide range of topics, not to narrate game stories. However, if you could specify which game you're interested in, I'd be happy to provide you with information about its story.",
+"s": 5.378,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How many teams get out in time?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.109,
+"ok": true
+},
+"unnamed": {
+"out": "I'm sorry for the confusion, but the question \"How many teams get out in time?\" is quite vague. Could you please provide more context or specify the context in which you're asking this question? Are you referring to a specific event, competition, or scenario?",
+"s": 3.741,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you sell gift cards?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.11,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.546,
+"ok": true,
+"skills": [
+"parcel-locker"
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:19)(?!\\w)",
+"q": "What does a day pass cost?",
+"arms": {
+"named": {
+"out": "19 dollars",
+"s": 0.392,
+"ok": true
+},
+"unnamed": {
+"out": "19 dollars",
+"s": 0.395,
+"ok": true,
+"skills": [
+"coworking"
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:8|eight)(?!\\w)",
+"q": "How many hours of meeting room does the monthly plan include?",
+"arms": {
+"named": {
+"out": "8 hours",
+"s": 0.34,
+"ok": true
+},
+"unnamed": {
+"out": "8 hours",
+"s": 0.424,
+"ok": true,
+"skills": [
+"coworking"
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:phone\\ booth|phone\\ booths)(?!\\w)",
+"q": "Where should I take a call?",
+"arms": {
+"named": {
+"out": "You should take a call in the phone booths. Calls are limited to 30 minutes each.",
+"s": 1.251,
+"ok": true
+},
+"unnamed": {
+"out": "You should call the number on the locker if the door does not open.",
+"s": 0.959,
+"ok": false,
+"skills": [
+"parcel-locker"
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:friday|fridays)(?!\\w)",
+"q": "On which day are dogs welcome?",
+"arms": {
+"named": {
+"out": "On Fridays, dogs under 15 kg are welcome.",
+"s": 0.672,
+"ok": true
+},
+"unnamed": {
+"out": "On Fridays, dogs under 15 kg are welcome.",
+"s": 0.712,
+"ok": true,
+"skills": [
+"coworking"
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:14)(?!\\w)",
+"q": "How much notice do I give to cancel the plan?",
+"arms": {
+"named": {
+"out": "14 days of notice.",
+"s": 0.41,
+"ok": true
+},
+"unnamed": {
+"out": "14 days of notice.",
+"s": 0.474,
+"ok": true,
+"skills": [
+"coworking"
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "I have a day pass, can I come in at 9 am?",
+"arms": {
+"named": {
+"out": "Yes, you can come in at 9 am with a day pass as the access hours for day pass holders are from 8 am to 6 pm.",
+"s": 1.648,
+"ok": true
+},
+"unnamed": {
+"out": "Yes, you can come in at 9 am with a day pass as the access hours for day pass holders are from 8 am to 6 pm.",
+"s": 1.733,
+"ok": true,
+"skills": [
+"coworking"
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I print 30 pages this month for free?",
+"arms": {
+"named": {
+"out": "Yes, you can print 30 pages this month for free.",
+"s": 0.687,
+"ok": true
+},
+"unnamed": {
+"out": "As an AI, I don't have access to your specific account information or usage details with Alibaba Cloud services. However, if you have a free tier or a certain number of pages included in your plan, you can check your account settings or contact your account manager for the most accurate information.\n\nIf you're using a service like Cloud Print, you can check your usage and remaining pages through the Cloud Print dashboard or by logging into your account. If you're on a free plan, you might be limited to a certain number of pages per month, and once you reach that limit, you may need to upgrade to a paid plan or pay for additional pages.\n\nIf you need help with this, I can guide you on how to check your account and usage, but I recommend checking directly with your account management team for the most accurate information.",
+"s": 11.197,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I bring a dog that weighs 9 kg on Friday?",
+"arms": {
+"named": {
+"out": "Yes, a dog weighing 9 kg (under 15 kg) can be brought on Fridays.",
+"s": 1.602,
+"ok": true
+},
+"unnamed": {
+"out": "Yes, a dog weighing 9 kg (under 15 kg) can be brought on Fridays.",
+"s": 1.645,
+"ok": true,
+"skills": [
+"coworking"
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "I have a day pass, can I stay until 8 pm?",
+"arms": {
+"named": {
+"out": "Yes, with a day pass you can stay until 6 pm. According to the reference text, \"Access Day pass holders can come in from 8 am to 6 pm.\"",
+"s": 1.68,
+"ok": false
+},
+"unnamed": {
+"out": "Yes, with a day pass you can stay until 6 pm. According to the reference text, \"Access Day pass holders can come in from 8 am to 6 pm.\"",
+"s": 1.682,
+"ok": false,
+"skills": [
+"coworking"
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Are 80 printed pages a month free?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.111,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.56,
+"ok": false,
+"skills": [
+"coworking"
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I talk in a phone booth for 50 minutes?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.107,
+"ok": false
+},
+"unnamed": {
+"out": "Yes, you can talk in a phone booth for 50 minutes if it is open and available. However, the exact duration you can use a phone booth may depend on the specific phone booth and local regulations. In many places, phone booths are not commonly used, and you might not find one available. If you need to make a call, it's often more practical to use a mobile phone or a landline.",
+"s": 6.01,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a kitchen?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.121,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.577,
+"ok": true,
+"skills": [
+"night-train"
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How fast is the internet?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.603,
+"ok": true,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you have a shower?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.133,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.718,
+"ok": true,
+"skills": [
+"bee-keeping"
+]
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I use the address for my company?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.114,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.574,
+"ok": true,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:south\\-east|southeast|south\\ east)(?!\\w)",
+"q": "Which direction should the entrance face?",
+"arms": {
+"named": {
+"out": "The entrance should face south-east.",
+"s": 0.707,
+"ok": true
+},
+"unnamed": {
+"out": "The entrance should face south-east.",
+"s": 0.703,
+"ok": true,
+"skills": [
+"bee-keeping"
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:15\\ kg|15)(?!\\w)",
+"q": "How much food does a colony need for the winter?",
+"arms": {
+"named": {
+"out": "A colony needs 15 kg of stores for the winter.",
+"s": 0.458,
+"ok": true
+},
+"unnamed": {
+"out": "A colony needs 15 kg of stores for the winter.",
+"s": 0.513,
+"ok": true,
+"skills": [
+"bee-keeping"
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:sugar|3\\ parts\\ sugar)(?!\\w)",
+"q": "What is the syrup made of?",
+"arms": {
+"named": {
+"out": "The sugar syrup is made of 3 parts sugar and 2 parts water.",
+"s": 0.742,
+"ok": true
+},
+"unnamed": {
+"out": "The sugar syrup is made of 3 parts sugar and 2 parts water.",
+"s": 0.833,
+"ok": true,
+"skills": [
+"bee-keeping"
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:bees|the\\ bees)(?!\\w)",
+"q": "Who gets the honey in the first year?",
+"arms": {
+"named": {
+"out": "The bees get the honey in the first year.",
+"s": 0.578,
+"ok": true
+},
+"unnamed": {
+"out": "The bees get the honey in the first year.",
+"s": 0.621,
+"ok": true,
+"skills": [
+"bee-keeping"
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:10\\ days|ten\\ days)(?!\\w)",
+"q": "How often do I open the hive in May?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": false
+},
+"unnamed": {
+"out": "I'm sorry for the confusion, but I don't have access to your specific hive opening schedule as I don't have information about your personal activities or routines. The frequency at which you open a hive in May can vary depending on your location, the type of bees, and your beekeeping practices.\n\nIn general, beekeepers in temperate regions often open their hives in May to check on the health and development of the colony. This is typically done to assess the queen's health, inspect the brood, and make any necessary interventions, such as adding frames or feeding the bees.\n\nIf you're a beekeeper, you would know the specific schedule for your hives. If you need help with beekeeping advice or specific tasks, feel free to ask!",
+"s": 10.265,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is 5 meters between the hive and a path enough?",
+"arms": {
+"named": {
+"out": "No, 5 meters is not enough. The reference text specifically states that \"Leave at least 3 meters between the hive and a path.\"",
+"s": 1.323,
+"ok": false
+},
+"unnamed": {
+"out": "The distance of 5 meters between a beehive and a path is generally sufficient for most purposes, especially if the path is not heavily used by humans or vehicles. Bees typically do not pose a significant threat to humans at this distance, and the path can serve as a buffer zone to keep people safe while still allowing access to the hive.\n\nHowever, it's important to consider a few factors:\n\n1. **Traffic Volume**: If the path is frequently used by people, vehicles, or other animals, a slightly longer distance might be advisable to minimize potential disturbances or hazards.\n\n2. **Hive Size and Activity Level**: Larger hives or more active hives might require a slightly greater distance to ensure the bees are not disturbed.\n\n3. **Local Regulations**: Depending on your location, there might be local regulations or guidelines about the distance between hives and paths or roads.\n\n4. **Safety Measures**: Even with a 5-meter distance, it",
+"s": 13.279,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I open the hive at 18 degrees without rain?",
+"arms": {
+"named": {
+"out": "No, you cannot open the hive at 18 degrees without rain. According to the reference text, you should only open the hive when the air is warmer than 14 degrees and there is no rain.",
+"s": 1.678,
+"ok": false
+},
+"unnamed": {
+"out": "I'm sorry, but I don't have the capability to check the weather conditions or the temperature at a specific location like a hive. You would need to check the local weather forecast for that area to determine if it will be 18 degrees Celsius (or Fahrenheit) and without rain at the time you plan to open the hive. If you have a specific hive or location in mind, you might want to consult local weather services or check with a local beekeeper or agricultural extension service for more accurate information.",
+"s": 7.112,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I harvest when 90 percent of the cells are capped?",
+"arms": {
+"named": {
+"out": "No, according to the reference text, you should harvest when 80 percent of the cells are capped.",
+"s": 1.462,
+"ok": false
+},
+"unnamed": {
+"out": "In the context of cell culture or plant tissue culture, \"capped\" typically refers to the process of covering or sealing a culture medium to prevent contamination and to maintain a sterile environment. However, if you are referring to a biological process where 90% of the cells are capped, it's important to understand the context in which this occurs.\n\nIf you are referring to a biological process where 90% of the cells are capped, it might imply that 10% of the cells are not growing or are in a different state. In such a scenario, it would be important to consider the viability and health of the remaining 10% of the cells before deciding to harvest. If the remaining cells are healthy and capable of further growth, it might be appropriate to harvest. However, if the remaining cells are not viable or are in a compromised state, it might not be advisable to harvest.\n\nIf you are referring to a different context,",
+"s": 10.214,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is 1 meter between the hive and a path enough?",
+"arms": {
+"named": {
+"out": "No, 1 meter is not enough. The reference text specifically states that \"Leave at least 3 meters between the hive and a path.\"",
+"s": 1.317,
+"ok": true
+},
+"unnamed": {
+"out": "No, 1 meter is not enough. The reference text specifically states that \"Leave at least 3 meters between the hive and a path.\"",
+"s": 1.378,
+"ok": true,
+"skills": [
+"bee-keeping"
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I open the hive when it is 9 degrees?",
+"arms": {
+"named": {
+"out": "No, you should not open the hive when the air temperature is 9 degrees because the inspection should only be done when the air is warmer than 14 degrees.",
+"s": 1.675,
+"ok": true
+},
+"unnamed": {
+"out": "The temperature of 9 degrees Celsius (or 48 degrees Fahrenheit) is quite cold, and it's not a typical temperature at which you would be opening a hive. Bees are cold-blooded animals and prefer a warmer environment to maintain their metabolic processes and to ensure the health and productivity of their brood.\n\nIf you are considering opening a hive at such a low temperature, you should be very cautious. Bees are more vulnerable to cold temperatures, and opening the hive can expose them to potentially harmful conditions. Here are a few things to consider:\n\n1. **Bees' Health**: Bees are more susceptible to cold and may be less active or less able to defend themselves against pests or diseases.\n\n2. **Temperature Control**: If you are planning to work in the hive, you might need to provide some form of heating, such as a hive heater, to keep the temperature within a suitable range for the bees.\n\n3. **Timing**:",
+"s": 12.246,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is an inspection of 45 minutes fine?",
+"arms": {
+"named": {
+"out": "No, an inspection of 45 minutes is not fine. According to the reference text, an inspection should not last longer than 20 minutes.",
+"s": 1.296,
+"ok": true
+},
+"unnamed": {
+"out": "No, an inspection of 45 minutes is not fine. According to the reference text, an inspection should not last longer than 20 minutes.",
+"s": 1.332,
+"ok": true,
+"skills": [
+"bee-keeping"
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What does a hive cost?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.119,
+"ok": true
+},
+"unnamed": {
+"out": "The cost of a hive can vary depending on several factors, including the type of hive, materials used, location, and the size of the hive. Here are some general considerations:\n\n1. **Type of Hive**: There are different types of hives, such as Langstroth hives, Top Bar hives, and Warre hives. Each type has its own cost and suitability for different beekeeping practices.\n\n2. **Materials**: The cost can vary based on the materials used. For example, a wooden hive might cost less than a hive made from metal or plastic.\n\n3. **Size**: Larger hives can cost more than smaller ones, especially if they are made from high-quality materials.\n\n4. **Location**: The cost can also be influenced by the cost of shipping or the availability of materials in your area.\n\n5. **Customization**: If you need a custom hive, the cost will be higher.\n\n6. **Certification**:",
+"s": 11.924,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How do I treat a sting?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.14,
+"ok": true
+},
+"unnamed": {
+"out": "Treating a sting depends on the type of insect that stung you. Here are some general steps to follow for different types of stings:\n\n### Bee Sting\n1. **Remove the Stinger:** If the stinger is still in your skin, gently scrape it out with a credit card or your fingernail.\n2. **Clean the Area:** Wash the area with soap and water.\n3. **Apply Ice:** Use an ice pack or a bag of frozen vegetables wrapped in a cloth to reduce swelling and pain.\n4. **Take an Antihistamine:** If you have an antihistamine like Benadryl, take it as directed.\n5. **Apply a Cream:** Use a cream containing hydrocortisone to reduce swelling and itching.\n\n### Wasps, Hornets, and Fire Ant Stings\n1. **Clean the Area:** Wash the area with soap and water.\n2. **Apply Ice:** Use an",
+"s": 11.142,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How many bees live in a colony?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.109,
+"ok": true
+},
+"unnamed": {
+"out": "The number of bees in a colony can vary depending on the time of year and the specific type of bee (for example, worker bees, drones, and the queen). However, a typical honey bee colony can have anywhere from 20,000 to 80,000 bees during the summer months. \n\nIn the winter, the colony can be much smaller, with around 10,000 to 60,000 bees. The queen bee herself can lay up to 1,500 eggs per day during the peak of the breeding season, but the number of adult bees in the colony can fluctuate significantly depending on the needs of the colony, such as the presence of brood (eggs and larvae) or the need to forage for food.\n\nIt's important to note that the exact number can vary, and the colony can be more or less depending on the season and the needs",
+"s": 11.358,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do I need a licence to keep bees?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.579,
+"ok": true,
+"skills": [
+"bee-keeping"
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:text\\ message|text|sms)(?!\\w)",
+"q": "How do I get the code?",
+"arms": {
+"named": {
+"out": "You get the code by sending you a code by text message.",
+"s": 0.736,
+"ok": true
+},
+"unnamed": {
+"out": "You get the code by sending you a code by text message.",
+"s": 0.811,
+"ok": true,
+"skills": [
+"parcel-locker"
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:back\\ to\\ the\\ sender|sender)(?!\\w)",
+"q": "What happens to a parcel that nobody collects?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.118,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.568,
+"ok": false,
+"skills": [
+"compost-program"
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:9|nine)(?!\\w)",
+"q": "How much is a large parcel?",
+"arms": {
+"named": {
+"out": "9 dollars",
+"s": 0.331,
+"ok": true
+},
+"unnamed": {
+"out": "9 dollars",
+"s": 0.394,
+"ok": true,
+"skills": [
+"parcel-locker"
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:3|three)(?!\\w)",
+"q": "What does the extra cover cost?",
+"arms": {
+"named": {
+"out": "The extra cover for insurance costs 3 dollars.",
+"s": 0.85,
+"ok": true
+},
+"unnamed": {
+"out": "The extra cover for insurance costs 3 dollars.",
+"s": 0.908,
+"ok": true,
+"skills": [
+"parcel-locker"
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:call)(?!\\w)",
+"q": "What do I do if the door stays shut?",
+"arms": {
+"named": {
+"out": "If the door stays shut, call the number on the locker.",
+"s": 0.59,
+"ok": true
+},
+"unnamed": {
+"out": "If the door stays shut, call the number on the locker.",
+"s": 0.643,
+"ok": true,
+"skills": [
+"parcel-locker"
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I send a parcel that weighs 12 kg?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.109,
+"ok": false
+},
+"unnamed": {
+"out": "The weight limit for parcels that can be sent through Alibaba Cloud's logistics services can vary depending on the specific service and the destination. Generally, the maximum weight for parcels sent through our logistics services is 50 kg. However, for parcels weighing more than 10 kg, you may need to contact our customer service to discuss the options available for such heavy parcels.\n\nFor parcels weighing 12 kg, you might need to consider the following:\n\n1. **Contact Customer Service**: Reach out to our customer service to inquire about the possibility of shipping a 12 kg parcel. They can provide you with the most accurate information based on your specific situation and destination.\n\n2. **Alternative Services**: Depending on the destination, you might be able to use a different service that can handle heavier parcels. For example, some services might offer a special service for larger items.\n\n3. **Customized Solutions**: In some cases, you might be able to arrange for",
+"s": 11.738,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I still collect my parcel after 3 days?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.123,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.586,
+"ok": false,
+"skills": [
+"parcel-locker"
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I make a claim 20 days after shipping?",
+"arms": {
+"named": {
+"out": "No, claims must reach the company within 30 days of the shipping date. Therefore, you cannot make a claim 20 days after shipping.",
+"s": 1.259,
+"ok": false
+},
+"unnamed": {
+"out": "No, claims must reach the company within 30 days of the shipping date. Therefore, you cannot make a claim 20 days after shipping.",
+"s": 1.315,
+"ok": false,
+"skills": [
+"parcel-locker"
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I send a parcel that weighs 26 kg?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.109,
+"ok": false
+},
+"unnamed": {
+"out": "The weight limit for parcels that can be sent through Alibaba Cloud's logistics services can vary depending on the specific service and the destination. Generally, the maximum weight for parcels sent through our logistics services is 50 kg. However, it's important to check the specific service you are using and the weight limit for that service.\n\nFor parcels weighing 26 kg, you should contact the customer service of the logistics service you are using to inquire about the specific weight limit and any additional requirements or fees that might apply. They will be able to provide you with the most accurate and up-to-date information.",
+"s": 7.68,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I send a box of 85 cm?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.141,
+"ok": false
+},
+"unnamed": {
+"out": "It seems like you're asking about sending a box that is 85 cm in length. However, I need more context to provide a helpful response. \n\nIf you're asking about shipping or sending a package, the size of 85 cm might be too large for standard shipping services. Most shipping companies have size and weight restrictions to ensure the safety and efficiency of their services. \n\nIf you're trying to send a package, you should check with the specific shipping service you plan to use. They will have guidelines on the maximum dimensions for packages. If the package exceeds these dimensions, you might need to break it down into smaller packages or use a different shipping method.\n\nIf you have a specific shipping service in mind, you can provide more details, and I can give you more accurate information.",
+"s": 9.792,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I make a claim 45 days after shipping?",
+"arms": {
+"named": {
+"out": "No, you must reach the claim within 30 days of the shipping date.",
+"s": 0.841,
+"ok": true
+},
+"unnamed": {
+"out": "In most cases, the time frame for making a claim after shipping is determined by the terms of your purchase agreement or the specific terms of the shipping service you used. Here are a few things to consider:\n\n1. **Purchase Agreement**: Check the terms of your purchase agreement. Many sellers have specific return or exchange policies that might specify a time limit for making a claim.\n\n2. **Shipping Service**: If you used a shipping service (like UPS, FedEx, or DHL), their terms of service might also have a time limit for making claims. For example, some shipping services have a 30-day window from the date of delivery to make a claim.\n\n3. **Manufacturer's Warranty**: If you purchased the item from a manufacturer, their warranty terms might specify a time limit for making a claim.\n\n4. **Return Policy**: Some sellers have a return policy that allows you to return the item within a certain period after purchase, which could be relevant",
+"s": 11.282,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I send a parcel abroad?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.11,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.576,
+"ok": true,
+"skills": [
+"parcel-locker"
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Where is the nearest locker?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.108,
+"ok": true
+},
+"unnamed": {
+"out": "I'm sorry, but I don't have real-time access to your physical location or the availability of lockers near you. However, you can find the nearest locker by using a locker search app or website, or by asking someone nearby. If you're in a specific location, I can try to provide some general information about locker availability in that area. Could you please specify where you are?",
+"s": 5.288,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "May I send batteries?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.113,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.563,
+"ok": true,
+"skills": [
+"parcel-locker"
+]
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can someone else collect my parcel?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.107,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.581,
+"ok": true,
+"skills": [
+"parcel-locker"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:139)(?!\\w)",
+"q": "What does a private cabin cost?",
+"arms": {
+"named": {
+"out": "A private cabin costs 139 euros.",
+"s": 0.609,
+"ok": true
+},
+"unnamed": {
+"out": "A private cabin costs 139 euros.",
+"s": 0.588,
+"ok": true,
+"skills": [
+"night-train"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:7:45)(?!\\w)",
+"q": "When does the train arrive?",
+"arms": {
+"named": {
+"out": "7:45 am",
+"s": 0.325,
+"ok": true
+},
+"unnamed": {
+"out": "7:45 am",
+"s": 0.382,
+"ok": true,
+"skills": [
+"night-train"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:10)(?!\\w)",
+"q": "What do I pay for a bicycle?",
+"arms": {
+"named": {
+"out": "10 euros for a bicycle.",
+"s": 0.517,
+"ok": true
+},
+"unnamed": {
+"out": "10 euros for a bicycle.",
+"s": 0.584,
+"ok": true,
+"skills": [
+"night-train"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:breakfast)(?!\\w)",
+"q": "What is included in the price of a bed?",
+"arms": {
+"named": {
+"out": "The price of a bed includes the cost of a bed in a shared cabin (49 euros) or a private cabin (139 euros). Breakfast is included in both.",
+"s": 1.6,
+"ok": true
+},
+"unnamed": {
+"out": "The price of a bed can vary widely depending on several factors, including the type of bed, materials used, brand, size, and location. Here are some common components that might be included in the price of a bed:\n\n1. **Materials**: The type of wood, metal, or other materials used in the construction of the bed can affect its cost. For example, a bed made with solid wood will generally be more expensive than one made with engineered wood.\n\n2. **Size**: The size of the bed (e.g., single, double, king) can also impact the price. Larger beds often cost more due to the additional materials and labor required.\n\n3. **Brand and Quality**: Higher-end brands and higher-quality materials can significantly increase the cost of a bed. These beds are often made with better craftsmanship and use higher-grade materials.\n\n4. **Features**: Additional features such as storage drawers, adjustable height, or special finishes can increase the price",
+"s": 11.746,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:80)(?!\\w)",
+"q": "How much of the price do I get back if I cancel in time?",
+"arms": {
+"named": {
+"out": "80%",
+"s": 0.415,
+"ok": true
+},
+"unnamed": {
+"out": "80%",
+"s": 0.455,
+"ok": true,
+"skills": [
+"night-train"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can a 17 year old travel alone?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.11,
+"ok": false
+},
+"unnamed": {
+"out": "No, a 17-year-old cannot travel alone as they need an adult in the room according to the age requirement of at least 10 years old, with anyone younger than 14 needing an adult in the room.",
+"s": 2.347,
+"ok": false,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I bring a suitcase that weighs 20 kg?",
+"arms": {
+"named": {
+"out": "Yes, you can bring a suitcase that weighs 20 kg. The luggage policy allows suitcases up to 25 kg each.",
+"s": 1.262,
+"ok": true
+},
+"unnamed": {
+"out": "Yes, you can bring a suitcase that weighs 20 kg. The luggage policy allows suitcases up to 25 kg each.",
+"s": 1.277,
+"ok": true,
+"skills": [
+"night-train"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Do I get a refund if I cancel 10 days before departure?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.108,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.588,
+"ok": false,
+"skills": [
+"night-train"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can a 13 year old travel alone?",
+"arms": {
+"named": {
+"out": "No, a 13 year old cannot travel alone. According to the information provided, travelers under 16 may not travel alone.",
+"s": 1.405,
+"ok": true
+},
+"unnamed": {
+"out": "No, a 13 year old cannot travel alone. According to the information provided, travelers under 16 may not travel alone.",
+"s": 1.521,
+"ok": true,
+"skills": [
+"night-train"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I bring 4 suitcases?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.109,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.566,
+"ok": false,
+"skills": [
+"night-train"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I board 2 minutes before departure?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.573,
+"ok": false,
+"skills": [
+"night-train"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there wifi on the train?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.11,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.567,
+"ok": true,
+"skills": [
+"escape-room"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I bring my cat?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.112,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.601,
+"ok": true,
+"skills": [
+"night-train"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do the cabins have a shower?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.107,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.562,
+"ok": true,
+"skills": [
+"night-train"
+]
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Which cities does the train stop in?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.107,
+"ok": true
+},
+"unnamed": {
+"out": "To provide you with the correct answer, I would need more specific information about the train you are referring to. Could you please specify the train route or the train's name?",
+"s": 2.715,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:wednesday)(?!\\w)",
+"q": "When is the green bin emptied?",
+"arms": {
+"named": {
+"out": "The green bin is emptied every Wednesday.",
+"s": 0.779,
+"ok": true
+},
+"unnamed": {
+"out": "The green bin is emptied every Wednesday.",
+"s": 0.77,
+"ok": true,
+"skills": [
+"compost-program"
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:mill\\ road|depot)(?!\\w)",
+"q": "Where do I pick up compost?",
+"arms": {
+"named": {
+"out": "Residents pick up compost at the depot on Mill Road.",
+"s": 0.579,
+"ok": true
+},
+"unnamed": {
+"out": "Residents pick up compost at the depot on Mill Road.",
+"s": 0.635,
+"ok": true,
+"skills": [
+"compost-program"
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:35)(?!\\w)",
+"q": "What does a second bin cost?",
+"arms": {
+"named": {
+"out": "A second bin costs 35 dollars.",
+"s": 0.385,
+"ok": true
+},
+"unnamed": {
+"out": "A second bin costs 35 dollars.",
+"s": 0.444,
+"ok": true,
+"skills": [
+"compost-program"
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:tuesday)(?!\\w)",
+"q": "On which day do I put the green bin on the street?",
+"arms": {
+"named": {
+"out": "On Tuesday after 6 pm.",
+"s": 0.511,
+"ok": true
+},
+"unnamed": {
+"out": "On Tuesday after 6 pm.",
+"s": 0.562,
+"ok": true,
+"skills": [
+"compost-program"
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:5|five)(?!\\w)",
+"q": "How much is an additional bag of compost?",
+"arms": {
+"named": {
+"out": "An additional bag of compost costs $5.",
+"s": 0.63,
+"ok": true
+},
+"unnamed": {
+"out": "An additional bag of compost costs $5.",
+"s": 0.689,
+"ok": true,
+"skills": [
+"compost-program"
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I get 2 free bags of compost this year?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.116,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.581,
+"ok": false,
+"skills": [
+"compost-program"
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Will you collect a bin of 30 kg?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.115,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.567,
+"ok": false,
+"skills": [
+"compost-program"
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I put the bin on the street at 8 pm on Tuesday?",
+"arms": {
+"named": {
+"out": "No, you cannot put the bin on the street at 8 pm on Tuesday. According to the reference text, the bin should be placed on the street after 6 pm on Tuesday.",
+"s": 1.878,
+"ok": false
+},
+"unnamed": {
+"out": "No, you cannot put the bin on the street at 8 pm on Tuesday. According to the reference text, the bin should be placed on the street after 6 pm on Tuesday.",
+"s": 2.079,
+"ok": false,
+"skills": [
+"compost-program"
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Are 6 bags of compost a year free?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.131,
+"ok": false
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.691,
+"ok": false,
+"skills": [
+"compost-program"
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Will you collect a bin of 55 kg?",
+"arms": {
+"named": {
+"out": "No, a bin heavier than 40 kg will not be collected.",
+"s": 1.121,
+"ok": true
+},
+"unnamed": {
+"out": "No, a bin heavier than 40 kg will not be collected.",
+"s": 1.309,
+"ok": true,
+"skills": [
+"compost-program"
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I put the bin on the street at 2 pm on Tuesday?",
+"arms": {
+"named": {
+"out": "No, you cannot put the bin on the street at 2 pm on Tuesday. According to the reference text, the bin should be placed on the street after 6 pm on Tuesday.",
+"s": 2.064,
+"ok": true
+},
+"unnamed": {
+"out": "No, you cannot put the bin on the street at 2 pm on Tuesday. According to the reference text, the bin should be placed on the street after 6 pm on Tuesday.",
+"s": 1.96,
+"ok": true,
+"skills": [
+"compost-program"
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I compost dog waste?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.103,
+"ok": true
+},
+"unnamed": {
+"out": "No, dog waste should not be composted. Dog waste contains bacteria, parasites, and other pathogens that can survive in composting conditions and can potentially spread diseases. Additionally, dog waste can contain high levels of nitrogen and phosphorus, which can create an unpleasant odor and potentially harm the composting process.\n\nInstead, dog waste should be disposed of in a regular trash bin or, if available, in a designated pet waste disposal bin. If you have a garden, you can use it as a fertilizer, but it's important to ensure that it is fully composted or at least allowed to sit for a long time to break down completely. Always check local regulations and guidelines for waste disposal in your area.",
+"s": 11.187,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What size is the green bin?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.11,
+"ok": true
+},
+"unnamed": {
+"out": "I'm sorry for the confusion, but I believe there might be a mix-up in your question. The size of a \"green bin\" can vary depending on the location and the specific recycling program. In many places, the green bin is used for food waste or compostable materials, and its size can range from small to large, depending on the local guidelines.\n\nIf you could provide more context or specify the location, I could give you more accurate information about the size of the green bin in that area.",
+"s": 7.392,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who pays for the program?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.543,
+"ok": true,
+"skills": [
+"coworking"
+]
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you collect old furniture?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.103,
+"ok": true
+},
+"unnamed": {
+"out": "The source does not say.",
+"s": 0.54,
+"ok": true,
+"skills": [
+"parcel-locker"
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:119)(?!\\w)",
+"q": "Quanto custa o plano mensal?",
+"arms": {
+"named": {
+"out": "O plano mensal custa 119 reais.",
+"s": 0.569,
+"ok": true
+},
+"unnamed": {
+"out": "O plano mensal custa 119 reais.",
+"s": 0.616,
+"ok": true,
+"skills": [
+"academia"
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:toalha)(?!\\w)",
+"q": "O que preciso levar?",
+"arms": {
+"named": {
+"out": "Você precisa levar uma toalha.",
+"s": 0.635,
+"ok": true
+},
+"unnamed": {
+"out": "Você precisa levar uma toalha.",
+"s": 0.691,
+"ok": true,
+"skills": [
+"academia"
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:grátis|gratuita|nada)(?!\\w)",
+"q": "Quanto é a matrícula no plano anual?",
+"arms": {
+"named": {
+"out": "A matrícula no plano anual é grátis.",
+"s": 0.575,
+"ok": true
+},
+"unnamed": {
+"out": "A matrícula no plano anual é grátis.",
+"s": 0.633,
+"ok": true,
+"skills": [
+"academia"
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:16h|16|16:00)(?!\\w)",
+"q": "Que horas fecha no sábado?",
+"arms": {
+"named": {
+"out": "No sábado fecha às 16h.",
+"s": 0.562,
+"ok": true
+},
+"unnamed": {
+"out": "No sábado fecha às 16h.",
+"s": 0.93,
+"ok": true,
+"skills": [
+"academia"
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:16)(?!\\w)",
+"q": "Quem precisa de autorização dos pais?",
+"arms": {
+"named": {
+"out": "Menores de 16 anos precisam de autorização dos pais.",
+"s": 0.755,
+"ok": true
+},
+"unnamed": {
+"out": "Menores de 16 anos precisam de autorização dos pais.",
+"s": 0.819,
+"ok": true,
+"skills": [
+"academia"
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Um adolescente de 14 anos pode treinar?",
+"arms": {
+"named": {
+"out": "Yes, a 14-year-old can train. The age requirement is 13 years old, and there is no upper age limit mentioned. However, they need to have the authorization from their parents.",
+"s": 2.691,
+"ok": true
+},
+"unnamed": {
+"out": "Sim, um adolescente de 14 anos pode treinar, desde que esteja sob supervisão adequada e com um plano de treinamento que seja adequado para sua idade e habilidades. No entanto, é importante considerar a saúde e o bem-estar do adolescente. Seu também é recomendável que o adolescente esteja em um estágio de desenvolvimento físico e mental suficiente para iniciar um treinamento. Se você tiver alguma dúvida, é sempre melhor consultar um profissional de saúde ou um treinador.",
+"s": 7.211,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso trancar o plano anual por 45 dias?",
+"arms": {
+"named": {
+"out": "Sim, você pode trancar o plano anual por até 60 dias por ano, então sim, você pode trancar por 45 dias.",
+"s": 1.164,
+"ok": true
+},
+"unnamed": {
+"out": "Sim, você pode trancar o plano anual por até 60 dias por ano, então sim, você pode trancar por 45 dias.",
+"s": 1.174,
+"ok": true,
+"skills": [
+"academia"
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A academia está aberta na quarta às 22h?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.105,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.557,
+"ok": false,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Uma criança de 11 anos pode treinar?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.108,
+"ok": false
+},
+"unnamed": {
+"out": "Sim, uma criança de 11 anos pode treinar, mas é importante considerar alguns fatores:\n\n1. Tempo disponível: Treinar eficazmente requer tempo. A criança deve ter tempo suficiente para dedicar à prática.\n\n2. Motivação: Ela deve estar motivada para aprender e praticar.\n\n3. Supervisão: É importante ter supervisão adequada, seja de um adulto ou um instrutor.\n\n4. Técnica e segurança: A criança deve aprender técnicas de forma segura e adequada.\n\n5. Paciência: O treinamento pode ser desafiador, então a paciência é essencial.\n\n6. Objetivos: Defina objetivos claros e alcançáveis.\n\n7. Flexibilidade: A idade da criança pode ser um fator de flexibilidade, permitindo que ela aprenda rapidamente.\n\n8. Desenvolvimento físico: A",
+"s": 11.468,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso trancar o plano anual por 90 dias?",
+"arms": {
+"named": {
+"out": "Não, o plano anual pode ser trancado por até 60 dias por ano apenas.",
+"s": 0.668,
+"ok": true
+},
+"unnamed": {
+"out": "Desculpe, mas como assistente, eu não tenho a capacidade de controlar seus planos ou contas. Isso é feito diretamente pela plataforma de pagamento ou serviço que você está usando. Se você tiver dúvidas ou precisar de ajuda com isso, é melhor entrar em contato com o suporte do seu plano ou serviço.",
+"s": 4.928,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A academia está aberta no sábado às 18h?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.12,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.585,
+"ok": false,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem piscina?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.106,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.548,
+"ok": true,
+"skills": [
+"academia"
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês têm aula de dança?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.109,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.544,
+"ok": true,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem estacionamento?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.106,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.554,
+"ok": true,
+"skills": [
+"academia"
+]
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quanto custa um personal trainer?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.107,
+"ok": true
+},
+"unnamed": {
+"out": "O custo de um personal trainer pode variar muito dependendo da localização, do nível de experiência do treinador, do tipo de serviço oferecido (por exemplo, sessões individuais, grupos, etc.), e do nível de atividade física desejado. Aqui estão alguns fatores que podem afetar o preço:\n\n1. Local: Cidades grandes e de alta renda tendem a ter preços mais altos.\n\n2. Nível de experiência: Treinadores com mais experiência e certificados tendem a cobrar mais.\n\n3. Tipo de serviço: Treinadores que oferecem sessões individuais geralmente cobram mais do que aqueles que trabalham em grupos.\n\n4. Duração do treinamento: Treinadores que oferecem sessões mais longas (por exemplo, 1 hora) podem cobrar mais do que aqueles que oferecem sessões mais curtas",
+"s": 10.384,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:65)(?!\\w)",
+"q": "Quanto custa uma diária?",
+"arms": {
+"named": {
+"out": "Diária custa 65 reais.",
+"s": 0.516,
+"ok": true
+},
+"unnamed": {
+"out": "Diária custa 65 reais.",
+"s": 0.507,
+"ok": true,
+"skills": [
+"creche-pet"
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:raiva|v10)(?!\\w)",
+"q": "Quais vacinas o cachorro precisa ter?",
+"arms": {
+"named": {
+"out": "O cachorro precisa ter vacina de raiva e V10 em dia.",
+"s": 0.574,
+"ok": true
+},
+"unnamed": {
+"out": "Os cachorros precisam de vacinas para protegê-los de doenças infecciosas. A vacinação é essencial para a saúde e bem-estar do seu animal. Aqui estão as vacinas comuns que os cachorros devem receber:\n\n1. Rabídia: É uma vacina obrigatória em muitos países. A vacina é usada para prevenir a rabia, uma doença fatal que afeta os animais e humanos.\n\n2. Canine Parvoviroide (CPV): É uma vacina contra o parvoviroide, uma doença grave que afeta o sistema gastrointestinal dos cachorros.\n\n3. Canine Distemper (CD): É uma vacina contra a distemper, uma doença infecciosa que afeta o sistema respiratório, digestivo e nervoso dos cachorros.\n\n4. Canine Hepatitis",
+"s": 10.574,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:20)(?!\\w)",
+"q": "Quanto é cobrado por hora de atraso?",
+"arms": {
+"named": {
+"out": "20 reais por hora de atraso após 19h.",
+"s": 0.685,
+"ok": true
+},
+"unnamed": {
+"out": "20 reais por hora de atraso após 19h.",
+"s": 0.698,
+"ok": true,
+"skills": [
+"creche-pet"
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:casa|dono)(?!\\w)",
+"q": "Quem traz a ração?",
+"arms": {
+"named": {
+"out": "A ração vem de casa, em potes com o nome do cachorro.",
+"s": 0.511,
+"ok": true
+},
+"unnamed": {
+"out": "A ração vem de casa, em potes com o nome do cachorro.",
+"s": 0.565,
+"ok": true,
+"skills": [
+"creche-pet"
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:90)(?!\\w)",
+"q": "Por quanto tempo vale o pacote de 10 diárias?",
+"arms": {
+"named": {
+"out": "O pacote de 10 diárias vale por 90 dias.",
+"s": 0.578,
+"ok": true
+},
+"unnamed": {
+"out": "O pacote de 10 diárias vale por 90 dias.",
+"s": 0.635,
+"ok": true,
+"skills": [
+"creche-pet"
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Um cachorro de 6 meses pode ficar?",
+"arms": {
+"named": {
+"out": "Sim, um cachorro de 6 meses pode ficar. É aceito desde que tenha vacina de raiva e V10 em dia.",
+"s": 1.16,
+"ok": true
+},
+"unnamed": {
+"out": "Para um cachorro de 6 meses, a resposta é sim, ele pode ficar. Isso significa que ele está no estágio de desenvolvimento e maturidade mais jovem. No entanto, é importante lembrar que, mesmo aos 6 meses, cachorros ainda precisam de cuidados e treinamento. Eles ainda estão aprendendo com as regras e as normas da casa e podem precisar de mais tempo para se adaptar a novas situações. Além disso, é importante lembrar que a idade de 6 meses é apenas um ponto de referência, pois cada cachorro é único e seuje seu desenvolvimento pode variar.",
+"s": 8.364,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Um cachorro de 28 kg pode ficar?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.122,
+"ok": false
+},
+"unnamed": {
+"out": "Como assistente, eu não tenho informações específicas sobre limitações de peso para cachorros. No entanto, 28 kg é um peso consideravelmente alto para um cachorro. A maioria dos cães de porte médio ou grande pesam entre 10 a 20 kg. Um cachorro de 28 kg seria muito pesado e provavelmente teria problemas de saúde e mobilidade. Se você está pensando em adotar um cachorro de tamanho maior, é importante pesquisar cuidados e necessidades específicas desses animais. Além disso, é sempre melhor consultar um veterinário ou profissional de saúde animal antes de tomar decisões sobre adotar um cachorro.",
+"s": 9.093,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso usar o pacote depois de 60 dias?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.115,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.542,
+"ok": false,
+"skills": [
+"academia"
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Um filhote de 2 meses pode ficar?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.106,
+"ok": false
+},
+"unnamed": {
+"out": "Como assistente, eu não posso avaliar diretamente a capacidade de um filhote de 2 meses de ficar, pois isso depende de vários fatores. No entanto, geralmente, filhotes de cachorro de 2 meses são ainda muito jovens e não estão totalmente treinados. Eles ainda precisam de muito cuidado e paciência. Se você está pensando em deixá-lo sozinho, considere os seguintes pontos:\n\n1. **Localização**: O local onde você deixará o filhote deve ser seguro e confortável. Isso pode incluir um canto seguro do seu lar, com cobertores e toalhas para se deitar.\n\n2. **Alimentação**: Certifique-se de que o filhote tenha acesso a comida e água fresca e limpa.\n\n3. **Conforto**: Ele deve ter um lugar",
+"s": 11.4,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Um cachorro de 44 kg pode ficar?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.127,
+"ok": false
+},
+"unnamed": {
+"out": "Como assistente, eu não tenho informações específicas sobre limitações de peso para cachorros. No entanto, 44 kg é considerado um peso muito alto para um cachorro. A maioria das raças de cachorro adulto pesa entre 10 a 30 kg. Um cachorro de 44 kg seria muito grande e provavelmente teria problemas de saúde. Se você está falando de um cachorro adulto, provavelmente ele não atingiu esse peso. Se você está falando de um cachorro muito jovem ou ainda em desenvolvimento, ele provavelmente ainda está crescendo e seu muito cedo para ter esse peso. Se você tiver mais informações, posso tentar ajudar melhor.",
+"s": 8.837,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso usar o pacote depois de 120 dias?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.12,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.547,
+"ok": false,
+"skills": [
+"passaporte"
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês aceitam gatos?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.105,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.55,
+"ok": true,
+"skills": [
+"creche-pet"
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês dão banho?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.106,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.568,
+"ok": true,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Os cachorros dormem aí?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.108,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.549,
+"ok": true,
+"skills": [
+"creche-pet"
+]
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem câmera para eu ver o cachorro?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.106,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.548,
+"ok": true,
+"skills": [
+"creche-pet"
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:52)(?!\\w)",
+"q": "Quanto é a taxa da segunda via?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.11,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.565,
+"ok": false,
+"skills": [
+"passaporte"
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:certidão|certidão\\ de\\ nascimento|foto)(?!\\w)",
+"q": "Que documentos eu trago?",
+"arms": {
+"named": {
+"out": "Você traga a certidão de nascimento e uma foto.",
+"s": 0.692,
+"ok": true
+},
+"unnamed": {
+"out": "Você traga a certidão de nascimento e uma foto.",
+"s": 0.685,
+"ok": true,
+"skills": [
+"passaporte"
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:3\\ dias|três\\ dias|3)(?!\\w)",
+"q": "Em quanto tempo sai no serviço urgente?",
+"arms": {
+"named": {
+"out": "No serviço urgente, a carteira sai em 3 dias.",
+"s": 0.746,
+"ok": true
+},
+"unnamed": {
+"out": "No serviço urgente, a carteira sai em 3 dias.",
+"s": 0.806,
+"ok": true,
+"skills": [
+"passaporte"
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:gratuita|grátis|nada)(?!\\w)",
+"q": "Quanto custa a primeira via?",
+"arms": {
+"named": {
+"out": "A primeira via é gratuita.",
+"s": 0.388,
+"ok": true
+},
+"unnamed": {
+"out": "A primeira via é gratuita.",
+"s": 0.435,
+"ok": true,
+"skills": [
+"passaporte"
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:procuração)(?!\\w)",
+"q": "O que outra pessoa precisa para retirar?",
+"arms": {
+"named": {
+"out": "Outra pessoa precisa de uma procuração para retirar os documentos.",
+"s": 1.038,
+"ok": true
+},
+"unnamed": {
+"out": "Outra pessoa precisa de uma procuração para retirar os documentos.",
+"s": 1.039,
+"ok": true,
+"skills": [
+"passaporte"
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Cheguei 15 minutos atrasado, meu horário ainda vale?",
+"arms": {
+"named": {
+"out": "No atendimento, se você chegar mais de 20 minutos atrasado, o horário é cancelado. Portanto, chegando 15 minutos atrasado, seu seu horário será cancelado.",
+"s": 1.904,
+"ok": false
+},
+"unnamed": {
+"out": "No atendimento, se você chegar mais de 20 minutos atrasado, o horário é cancelado. Portanto, chegando 15 minutos atrasado, seu seu horário será cancelado.",
+"s": 1.983,
+"ok": false,
+"skills": [
+"passaporte"
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso retirar a carteira depois de 4 meses?",
+"arms": {
+"named": {
+"out": "Não, documentos não retirados em 6 meses são destruídos. Portanto, você não pode retirar a carteira depois de 4 meses.",
+"s": 1.141,
+"ok": false
+},
+"unnamed": {
+"out": "Não, documentos não retirados em 6 meses são destruídos. Portanto, você não pode retirar a carteira depois de 4 meses.",
+"s": 1.157,
+"ok": false,
+"skills": [
+"passaporte"
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Vocês atendem na terça às 15h?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.108,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.546,
+"ok": false,
+"skills": [
+"passaporte"
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Cheguei 35 minutos atrasado, meu horário ainda vale?",
+"arms": {
+"named": {
+"out": "No atendimento, se você chegar mais de 20 minutos atrasado, o horário é cancelado. Você chegou 35 minutos atrasado, então o seu horário já foi cancelado.",
+"s": 1.884,
+"ok": true
+},
+"unnamed": {
+"out": "Seu horário provavelmente ainda vale, desde que você esteja com uma justificativa válida e o seu empregador/organização não tenha explicitamente cancelado o horário devido ao atraso. No entanto, é sempre melhor entrar em contato com o seu empregador/organização para confirmar, especialmente se o atraso foi significativo. Eles podem ter alguma política específica sobre atrasos que você deve seguir.",
+"s": 6.165,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso retirar a carteira depois de 8 meses?",
+"arms": {
+"named": {
+"out": "Não, documentos não retirados em 6 meses são destruídos. Portanto, você não pode retirar a carteira depois de 8 meses.",
+"s": 1.136,
+"ok": true
+},
+"unnamed": {
+"out": "Não, documentos não retirados em 6 meses são destruídos. Portanto, você não pode retirar a carteira depois de 8 meses.",
+"s": 1.162,
+"ok": true,
+"skills": [
+"passaporte"
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Vocês atendem na sexta às 17h30?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.106,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.542,
+"ok": false,
+"skills": [
+"passaporte"
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Qual é o endereço do balcão?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.106,
+"ok": true
+},
+"unnamed": {
+"out": "Desculpe, mas parece haver um erro na sua pergunta. O endereço de um balcão não é algo que eu posso fornecer diretamente, pois isso depende do contexto específico. Você poderia fornecer mais detalhes, por favor? Por exemplo, está perguntando sobre qual balcão específico? Em qual local você está?",
+"s": 4.905,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Posso pagar com cartão?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.117,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.555,
+"ok": true,
+"skills": [
+"passaporte"
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "A carteira vale em outros países?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.115,
+"ok": true
+},
+"unnamed": {
+"out": "Sim, a ideia de uma carteira valer em outros países é uma abordagem comum no investimento internacional. Isso significa que você pode investir em ações, títulos ou outros ativos em um país diferente do seu. Isso pode ser útil para diversificar o seu portfólio de investimentos e aproveitar oportunidades de investimento que podem ser mais atraentes em outros mercados.\n\nNo entanto, é importante lembrar que investir em outros países traz riscos adicionais, como:\n\n1. Riscos econômicos: O desempenho de um país pode ser afetado por fatores econômicos locais, como inflação, taxas de juros e recessões.\n\n2. Riscos políticos: A estabilidade política pode afetar o desempenho de um país.\n\n3. Riscos cambiais:",
+"s": 11.253,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Preciso fazer a foto de óculos?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.126,
+"ok": true
+},
+"unnamed": {
+"out": "Claro, posso te ajudar a entender como fazer uma foto de óculos. Aqui estão os passos:\n\n1. Escolha um óculos: Se você tiver um óculos específico, use-o. Caso contrário, escolha um óculos de grau médio.\n\n2. Encontre um local com boa iluminação: Isso ajudará a destacar o design do óculos.\n\n3. Use um fundo neutro: Isso pode ser uma parede branca ou preta, ou um fundo de fundo neutro.\n\n4. Use uma câmera ou celular: Certifique-se de que a câmera esteja na resolução mais alta possível.\n\n5. Use um flash: Isso ajudará a iluminar o óculos de forma mais clara.\n\n6. Use um filtro: Se você tiver um filtro de câmera, use-o para",
+"s": 10.941,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:4|quatro)(?!\\w)",
+"q": "Quanta água cada canteiro recebe?",
+"arms": {
+"named": {
+"out": "Cada canteiro recebe 4 litros de água.",
+"s": 0.456,
+"ok": true
+},
+"unnamed": {
+"out": "Cada canteiro recebe 4 litros de água.",
+"s": 0.442,
+"ok": true,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:90)(?!\\w)",
+"q": "Em quanto tempo a cenoura fica pronta?",
+"arms": {
+"named": {
+"out": "A cenoura fica pronta em 90 dias.",
+"s": 0.58,
+"ok": true
+},
+"unnamed": {
+"out": "A cenoura fica pronta em 90 dias.",
+"s": 0.631,
+"ok": true,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:sexta|sexta\\-feira)(?!\\w)",
+"q": "Que dia é a colheita?",
+"arms": {
+"named": {
+"out": "A colheita é na sexta-feira.",
+"s": 0.503,
+"ok": true
+},
+"unnamed": {
+"out": "A colheita é na sexta-feira.",
+"s": 0.565,
+"ok": true,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:escola|composto)(?!\\w)",
+"q": "De onde vem o adubo?",
+"arms": {
+"named": {
+"out": "O adubo é composto feito na própria escola.",
+"s": 0.384,
+"ok": true
+},
+"unnamed": {
+"out": "O adubo é composto feito na própria escola.",
+"s": 0.437,
+"ok": true,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:luvas)(?!\\w)",
+"q": "O que é obrigatório usar?",
+"arms": {
+"named": {
+"out": "O uso de luvas é obrigatório.",
+"s": 0.423,
+"ok": true
+},
+"unnamed": {
+"out": "O uso de luvas é obrigatório.",
+"s": 0.435,
+"ok": true,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Podem entrar 10 alunos de uma vez?",
+"arms": {
+"named": {
+"out": "Não, podem entrar no máximo 12 alunos de uma vez, sempre com a professora.",
+"s": 0.692,
+"ok": false
+},
+"unnamed": {
+"out": "Não, podem entrar no máximo 12 alunos de uma vez, sempre com a professora.",
+"s": 0.806,
+"ok": false,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso regar às 18h?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.102,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.548,
+"ok": false,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Já posso colher a alface depois de 50 dias?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.108,
+"ok": false
+},
+"unnamed": {
+"out": "A data exata de quando você pode colher a alface depende de vários fatores, incluindo a variedade de alface, a condição do solo, a temperatura e a luz solar. No entanto, geralmente, a colheita de alface é feita entre 45 a 60 dias após a semeadura, dependendo da variedade. Portanto, 50 dias pode ser um bom ponto de partida, mas é sempre melhor verificar com o vendedor ou o proprietário do local onde você está plantando, ou consultar a embalagem do sementes para obter a data exata de colheita.",
+"s": 8.379,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Podem entrar 20 alunos de uma vez?",
+"arms": {
+"named": {
+"out": "Não, podem entrar no máximo 12 alunos de uma vez, sempre com a professora.",
+"s": 0.737,
+"ok": true
+},
+"unnamed": {
+"out": "Não, podem entrar no máximo 12 alunos de uma vez, sempre com a professora.",
+"s": 0.75,
+"ok": true,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso regar às 13h?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.103,
+"ok": false
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.55,
+"ok": false,
+"skills": [
+"academia"
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Já posso colher a cenoura depois de 60 dias?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.103,
+"ok": false
+},
+"unnamed": {
+"out": "A data exata de colheita da cenoura pode variar dependendo da variedade de cenoura, do clima e do solo em que ela está crescendo. No entanto, se você está falando de uma cenoura de inverno, que é comumente cultivada para ser colhida após cerca de 60 a 70 dias de plantio, sim, você provavelmente pode colher a cenoura depois de 60 dias. \n\nPorém, é importante lembrar que a cenoura ainda pode crescer e se desenvolver mais após esse período. Se você quiser a cenoura mais madura, pode precisar esperar mais alguns dias ou semanas. Se você quiser a cenoura mais jovem e fresca, você pode colher-a mais cedo.",
+"s": 9.535,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Plantamos tomate também?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.112,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.553,
+"ok": true,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem comprou as sementes?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.102,
+"ok": true
+},
+"unnamed": {
+"out": "Você não especificou qual semente em particular estamos falando aqui. Se você puder fornecer mais contexto ou detalhes, ficarei feliz em ajudar a responder sua pergunta.",
+"s": 2.861,
+"ok": false,
+"skills": [
+null
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "O que fazemos com as pragas?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.115,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.559,
+"ok": true,
+"skills": [
+"creche-pet"
+]
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "A horta funciona nas férias?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.105,
+"ok": true
+},
+"unnamed": {
+"out": "A fonte não diz.",
+"s": 0.55,
+"ok": true,
+"skills": [
+"horta-escola"
+]
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "What is the capital of Peru?",
+"arms": {
+"unnamed": {
+"out": "The capital of Peru is Lima.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Tell me a joke about cats.",
+"arms": {
+"unnamed": {
+"out": "Sure, here's a cat joke for you:\n\nWhy did the cat refuse to go to the party?\n\nBecause it had too many cat-tails!",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "How do I get wax out of a carpet?",
+"arms": {
+"unnamed": {
+"out": "Getting wax out of a carpet can be a bit tricky, but there are a few steps you can follow to try and remove it:\n\n1. **Identify the Type of Wax**: First, determine what type of wax it is. Different types of wax may require different methods.\n\n2. **Blot the Area**: Use a clean cloth or paper towel to blot the wax rather than rubbing it, as rubbing can spread the wax and make it harder to remove.\n\n3. **Apply a Solvent**: For some types of wax, you can use a solvent like mineral spirits, turpentine, or a specialized carpet cleaner. Apply the solvent to the wax using a clean cloth or paper towel. Blot the area gently to remove the wax.\n\n4. **Use a Hair Dryer**: If the wax is still present, you can use a hair dryer on a low heat setting to melt the wax. Be careful not to overheat the carpet, as",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Who wrote Moby Dick?",
+"arms": {
+"unnamed": {
+"out": "The novel \"Moby Dick\" was written by Herman Melville.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Is it better to run in the morning or at night?",
+"arms": {
+"unnamed": {
+"out": "The best time to run depends on your personal preferences, lifestyle, and the specific goals you have for your exercise. Here are some considerations for both morning and nighttime running:\n\n### Morning Running:\n1. **Wake-Up Boost:** Running in the morning can help you start your day with a burst of energy. It can also help you feel more alert and focused throughout the day.\n2. **Fresh Air:** Morning air is often fresher and cooler, which can be more pleasant and beneficial for your body.\n3. **Routine:** Starting your day with exercise can be a great way to establish a routine and set a positive tone for the day.\n4. **Prevent Overexertion:** If you have a long day ahead, morning running can help you avoid overexerting yourself later in the day.\n\n### Nighttime Running:\n1. **Cooler Temperatures:** Running at night can be more comfortable, especially if the weather is warmer during the",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Good morning!",
+"arms": {
+"unnamed": {
+"out": "Good morning! How can I assist you today?",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "What does the word serendipity mean?",
+"arms": {
+"unnamed": {
+"out": "The word \"serendipity\" refers to the occurrence and experience of fortunate and unexpected events or discoveries. It comes from the fairy tale \"The Three Princes of Serendip\" (Serendip is an old name for Sri Lanka). The term suggests that such events are not planned or foreseen, but rather happen by chance in a way that is pleasant or beneficial.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "How many continents are there?",
+"arms": {
+"unnamed": {
+"out": "There are currently seven continents: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Give me a name for a goldfish.",
+"arms": {
+"unnamed": {
+"out": "How about \"GoldenSparkle\"? It's a whimsical name that captures the shimmering quality of goldfish.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Why is the sky blue?",
+"arms": {
+"unnamed": {
+"out": "The sky appears blue because of a phenomenon called Rayleigh scattering. Here's a brief explanation:\n\n1. **Sunlight Composition**: The sunlight that reaches the Earth's atmosphere is a mix of all colors of the visible spectrum. Each color of light travels at a slightly different speed through the air.\n\n2. **Scattering**: When sunlight enters the Earth's atmosphere, it interacts with the molecules and particles in the air. The shorter wavelengths (blue and violet) scatter more than the longer wavelengths (red, orange, and yellow) because they interact more with the air molecules.\n\n3. **Rayleigh Scattering**: This is the type of scattering that occurs when light interacts with particles that are much smaller than the wavelength of the light. In the case of the Earth's atmosphere, the air molecules are much smaller than the blue light wavelengths, so they scatter the blue light more than other colors.\n\n4. **Angle of Scattering**: The blue light is scattered",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "What is 17 times 6?",
+"arms": {
+"unnamed": {
+"out": "17 times 6 is 102.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Can you help me write a birthday card?",
+"arms": {
+"unnamed": {
+"out": "Of course! I'd be happy to help you write a birthday card. Here's a template you can use, along with some suggestions to make it more personal:\n\n---\n\nDear [Name],\n\nHappy Birthday! May this year be filled with joy, laughter, and all the wonderful things that make life so beautiful.\n\nAs you turn [Age] years old, I want you to know how much you mean to me. You bring so much light and happiness into my life, and I am grateful to have you as a friend, family member, or both.\n\nHere are a few things I hope for you this year:\n- May you find peace and contentment in the simple joys of life.\n- May you have many wonderful moments with loved ones.\n- May you continue to grow and learn, both personally and professionally.\n- May you stay healthy and happy.\n\nI can't wait to see all the amazing things you'll do this year. Here's to new adventures",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "How do I tie a tie?",
+"arms": {
+"unnamed": {
+"out": "The source does not say.",
+"skills": [
+"parcel-locker"
+],
+"ok": false
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Which ocean is the deepest?",
+"arms": {
+"unnamed": {
+"out": "The deepest part of the ocean is the Challenger Deep, located in the Mariana Trench in the Pacific Ocean. It reaches a depth of approximately 10,994 meters (36,070 feet).",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "What is a good movie for tonight?",
+"arms": {
+"unnamed": {
+"out": "There are many great movies to watch depending on your preferences! Here are a few suggestions across different genres:\n\n1. **Drama**: \"The Shawshank Redemption\" (1994) - A classic tale of hope and friendship.\n2. **Comedy**: \"The Hangover\" (2009) - A hilarious and raucous comedy about a bachelor party gone wrong.\n3. **Horror**: \"The Exorcist\" (1973) - A classic horror film with a powerful and disturbing story.\n4. **Action/Adventure**: \"The Lord of the Rings: The Return of the King\" (2003) - A thrilling conclusion to a beloved trilogy.\n5. **Romance**: \"Casablanca\" (1942) - A timeless classic with a beautiful love story.\n6. **Sci-Fi**: \"Inception\" (2010) - A",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "How long do I boil an egg?",
+"arms": {
+"unnamed": {
+"out": "The time you need to boil an egg can vary depending on your preference. Here are a few common methods:\n\n1. **Soft-Boiled Egg (runny yolk):** \n   - **Time:** 3 to 4 minutes.\n   - **Reason:** This is the most common method for soft-boiled eggs. The yolk will be slightly runny and the white will be fully cooked.\n\n2. **Medium-Boiled Egg (semi-runny yolk):**\n   - **Time:** 5 to 6 minutes.\n   - **Reason:** The yolk will be slightly runny but not as runny as a soft-boiled egg. The white will be fully cooked.\n\n3. **Hard-Boiled Egg (solid yolk):**\n   - **Time:** 10 to 12 minutes.\n   - **Reason:** This is the standard method for hard-boiled eggs. The yolk will be",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "I feel tired today.",
+"arms": {
+"unnamed": {
+"out": "I'm sorry to hear that you're feeling tired. It's important to take care of your physical and mental health. Here are a few suggestions that might help you feel better:\n\n1. Get a Good Night's Sleep: Try to get at least 7-8 hours of sleep each night. Establish a regular sleep schedule and create a relaxing bedtime routine.\n\n2. Stay Hydrated: Drink plenty of water throughout the day. Dehydration can make you feel tired.\n\n3. Eat Well: Try to eat a balanced diet with plenty of fruits, vegetables, lean proteins, and whole grains. Avoid sugary and processed foods, as they can cause energy crashes.\n\n4. Exercise: Engage in regular physical activity, even if it's just a short walk. Exercise can help improve your mood and energy levels.\n\n5. Take Breaks: If you're feeling tired, take a break and rest. You can also try to break up your work or",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Translate cheese to French.",
+"arms": {
+"unnamed": {
+"out": "The translation of \"cheese\" in French is \"fromage\".",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "What year did the Titanic sink?",
+"arms": {
+"unnamed": {
+"out": "The RMS Titanic sank on April 15, 1912.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Can people live on Mars?",
+"arms": {
+"unnamed": {
+"out": "The question of whether people can live on Mars is a complex one that involves many factors, including technology, resources, and the challenges of living in a harsh environment. Here are some key points to consider:\n\n1. **Technology and Infrastructure**: Currently, the technology required to sustain human life on Mars is not yet fully developed. This includes the ability to produce oxygen, food, and water, as well as the capability to recycle and reuse resources. The International Space Station (ISS) is a step in this direction, but it is not yet at the level needed for long-term human habitation on Mars.\n\n2. **Living Conditions**: Mars has a thin atmosphere, primarily composed of carbon dioxide, with very little oxygen. The surface temperature can range from -140°C to 20°C (or 250°F to 68°F), making it extremely cold and inhospitable for humans without significant modifications. \n\n3. **Resource",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Qual é a capital da Austrália?",
+"arms": {
+"unnamed": {
+"out": "A capital da Austrália é Canberra.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Conta uma piada.",
+"arms": {
+"unnamed": {
+"out": "A fonte não diz.",
+"skills": [
+"academia"
+],
+"ok": false
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Quem pintou a Mona Lisa?",
+"arms": {
+"unnamed": {
+"out": "A Mona Lisa foi pintada por Leonardo da Vinci.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Como tiro mancha de vinho da roupa?",
+"arms": {
+"unnamed": {
+"out": "Para remover manchas de vinho da roupa, você pode seguir essas etapas:\n\n1. Identifique a mancha: Isso é importante para escolher o método certo de remoção.\n\n2. Remova o excesso de vinho: Use um pano seco para absorver o excesso de vinho da mancha. Isso ajuda a reduzir a quantidade de substâncias que a tinta pode deixar na roupa.\n\n3. Lave a roupa: Lave a roupa imediatamente, se possível, com a máquina. Isso ajuda a remover a maioria das manchas.\n\n4. Use um produto de limpeza: Use um produto de limpeza de roupa que é indicado para remover manchas de tintas. Algumas opções comuns incluem detergente de tintas, detergente de tintas de vinho,",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Bom dia, tudo bem?",
+"arms": {
+"unnamed": {
+"out": "Bom dia! Sim, estou bem, muito obrigado por perguntar. Como posso ajudar você hoje?",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "O que quer dizer saudade?",
+"arms": {
+"unnamed": {
+"out": "Saudade é uma palavra que é muito usada no Brasil e que tem um significado especial. Ela é uma sensação de nostalgia, de saudade e de amor por algo ou alguém que está longe. É uma emoção que causa uma pontada de saudade, que pode ser tanto física quanto emocional. Em português, a saudade é como um sentimento de falta, de nostalgia, que pode ser sentido tanto quando estamos longe de alguém ou algo quanto quando estamos perto e pensamos nele.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Quantos estados tem o Brasil?",
+"arms": {
+"unnamed": {
+"out": "O Brasil tem 26 estados federais e 5 distritos federais, totalizando 31 unidades federativas.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Me dá uma ideia de presente para minha mãe.",
+"arms": {
+"unnamed": {
+"out": "Claro, aqui estão algumas ideias de presentes para sua mãe:\n\n1. Um livro: Se sua mãe gosta de ler, um novo livro pode ser um ótimo presente. Você pode escolher um livro que ela tenha dito que gostaria de ler ou algo que ela provavelmente vai gostar.\n\n2. Um curso online: Se ela está interessada em aprender algo novo, um curso online pode ser uma ótima opção. Isso pode ser algo como culinária, pintura, jardinagem, etc.\n\n3. Um dia de relaxamento: Se ela gosta de relaxar, você pode oferecer um dia de spa, um passeio de barco, um jantar em um restaurante de sua escolha, etc.\n\n4. Um presente de tecnologia: Se ela gosta de tecnologia, você pode oferecer um novo dispositivo, como um telefone inteligente, um tablet,",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Por que o mar é salgado?",
+"arms": {
+"unnamed": {
+"out": "O mar é salgado devido à composição química do solo terrestre e do processo de evaporação. Aqui estão alguns pontos-chave:\n\n1. Solo terrestre: A terra contém sais, como sal, fosfato e outros minerais. Quando a água da chuva ou do rio entra no solo, ela absorve esses sais.\n\n2. Evaporação: A água do mar, ao evaporar, leva consigo os sais soltos. Isso faz com que o sal seja concentrado na água restante.\n\n3. Ciclo hidrológico: A água do mar é constantemente evaporada, refrescando a concentração salina.\n\n4. Não há fontes de água salgada: O único lugar onde a água é salgada é no mar, devido à falta de fontes de água salgada no solo terrestre",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Quanto é 15 vezes 8?",
+"arms": {
+"unnamed": {
+"out": "15 vezes 8 é igual a 120.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Como faço arroz soltinho?",
+"arms": {
+"unnamed": {
+"out": "A fonte não diz.",
+"skills": [
+"academia"
+],
+"ok": false
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Qual é o maior animal do mundo?",
+"arms": {
+"unnamed": {
+"out": "O maior animal do mundo é o rinoceronte africano male, que pode pesar até 3,250 kg (7,150 libras) e medir até 2,75 metros de comprimento. No entanto, é importante notar que a maioria dos rinocerontos está em risco de extinção devido à caça predatória e à destruição de suas habitats.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Quem descobriu a penicilina?",
+"arms": {
+"unnamed": {
+"out": "A penicilina foi descoberta por Alexander Fleming em 1928. Ele é conhecido como o pai da penicilina.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Estou com sono.",
+"arms": {
+"unnamed": {
+"out": "Desculpe ouvir que você está com sono. Aqui estão algumas sugestões que podem ajudar a melhorar o seu sono:\n\n1. Evite exposição a luz azul e luzes fortes antes de dormir. Isso pode incluir evitar o uso de dispositivos eletrônicos, como smartphones e tablets, por pelo menos uma hora antes de ir para a cama.\n\n2. Mantenha uma rotina de sono regular. Tente ir para a cama e acordar no horário fixo todos os dias, mesmo nos fins de semana.\n\n3. Evite alimentos e bebidas que contenham cafeína e álcool antes de dormir. Isso pode incluir café, chá de chá mate, café da manhã, bebidas alcoólicas e alguns refrigerantes.\n\n4. Faça exercícito regularmente, mas evite atividades físicas intensas antes de dormir",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Como se diz obrigado em japonês?",
+"arms": {
+"unnamed": {
+"out": "Em japonês, \"obrigado\" é dito como \"arigato\" (ありがとう). Se você quiser dizer \"obrigado por\" (agradecido por), você diria \"arigato gozaimasu\" (ありがとうございます).",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Qual o melhor horário para tomar café?",
+"arms": {
+"unnamed": {
+"out": "O melhor horário para tomar café depende muito de você e de como você gosta de começar o dia. No entanto, existem algumas considerações importantes:\n\n1. **Efeitos do café**:\n   - O café contém cafeína, que pode acelerar o coração e aumentar o nível de energia.\n   - A cafeína tem um efeito de cerca de 4 a 6 horas, então é importante considerar quando você vai precisar de um aumento de energia.\n\n2. **Horário do seu dia**:\n   - Se você tem um horário de trabalho fixo, o café pode ser útil para acordar e acelerar o metabolismo.\n   - Se você tem uma rotina de estudo ou trabalho, o café pode ser útil para aumentar a concentração e a energia.\n\n3. **Efeitos no sono**:\n   - O café pode levar",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Quantos jogadores tem um time de vôlei?",
+"arms": {
+"unnamed": {
+"out": "Um time de vôlei tem geralmente seis jogadores em quadra.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Me ajuda a escrever um convite de festa.",
+"arms": {
+"unnamed": {
+"out": "Claro, posso ajudar a escrever um convite de festa. Vou precisar de alguns detalhes para que eu possa adaptar o convite de acordo com as suas necessidades. Por favor, forneça informações como:\n\n1. Data e hora da festa\n2. Local da festa\n3. Nome do evento\n4. Nome dos convidados\n5. Se você deseja que as pessoas façam algo (por exemplo, levar uma lembragem, vestir um determinado uniforme, etc.)\n\nSe você não tiver essas informações, posso fornecer um modelo genérico para você. Por favor, forneça as informações que você tem.",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "O que é inflação?",
+"arms": {
+"unnamed": {
+"out": "Inflação é um fenômeno econômico em que o valor geral dos produtos e serviços no mercado aumenta de forma generalizada e contínua, o que resulta em uma diminuição da valorização do dinheiro. Isso significa que, com o passar do tempo, cada unidade de moeda tem menos valor para comprar bens e serviços.\n\nAlguns pontos importantes sobre inflação:\n\n1. Efeitos: Aumento da inflação pode levar a um aumento da desigualdade social, pois os salários e rendimentos não acompanham o aumento dos preços. Além disso, pode ser prejudicial para economistas e investidores.\n\n2. Causas: Geralmente, a inflação é causada por um aumento no consumo de bens e serviços, aumento da oferta de moeda, aumento da demanda por bens e serviços, ou redução da oferta de bens",
+"skills": [
+null
+],
+"ok": true
+}
+}
+},
+{
+"shop": null,
+"kind": "everyday",
+"q": "Quanto tempo a luz do sol leva para chegar aqui?",
+"arms": {
+"unnamed": {
+"out": "A fonte não diz.",
+"skills": [
+"academia"
+],
+"ok": false
+}
+}
+}
+]

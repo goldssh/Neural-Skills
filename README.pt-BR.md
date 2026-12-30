@@ -22,15 +22,24 @@ Saídas reais do [exemplo](examples/oficina.txt) deste repositório. O texto nã
 
 ### No modelo pequeno, local
 
-![No modelo pequeno, todas as perguntas: Neural Skills 93,6%, Agent Skill 84,3%, melhor RAG 81,4%, melhor documento 79,3%, modelo sozinho 21,4%. Enciclopédia: 62,5, 41,0, 61,5, 51,0 e 18,0%](docs/local-pt.svg)
+![No modelo pequeno, todas as perguntas de 10 textos curtos: Neural Skills 93,3%, Agent Skill 78,0%, melhor RAG 76,7%. Enciclopédia: 71,9, 41,1 e 57,2%](docs/local-pt.svg)
 
-A vantagem vem de **aplicar regras** ("posso cancelar 2 dias antes?" quando o texto diz "até 5 dias antes"). Em fatos simples, e em admitir que o texto não diz, uma Agent Skill bem instruída vai praticamente igual.
+**Acerta mais que a Agent Skill e que o RAG, em textos curtos e em artigos de enciclopédia.** A vantagem vem de duas coisas:
+
+- **Aplicar regras** ("posso cancelar 2 dias antes?" quando o texto diz "até 5 dias antes"): 88% contra 58%.
+- **Dizer que o texto não responde**, em vez de inventar: na enciclopédia, 74% contra 15% da Agent Skill e 48% do RAG.
+
+| Neural Skills menos o rival | Agent Skill | melhor RAG |
+|---|---|---|
+| 150 perguntas em textos curtos (intervalo de 95%) | **+15,3** (+10,7 a +20,0) | **+16,7** (+12,0 a +22,0) |
+| 800 perguntas em 40 artigos de enciclopédia | **+30,8** (+27,4 a +34,1) | **+14,6** (+11,1 a +18,0) |
 
 O que você precisa saber sobre esta prova:
 
-- **Nas perguntas de enciclopédia, só empatamos com um bom RAG** (+1,0 ponto, margem de −5,5 a +8,0), e falhamos nas nossas duas metas. Dos nossos 25 erros em perguntas com resposta, 15 foram "a fonte não diz" quando o texto dizia.
+- **Achar um fato que está no texto é empate** com a Agent Skill: 94% cada nos textos curtos, 70% contra 68% na enciclopédia.
 - Os 10 textos curtos e as perguntas deles foram escritos pela mesma IA que ajudou a construir o projeto. As perguntas de enciclopédia (SQuAD 2.0) são de outras pessoas.
-- **Correção:** versões antigas desta página mostravam a Agent Skill bem pior. O nosso teste dava a ela instruções numeradas, e o modelo pequeno muitas vezes respondia só o número de uma instrução. Com instruções melhores, ela sobe de 58% para 81% em um dos nossos conjuntos. Aqueles números foram retirados, e os outros métodos foram medidos de novo com as mesmas instruções.
+- O detector foi treinado com outros artigos do SQuAD, então enciclopédia é um tipo de texto que ele já praticou. Em outro tipo de prosa, a vantagem pode ser menor.
+- **Correção:** versões desta página anteriores a 29 de dezembro de 2026 mostravam a Agent Skill bem pior, porque o nosso teste dava a ela instruções que confundiam o modelo pequeno. Aqueles números foram retirados.
 
 ### No Claude Code, com modelos grandes
 
@@ -78,18 +87,19 @@ O segundo número é o custo de 100 perguntas.
 
 ### Todas as versões, mesmas perguntas
 
-![Todas as versões. Aplica a regra: 88,3% agora, 33,3% nas duas anteriores. Sem dizer a skill: 78,3, 30,0 e 18,3%. Fatos seguem em 97,5%. Perguntas comuns que ativam uma skill: 6, 6 e 1 de 50](docs/versions-pt.svg)
+![Todas as versões em 150 perguntas inéditas. Aplica a regra: 88,3% agora, 86,7% na versão anterior, 33,3% nas duas antes dela. Sem dizer a skill: 88,3, 73,3, 21,7 e 10,0%. Admite que não está no texto, sem dizer a skill: 90, 80, 65 e 10%. Perguntas comuns que ativam uma skill: 4, 5, 4 e 0 de 40](docs/versions-pt.svg)
+
+A versão anterior foi testada com pacotes feitos pelo compilador novo; as duas mais antigas, com pacotes feitos pelo compilador delas.
 
 O que esta versão acrescenta:
 
-- **Regras com horários, dias e limites** são comparadas por código, não adivinhadas pelo modelo.
-- **Plugin para o Claude Code** (`export --hook`), feito direto de um `.txt`.
-- **Textos de até 9.000 tokens** são lidos inteiros; antes o limite era 6.000.
-- **`--only-skills`**: quando nenhuma skill serve para a pergunta, ele avisa em vez de responder de memória.
-- **Pacotes assinados** (opcional): a assinatura mostra qual chave fez o pacote.
-- **Textos em português** que antes eram confundidos com inglês agora são reconhecidos.
+- **Um detector novo**, que decide se o texto responde à pergunta: na enciclopédia, 71,9% de acertos contra 63,5% antes.
+- **Perguntar sem dizer a skill** funciona melhor: 90,7% de acertos contra 82,0%.
+- **Mais regras comparadas por código**: garantias, "a cada 60 dias", "menores de 7 não podem", exceções e horários de funcionamento.
+- **O compilador** aceita textos curtos que antes recusava.
+- **O plugin do Claude Code** acha os dois trechos quando a pergunta precisa de dois.
 
-Fatos simples e a enciclopédia não melhoraram entre as versões.
+Dizendo a skill, os textos curtos não melhoraram de forma mensurável (+1 pergunta em 150).
 
 ### Perguntar sem dizer qual skill (experimental)
 
@@ -101,7 +111,7 @@ petshop: O banho leva 1 hora.
 barbearia: 30 minutos
 ```
 
-**Não atingiu as nossas metas.** Recusou 75% das perguntas sem resposta (meta: 85%), e 6 de 50 perguntas do dia a dia ativaram uma skill (meta: no máximo 2). Use `--skill NOME` sempre que souber qual quer, ou acrescente `--only-skills`.
+**Uma meta cumprida, outra não.** Recusou 90% das perguntas sem resposta (meta: 85%). Mas 4 de 40 perguntas do dia a dia, como "conta uma piada", ainda ativaram uma skill (meta: no máximo 1). Use `--skill NOME` sempre que souber qual quer, ou acrescente `--only-skills`.
 
 ### Em pesquisa: aprender um procedimento
 
@@ -204,8 +214,9 @@ Copyright (c) 2026 goldssh. O código, os gráficos e a documentação usam a **
 O código é aberto para uso não comercial. O texto completo em [LICENSE](LICENSE) é o que vale. As partes abaixo têm licença própria:
 
 - `nskills/detector/` é derivado do Qwen2.5-3B-Instruct e segue a **Qwen Research License**, só para uso não comercial. O texto está em `nskills/detector/LICENSE`.
-- Os conjuntos `squad2.json` e `agent-*.json` em `benchmark/` têm texto e perguntas do SQuAD 2.0 e do HotpotQA, ambos sob **CC BY-SA 4.0**, recortados e reorganizados.
-- O detector foi treinado com documentação técnica, skills e arquivos de texto de programas instalados na máquina do autor. As licenças são variadas e **não foram conferidas uma a uma**. Os textos não são distribuídos aqui.
+- Os conjuntos `squad2.json` e `agent-*.json` em `benchmark/` têm texto e perguntas do SQuAD 2.0 e do HotpotQA, ambos sob **CC BY-SA 4.0**, recortados e reorganizados. O mesmo vale para `articles40.json` e os resultados feitos com ele.
+- Parte dos exemplos de treino do detector vem do **SQuAD 2.0** (CC BY-SA 4.0).
+- O resto do detector foi treinado com documentação técnica, skills e arquivos de texto de programas instalados na máquina do autor. As licenças são variadas e **não foram conferidas uma a uma**. Os textos não são distribuídos aqui.
 - Os modelos baixados seguem as próprias licenças: Qwen Research License (Qwen2.5-3B) e MIT (multilingual-e5-small).
 
 Built with Qwen.

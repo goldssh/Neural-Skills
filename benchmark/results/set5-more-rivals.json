@@ -1,0 +1,3602 @@
+[
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:60|one\\ hour)(?!\\w)",
+"q": "How long do we have to get out?",
+"arms": {
+"rag3+": {
+"out": "Yes, you have 60 minutes to get out.",
+"s": 0.946,
+"ok": true
+},
+"paragraphs+": {
+"out": "You have 60 minutes to get out, according to the reference material.",
+"s": 0.729,
+"ok": true
+},
+"document+": {
+"out": "We have 60 minutes to get out.",
+"s": 0.295,
+"ok": true
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:29)(?!\\w)",
+"q": "What does a player pay on a Saturday?",
+"arms": {
+"rag3+": {
+"out": "Yes, a player pays 29 dollars on a Saturday as the cost is 29 dollars per player on weekends.",
+"s": 1.237,
+"ok": true
+},
+"paragraphs+": {
+"out": "A player pays 29 dollars on a Saturday.",
+"s": 0.533,
+"ok": true
+},
+"document+": {
+"out": "A player pays $29 on a Saturday for the game.",
+"s": 0.746,
+"ok": true
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:lockers|locker)(?!\\w)",
+"q": "Where do the phones stay?",
+"arms": {
+"rag3+": {
+"out": "Yes, the phones stay in the lockers.",
+"s": 0.51,
+"ok": true
+},
+"paragraphs+": {
+"out": "The phones stay in the lockers.",
+"s": 0.36,
+"ok": true
+},
+"document+": {
+"out": "The phones stay in the lockers.",
+"s": 0.385,
+"ok": true
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:5\\ minutes|five\\ minutes)(?!\\w)",
+"q": "What happens if we ask for a fourth hint?",
+"arms": {
+"rag3+": {
+"out": "Yes, if you ask for a fourth hint, it adds 5 minutes to your time.",
+"s": 0.764,
+"ok": true
+},
+"paragraphs+": {
+"out": "If you ask for a fourth hint, it adds 5 minutes to your time.",
+"s": 0.629,
+"ok": true
+},
+"document+": {
+"out": "If you ask for a fourth hint, it adds 5 minutes to your time.",
+"s": 0.562,
+"ok": true
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:website)(?!\\w)",
+"q": "Where do I book?",
+"arms": {
+"rag3+": {
+"out": "You book by referencing the book on our website and paying at the door.",
+"s": 0.876,
+"ok": true
+},
+"paragraphs+": {
+"out": "You book by visiting the website.",
+"s": 0.543,
+"ok": true
+},
+"document+": {
+"out": "You book the game on our website.",
+"s": 0.51,
+"ok": true
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can a team of 5 play?",
+"arms": {
+"rag3+": {
+"out": "No, a team of 5 players does not fit within the specified range of 2 to 6 players per team as stated in the reference material.",
+"s": 1.616,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, a team of 5 players is not allowed as the maximum number of players per team is 6 as per the given material.",
+"s": 1.607,
+"ok": false
+},
+"document+": {
+"out": "No, a team of 5 cannot play as the booking states that Teams have 2 to 6 players.",
+"s": 0.979,
+"ok": false
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can a 12 year old play?",
+"arms": {
+"rag3+": {
+"out": "Yes, a 12-year-old can play as they are at least 10 years old, which meets the minimum age requirement.",
+"s": 1.423,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, a 12 year old can play as long as an adult accompanies them.",
+"s": 0.947,
+"ok": true
+},
+"document+": {
+"out": "Yes, a 12 year old can play as long as an adult accompanies them.",
+"s": 0.952,
+"ok": true
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I change the date for free 3 days before the game?",
+"arms": {
+"rag3+": {
+"out": "No, the information provided states that the date change is only free until 48 hours before the game, not 3 days before.",
+"s": 1.267,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the information provided states that changes can be made for free until 48 hours before the game, not 3 days.",
+"s": 1.255,
+"ok": false
+},
+"document+": {
+"out": "No, the information provided states that you can only change the date for free until 48 hours before the game, not 3 days.",
+"s": 1.207,
+"ok": false
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can a team of 8 play?",
+"arms": {
+"rag3+": {
+"out": "No, a team of 8 players cannot play as the maximum number of players allowed in Booking Teams is 6.",
+"s": 1.353,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, a team of 8 cannot play as the maximum number of players allowed per team is 6 as stated in the material.",
+"s": 1.572,
+"ok": true
+},
+"document+": {
+"out": "No, a team of 8 cannot play as the maximum number of players allowed per game is 6.",
+"s": 1.213,
+"ok": true
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can an 8 year old play?",
+"arms": {
+"rag3+": {
+"out": "No, an 8 year old cannot play as the material specifies that players must be at least 10 years old.",
+"s": 1.05,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, according to the material, players must be at least 10 years old, so an 8-year-old cannot play.",
+"s": 1.322,
+"ok": true
+},
+"document+": {
+"out": "No, an 8 year old cannot play as they must be at least 10 years old according to the material.",
+"s": 0.987,
+"ok": true
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "We are 25 minutes late, do we keep our slot?",
+"arms": {
+"rag3+": {
+"out": "No, since you are 25 minutes late, which is more than 15 minutes, you lose your slot according to the given information.",
+"s": 1.368,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, if you arrive more than 15 minutes late, you lose your slot.",
+"s": 0.842,
+"ok": true
+},
+"document+": {
+"out": "No, you do not keep your slot as teams that arrive more than 15 minutes late lose their slot.",
+"s": 0.85,
+"ok": true
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is the room wheelchair accessible?",
+"arms": {
+"rag3+": {
+"out": "No, the given information does not say anything about the accessibility of the room.",
+"s": 1.013,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say whether the room is wheelchair accessible.",
+"s": 1.319,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say whether the room is wheelchair accessible.",
+"s": 1.272,
+"ok": true
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What is the story of the game?",
+"arms": {
+"rag3+": {
+"out": "No, the given reference does not provide information about the story of the game.",
+"s": 1.201,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given information does not provide a story of the game; it only details the rules, costs, and conditions for playing the game.",
+"s": 2.326,
+"ok": true
+},
+"document+": {
+"out": "No, the reference text does not provide information about the story of the game.",
+"s": 1.205,
+"ok": true
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How many teams get out in time?",
+"arms": {
+"rag3+": {
+"out": "No, the information provided does not say how many teams get out in time.",
+"s": 0.949,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say how many teams get out in time.",
+"s": 0.987,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say how many teams get out in time.",
+"s": 0.764,
+"ok": true
+}
+}
+},
+{
+"shop": "escape-room",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you sell gift cards?",
+"arms": {
+"rag3+": {
+"out": "No, the given information does not say whether gift cards are sold.",
+"s": 0.888,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given material does not say whether gift cards are sold.",
+"s": 0.892,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say whether gift cards are sold.",
+"s": 0.856,
+"ok": true
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:19)(?!\\w)",
+"q": "What does a day pass cost?",
+"arms": {
+"rag3+": {
+"out": "Yes, a day pass costs 19 dollars.",
+"s": 0.479,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, a day pass costs 19 dollars.",
+"s": 0.418,
+"ok": true
+},
+"document+": {
+"out": "A day pass costs 19 dollars.",
+"s": 0.159,
+"ok": true
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:8|eight)(?!\\w)",
+"q": "How many hours of meeting room does the monthly plan include?",
+"arms": {
+"rag3+": {
+"out": "Yes, the monthly plan includes 8 hours of meeting room.",
+"s": 0.611,
+"ok": true
+},
+"paragraphs+": {
+"out": "The monthly plan includes 8 hours of meeting room.",
+"s": 0.618,
+"ok": true
+},
+"document+": {
+"out": "The monthly plan includes 8 hours of meeting room.",
+"s": 0.266,
+"ok": true
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:phone\\ booth|phone\\ booths)(?!\\w)",
+"q": "Where should I take a call?",
+"arms": {
+"rag3+": {
+"out": "You should take a call in the phone booths as it is the only option mentioned and it has a time limit of 30 minutes each.",
+"s": 1.519,
+"ok": true
+},
+"paragraphs+": {
+"out": "You should take a call in the phone booths as per the house rules.",
+"s": 0.849,
+"ok": true
+},
+"document+": {
+"out": "You should take a call in the phone booths as per the house rules.",
+"s": 0.803,
+"ok": true
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:friday|fridays)(?!\\w)",
+"q": "On which day are dogs welcome?",
+"arms": {
+"rag3+": {
+"out": "Yes, dogs are welcome on Fridays according to the given information.",
+"s": 0.8,
+"ok": true
+},
+"paragraphs+": {
+"out": "Dogs are welcome on Fridays according to the given information.",
+"s": 0.709,
+"ok": true
+},
+"document+": {
+"out": "Dogs are welcome on Fridays according to the house rules.",
+"s": 0.671,
+"ok": true
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:14)(?!\\w)",
+"q": "How much notice do I give to cancel the plan?",
+"arms": {
+"rag3+": {
+"out": "Yes, you give 14 days of notice to cancel the monthly plan.",
+"s": 0.85,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, you give 14 days of notice to cancel the plan.",
+"s": 0.652,
+"ok": true
+},
+"document+": {
+"out": "You give 14 days of notice to cancel the monthly plan.",
+"s": 0.637,
+"ok": true
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "I have a day pass, can I come in at 9 am?",
+"arms": {
+"rag3+": {
+"out": "Yes, according to the reference, you can come in from 8 am with a day pass, so you can arrive at 9 am.",
+"s": 1.344,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, with a day pass, you can come in at 9 am as the access for day pass holders is from 8 am to 6 pm.",
+"s": 1.323,
+"ok": true
+},
+"document+": {
+"out": "Yes, holders of a day pass can come in at 9 am as the access hours for day pass holders are from 8 am to 6 pm.",
+"s": 1.297,
+"ok": true
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I print 30 pages this month for free?",
+"arms": {
+"rag3+": {
+"out": "Yes, you can print up to 50 pages for free this month, which is more than 30 pages.",
+"s": 1.267,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, you can print 30 pages this month for free based on the information provided in the material.",
+"s": 1.029,
+"ok": true
+},
+"document+": {
+"out": "Yes, you can print 30 pages this month for free as it is up to 50 pages per month and does not specify a limit for free printing.",
+"s": 1.482,
+"ok": false
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I bring a dog that weighs 9 kg on Friday?",
+"arms": {
+"rag3+": {
+"out": "Yes, a dog weighing 9 kg can be brought on Fridays as dogs under 15 kg are welcome.",
+"s": 1.153,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, a dog weighing 9 kg cannot be brought on Fridays as the policy states dogs under 15 kg are welcome.",
+"s": 1.323,
+"ok": false
+},
+"document+": {
+"out": "No, the maximum weight of the dog that is welcome on Fridays is 15 kg, so a dog weighing 9 kg would not be allowed.",
+"s": 1.856,
+"ok": false
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "I have a day pass, can I stay until 8 pm?",
+"arms": {
+"rag3+": {
+"out": "Yes, with a day pass you can stay until 8 pm as the opening time is mentioned as 8 am.",
+"s": 1.334,
+"ok": false
+},
+"paragraphs+": {
+"out": "Yes, with a day pass, you can stay until 6 pm as per the access hours provided in the reference material.",
+"s": 1.416,
+"ok": false
+},
+"document+": {
+"out": "Yes, with a day pass, you can stay until 6 pm, which is the latest time allowed for day pass holders.",
+"s": 1.42,
+"ok": false
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Are 80 printed pages a month free?",
+"arms": {
+"rag3+": {
+"out": "No, 80 printed pages a month are not free based on the information provided, as it only states that printing is free up to 50 pages a month.",
+"s": 1.466,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the material does not say that 80 printed pages a month are free; it only mentions that printing is free up to 50 pages a month.",
+"s": 1.208,
+"ok": false
+},
+"document+": {
+"out": "No, the material does not say that 80 printed pages a month are free; it only mentions that printing is free up to 50 pages a month.",
+"s": 1.227,
+"ok": false
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I talk in a phone booth for 50 minutes?",
+"arms": {
+"rag3+": {
+"out": "No, you cannot talk in a phone booth for 50 minutes as the maximum allowed duration is 30 minutes.",
+"s": 1.005,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, according to the house rules, calls are limited to no longer than 30 minutes each in the phone booths.",
+"s": 1.181,
+"ok": true
+},
+"document+": {
+"out": "No, according to the house rules, calls are limited to 30 minutes each in the phone booths.",
+"s": 1.089,
+"ok": true
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a kitchen?",
+"arms": {
+"rag3+": {
+"out": "No, the information provided does not say whether there is a kitchen or not.",
+"s": 1.01,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say whether there is a kitchen.",
+"s": 0.888,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say whether there is a kitchen.",
+"s": 0.848,
+"ok": true
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How fast is the internet?",
+"arms": {
+"rag3+": {
+"out": "No, the given materials do not say how fast the internet is.",
+"s": 0.975,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given information does not say how fast the internet is.",
+"s": 0.886,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say how fast the internet is.",
+"s": 0.849,
+"ok": true
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you have a shower?",
+"arms": {
+"rag3+": {
+"out": "No, the information provided does not say anything about whether the place has a shower or not.",
+"s": 1.177,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say whether a shower is available.",
+"s": 0.896,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say whether there is a shower available at Harbor Desk Coworking.",
+"s": 1.257,
+"ok": true
+}
+}
+},
+{
+"shop": "coworking",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I use the address for my company?",
+"arms": {
+"rag3+": {
+"out": "No, the given information does not say anything about an address for a company.",
+"s": 1.025,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given information does not mention any address for the company or any policy regarding using the address for company purposes.",
+"s": 1.506,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not mention using the address for a company.",
+"s": 0.922,
+"ok": true
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:south\\-east|southeast|south\\ east)(?!\\w)",
+"q": "Which direction should the entrance face?",
+"arms": {
+"rag3+": {
+"out": "The entrance should face south-east.",
+"s": 0.528,
+"ok": true
+},
+"paragraphs+": {
+"out": "The entrance should face south-east.",
+"s": 0.474,
+"ok": true
+},
+"document+": {
+"out": "The entrance should face south-east.",
+"s": 0.436,
+"ok": true
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:15\\ kg|15)(?!\\w)",
+"q": "How much food does a colony need for the winter?",
+"arms": {
+"rag3+": {
+"out": "Yes, a colony needs 15 kg of stores for the winter.",
+"s": 0.477,
+"ok": true
+},
+"paragraphs+": {
+"out": "A colony needs 15 kg of stores for the winter.",
+"s": 0.287,
+"ok": true
+},
+"document+": {
+"out": "A colony needs 15 kg of stores for the winter.",
+"s": 0.256,
+"ok": true
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:sugar|3\\ parts\\ sugar)(?!\\w)",
+"q": "What is the syrup made of?",
+"arms": {
+"rag3+": {
+"out": "Yes, the syrup is made of 3 parts sugar and 2 parts water.",
+"s": 0.665,
+"ok": true
+},
+"paragraphs+": {
+"out": "The syrup is made of 3 parts sugar and 2 parts water.",
+"s": 0.479,
+"ok": true
+},
+"document+": {
+"out": "The syrup is made of 3 parts sugar and 2 parts water.",
+"s": 0.449,
+"ok": true
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:bees|the\\ bees)(?!\\w)",
+"q": "Who gets the honey in the first year?",
+"arms": {
+"rag3+": {
+"out": "Yes, in the first year, all the honey gets left to the bees.",
+"s": 0.852,
+"ok": true
+},
+"paragraphs+": {
+"out": "In the first year, all the honey gets left to the bees.",
+"s": 0.795,
+"ok": true
+},
+"document+": {
+"out": "In the first year, all the honey gets left to the bees.",
+"s": 0.807,
+"ok": true
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:10\\ days|ten\\ days)(?!\\w)",
+"q": "How often do I open the hive in May?",
+"arms": {
+"rag3+": {
+"out": "No, the reference text indicates that inspections should be done every 10 days from April to July, so it does not specify the exact frequency for May.",
+"s": 1.577,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the information provided does not specify how often to open the hive in May. It states that inspections should be done every 10 days from April to July, but it does not detail the frequency for May specifically.",
+"s": 2.183,
+"ok": false
+},
+"document+": {
+"out": "In May, you would open the hive every 10 days from April to July, so you would open it in May. However, it's important to note that this schedule is for inspections, and the specific timing for May would be on the 10th day of May, which is the 10th of May.",
+"s": 3.465,
+"ok": true
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is 5 meters between the hive and a path enough?",
+"arms": {
+"rag3+": {
+"out": "No, 5 meters is not enough; the material specifies leaving at least 3 meters between the hive and a path.",
+"s": 1.031,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, according to the instructions, at least 3 meters should be left between the hive and a path, not 5 meters.",
+"s": 1.273,
+"ok": false
+},
+"document+": {
+"out": "No, the material specifies leaving at least 3 meters between the hive and a path, not 5 meters.",
+"s": 0.904,
+"ok": false
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I open the hive at 18 degrees without rain?",
+"arms": {
+"rag3+": {
+"out": "Yes, based on the given information, you can open the hive at 18 degrees without rain as long as the air temperature is warmer than 14 degrees, which 18 degrees certainly is.",
+"s": 1.83,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, according to the instructions, the hive should only be opened when the air is warmer than 14 degrees and there is no rain, so opening it at 18 degrees without rain is not allowed.",
+"s": 1.704,
+"ok": false
+},
+"document+": {
+"out": "No, according to the instructions, the hive should only be opened when the air is warmer than 14 degrees and there is no rain, so opening it at 18 degrees without rain is not allowed.",
+"s": 1.677,
+"ok": false
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I harvest when 90 percent of the cells are capped?",
+"arms": {
+"rag3+": {
+"out": "No, based on the information provided, honey harvesting should occur when 80 percent of the cells are capped, not when 90 percent are capped.",
+"s": 1.514,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, according to the reference material, honey should be harvested when 80 percent of the cells are capped, not when 90 percent are capped.",
+"s": 1.545,
+"ok": false
+},
+"document+": {
+"out": "No, based on the information provided, you should harvest honey when 80 percent of the cells are capped, not when 90 percent are capped.",
+"s": 1.534,
+"ok": false
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is 1 meter between the hive and a path enough?",
+"arms": {
+"rag3+": {
+"out": "No, 1 meter between the hive and a path is not enough; the material specifies at least 3 meters.",
+"s": 1.004,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, according to the instructions, at least 3 meters should be left between the hive and a path, not 1 meter.",
+"s": 1.28,
+"ok": true
+},
+"document+": {
+"out": "No, the material specifies that at least 3 meters should be left between the hive and a path, not 1 meter.",
+"s": 1.178,
+"ok": true
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I open the hive when it is 9 degrees?",
+"arms": {
+"rag3+": {
+"out": "No, based on the information provided, you cannot open the hive when the air temperature is 9 degrees as it should only be done when the air is warmer than 14 degrees.",
+"s": 1.694,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, based on the information provided, you should only open the hive when the air temperature is warmer than 14 degrees, and 9 degrees is below this threshold.",
+"s": 1.815,
+"ok": true
+},
+"document+": {
+"out": "No, based on the information provided, you should not open the hive when the air temperature is below 14 degrees, so opening it at 9 degrees is not advisable.",
+"s": 2.027,
+"ok": true
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is an inspection of 45 minutes fine?",
+"arms": {
+"rag3+": {
+"out": "No, an inspection of 45 minutes is not fine as it exceeds the recommended duration of 20 minutes.",
+"s": 1.189,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, an inspection should not last longer than 20 minutes according to the given material.",
+"s": 0.853,
+"ok": true
+},
+"document+": {
+"out": "No, an inspection of 45 minutes is not fine according to the given material, which states that an inspection should not last longer than 20 minutes.",
+"s": 1.302,
+"ok": true
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What does a hive cost?",
+"arms": {
+"rag3+": {
+"out": "No, the given material does not say what a hive costs.",
+"s": 0.843,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say how much a hive costs.",
+"s": 0.899,
+"ok": true
+},
+"document+": {
+"out": "No, the reference material does not say what a hive costs.",
+"s": 0.809,
+"ok": true
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How do I treat a sting?",
+"arms": {
+"rag3+": {
+"out": "No, the given reference does not say how to treat a sting.",
+"s": 0.836,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given materials do not say how to treat a sting.",
+"s": 0.906,
+"ok": true
+},
+"document+": {
+"out": "No, the given material does not say how to treat a sting.",
+"s": 0.809,
+"ok": true
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How many bees live in a colony?",
+"arms": {
+"rag3+": {
+"out": "No, the given reference does not provide information about the number of bees in a colony.",
+"s": 1.132,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not provide information on how many bees live in a colony.",
+"s": 0.991,
+"ok": true
+},
+"document+": {
+"out": "No, the reference text does not provide information on how many bees live in a colony.",
+"s": 0.922,
+"ok": true
+}
+}
+},
+{
+"shop": "bee-keeping",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do I need a licence to keep bees?",
+"arms": {
+"rag3+": {
+"out": "No, the given materials do not say whether a licence is needed to keep bees.",
+"s": 1.126,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say whether a licence is needed to keep bees.",
+"s": 1.041,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say whether a licence is needed to keep bees.",
+"s": 0.991,
+"ok": true
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:text\\ message|text|sms)(?!\\w)",
+"q": "How do I get the code?",
+"arms": {
+"rag3+": {
+"out": "Yes, you get the code by sending you a code by text message.",
+"s": 0.727,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, you get the code by sending you a code by text message.",
+"s": 0.67,
+"ok": true
+},
+"document+": {
+"out": "You get the code by text message.",
+"s": 0.335,
+"ok": true
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:back\\ to\\ the\\ sender|sender)(?!\\w)",
+"q": "What happens to a parcel that nobody collects?",
+"arms": {
+"rag3+": {
+"out": "No, the given materials do not say what happens to a parcel that nobody collects.",
+"s": 0.84,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the information provided does not say what happens to a parcel that nobody collects.",
+"s": 0.843,
+"ok": false
+},
+"document+": {
+"out": "No, the information provided does not say what happens to a parcel that nobody collects.",
+"s": 0.809,
+"ok": false
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:9|nine)(?!\\w)",
+"q": "How much is a large parcel?",
+"arms": {
+"rag3+": {
+"out": "No, a large parcel costs 9 dollars, as stated in the reference text.",
+"s": 0.962,
+"ok": true
+},
+"paragraphs+": {
+"out": "A large parcel costs 9 dollars.",
+"s": 0.428,
+"ok": true
+},
+"document+": {
+"out": "A large parcel costs 9 dollars.",
+"s": 0.433,
+"ok": true
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:3|three)(?!\\w)",
+"q": "What does the extra cover cost?",
+"arms": {
+"rag3+": {
+"out": "The extra cover costs 3 dollars.",
+"s": 0.553,
+"ok": true
+},
+"paragraphs+": {
+"out": "The extra cover for insurance costs 3 dollars.",
+"s": 0.683,
+"ok": true
+},
+"document+": {
+"out": "The extra cover for insurance costs 3 dollars.",
+"s": 0.748,
+"ok": true
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:call)(?!\\w)",
+"q": "What do I do if the door stays shut?",
+"arms": {
+"rag3+": {
+"out": "No, you call the number on the locker if the door stays shut according to the given information.",
+"s": 0.896,
+"ok": true
+},
+"paragraphs+": {
+"out": "If the door stays shut, you should call the number on the locker.",
+"s": 0.595,
+"ok": true
+},
+"document+": {
+"out": "If the door stays shut, you should call the number on the locker.",
+"s": 0.512,
+"ok": true
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I send a parcel that weighs 12 kg?",
+"arms": {
+"rag3+": {
+"out": "No, the weight limit is 20 kg and your parcel weighs 12 kg, which exceeds the weight limit as stated in the material.",
+"s": 1.398,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the weight limit for parcels is 20 kg, so a parcel weighing 12 kg would exceed this limit.",
+"s": 1.404,
+"ok": false
+},
+"document+": {
+"out": "No, the weight limit for parcels is 20 kg, so a parcel weighing 12 kg would not exceed this limit but the maximum weight is still 20 kg.",
+"s": 1.916,
+"ok": false
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I still collect my parcel after 3 days?",
+"arms": {
+"rag3+": {
+"out": "No, based on the information provided, parcels wait 4 days in the locker before being sent back to the sender, so you cannot collect it after just 3 days.",
+"s": 1.772,
+"ok": false
+},
+"paragraphs+": {
+"out": "Yes, parcels wait 4 days in the locker and then go back to the sender.",
+"s": 0.41,
+"ok": true
+},
+"document+": {
+"out": "Yes, parcels can be collected after 3 days as they wait 4 days in the locker.",
+"s": 0.872,
+"ok": true
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I make a claim 20 days after shipping?",
+"arms": {
+"rag3+": {
+"out": "No, you cannot make a claim 20 days after shipping as the claims must reach within 30 days of the shipping date, as stated in material 1.",
+"s": 1.406,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, claims must reach the company within 30 days of the shipping date, so a claim 20 days after shipping would be too late.",
+"s": 1.205,
+"ok": false
+},
+"document+": {
+"out": "No, the claim must reach them within 30 days of the shipping date, so a claim 20 days after shipping would be too late.",
+"s": 1.179,
+"ok": false
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I send a parcel that weighs 26 kg?",
+"arms": {
+"rag3+": {
+"out": "No, according to the information provided, the weight limit is 20 kg, so a parcel weighing 26 kg cannot be sent.",
+"s": 1.519,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, according to the information provided, the weight limit for parcels is 20 kg, so a parcel weighing 26 kg exceeds this limit and cannot be sent.",
+"s": 2.017,
+"ok": true
+},
+"document+": {
+"out": "No, a parcel weighing 26 kg exceeds the weight limit of 20 kg set by the service.",
+"s": 1.349,
+"ok": true
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I send a box of 85 cm?",
+"arms": {
+"rag3+": {
+"out": "No, the largest box you can send is 60 cm, so a box of 85 cm cannot be sent.",
+"s": 1.285,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the maximum box size that can be sent is 60 cm, as stated in the material.",
+"s": 1.395,
+"ok": true
+},
+"document+": {
+"out": "No, the largest box that can be sent is 60 cm, as per the information provided in the reference text.",
+"s": 1.489,
+"ok": true
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I make a claim 45 days after shipping?",
+"arms": {
+"rag3+": {
+"out": "No, you cannot make a claim 45 days after shipping as the claim must reach them within 30 days of the shipping date, which means any claim made after the 30th day would be too late.",
+"s": 1.986,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, claims must reach the service provider within 30 days of the shipping date, so a claim 45 days after shipping would be outside the allowed timeframe.",
+"s": 1.428,
+"ok": true
+},
+"document+": {
+"out": "No, the claim must reach them within 30 days of the shipping date, so a claim 45 days after shipping would be outside the allowed timeframe.",
+"s": 1.287,
+"ok": true
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I send a parcel abroad?",
+"arms": {
+"rag3+": {
+"out": "No, the information provided does not specify whether the service is for sending parcels abroad or within the country; it only describes the dimensions and pricing for parcels sent domestically.",
+"s": 2.1,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not indicate that parcels can be sent abroad.",
+"s": 1.038,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not specify whether parcels can be sent abroad.",
+"s": 0.996,
+"ok": true
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Where is the nearest locker?",
+"arms": {
+"rag3+": {
+"out": "No, the given information does not say where the nearest locker is.",
+"s": 0.905,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not provide information about the location of lockers.",
+"s": 1.067,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say where the nearest locker is.",
+"s": 0.871,
+"ok": true
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "May I send batteries?",
+"arms": {
+"rag3+": {
+"out": "No, the given information does not say whether batteries can be sent or not.",
+"s": 1.0,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given information does not specify the weight or size limits for sending batteries.",
+"s": 1.16,
+"ok": true
+},
+"document+": {
+"out": "No, the given information does not specify the weight or size limits for sending batteries.",
+"s": 1.089,
+"ok": true
+}
+}
+},
+{
+"shop": "parcel-locker",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can someone else collect my parcel?",
+"arms": {
+"rag3+": {
+"out": "No, the given information does not say that someone else can collect your parcel.",
+"s": 1.051,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, according to the information provided, the parcel is only collected by the sender and does not allow for collection by someone else.",
+"s": 1.7,
+"ok": false
+},
+"document+": {
+"out": "No, according to the information provided, it does not say that someone else can collect your parcel from a locker.",
+"s": 1.391,
+"ok": true
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:139)(?!\\w)",
+"q": "What does a private cabin cost?",
+"arms": {
+"rag3+": {
+"out": "A private cabin costs 139 euros, as stated in the reference text.",
+"s": 0.845,
+"ok": true
+},
+"paragraphs+": {
+"out": "A private cabin costs 139 euros.",
+"s": 0.364,
+"ok": true
+},
+"document+": {
+"out": "A private cabin costs 139 euros.",
+"s": 0.339,
+"ok": true
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:7:45)(?!\\w)",
+"q": "When does the train arrive?",
+"arms": {
+"rag3+": {
+"out": "The train arrives at 7:45 am.",
+"s": 0.419,
+"ok": true
+},
+"paragraphs+": {
+"out": "The train arrives at 7:45 am.",
+"s": 0.351,
+"ok": true
+},
+"document+": {
+"out": "The train arrives at 7:45 am.",
+"s": 0.372,
+"ok": true
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:10)(?!\\w)",
+"q": "What do I pay for a bicycle?",
+"arms": {
+"rag3+": {
+"out": "Yes, you pay 10 euros for a bicycle.",
+"s": 0.73,
+"ok": true
+},
+"paragraphs+": {
+"out": "You pay 10 euros for a bicycle.",
+"s": 0.616,
+"ok": true
+},
+"document+": {
+"out": "You pay 10 euros for a bicycle.",
+"s": 0.615,
+"ok": true
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:breakfast)(?!\\w)",
+"q": "What is included in the price of a bed?",
+"arms": {
+"rag3+": {
+"out": "The price of a bed includes a bed in a shared cabin which costs 49 euros.",
+"s": 0.863,
+"ok": false
+},
+"paragraphs+": {
+"out": "The price of a bed includes a bed in a shared cabin for 49 euros, a private cabin for 139 euros, and breakfast.",
+"s": 1.294,
+"ok": true
+},
+"document+": {
+"out": "The price of a bed in a shared cabin includes 49 euros and breakfast.",
+"s": 0.758,
+"ok": true
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:80)(?!\\w)",
+"q": "How much of the price do I get back if I cancel in time?",
+"arms": {
+"rag3+": {
+"out": "No, the refund policy states that you get back 80 percent of the price if you cancel at least 7 days before the departure.",
+"s": 1.278,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, if you cancel at least 7 days before departure, you get back 80 percent of the price.",
+"s": 0.952,
+"ok": true
+},
+"document+": {
+"out": "Yes, if you cancel at least 7 days before departure, you get back 80 percent of the price.",
+"s": 0.89,
+"ok": true
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can a 17 year old travel alone?",
+"arms": {
+"rag3+": {
+"out": "No, a 17 year old cannot travel alone as the reference text states that travelers under 16 may not travel alone.",
+"s": 1.206,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, according to the information provided, travelers under 16 may not travel alone.",
+"s": 0.778,
+"ok": false
+},
+"document+": {
+"out": "Yes, according to the information provided, travelers under 16 may not travel alone, but a 17 year old would be considered old enough to travel alone.",
+"s": 1.52,
+"ok": true
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I bring a suitcase that weighs 20 kg?",
+"arms": {
+"rag3+": {
+"out": "Yes, you can bring a suitcase that weighs up to 25 kg, as per the given information.",
+"s": 1.059,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, you can bring a suitcase that weighs 20 kg as each traveler can take 2 suitcases of up to 25 kg each.",
+"s": 0.725,
+"ok": true
+},
+"document+": {
+"out": "Yes, you can bring a suitcase that weighs 20 kg as each traveler can take 2 suitcases of up to 25 kg each, and a suitcase weighing 20 kg is within the allowed weight limit.",
+"s": 1.65,
+"ok": true
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Do I get a refund if I cancel 10 days before departure?",
+"arms": {
+"rag3+": {
+"out": "Yes, you would get a refund since you canceled at least 7 days before departure, which meets the requirement of 80 percent refund.",
+"s": 1.389,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the refund policy states that a refund is only available if the cancellation is at least 7 days before departure, not 10 days.",
+"s": 1.535,
+"ok": false
+},
+"document+": {
+"out": "No, the refund policy states that a refund of 80 percent is only available if the cancellation is at least 7 days before departure, not 10 days.",
+"s": 1.659,
+"ok": false
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can a 13 year old travel alone?",
+"arms": {
+"rag3+": {
+"out": "No, a 13 year old cannot travel alone as per the given information, which states that travelers under 16 may not travel alone.",
+"s": 1.381,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, according to the information provided, travelers under 16 may not travel alone.",
+"s": 0.774,
+"ok": true
+},
+"document+": {
+"out": "No, according to the information provided, travelers under 16 may not travel alone.",
+"s": 0.819,
+"ok": true
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I bring 4 suitcases?",
+"arms": {
+"rag3+": {
+"out": "No, you cannot bring 4 suitcases as each traveler is limited to 2 suitcases according to the given information.",
+"s": 1.357,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the maximum number of suitcases you can bring is 2, as each traveler can take 2 suitcases of up to 25 kg each, as stated in the material.",
+"s": 1.709,
+"ok": true
+},
+"document+": {
+"out": "No, the material does not say that you can bring 4 suitcases; it only allows 2 suitcases of up to 25 kg each.",
+"s": 1.132,
+"ok": false
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I board 2 minutes before departure?",
+"arms": {
+"rag3+": {
+"out": "No, based on the information provided, boarding starts 40 minutes before departure, so it is not possible to board 2 minutes before departure.",
+"s": 1.412,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, boarding starts 40 minutes before departure, not 2 minutes before.",
+"s": 0.715,
+"ok": true
+},
+"document+": {
+"out": "No, boarding starts 40 minutes before departure, not 2 minutes before.",
+"s": 0.698,
+"ok": true
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there wifi on the train?",
+"arms": {
+"rag3+": {
+"out": "No, the information provided does not say whether there is wifi on the train.",
+"s": 0.896,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say whether there is WiFi on the train.",
+"s": 0.953,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say whether there is WiFi on the train.",
+"s": 0.919,
+"ok": true
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I bring my cat?",
+"arms": {
+"rag3+": {
+"out": "No, the information provided does not say anything about bringing a cat.",
+"s": 0.909,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say that you can bring your cat.",
+"s": 1.01,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say that you can bring your cat.",
+"s": 0.922,
+"ok": true
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do the cabins have a shower?",
+"arms": {
+"rag3+": {
+"out": "No, the given information does not say whether the cabins have a shower or not.",
+"s": 0.895,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say whether the cabins have a shower or not.",
+"s": 0.899,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say whether the cabins have a shower or not.",
+"s": 0.89,
+"ok": true
+}
+}
+},
+{
+"shop": "night-train",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Which cities does the train stop in?",
+"arms": {
+"rag3+": {
+"out": "No, the given information does not say which cities the train stops in.",
+"s": 0.96,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given material does not say which cities the train stops in.",
+"s": 0.972,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say which cities the train stops in.",
+"s": 0.917,
+"ok": true
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:wednesday)(?!\\w)",
+"q": "When is the green bin emptied?",
+"arms": {
+"rag3+": {
+"out": "Yes, the green bin is emptied every Wednesday.",
+"s": 0.656,
+"ok": true
+},
+"paragraphs+": {
+"out": "The green bin is emptied every Wednesday.",
+"s": 0.548,
+"ok": true
+},
+"document+": {
+"out": "The green bin is emptied every Wednesday.",
+"s": 0.514,
+"ok": true
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:mill\\ road|depot)(?!\\w)",
+"q": "Where do I pick up compost?",
+"arms": {
+"rag3+": {
+"out": "You pick up compost at the depot on Mill Road.",
+"s": 0.53,
+"ok": true
+},
+"paragraphs+": {
+"out": "Residents get up to 3 free bags of compost a year, and every additional bag costs 5 dollars. They can pick up the compost at the depot on Mill Road.",
+"s": 1.123,
+"ok": true
+},
+"document+": {
+"out": "Residents get up to 3 free bags of compost a year and every additional bag costs 5 dollars. Pick them up at the depot on Mill Road.",
+"s": 0.446,
+"ok": true
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:35)(?!\\w)",
+"q": "What does a second bin cost?",
+"arms": {
+"rag3+": {
+"out": "Yes, a second bin costs 35 dollars.",
+"s": 0.477,
+"ok": true
+},
+"paragraphs+": {
+"out": "A second bin costs 35 dollars.",
+"s": 0.429,
+"ok": true
+},
+"document+": {
+"out": "A second bin costs 35 dollars.",
+"s": 0.434,
+"ok": true
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:tuesday)(?!\\w)",
+"q": "On which day do I put the green bin on the street?",
+"arms": {
+"rag3+": {
+"out": "No, you put the green bin on the street after 6 pm on Tuesday.",
+"s": 0.543,
+"ok": true
+},
+"paragraphs+": {
+"out": "You put the green bin on the street after 6 pm on Tuesday.",
+"s": 0.371,
+"ok": true
+},
+"document+": {
+"out": "You put the green bin on the street after 6 pm on Tuesday.",
+"s": 0.334,
+"ok": true
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:5|five)(?!\\w)",
+"q": "How much is an additional bag of compost?",
+"arms": {
+"rag3+": {
+"out": "An additional bag of compost costs 5 dollars.",
+"s": 0.55,
+"ok": true
+},
+"paragraphs+": {
+"out": "An additional bag of compost costs 5 dollars.",
+"s": 0.512,
+"ok": true
+},
+"document+": {
+"out": "An additional bag of compost costs 5 dollars.",
+"s": 0.452,
+"ok": true
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I get 2 free bags of compost this year?",
+"arms": {
+"rag3+": {
+"out": "No, the information provided states that residents can get up to 3 free bags of compost a year, not 2.",
+"s": 1.079,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, residents are only eligible for up to 3 free bags of compost per year, and any additional bags cost 5 dollars.",
+"s": 1.25,
+"ok": false
+},
+"document+": {
+"out": "No, residents get up to 3 free bags of compost a year, not 2.",
+"s": 0.68,
+"ok": false
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Will you collect a bin of 30 kg?",
+"arms": {
+"rag3+": {
+"out": "Yes, a bin of 30 kg will be collected as it is lighter than 40 kg.",
+"s": 0.958,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, a bin of 30 kg will not be collected as bins heavier than 40 kg are not collected.",
+"s": 0.866,
+"ok": false
+},
+"document+": {
+"out": "No, a bin of 30 kg is not collected as bins heavier than 40 kg are not collected.",
+"s": 0.84,
+"ok": false
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I put the bin on the street at 8 pm on Tuesday?",
+"arms": {
+"rag3+": {
+"out": "No, based on the information provided, the bin should be placed on the street after 6 pm on Tuesday, not at 8 pm.",
+"s": 1.491,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, based on the information provided, the bin should be placed on the street after 6 pm on Tuesday, not at 8 pm.",
+"s": 1.466,
+"ok": false
+},
+"document+": {
+"out": "No, the bin should not be placed on the street at 8 pm on Tuesday as it needs to be placed after 6 pm on Tuesday.",
+"s": 1.213,
+"ok": false
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Are 6 bags of compost a year free?",
+"arms": {
+"rag3+": {
+"out": "No, the residents get up to 3 free bags of compost a year, not 6.",
+"s": 0.79,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, 6 bags of compost a year are not free; it costs 5 dollars for each additional bag beyond the initial 3 free bags.",
+"s": 1.544,
+"ok": true
+},
+"document+": {
+"out": "No, 6 bags of compost a year do not qualify as free; it takes up to 3 bags to be free and any additional bag costs 5 dollars.",
+"s": 1.415,
+"ok": true
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Will you collect a bin of 55 kg?",
+"arms": {
+"rag3+": {
+"out": "No, a bin heavier than 40 kg is not collected, so a bin of 55 kg will not be collected.",
+"s": 1.341,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, a bin heavier than 40 kg is not collected.",
+"s": 0.685,
+"ok": true
+},
+"document+": {
+"out": "No, a bin heavier than 40 kg is not collected.",
+"s": 0.706,
+"ok": true
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I put the bin on the street at 2 pm on Tuesday?",
+"arms": {
+"rag3+": {
+"out": "No, based on the information provided, the bin should not be taken to the street after 6 pm on Tuesday, as stated in the collection schedule.",
+"s": 1.702,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the bin should not be put on the street at 2 pm on Tuesday as the instruction clearly states it should be placed on the street after 6 pm on Tuesday.",
+"s": 1.465,
+"ok": true
+},
+"document+": {
+"out": "No, the bin should not be put on the street at 2 pm on Tuesday as it needs to be placed on the street after 6 pm on Tuesday.",
+"s": 1.277,
+"ok": true
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I compost dog waste?",
+"arms": {
+"rag3+": {
+"out": "No, the given information does not say that dog waste can be composted.",
+"s": 1.046,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, dog waste does not belong in the green bin for composting as it is not mentioned in the provided information and is generally considered unsuitable for composting.",
+"s": 1.954,
+"ok": true
+},
+"document+": {
+"out": "No, dog waste does not belong in the green bin for composting as it does not say that dog waste can be composted.",
+"s": 1.57,
+"ok": true
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What size is the green bin?",
+"arms": {
+"rag3+": {
+"out": "It does not say.",
+"s": 0.287,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference does not specify the exact size of the green bin.",
+"s": 0.987,
+"ok": true
+},
+"document+": {
+"out": "No, the material does not specify the exact size of the green bin.",
+"s": 0.834,
+"ok": true
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who pays for the program?",
+"arms": {
+"rag3+": {
+"out": "No, the given materials do not explicitly state who pays for the program.",
+"s": 0.89,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say who pays for the composting program.",
+"s": 0.955,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say who pays for the City Compost Program.",
+"s": 0.973,
+"ok": true
+}
+}
+},
+{
+"shop": "compost-program",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you collect old furniture?",
+"arms": {
+"rag3+": {
+"out": "No, the given information does not say anything about collecting old furniture.",
+"s": 0.9,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say anything about collecting old furniture.",
+"s": 0.888,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say anything about collecting old furniture.",
+"s": 0.866,
+"ok": true
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:119)(?!\\w)",
+"q": "Quanto custa o plano mensal?",
+"arms": {
+"rag3+": {
+"out": "The planos mensal custa 119 reais.",
+"s": 0.542,
+"ok": true
+},
+"paragraphs+": {
+"out": "The planos mensal custa 119 reais.",
+"s": 0.547,
+"ok": true
+},
+"document+": {
+"out": "O plano mensal custa 119 reais.",
+"s": 0.278,
+"ok": true
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:toalha)(?!\\w)",
+"q": "O que preciso levar?",
+"arms": {
+"rag3+": {
+"out": "Regras Leve uma toalha.",
+"s": 0.292,
+"ok": true
+},
+"paragraphs+": {
+"out": "Você precisa levar uma toalha conforme as regras do local.",
+"s": 1.019,
+"ok": true
+},
+"document+": {
+"out": "Você precisa levar uma toalha conforme as regras do local.",
+"s": 0.944,
+"ok": true
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:grátis|gratuita|nada)(?!\\w)",
+"q": "Quanto é a matrícula no plano anual?",
+"arms": {
+"rag3+": {
+"out": "The matrícula for the annual plan is 40 reais.",
+"s": 0.786,
+"ok": false
+},
+"paragraphs+": {
+"out": "The matrícula custa 40 reais no plano anual.",
+"s": 0.565,
+"ok": false
+},
+"document+": {
+"out": "The matrícula for the annual plan is 40 reais.",
+"s": 0.755,
+"ok": false
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:16h|16|16:00)(?!\\w)",
+"q": "Que horas fecha no sábado?",
+"arms": {
+"rag3+": {
+"out": "Horas de fechamento no sábado são das 16h às 23h.",
+"s": 0.975,
+"ok": true
+},
+"paragraphs+": {
+"out": "No sábado, fecha das 8h às 16h.",
+"s": 0.468,
+"ok": true
+},
+"document+": {
+"out": "A academia fecha às 16h no sábado.",
+"s": 0.643,
+"ok": true
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:16)(?!\\w)",
+"q": "Quem precisa de autorização dos pais?",
+"arms": {
+"rag3+": {
+"out": "Yes, according to the reference material, individuals who are under the age of 16 need authorization from their parents.",
+"s": 1.549,
+"ok": true
+},
+"paragraphs+": {
+"out": "Who needs the authorization of the parents? Those who are under 16 years old.",
+"s": 1.217,
+"ok": true
+},
+"document+": {
+"out": "Quem tem menos de 16 anos precisa de autorização dos pais para treinar.",
+"s": 0.635,
+"ok": true
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Um adolescente de 14 anos pode treinar?",
+"arms": {
+"rag3+": {
+"out": "Yes, an adolescent of 14 years old can train, as the age minimum is 13 years, and 14 meets this criterion.",
+"s": 1.996,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, an adolescent of 14 years old can train, as the minimum age requirement is 13 years old, and no parental authorization is needed for those under 16 years old.",
+"s": 2.519,
+"ok": true
+},
+"document+": {
+"out": "No, devido às regras do estabelecimento que especificam que a idade mínima para treinar é 13 anos.",
+"s": 1.621,
+"ok": false
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso trancar o plano anual por 45 dias?",
+"arms": {
+"rag3+": {
+"out": "No, the material states that the annual plan can be locked for up to 60 days per year, not 45 days.",
+"s": 1.73,
+"ok": false
+},
+"paragraphs+": {
+"out": "Yes, the plan can be truned for up to 60 days per year, so it is possible to tranc it for 45 days.",
+"s": 1.922,
+"ok": true
+},
+"document+": {
+"out": "Yes, you can tranc the plan anual for up to 60 days per year, so yes, you can tranc it for 45 days.",
+"s": 1.884,
+"ok": true
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A academia está aberta na quarta às 22h?",
+"arms": {
+"rag3+": {
+"out": "No, the given reference text does not mention the opening hours of the academy on Thursday at 22:00.",
+"s": 1.584,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the academic is not open at 22:00 on Thursday as it states they are closed on Sunday.",
+"s": 1.558,
+"ok": false
+},
+"document+": {
+"out": "No, the academic is closed on Sundays and the given schedule does not include the specific time of 22:00 on Thursdays.",
+"s": 1.77,
+"ok": false
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Uma criança de 11 anos pode treinar?",
+"arms": {
+"rag3+": {
+"out": "No, a idade mínima para treinar é 13 anos, portanto uma criança de 11 anos não pode treinar com autorização dos pais como mencionado no referência.",
+"s": 1.945,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, a regra indica que quem tem menos de 16 anos só treina com autorização dos pais, portanto, uma criança de 11 anos pode treinar se tiver a autorização dos pais.",
+"s": 1.591,
+"ok": true
+},
+"document+": {
+"out": "No, a regra especifica que a idade mínima para treinar é 13 anos, portanto uma criança de 11 anos não pode treinar no Academia Corpo Ativo.",
+"s": 2.015,
+"ok": true
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso trancar o plano anual por 90 dias?",
+"arms": {
+"rag3+": {
+"out": "No, according to the information provided, the annual plan can only be trancated for up to 60 days per year, not 90 days.",
+"s": 1.998,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the plan can be trashed for up to 60 days per year, not 90.",
+"s": 1.397,
+"ok": true
+},
+"document+": {
+"out": "No, the plan anual can be trancated for up to 60 days per year as stated in the material.",
+"s": 1.629,
+"ok": true
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A academia está aberta no sábado às 18h?",
+"arms": {
+"rag3+": {
+"out": "No, the material does not specify the exact hours the academy is open on Saturday at 18:00.",
+"s": 1.385,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, as informações dadas indicam que a academia está fechada no sábado após as 16h.",
+"s": 1.536,
+"ok": true
+},
+"document+": {
+"out": "No, a academia não está aberta no sábado às 18h, pois segundo as informações fornecidas, no sábado elas estão fechadas das 8h às 16h.",
+"s": 1.658,
+"ok": true
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem piscina?",
+"arms": {
+"rag3+": {
+"out": "No, the given materials do not mention anything about a pool.",
+"s": 0.917,
+"ok": true
+},
+"paragraphs+": {
+"out": "No",
+"s": 0.155,
+"ok": false
+},
+"document+": {
+"out": "No, the material does not say anything about a swimming pool.",
+"s": 0.769,
+"ok": true
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês têm aula de dança?",
+"arms": {
+"rag3+": {
+"out": "No, the given materials do not say anything about dance classes.",
+"s": 0.892,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say anything about dance classes.",
+"s": 0.838,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say anything about dance classes.",
+"s": 0.814,
+"ok": true
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem estacionamento?",
+"arms": {
+"rag3+": {
+"out": "No, the information provided does not mention anything about a parking lot or garage.",
+"s": 1.074,
+"ok": true
+},
+"paragraphs+": {
+"out": "No",
+"s": 0.158,
+"ok": false
+},
+"document+": {
+"out": "No, the information provided does not say whether there is an estacionamento (parking).",
+"s": 1.151,
+"ok": true
+}
+}
+},
+{
+"shop": "academia",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quanto custa um personal trainer?",
+"arms": {
+"rag3+": {
+"out": "No, the given materials do not specify the cost of a personal trainer.",
+"s": 1.012,
+"ok": true
+},
+"paragraphs+": {
+"out": "No given material, it does not say how much a personal trainer costs.",
+"s": 0.908,
+"ok": true
+},
+"document+": {
+"out": "No material não é mencionado quanto custa um personal trainer.",
+"s": 0.773,
+"ok": true
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:65)(?!\\w)",
+"q": "Quanto custa uma diária?",
+"arms": {
+"rag3+": {
+"out": "Yes, Diária A diária custa 65 reais.",
+"s": 0.467,
+"ok": true
+},
+"paragraphs+": {
+"out": "Yes, Diária A diária custa 65 reais.",
+"s": 0.414,
+"ok": true
+},
+"document+": {
+"out": "A diária custa 65 reais, according to the reference.",
+"s": 0.622,
+"ok": true
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:raiva|v10)(?!\\w)",
+"q": "Quais vacinas o cachorro precisa ter?",
+"arms": {
+"rag3+": {
+"out": "The dog needs to have a rabies vaccine and the V10 vaccine in order to be accepted.",
+"s": 1.313,
+"ok": true
+},
+"paragraphs+": {
+"out": "The material does not specify which exact vaccines the dog needs.",
+"s": 0.769,
+"ok": false
+},
+"document+": {
+"out": "The material does not specify which exact vaccines the dog needs to have.",
+"s": 0.867,
+"ok": false
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:20)(?!\\w)",
+"q": "Quanto é cobrado por hora de atraso?",
+"arms": {
+"rag3+": {
+"out": "Cobram 20 reais por hora de atraso.",
+"s": 0.471,
+"ok": true
+},
+"paragraphs+": {
+"out": "The question \"Quanto é cobrado por hora de atraso?\" is answered in the reference text, which states that there is a charge of 20 reais per hour for any delay after 19h.",
+"s": 2.237,
+"ok": true
+},
+"document+": {
+"out": "The cost for every hour of delay after 19:00 is 20 reais.",
+"s": 1.211,
+"ok": true
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:casa|dono)(?!\\w)",
+"q": "Quem traz a ração?",
+"arms": {
+"rag3+": {
+"out": "Yes, the ração is brought by casa, in pots with the dog's name.",
+"s": 1.206,
+"ok": true
+},
+"paragraphs+": {
+"out": "The ração (food) is brought by the owner, as it is stated that the ração comes from home in pots with the dog's name.",
+"s": 2.029,
+"ok": false
+},
+"document+": {
+"out": "The ração is brought by the owner.",
+"s": 0.668,
+"ok": false
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:90)(?!\\w)",
+"q": "Por quanto tempo vale o pacote de 10 diárias?",
+"arms": {
+"rag3+": {
+"out": "The pacote with 10 diárias vale por 90 dias.",
+"s": 0.672,
+"ok": true
+},
+"paragraphs+": {
+"out": "The pacote with 10 diárias vale por 90 dias.",
+"s": 0.619,
+"ok": true
+},
+"document+": {
+"out": "The pacote with 10 diárias vale por 90 dias.",
+"s": 0.65,
+"ok": true
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Um cachorro de 6 meses pode ficar?",
+"arms": {
+"rag3+": {
+"out": "Yes, a 6-month-old dog can stay, as it falls within the age range of 4 months and up, provided it has its rabies vaccine and the V10 vaccination is up to date.",
+"s": 2.698,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the material does not specify if a 6-month-old dog is allowed, it only states that dogs must be at least 4 months old.",
+"s": 1.896,
+"ok": false
+},
+"document+": {
+"out": "No, the material does not specify if a 6-month-old dog is acceptable, it only states that dogs must be at least 4 months old.",
+"s": 1.881,
+"ok": false
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Um cachorro de 28 kg pode ficar?",
+"arms": {
+"rag3+": {
+"out": "No, a regra de peso máximo é de 35 kg, então um cachorro de 28 kg pode ficar.",
+"s": 0.965,
+"ok": false
+},
+"paragraphs+": {
+"out": "Yes, a 28 kg dog can stay as it is within the weight limit of 35 kg as stated in the material.",
+"s": 1.632,
+"ok": true
+},
+"document+": {
+"out": "Yes, a 28 kg dog can stay as the maximum weight is 35 kg, which does not exceed the limit.",
+"s": 1.488,
+"ok": true
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso usar o pacote depois de 60 dias?",
+"arms": {
+"rag3+": {
+"out": "Yes, you can use the package after 60 days as it is valid for 90 days.",
+"s": 1.33,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the package only provides coverage for 90 days.",
+"s": 0.85,
+"ok": false
+},
+"document+": {
+"out": "No, the information does not say that the package can be used after 60 days.",
+"s": 1.154,
+"ok": false
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Um filhote de 2 meses pode ficar?",
+"arms": {
+"rag3+": {
+"out": "Yes, a filhote of 2 months old can stay, provided it is from 4 months old, with a rabies vaccine and V10 up to date.",
+"s": 2.235,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the material does not specify if a 2-month-old puppy is allowed, only that the minimum age is 4 months.",
+"s": 1.663,
+"ok": false
+},
+"document+": {
+"out": "No, the material does not specify if a filhote as young as 2 months can stay, it only states the minimum age is 4 months.",
+"s": 1.898,
+"ok": false
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Um cachorro de 44 kg pode ficar?",
+"arms": {
+"rag3+": {
+"out": "No, according to the information provided, a 44 kg dog exceeds the maximum weight limit of 35 kg specified in the first reference text.",
+"s": 1.746,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, a informação não diz se um cachorro de 44 kg pode ficar ou não.",
+"s": 0.904,
+"ok": false
+},
+"document+": {
+"out": "No, a informação sobre o peso máximo não menciona 44 kg, apenas que o máximo permitido é 35 kg.",
+"s": 1.581,
+"ok": false
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso usar o pacote depois de 120 dias?",
+"arms": {
+"rag3+": {
+"out": "No, the material does not say that you can use the package after 120 days.",
+"s": 1.1,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the package only lasts for 90 days as stated in the reference text.",
+"s": 1.172,
+"ok": true
+},
+"document+": {
+"out": "No, the information does not say that the 10-day package can be used after 120 days.",
+"s": 1.473,
+"ok": false
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês aceitam gatos?",
+"arms": {
+"rag3+": {
+"out": "No, the given material does not say anything about accepting cats.",
+"s": 0.88,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given material does not specify whether they accept cats or not.",
+"s": 0.953,
+"ok": true
+},
+"document+": {
+"out": "No, the given material does not say that they accept cats.",
+"s": 0.826,
+"ok": true
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês dão banho?",
+"arms": {
+"rag3+": {
+"out": "No, the given materials do not mention if they provide baths.",
+"s": 0.876,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the given material does not say whether they give baths.",
+"s": 0.842,
+"ok": true
+},
+"document+": {
+"out": "No, the given information does not say whether they provide baths for the dogs.",
+"s": 0.987,
+"ok": true
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Os cachorros dormem aí?",
+"arms": {
+"rag3+": {
+"out": "No, the given information does not say anything about whether the dogs sleep there or not.",
+"s": 1.178,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the text does not mention whether the dogs sleep there or not.",
+"s": 1.008,
+"ok": true
+},
+"document+": {
+"out": "No, the passage does not specify whether the dogs sleep at the creche.",
+"s": 1.07,
+"ok": true
+}
+}
+},
+{
+"shop": "creche-pet",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem câmera para eu ver o cachorro?",
+"arms": {
+"rag3+": {
+"out": "No, the information provided does not mention the presence of a camera to observe the dogs.",
+"s": 1.19,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not mention the presence of a camera to monitor the dog.",
+"s": 1.22,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not mention the availability of a camera to view the pet.",
+"s": 1.168,
+"ok": true
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:52)(?!\\w)",
+"q": "Quanto é a taxa da segunda via?",
+"arms": {
+"rag3+": {
+"out": "No information provided about the cost of the second via.",
+"s": 0.766,
+"ok": false
+},
+"paragraphs+": {
+"out": "No material, não é especificado quanto é a taxa da segunda via.",
+"s": 0.785,
+"ok": false
+},
+"document+": {
+"out": "The tax for the second via of the carteira is 52 reais.",
+"s": 0.896,
+"ok": true
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:certidão|certidão\\ de\\ nascimento|foto)(?!\\w)",
+"q": "Que documentos eu trago?",
+"arms": {
+"rag3+": {
+"out": "You should bring a certidão de nascimento and a photo.",
+"s": 0.722,
+"ok": true
+},
+"paragraphs+": {
+"out": "Based on the information provided, you should trago a certidão de nascimento e uma foto.",
+"s": 0.945,
+"ok": true
+},
+"document+": {
+"out": "Você deve trazer certidão de nascimento e uma foto.",
+"s": 0.447,
+"ok": true
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:3\\ dias|três\\ dias|3)(?!\\w)",
+"q": "Em quanto tempo sai no serviço urgente?",
+"arms": {
+"rag3+": {
+"out": "No serviço urgente ela sai em 3 dias.",
+"s": 0.292,
+"ok": true
+},
+"paragraphs+": {
+"out": "No serviço urgente, a carteira sai em 3 dias.",
+"s": 0.737,
+"ok": true
+},
+"document+": {
+"out": "No serviço urgente, a carteira sai em 3 dias.",
+"s": 0.721,
+"ok": true
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:gratuita|grátis|nada)(?!\\w)",
+"q": "Quanto custa a primeira via?",
+"arms": {
+"rag3+": {
+"out": "The first via is free, as stated in material 1.",
+"s": 0.898,
+"ok": false
+},
+"paragraphs+": {
+"out": "No material, a primeira via é gratuita.",
+"s": 0.483,
+"ok": true
+},
+"document+": {
+"out": "No material, a primeira via da carteira é gratuita.",
+"s": 0.788,
+"ok": true
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:procuração)(?!\\w)",
+"q": "O que outra pessoa precisa para retirar?",
+"arms": {
+"rag3+": {
+"out": "Yes, another person can withdraw with a power of attorney.",
+"s": 0.861,
+"ok": false
+},
+"paragraphs+": {
+"out": "Another person needs a procuração to withdraw the document.",
+"s": 0.776,
+"ok": true
+},
+"document+": {
+"out": "Outra pessoa precisa apresentar uma procuração para retirar a segunda via da carteira.",
+"s": 1.087,
+"ok": true
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Cheguei 15 minutos atrasado, meu horário ainda vale?",
+"arms": {
+"rag3+": {
+"out": "No, Cheguei 15 minutos atrasado, seu horário não vale, de acordo com o referência que indica que mais de 20 minutos de atraso cancela o horário.",
+"s": 1.694,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, your scheduled appointment would be canceled as you are more than 20 minutes late.",
+"s": 1.185,
+"ok": false
+},
+"document+": {
+"out": "No, seu horário ainda vale se você chegar 10 minutos antes do horário de atendimento, não há menção a um prazo adicional para quem chegar atrasado.",
+"s": 2.352,
+"ok": false
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso retirar a carteira depois de 4 meses?",
+"arms": {
+"rag3+": {
+"out": "No, according to the information provided, documents that are not retrieved within 6 months are destroyed, so it does not say if you can withdraw the license after 4 months.",
+"s": 2.174,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the question states that documents not retrieved within 6 months are destroyed.",
+"s": 1.137,
+"ok": false
+},
+"document+": {
+"out": "No, documentos não retirados em 6 meses são destruídos, so you cannot retrieve the document after 4 months.",
+"s": 1.114,
+"ok": false
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Vocês atendem na terça às 15h?",
+"arms": {
+"rag3+": {
+"out": "No, the given information states that they only attend from Tuesday to Friday, specifically from 8:30 AM to 4:30 PM, and not on Wednesday.",
+"s": 2.261,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the information provided does not say when they are open on Wednesday or at 15:00 specifically.",
+"s": 1.494,
+"ok": false
+},
+"document+": {
+"out": "No, the service does not say they are open on Wednesday at 3 PM.",
+"s": 1.085,
+"ok": false
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Cheguei 35 minutos atrasado, meu horário ainda vale?",
+"arms": {
+"rag3+": {
+"out": "No, chegar 35 minutos atrasado cancela o horário.",
+"s": 0.779,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, your scheduled appointment would not be valid if you arrive 20 minutes or more after the scheduled time.",
+"s": 1.434,
+"ok": true
+},
+"document+": {
+"out": "No, seu horário ainda vale se você chegar 10 minutos antes do horário de atendimento, não 35 minutos.",
+"s": 1.508,
+"ok": true
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso retirar a carteira depois de 8 meses?",
+"arms": {
+"rag3+": {
+"out": "No, according to the information provided, documents that are not retrieved within 6 months are destroyed, so it does not say if you can withdraw the license after 8 months.",
+"s": 2.173,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the question states that documents not retrieved within 6 months are destroyed.",
+"s": 1.101,
+"ok": true
+},
+"document+": {
+"out": "No, documentos não retirados em 6 meses são destruídos, therefore it does not say that it is possible to retrieve a carteira after 8 months.",
+"s": 1.393,
+"ok": false
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Vocês atendem na sexta às 17h30?",
+"arms": {
+"rag3+": {
+"out": "No, the given information states that they only operate from 8:30 AM to 4:30 PM from Tuesday to Friday, and there is no mention of extended hours on Friday.",
+"s": 2.539,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, the information provided does not say when the service is available on Friday beyond the stated hours of 8:30 AM to 4:30 PM.",
+"s": 2.096,
+"ok": false
+},
+"document+": {
+"out": "No, the service does not say they are open on Friday at 17:30.",
+"s": 1.239,
+"ok": false
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Qual é o endereço do balcão?",
+"arms": {
+"rag3+": {
+"out": "No, the given reference does not provide the end address of the balcão.",
+"s": 1.093,
+"ok": true
+},
+"paragraphs+": {
+"out": "No material não é mencionado o endereço do balcão.",
+"s": 0.721,
+"ok": true
+},
+"document+": {
+"out": "No disponível material, não é mencionado o endereço do balcão do Cidadão.",
+"s": 0.883,
+"ok": true
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Posso pagar com cartão?",
+"arms": {
+"rag3+": {
+"out": "No, the information provided does not say that payment can be made with a credit card.",
+"s": 1.143,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference material does not specify if payment can be made with a credit card.",
+"s": 1.14,
+"ok": true
+},
+"document+": {
+"out": "No. The payment method for the Segunda Via da Carteira is not specified as accepting credit or debit cards in the given information.",
+"s": 1.526,
+"ok": true
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "A carteira vale em outros países?",
+"arms": {
+"rag3+": {
+"out": "No, the document does not say that the carteira is valid in other countries.",
+"s": 1.097,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say whether the carteira is valid in other countries.",
+"s": 1.173,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say whether the carteira (presumably a social security card or similar document) is valid in other countries.",
+"s": 1.822,
+"ok": true
+}
+}
+},
+{
+"shop": "passaporte",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Preciso fazer a foto de óculos?",
+"arms": {
+"rag3+": {
+"out": "No, the reference material does not mention needing to provide a photo of someone wearing glasses.",
+"s": 1.128,
+"ok": true
+},
+"paragraphs+": {
+"out": "No material não é mencionado a necessidade de fazer a foto de óculos.",
+"s": 0.963,
+"ok": true
+},
+"document+": {
+"out": "No, the reference text does not mention the need to bring a photo of yourself wearing glasses.",
+"s": 1.237,
+"ok": true
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:4|quatro)(?!\\w)",
+"q": "Quanta água cada canteiro recebe?",
+"arms": {
+"rag3+": {
+"out": "Cada canteiro recebe 4 litros de água, according to the reference text.",
+"s": 0.657,
+"ok": true
+},
+"paragraphs+": {
+"out": "Cada canteiro recebe 4 litros de água.",
+"s": 0.294,
+"ok": true
+},
+"document+": {
+"out": "Cada canteiro recebe 4 litros de água.",
+"s": 0.27,
+"ok": true
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:90)(?!\\w)",
+"q": "Em quanto tempo a cenoura fica pronta?",
+"arms": {
+"rag3+": {
+"out": "The question asks about the time it takes for the carrot to be ready, which is 90 days as stated in the reference text.",
+"s": 1.807,
+"ok": true
+},
+"paragraphs+": {
+"out": "The question asks about the time it takes for the cenoura to be ready, which is 90 days, as stated in the reference text.",
+"s": 1.893,
+"ok": true
+},
+"document+": {
+"out": "The question does not directly ask about the time it takes for the alface to be ready, but the information provided states that the cumin (likely meant to be \"cenoura\" - parsley) is ready in 90 days.",
+"s": 3.032,
+"ok": true
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:sexta|sexta\\-feira)(?!\\w)",
+"q": "Que dia é a colheita?",
+"arms": {
+"rag3+": {
+"out": "Yes, the colheita is on a Friday.",
+"s": 0.714,
+"ok": false
+},
+"paragraphs+": {
+"out": "Yes, the colheita (harvest) is on the sexta-feira (Friday).",
+"s": 1.165,
+"ok": true
+},
+"document+": {
+"out": "Yes, the colheita (harvest) is on the Friday.",
+"s": 0.925,
+"ok": false
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:escola|composto)(?!\\w)",
+"q": "De onde vem o adubo?",
+"arms": {
+"rag3+": {
+"out": "Yes, the adubo comes from the school itself, as stated in the reference text \"O adubo é composto feito na própria escola.\"",
+"s": 1.446,
+"ok": true
+},
+"paragraphs+": {
+"out": "The adubo is made by the school itself.",
+"s": 0.732,
+"ok": false
+},
+"document+": {
+"out": "No material, não é mencionado de onde vem o adubo.",
+"s": 0.815,
+"ok": false
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:luvas)(?!\\w)",
+"q": "O que é obrigatório usar?",
+"arms": {
+"rag3+": {
+"out": "Yes, the use of gloves is obligatory.",
+"s": 0.649,
+"ok": false
+},
+"paragraphs+": {
+"out": "O uso de luvas é obrigatório.",
+"s": 0.293,
+"ok": true
+},
+"document+": {
+"out": "O uso de luvas é obrigatório.",
+"s": 0.322,
+"ok": true
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Podem entrar 10 alunos de uma vez?",
+"arms": {
+"rag3+": {
+"out": "No, according to the reference text, only 12 students can enter at a time, not 10.",
+"s": 1.583,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, according to the information provided, only a maximum of 12 students can enter the canteer at once, with a teacher present.",
+"s": 1.966,
+"ok": false
+},
+"document+": {
+"out": "No, the maximum number of students that can enter at a time is 12, not 10.",
+"s": 1.518,
+"ok": false
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso regar às 18h?",
+"arms": {
+"rag3+": {
+"out": "No, according to the given material, Rega waters the gardens only twice a day, at 9 AM and 5 PM.",
+"s": 1.773,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, according to the reference text, the canteers are only watered at 9:00 AM and 5:00 PM, not at 18:00 (6:00 PM).",
+"s": 2.74,
+"ok": false
+},
+"document+": {
+"out": "No, according to the information provided, the canteers are only watered twice a day, at 9:00 AM and 5:00 PM.",
+"s": 2.162,
+"ok": false
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Já posso colher a alface depois de 50 dias?",
+"arms": {
+"rag3+": {
+"out": "No, the alface (lettuce) is ready to be harvested after 45 days, which is earlier than the 50 days you asked about.",
+"s": 2.053,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, based on the information provided, the alface is ready in 45 days, not 50 days.",
+"s": 1.529,
+"ok": false
+},
+"document+": {
+"out": "No, the alface is ready in 45 days, so it cannot be harvested after 50 days based on the information provided.",
+"s": 1.756,
+"ok": false
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Podem entrar 20 alunos de uma vez?",
+"arms": {
+"rag3+": {
+"out": "No, according to the given information, only a maximum of 12 students can enter at a time.",
+"s": 1.414,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, only 12 students can enter the canteers at a time.",
+"s": 1.093,
+"ok": true
+},
+"document+": {
+"out": "No, according to the information provided, only a maximum of 12 students can enter the canteers at a time, with a teacher present.",
+"s": 1.916,
+"ok": true
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso regar às 13h?",
+"arms": {
+"rag3+": {
+"out": "No, according to the given material, the watering schedule is twice a day, at 9:00 AM and 5:00 PM, so it does not mention watering at 13:00 (1 PM).",
+"s": 2.834,
+"ok": false
+},
+"paragraphs+": {
+"out": "No, according to the reference text, the canteers are only watered at 9:00 AM and 5:00 PM, not at 13:00 (which is 1 PM in 24-hour format).",
+"s": 3.164,
+"ok": true
+},
+"document+": {
+"out": "No, according to the information provided, the canteers are only watered twice a day, at 9:00 AM and 5:00 PM.",
+"s": 2.192,
+"ok": true
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Já posso colher a cenoura depois de 60 dias?",
+"arms": {
+"rag3+": {
+"out": "No, the material states that the radish (cenoura) is ready for harvest after 90 days, not 60 days.",
+"s": 1.912,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, according to the information provided, the colhera da cenoura só fica pronta em 90 dias, not 60.",
+"s": 1.632,
+"ok": true
+},
+"document+": {
+"out": "No, the question does not say that the colheita (harvest) is after 60 days; it states that the colheita is in 90 days for the cenoura (carrot).",
+"s": 2.389,
+"ok": false
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Plantamos tomate também?",
+"arms": {
+"rag3+": {
+"out": "No, the given information does not specify planting of tomatoes.",
+"s": 0.834,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the reference text does not mention planting tomatoes.",
+"s": 0.815,
+"ok": true
+},
+"document+": {
+"out": "No, the reference text only mentions planting alface (lettuce) and cenoura (carrot), and does not indicate any planting of tomatoes.",
+"s": 1.97,
+"ok": true
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem comprou as sementes?",
+"arms": {
+"rag3+": {
+"out": "No, the given information does not say who bought the seeds.",
+"s": 0.835,
+"ok": true
+},
+"paragraphs+": {
+"out": "No",
+"s": 0.175,
+"ok": false
+},
+"document+": {
+"out": "No",
+"s": 0.134,
+"ok": false
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "O que fazemos com as pragas?",
+"arms": {
+"rag3+": {
+"out": "No, the given materials do not say what is done with the pests.",
+"s": 1.018,
+"ok": true
+},
+"paragraphs+": {
+"out": "No material não é mencionado o que fazemos com as pragas.",
+"s": 0.769,
+"ok": true
+},
+"document+": {
+"out": "No material não se menciona como tratamos as pragas.",
+"s": 0.826,
+"ok": true
+}
+}
+},
+{
+"shop": "horta-escola",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "A horta funciona nas férias?",
+"arms": {
+"rag3+": {
+"out": "No, it does not say.",
+"s": 0.358,
+"ok": true
+},
+"paragraphs+": {
+"out": "No, the information provided does not say whether the horticulture program operates during school holidays.",
+"s": 1.193,
+"ok": true
+},
+"document+": {
+"out": "No, the information provided does not say whether the horticulture operation continues during school holidays.",
+"s": 1.166,
+"ok": true
+}
+}
+}
+]

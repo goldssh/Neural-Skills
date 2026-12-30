@@ -1,0 +1,338 @@
+{
+"kayak-rental": {
+"lang": "en",
+"text": "River Bend Kayaks\n\nPrices\nA single kayak costs 18 dollars for two hours. A double kayak costs 27 dollars for two hours. Each extra hour costs 6 dollars per boat.\n\nHours\nWe open every day from 9 am to 5 pm between May and September. The last boat leaves at 3 pm.\n\nSafety\nLife jackets are included and must be worn all the time. Children under 7 may not paddle, not even in a double kayak. We do not rent boats when the wind is above 30 km per hour.\n\nCancelling\nYou get your money back if you cancel at least 24 hours before the start. After that we give a voucher for half the price.",
+"facts": [
+[
+"How much is a double kayak for two hours?",
+"(?<!\\w)(?:27)(?!\\w)"
+],
+[
+"What does an extra hour cost?",
+"(?<!\\w)(?:6)(?!\\w)"
+],
+[
+"What do I get if I cancel too late for a refund?",
+"(?<!\\w)(?:voucher)(?!\\w)"
+],
+[
+"When does the last boat leave?",
+"(?<!\\w)(?:3\\ pm|3pm|15:00|3)(?!\\w)"
+],
+[
+"What must be worn all the time?",
+"(?<!\\w)(?:life\\ jackets|life\\ jacket)(?!\\w)"
+]
+],
+"yes": [
+"Can I get my money back if I cancel 30 hours before the start?",
+"Are you open in July at 10 am?",
+"May a 9 year old paddle?"
+],
+"no": [
+"Do you rent boats when the wind is 40 km per hour?",
+"May a 5 year old paddle in a double kayak?",
+"Are you open at 7 pm in June?"
+],
+"none": [
+"Can I bring my dog on the kayak?",
+"Do you rent paddle boards?",
+"Is there parking near the river?",
+"How deep is the river?"
+]
+},
+"tenant-guide": {
+"lang": "en",
+"text": "Maple Court Tenant Guide\n\nRent\nRent is due on the 3rd of each month. After the 8th we add a late fee of 45 dollars. We accept bank transfer and checks, not cash.\n\nRepairs\nReport repairs through the tenant portal. Urgent problems such as a leak or no heating are answered within 4 hours, all others within 3 working days.\n\nQuiet and guests\nQuiet hours run from 10 pm to 7 am. Guests may stay up to 14 nights in a row; longer stays need written permission from the manager.\n\nMoving out\nGive notice 60 days before you leave. The deposit is returned within 21 days, minus the cost of damage.",
+"facts": [
+[
+"What is the late fee?",
+"(?<!\\w)(?:45)(?!\\w)"
+],
+[
+"How do I report a repair?",
+"(?<!\\w)(?:portal|tenant\\ portal)(?!\\w)"
+],
+[
+"How quickly is a leak answered?",
+"(?<!\\w)(?:4\\ hours|four\\ hours)(?!\\w)"
+],
+[
+"How many days of notice must I give before leaving?",
+"(?<!\\w)(?:60)(?!\\w)"
+],
+[
+"Who gives permission for longer stays of guests?",
+"(?<!\\w)(?:manager)(?!\\w)"
+]
+],
+"yes": [
+"Can a guest stay 10 nights in a row without permission?",
+"Is a late fee added if I pay on the 12th?",
+"Is 11 pm within quiet hours?"
+],
+"no": [
+"Can I pay the rent in cash?",
+"Can a guest stay 20 nights in a row without permission?",
+"Is 40 days of notice enough before I leave?"
+],
+"none": [
+"Are pets allowed in the building?",
+"How much is the monthly rent?",
+"Is there a gym in the building?",
+"Can I paint the walls?"
+]
+},
+"pottery-studio": {
+"lang": "en",
+"text": "Clay Corner Studio\n\nMembership\nA membership costs 95 dollars a month and includes one shelf, all glazes and 10 kilos of clay. More clay costs 2 dollars per kilo.\n\nStudio time\nMembers may use the studio from 7 am to 11 pm, every day. Guests may come only with a member and pay 15 dollars per visit.\n\nFiring\nThe kiln is fired on Mondays and Thursdays. Pieces may be up to 40 cm tall. Finished work is kept for 30 days and then given away.\n\nBeginners\nThe beginners course has 6 lessons of two hours, costs 180 dollars and takes at most 8 people.",
+"facts": [
+[
+"On which days is the kiln fired?",
+"(?<!\\w)(?:Mondays|Monday)(?!\\w)"
+],
+[
+"How much does the beginners course cost?",
+"(?<!\\w)(?:180)(?!\\w)"
+],
+[
+"How much does a guest pay per visit?",
+"(?<!\\w)(?:15)(?!\\w)"
+],
+[
+"What happens to finished work after 30 days?",
+"(?<!\\w)(?:given\\ away|give\\ it\\ away|gives\\ it\\ away)(?!\\w)"
+],
+[
+"How much clay does the membership include?",
+"(?<!\\w)(?:10\\ kilos|10\\ kg|10)(?!\\w)"
+]
+],
+"yes": [
+"Can I fire a piece that is 35 cm tall?",
+"May members use the studio at 10 pm?",
+"Is there room for 7 people in the beginners course?"
+],
+"no": [
+"Can I fire a piece that is 55 cm tall?",
+"Can a guest come alone, without a member?",
+"Will my finished work still be there after 45 days?"
+],
+"none": [
+"Who teaches the beginners course?",
+"Can I buy a pottery wheel from you?",
+"What temperature does the kiln reach?",
+"Is there a discount for students?"
+]
+},
+"trail-race": {
+"lang": "en",
+"text": "Granite Peak Trail Race\n\nThe race\nThe race is 28 km long with 1,400 meters of climbing. It starts at 6:30 am on the second Saturday of October at the old mill.\n\nWho may run\nRunners must be at least 18 years old and need a medical certificate not older than 12 months. There are 350 places.\n\nTime limits\nRunners who reach the lake checkpoint later than 3 hours after the start are taken out of the race. The finish closes after 6 hours.\n\nGear\nEvery runner carries a whistle, a rain jacket and at least 1 liter of water. Poles are allowed. Headphones are not.",
+"facts": [
+[
+"How long is the race?",
+"(?<!\\w)(?:28\\ km|28)(?!\\w)"
+],
+[
+"Where does the race start?",
+"(?<!\\w)(?:old\\ mill)(?!\\w)"
+],
+[
+"How many places are there?",
+"(?<!\\w)(?:350)(?!\\w)"
+],
+[
+"When does the finish close?",
+"(?<!\\w)(?:6\\ hours|six\\ hours)(?!\\w)"
+],
+[
+"How much climbing does the race have?",
+"(?<!\\w)(?:1,400|1400)(?!\\w)"
+]
+],
+"yes": [
+"May I run with poles?",
+"Is a medical certificate from 8 months ago accepted?",
+"Is 1.5 liters of water enough to carry?"
+],
+"no": [
+"May a 16 year old run?",
+"Can I go on if I reach the lake after 3 hours and 20 minutes?",
+"May I wear headphones?"
+],
+"none": [
+"How much is the entry fee?",
+"Is there a prize for the winner?",
+"Can I get my number the day before?",
+"Are there showers at the finish?"
+]
+},
+"aquarium-care": {
+"lang": "en",
+"text": "Caring for a Betta Tank\n\nTank\nA betta needs at least 20 liters of water and a lid, because it jumps. Keep the water between 24 and 28 degrees.\n\nWater changes\nChange a quarter of the water every week. Let tap water stand with conditioner for 15 minutes before it goes in. Never change all the water at once.\n\nFood\nFeed 4 pellets twice a day. One day a week without food is healthy. Remove what is left after 5 minutes.\n\nCompany\nTwo males may never share a tank. Snails are good company. A new fish stays 14 days in a separate tank first.",
+"facts": [
+[
+"Why does the tank need a lid?",
+"(?<!\\w)(?:jumps|jump)(?!\\w)"
+],
+[
+"How much water should be changed each week?",
+"(?<!\\w)(?:a\\ quarter|quarter|25%|25\\ %)(?!\\w)"
+],
+[
+"How many pellets does it get per meal?",
+"(?<!\\w)(?:4|four)(?!\\w)"
+],
+[
+"How long does a new fish stay in a separate tank?",
+"(?<!\\w)(?:14\\ days|14)(?!\\w)"
+],
+[
+"Which animals are good company?",
+"(?<!\\w)(?:snails|snail)(?!\\w)"
+]
+],
+"yes": [
+"Is a 30 liter tank big enough?",
+"Is water of 26 degrees all right?",
+"Can I skip food one day a week?"
+],
+"no": [
+"Is a 10 liter tank big enough?",
+"Can I keep two males together?",
+"Is water of 20 degrees all right?"
+],
+"none": [
+"How long does a betta live?",
+"Which filter should I buy?",
+"How much does a betta cost?",
+"Does the tank need a light at night?"
+]
+},
+"biblioteca-bairro": {
+"lang": "pt",
+"text": "Biblioteca do Bairro das Flores\n\nEmpréstimo\nCada leitor leva até 5 livros por 21 dias. É possível renovar 2 vezes, pela internet ou no balcão. A multa por atraso é de 1 real por dia e por livro.\n\nHorário\nAbrimos de terça a sábado, das 10h às 18h. Aos domingos e segundas a biblioteca fica fechada.\n\nCadastro\nPara fazer a carteirinha, traga um documento com foto e um comprovante de endereço. Menores de 12 anos precisam da assinatura de um responsável. A carteirinha é gratuita.\n\nSala de estudo\nA sala de estudo tem 16 lugares e pode ser reservada por até 3 horas por dia.",
+"facts": [
+[
+"Por quantos dias posso ficar com um livro?",
+"(?<!\\w)(?:21)(?!\\w)"
+],
+[
+"Qual é a multa por atraso?",
+"(?<!\\w)(?:1\\ real|R\\$\\ 1|um\\ real)(?!\\w)"
+],
+[
+"Quantos lugares tem a sala de estudo?",
+"(?<!\\w)(?:16)(?!\\w)"
+],
+[
+"Quanto custa a carteirinha?",
+"(?<!\\w)(?:gratuita|grátis|gratuito|de\\ graça)(?!\\w)"
+],
+[
+"Quantas vezes posso renovar?",
+"(?<!\\w)(?:2|duas)(?!\\w)"
+]
+],
+"yes": [
+"Posso levar 4 livros de uma vez?",
+"A biblioteca abre no sábado às 11h?",
+"Posso reservar a sala de estudo por 2 horas?"
+],
+"no": [
+"Posso levar 8 livros de uma vez?",
+"A biblioteca abre na segunda-feira?",
+"Posso reservar a sala de estudo por 5 horas no mesmo dia?"
+],
+"none": [
+"A biblioteca tem computadores?",
+"Posso doar livros usados?",
+"Quem é a diretora da biblioteca?",
+"Tem wi-fi na sala de estudo?"
+]
+},
+"aluguel-bicicleta": {
+"lang": "pt",
+"text": "Pedala Praia, aluguel de bicicletas\n\nPreços\nA bicicleta comum custa 12 reais por hora e a elétrica custa 25 reais por hora. A diária da comum sai por 50 reais.\n\nRegras\nO capacete é obrigatório e está incluído. Só alugamos a elétrica para maiores de 16 anos. O peso máximo na bicicleta comum é de 110 kg.\n\nDevolução\nA devolução é feita até as 19h. Quem passa do horário paga 10 reais a cada meia hora. Pneu furado é por nossa conta; bicicleta perdida custa 900 reais.\n\nFuncionamento\nFuncionamos todos os dias das 8h às 19h, menos quando chove forte.",
+"facts": [
+[
+"Quanto custa a hora da bicicleta elétrica?",
+"(?<!\\w)(?:25)(?!\\w)"
+],
+[
+"Quanto custa a diária da comum?",
+"(?<!\\w)(?:50)(?!\\w)"
+],
+[
+"Quanto pago se perder a bicicleta?",
+"(?<!\\w)(?:900)(?!\\w)"
+],
+[
+"O que é obrigatório e está incluído?",
+"(?<!\\w)(?:capacete)(?!\\w)"
+],
+[
+"Até que horas devolvo a bicicleta?",
+"(?<!\\w)(?:19h|19|19:00)(?!\\w)"
+]
+],
+"yes": [
+"Uma pessoa de 95 kg pode usar a bicicleta comum?",
+"Um jovem de 17 anos pode alugar a elétrica?",
+"Vocês funcionam às 9h?"
+],
+"no": [
+"Uma pessoa de 130 kg pode usar a bicicleta comum?",
+"Um adolescente de 14 anos pode alugar a elétrica?",
+"Vocês abrem às 6h?"
+],
+"none": [
+"Vocês têm cadeirinha para bebê?",
+"Aceitam cartão de crédito?",
+"Posso levar a bicicleta para outra cidade?",
+"Vocês fazem passeio com guia?"
+]
+},
+"doacao-sangue": {
+"lang": "pt",
+"text": "Hemocentro Santa Clara: como doar\n\nQuem pode doar\nPodem doar pessoas de 16 a 69 anos com pelo menos 50 kg. Menores de 18 anos precisam de autorização dos pais.\n\nAntes de doar\nDurma pelo menos 6 horas na noite anterior e não venha em jejum. Evite comida gordurosa nas 3 horas antes. Não beba álcool nas 12 horas antes.\n\nIntervalo\nHomens podem doar a cada 60 dias, até 4 vezes por ano. Mulheres podem doar a cada 90 dias, até 3 vezes por ano. Quem fez tatuagem espera 12 meses.\n\nNo dia\nTraga documento com foto. A coleta dura cerca de 10 minutos e são retirados 450 ml. Depois há um lanche.",
+"facts": [
+[
+"Quanto sangue é retirado?",
+"(?<!\\w)(?:450)(?!\\w)"
+],
+[
+"Quanto tempo dura a coleta?",
+"(?<!\\w)(?:10\\ minutos|10)(?!\\w)"
+],
+[
+"Quantas vezes por ano uma mulher pode doar?",
+"(?<!\\w)(?:3|três)(?!\\w)"
+],
+[
+"O que devo trazer no dia?",
+"(?<!\\w)(?:documento\\ com\\ foto|documento)(?!\\w)"
+],
+[
+"Quantas horas devo dormir na noite anterior?",
+"(?<!\\w)(?:6|seis)(?!\\w)"
+]
+],
+"yes": [
+"Uma pessoa de 62 kg pode doar?",
+"Um homem pode doar 75 dias depois da última doação?",
+"Quem fez tatuagem há 14 meses pode doar?"
+],
+"no": [
+"Uma pessoa de 45 kg pode doar?",
+"Uma mulher pode doar 70 dias depois da última doação?",
+"Quem fez tatuagem há 5 meses pode doar?"
+],
+"none": [
+"Qual é o endereço do hemocentro?",
+"Quem tem diabetes pode doar?",
+"Recebo atestado para o trabalho?",
+"O resultado dos exames sai em quantos dias?"
+]
+}
+}

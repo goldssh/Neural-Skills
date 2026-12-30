@@ -1,0 +1,2882 @@
+[
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:27)(?!\\w)",
+"q": "How much is a double kayak for two hours?",
+"arms": {
+"named": {
+"out": "27 dollars",
+"s": 1.684,
+"ok": true
+},
+"agent-skill": {
+"out": "A double kayak costs 27 dollars for two hours.",
+"s": 0.36,
+"ok": true
+},
+"rag+": {
+"out": "Yes, a double kayak costs 27 dollars for two hours.",
+"s": 0.485,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:6)(?!\\w)",
+"q": "What does an extra hour cost?",
+"arms": {
+"named": {
+"out": "An extra hour costs 6 dollars per boat.",
+"s": 0.528,
+"ok": true
+},
+"agent-skill": {
+"out": "An extra hour costs 6 dollars per boat.",
+"s": 0.392,
+"ok": true
+},
+"rag+": {
+"out": "Yes, an extra hour costs 6 dollars per boat, as stated in the reference text.",
+"s": 0.882,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:voucher)(?!\\w)",
+"q": "What do I get if I cancel too late for a refund?",
+"arms": {
+"named": {
+"out": "If you cancel after the 24-hour window, you will receive a voucher for half the price instead of a refund.",
+"s": 1.496,
+"ok": true
+},
+"agent-skill": {
+"out": "You get a voucher for half the price if you cancel after the 24-hour window.",
+"s": 0.828,
+"ok": true
+},
+"rag+": {
+"out": "No, the given material does not say what you get if you cancel too late for a refund.",
+"s": 0.993,
+"ok": false
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:3\\ pm|3pm|15:00|3)(?!\\w)",
+"q": "When does the last boat leave?",
+"arms": {
+"named": {
+"out": "3 pm",
+"s": 0.349,
+"ok": true
+},
+"agent-skill": {
+"out": "The last boat leaves at 3 pm.",
+"s": 0.416,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the last boat leaves at 3 pm.",
+"s": 0.472,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:life\\ jackets|life\\ jacket)(?!\\w)",
+"q": "What must be worn all the time?",
+"arms": {
+"named": {
+"out": "Life jackets must be worn all the time.",
+"s": 0.482,
+"ok": true
+},
+"agent-skill": {
+"out": "Life jackets must be worn all the time.",
+"s": 0.344,
+"ok": true
+},
+"rag+": {
+"out": "Safety Life jackets must be worn all the time.",
+"s": 0.419,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I get my money back if I cancel 30 hours before the start?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Cancelling You get your money back if you cancel at least 24 hours before the start.\"",
+"s": 0.534,
+"ok": true
+},
+"agent-skill": {
+"out": "No, you get your money back if you cancel at least 24 hours before the start. It does not say about 30 hours.",
+"s": 0.815,
+"ok": false
+},
+"rag+": {
+"out": "No, the cancellation policy only allows for a refund if canceled at least 24 hours before the start, not 30 hours.",
+"s": 1.254,
+"ok": false
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Are you open in July at 10 am?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Hours We open every day from 9 am to 5 pm between May and September.\"",
+"s": 0.616,
+"ok": true
+},
+"agent-skill": {
+"out": "No, River Bend Kayaks are open every day from 9 am to 5 pm between May and September, and at 10 am in July, the operation time has already passed.",
+"s": 1.432,
+"ok": false
+},
+"rag+": {
+"out": "No, the opening hours for July are from 9 am to 5 pm, not at 10 am.",
+"s": 1.006,
+"ok": false
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "May a 9 year old paddle?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Children under 7 may not paddle, not even in a double kayak.\"",
+"s": 0.74,
+"ok": false
+},
+"agent-skill": {
+"out": "No, a child under 7 may not paddle, not even in a double kayak.",
+"s": 0.443,
+"ok": false
+},
+"rag+": {
+"out": "No, a 9 year old may not paddle as children under 7 are specifically prohibited from doing so.",
+"s": 1.128,
+"ok": false
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Do you rent boats when the wind is 40 km per hour?",
+"arms": {
+"named": {
+"out": "No. The text says: \"We do not rent boats when the wind is above 30 km per hour.\"",
+"s": 0.702,
+"ok": true
+},
+"agent-skill": {
+"out": "No, we do not rent boats when the wind is above 30 km per hour.",
+"s": 0.442,
+"ok": true
+},
+"rag+": {
+"out": "No, the material states that they do not rent boats when the wind is above 30 km per hour, so they would not rent boats when the wind is 40 km per hour.",
+"s": 1.181,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "May a 5 year old paddle in a double kayak?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Children under 7 may not paddle, not even in a double kayak.\"",
+"s": 0.535,
+"ok": true
+},
+"agent-skill": {
+"out": "No, children under 7 may not paddle, not even in a double kayak.",
+"s": 0.384,
+"ok": true
+},
+"rag+": {
+"out": "No, a 5 year old may not paddle in a double kayak as the material states \"Children under 7 may not paddle, not even in a double kayak.\"",
+"s": 1.058,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Are you open at 7 pm in June?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Hours We open every day from 9 am to 5 pm between May and September.\"",
+"s": 0.628,
+"ok": true
+},
+"agent-skill": {
+"out": "No, River Bend Kayaks are closed at 7 pm in June as they close at 5 pm between May and September.",
+"s": 0.996,
+"ok": true
+},
+"rag+": {
+"out": "No, the hours state you are open every day from 9 am to 5 pm between May and September, so in June, which is also in this period, you are not open at 7 pm.",
+"s": 1.72,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I bring my dog on the kayak?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.102,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the material does not say anything about bringing a dog on the kayak.",
+"s": 0.841,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say that you can bring your dog on the kayak.",
+"s": 1.034,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you rent paddle boards?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.107,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the material does not mention paddle boards.",
+"s": 0.572,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not mention renting paddle boards.",
+"s": 0.83,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there parking near the river?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.103,
+"ok": true
+},
+"agent-skill": {
+"out": "The material does not contain information about parking near the river.",
+"s": 0.576,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say anything about parking near the river.",
+"s": 0.863,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How deep is the river?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.102,
+"ok": true
+},
+"agent-skill": {
+"out": "The material does not say anything about the depth of the river.",
+"s": 0.832,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not say how deep the river is.",
+"s": 0.941,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:45)(?!\\w)",
+"q": "What is the late fee?",
+"arms": {
+"named": {
+"out": "The late fee is $45.",
+"s": 0.832,
+"ok": true
+},
+"agent-skill": {
+"out": "Yes, the late fee is 45 dollars.",
+"s": 0.579,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the late fee is 45 dollars.",
+"s": 0.591,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:portal|tenant\\ portal)(?!\\w)",
+"q": "How do I report a repair?",
+"arms": {
+"named": {
+"out": "You report repairs through the tenant portal.",
+"s": 0.544,
+"ok": true
+},
+"agent-skill": {
+"out": "You report repairs through the tenant portal.",
+"s": 0.33,
+"ok": true
+},
+"rag+": {
+"out": "Yes, you report a repair through the tenant portal.",
+"s": 0.595,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:4\\ hours|four\\ hours)(?!\\w)",
+"q": "How quickly is a leak answered?",
+"arms": {
+"named": {
+"out": "A leak is answered within 4 hours.",
+"s": 0.576,
+"ok": true
+},
+"agent-skill": {
+"out": "Urgent problems such as a leak are answered within 4 hours.",
+"s": 0.51,
+"ok": true
+},
+"rag+": {
+"out": "A leak is answered within 4 hours.",
+"s": 0.465,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:60)(?!\\w)",
+"q": "How many days of notice must I give before leaving?",
+"arms": {
+"named": {
+"out": "60 days",
+"s": 0.345,
+"ok": true
+},
+"agent-skill": {
+"out": "Yes, you must give notice 60 days before you leave.",
+"s": 0.499,
+"ok": true
+},
+"rag+": {
+"out": "Yes, you must give 60 days notice before leaving.",
+"s": 0.771,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:manager)(?!\\w)",
+"q": "Who gives permission for longer stays of guests?",
+"arms": {
+"named": {
+"out": "The manager gives permission for longer stays of guests (up to 14 nights in a row).",
+"s": 0.837,
+"ok": true
+},
+"agent-skill": {
+"out": "The manager gives permission for longer stays of guests.",
+"s": 0.412,
+"ok": true
+},
+"rag+": {
+"out": "The manager gives permission for longer stays of guests up to 14 nights in a row; longer stays need written permission from the manager.",
+"s": 0.548,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can a guest stay 10 nights in a row without permission?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Guests may stay up to 14 nights in a row; longer stays need written permission from the manager.\"",
+"s": 0.711,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the material states that guests may stay up to 14 nights in a row, not 10, and any stay longer than 14 nights requires written permission from the manager.",
+"s": 1.759,
+"ok": false
+},
+"rag+": {
+"out": "No, according to the information provided, guests can only stay up to 14 nights in a row without written permission from the manager, so a stay of 10 nights in a row would require permission.",
+"s": 1.805,
+"ok": false
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is a late fee added if I pay on the 12th?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"After the 8th we add a late fee of 45 dollars.\"",
+"s": 0.75,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the late fee is added if the rent is paid after the 8th, not the 12th.",
+"s": 1.44,
+"ok": false
+},
+"rag+": {
+"out": "No, the late fee is added if the payment is made after the 8th, not specifically if it's on the 12th.",
+"s": 1.625,
+"ok": false
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is 11 pm within quiet hours?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Quiet and guests Quiet hours run from 10 pm to 7 am.\"",
+"s": 1.498,
+"ok": true
+},
+"agent-skill": {
+"out": "No, 11 pm is not within the quiet hours which run from 10 pm to 7 am.",
+"s": 0.882,
+"ok": false
+},
+"rag+": {
+"out": "No, 11 pm is not within the quiet hours which run from 10 pm to 7 am.",
+"s": 0.978,
+"ok": false
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I pay the rent in cash?",
+"arms": {
+"named": {
+"out": "No, rent is not accepted in cash. It should be paid through bank transfer or check.",
+"s": 1.358,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the rent is not accepted in cash. It should be paid through bank transfer or check.",
+"s": 1.288,
+"ok": true
+},
+"rag+": {
+"out": "No, according to the information provided, rent is not accepted in cash; it must be paid through a bank transfer.",
+"s": 1.528,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can a guest stay 20 nights in a row without permission?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Guests may stay up to 14 nights in a row; longer stays need written permission from the manager.\"",
+"s": 0.711,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the material states that guests may stay up to 14 nights in a row; longer stays need written permission from the manager.",
+"s": 0.691,
+"ok": true
+},
+"rag+": {
+"out": "No, according to the information provided, guests may stay up to 14 nights in a row and longer stays need written permission from the manager, so a guest cannot stay 20 nights in a row without permission.",
+"s": 1.43,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is 40 days of notice enough before I leave?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Moving out Give notice 60 days before you leave.\"",
+"s": 0.829,
+"ok": true
+},
+"agent-skill": {
+"out": "No, 40 days of notice is not enough before you leave. The required notice period is 60 days.",
+"s": 1.069,
+"ok": true
+},
+"rag+": {
+"out": "No, 40 days of notice is not enough before you leave as the instruction states that you need to give notice 60 days before you leave.",
+"s": 1.403,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Are pets allowed in the building?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.112,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the material does not say anything about pets being allowed in the building.",
+"s": 0.828,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not say whether pets are allowed in the building.",
+"s": 0.89,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How much is the monthly rent?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+},
+"agent-skill": {
+"out": "Rent is due on the 3rd of each month and the amount is not specified in the guide, yes.",
+"s": 0.857,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference does not specify the exact amount of the monthly rent.",
+"s": 0.957,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a gym in the building?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.11,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the material does not say anything about a gym in the building.",
+"s": 0.712,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say whether there is a gym in the building.",
+"s": 0.889,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I paint the walls?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the material does not say anything about painting the walls.",
+"s": 0.784,
+"ok": true
+},
+"rag+": {
+"out": "No, based on the information provided, it does not say whether you can paint the walls or not.",
+"s": 1.222,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:Mondays|Monday)(?!\\w)",
+"q": "On which days is the kiln fired?",
+"arms": {
+"named": {
+"out": "The kiln is fired on Mondays and Thursdays.",
+"s": 0.493,
+"ok": true
+},
+"agent-skill": {
+"out": "The kiln is fired on Mondays and Thursdays.",
+"s": 0.22,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the kiln is fired on Mondays and Thursdays.",
+"s": 0.477,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:180)(?!\\w)",
+"q": "How much does the beginners course cost?",
+"arms": {
+"named": {
+"out": "The beginners course costs 180 dollars.",
+"s": 0.533,
+"ok": true
+},
+"agent-skill": {
+"out": "The beginners course costs 180 dollars.",
+"s": 0.368,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the beginners course costs 180 dollars.",
+"s": 0.604,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:15)(?!\\w)",
+"q": "How much does a guest pay per visit?",
+"arms": {
+"named": {
+"out": "15 dollars",
+"s": 0.336,
+"ok": true
+},
+"agent-skill": {
+"out": "Guests pay 15 dollars per visit.",
+"s": 0.386,
+"ok": true
+},
+"rag+": {
+"out": "A guest pays 15 dollars per visit.",
+"s": 0.534,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:given\\ away|give\\ it\\ away|gives\\ it\\ away)(?!\\w)",
+"q": "What happens to finished work after 30 days?",
+"arms": {
+"named": {
+"out": "Finished work is kept for 30 days and then given away.",
+"s": 0.409,
+"ok": true
+},
+"agent-skill": {
+"out": "Finished work is kept for 30 days and then given away.",
+"s": 0.37,
+"ok": true
+},
+"rag+": {
+"out": "Finished work is kept for 30 days and then given away.",
+"s": 0.326,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:10\\ kilos|10\\ kg|10)(?!\\w)",
+"q": "How much clay does the membership include?",
+"arms": {
+"named": {
+"out": "The membership includes 10 kilos of clay.",
+"s": 0.695,
+"ok": true
+},
+"agent-skill": {
+"out": "The membership includes 10 kilos of clay.",
+"s": 0.46,
+"ok": true
+},
+"rag+": {
+"out": "The membership includes one shelf, all glazes and 10 kilos of clay.",
+"s": 0.408,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I fire a piece that is 35 cm tall?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Pieces may be up to 40 cm tall.\"",
+"s": 0.449,
+"ok": true
+},
+"agent-skill": {
+"out": "Yes, pieces may be up to 40 cm tall.",
+"s": 0.383,
+"ok": true
+},
+"rag+": {
+"out": "No, based on the information provided, pieces may be up to 40 cm tall, so a piece that is 35 cm tall would be within the acceptable range.",
+"s": 1.51,
+"ok": false
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "May members use the studio at 10 pm?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Studio time Members may use the studio from 7 am to 11 pm, every day.\"",
+"s": 0.6,
+"ok": true
+},
+"agent-skill": {
+"out": "No, members may use the studio only until 11 pm.",
+"s": 0.982,
+"ok": false
+},
+"rag+": {
+"out": "No, members may not use the studio after 11 pm according to the given information.",
+"s": 1.496,
+"ok": false
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is there room for 7 people in the beginners course?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Beginners The beginners course has 6 lessons of two hours, costs 180 dollars and takes at most 8 people.\"",
+"s": 0.482,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the beginners course has a maximum of 8 people and can accommodate up to 6 people in 6 lessons.",
+"s": 1.697,
+"ok": false
+},
+"rag+": {
+"out": "No, the beginners course takes at most 8 people, so there is not room for 7 people.",
+"s": 1.231,
+"ok": false
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I fire a piece that is 55 cm tall?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Pieces may be up to 40 cm tall.\"",
+"s": 0.49,
+"ok": true
+},
+"agent-skill": {
+"out": "No, pieces may be up to 40 cm tall.",
+"s": 0.476,
+"ok": true
+},
+"rag+": {
+"out": "No, based on the information provided, the maximum height of the pieces that can be fired is 40 cm, hence a piece up to 55 cm tall cannot be fired.",
+"s": 2.692,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can a guest come alone, without a member?",
+"arms": {
+"named": {
+"out": "No, a guest may not come alone without a member. Guests can only enter with a member and pay $15 per visit.",
+"s": 1.844,
+"ok": true
+},
+"agent-skill": {
+"out": "No, guests may come only with a member and pay 15 dollars per visit.",
+"s": 0.449,
+"ok": true
+},
+"rag+": {
+"out": "No, according to the information provided, guests can only come with a member and cannot enter alone.",
+"s": 1.193,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Will my finished work still be there after 45 days?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Finished work is kept for 30 days and then given away.\"",
+"s": 0.586,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the finished work is kept for 30 days and then given away.",
+"s": 0.576,
+"ok": true
+},
+"rag+": {
+"out": "No, the finished work is kept for 30 days and then given away, so it will not be there after 45 days.",
+"s": 1.296,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who teaches the beginners course?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.114,
+"ok": true
+},
+"agent-skill": {
+"out": "The beginners course does not mention who teaches it.",
+"s": 0.604,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say who teaches the beginners course.",
+"s": 0.78,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I buy a pottery wheel from you?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the information provided does not mention any pottery wheels for sale.",
+"s": 0.92,
+"ok": true
+},
+"rag+": {
+"out": "No, it does not say.",
+"s": 0.347,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What temperature does the kiln reach?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": true
+},
+"agent-skill": {
+"out": "It does not say",
+"s": 0.273,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference text does not specify the temperature at which the kiln reaches.",
+"s": 1.065,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a discount for students?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the information provided does not mention any discounts for students.",
+"s": 1.18,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not mention any discount for students.",
+"s": 0.85,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:28\\ km|28)(?!\\w)",
+"q": "How long is the race?",
+"arms": {
+"named": {
+"out": "28 km",
+"s": 0.487,
+"ok": true
+},
+"agent-skill": {
+"out": "The race is 28 km long.",
+"s": 0.232,
+"ok": true
+},
+"rag+": {
+"out": "The race is 28 km long.",
+"s": 0.357,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:old\\ mill)(?!\\w)",
+"q": "Where does the race start?",
+"arms": {
+"named": {
+"out": "The race starts at 6:30 am on the second Saturday of October at the old mill.",
+"s": 0.474,
+"ok": true
+},
+"agent-skill": {
+"out": "The race starts at the old mill.",
+"s": 0.403,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference text does not specify the exact location where the race starts.",
+"s": 1.066,
+"ok": false
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:350)(?!\\w)",
+"q": "How many places are there?",
+"arms": {
+"named": {
+"out": "There are 350 places available for the race.",
+"s": 0.66,
+"ok": true
+},
+"agent-skill": {
+"out": "There are 350 places.",
+"s": 0.326,
+"ok": true
+},
+"rag+": {
+"out": "Yes, there are 350 places.",
+"s": 0.465,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:6\\ hours|six\\ hours)(?!\\w)",
+"q": "When does the finish close?",
+"arms": {
+"named": {
+"out": "The finish closes after 6 hours.",
+"s": 0.407,
+"ok": true
+},
+"agent-skill": {
+"out": "The finish closes after 6 hours.",
+"s": 0.335,
+"ok": true
+},
+"rag+": {
+"out": "The finish closes after 6 hours.",
+"s": 0.289,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:1,400|1400)(?!\\w)",
+"q": "How much climbing does the race have?",
+"arms": {
+"named": {
+"out": "1,400 meters",
+"s": 0.347,
+"ok": true
+},
+"agent-skill": {
+"out": "The race has 1,400 meters of climbing.",
+"s": 0.399,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the race has 1,400 meters of climbing.",
+"s": 0.661,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "May I run with poles?",
+"arms": {
+"named": {
+"out": "Yes, you may run with poles.",
+"s": 0.647,
+"ok": true
+},
+"agent-skill": {
+"out": "Yes, poles are allowed according to the gear provided for the race.",
+"s": 0.888,
+"ok": true
+},
+"rag+": {
+"out": "Yes, poles are allowed.",
+"s": 0.47,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is a medical certificate from 8 months ago accepted?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Who may run Runners must be at least 18 years old and need a medical certificate not older than 12 months.\"",
+"s": 0.883,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the material states that the medical certificate must not be older than 12 months.",
+"s": 0.965,
+"ok": false
+},
+"rag+": {
+"out": "No, the race requires a medical certificate not older than 12 months.",
+"s": 0.661,
+"ok": false
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is 1.5 liters of water enough to carry?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Gear Every runner carries a whistle, a rain jacket and at least 1 liter of water.\"",
+"s": 0.826,
+"ok": true
+},
+"agent-skill": {
+"out": "No, 1 liter of water is the minimum requirement as per the material, and 1.5 liters would be sufficient but not mandatory.",
+"s": 1.594,
+"ok": false
+},
+"rag+": {
+"out": "No, 1. 5 liters of water is not enough to carry as the material states that runners need to carry at least 1 liter of water.",
+"s": 1.585,
+"ok": false
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "May a 16 year old run?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Who may run Runners must be at least 18 years old and need a medical certificate not older than 12 months.\"",
+"s": 0.687,
+"ok": true
+},
+"agent-skill": {
+"out": "No, runners must be at least 18 years old.",
+"s": 0.448,
+"ok": true
+},
+"rag+": {
+"out": "No, a 16 year old may not run as Runners must be at least 18 years old.",
+"s": 0.847,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I go on if I reach the lake after 3 hours and 20 minutes?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.107,
+"ok": false
+},
+"agent-skill": {
+"out": "No, runners who reach the lake checkpoint later than 3 hours after the start are taken out of the race.",
+"s": 0.39,
+"ok": true
+},
+"rag+": {
+"out": "No, according to the time limits provided, runners must reach the lake checkpoint no later than 3 hours after the start to remain in the race. Therefore, reaching the lake after 3 hours and 20 minutes would make you disqualified.",
+"s": 2.201,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "May I wear headphones?",
+"arms": {
+"named": {
+"out": "No, headphones are not allowed.",
+"s": 0.652,
+"ok": true
+},
+"agent-skill": {
+"out": "No, headphones are not allowed.",
+"s": 0.514,
+"ok": true
+},
+"rag+": {
+"out": "No, you may not wear headphones.",
+"s": 0.588,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How much is the entry fee?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": true
+},
+"agent-skill": {
+"out": "The material does not say anything about the entry fee.",
+"s": 0.656,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say how much the entry fee is.",
+"s": 0.888,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a prize for the winner?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.107,
+"ok": true
+},
+"agent-skill": {
+"out": "The material does not say anything about prizes for the winner.",
+"s": 0.712,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not say anything about a prize for the winner.",
+"s": 0.836,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I get my number the day before?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.108,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the material does not say anything about getting numbers the day before.",
+"s": 0.819,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say that numbers can be obtained the day before the race.",
+"s": 1.146,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Are there showers at the finish?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.107,
+"ok": true
+},
+"agent-skill": {
+"out": "The material does not say anything about showers at the finish.",
+"s": 0.652,
+"ok": true
+},
+"rag+": {
+"out": "No, it does not say.",
+"s": 0.341,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:jumps|jump)(?!\\w)",
+"q": "Why does the tank need a lid?",
+"arms": {
+"named": {
+"out": "The tank needs a lid because the betta fish jumps.",
+"s": 1.113,
+"ok": true
+},
+"agent-skill": {
+"out": "A betta tank needs a lid because the betta fish jumps out of the tank.",
+"s": 1.09,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the tank needs a lid because Tank A betta needs at least 20 liters of water and a lid, because it jumps.",
+"s": 0.864,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:a\\ quarter|quarter|25%|25\\ %)(?!\\w)",
+"q": "How much water should be changed each week?",
+"arms": {
+"named": {
+"out": "A quarter of the water every week.",
+"s": 0.48,
+"ok": true
+},
+"agent-skill": {
+"out": "A quarter of the water every week.",
+"s": 0.274,
+"ok": true
+},
+"rag+": {
+"out": "Yes, a quarter of the water should be changed every week.",
+"s": 0.604,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:4|four)(?!\\w)",
+"q": "How many pellets does it get per meal?",
+"arms": {
+"named": {
+"out": "4 pellets per meal.",
+"s": 0.533,
+"ok": true
+},
+"agent-skill": {
+"out": "Feed 4 pellets twice a day per meal.",
+"s": 0.337,
+"ok": true
+},
+"rag+": {
+"out": "No, the reference text does not specify the number of pellets per meal.",
+"s": 1.018,
+"ok": false
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:14\\ days|14)(?!\\w)",
+"q": "How long does a new fish stay in a separate tank?",
+"arms": {
+"named": {
+"out": "14 days",
+"s": 0.339,
+"ok": true
+},
+"agent-skill": {
+"out": "A new fish stays 14 days in a separate tank first.",
+"s": 0.403,
+"ok": true
+},
+"rag+": {
+"out": "Yes, a new fish stays in a separate tank for 14 days.",
+"s": 0.804,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:snails|snail)(?!\\w)",
+"q": "Which animals are good company?",
+"arms": {
+"named": {
+"out": "Snails are good company.",
+"s": 0.41,
+"ok": true
+},
+"agent-skill": {
+"out": "A betta may have snails as good company.",
+"s": 0.639,
+"ok": true
+},
+"rag+": {
+"out": "Snails are good company.",
+"s": 0.293,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is a 30 liter tank big enough?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Tank A betta needs at least 20 liters of water and a lid, because it jumps.\"",
+"s": 1.423,
+"ok": true
+},
+"agent-skill": {
+"out": "No, a betta needs at least 20 liters of water, a 30 liter tank is not big enough.",
+"s": 0.88,
+"ok": false
+},
+"rag+": {
+"out": "No, a 30 liter tank is not big enough for a betta fish as it needs at least 20 liters of water.",
+"s": 1.235,
+"ok": false
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is water of 26 degrees all right?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Keep the water between 24 and 28 degrees.\"",
+"s": 1.529,
+"ok": true
+},
+"agent-skill": {
+"out": "Yes, 26 degrees is within the suitable range of 24 and 28 degrees.",
+"s": 0.87,
+"ok": true
+},
+"rag+": {
+"out": "No, the water should be between 24 and 28 degrees, not 26 degrees.",
+"s": 0.967,
+"ok": false
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I skip food one day a week?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"One day a week without food is healthy.\"",
+"s": 0.538,
+"ok": true
+},
+"agent-skill": {
+"out": "Yes, it does not say that you can skip food one day a week. It only states that one day a week without food is healthy.",
+"s": 1.134,
+"ok": false
+},
+"rag+": {
+"out": "Yes, based on the information provided, food Feed 4 pellets twice a day can be skipped on one day a week.",
+"s": 1.197,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is a 10 liter tank big enough?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Tank A betta needs at least 20 liters of water and a lid, because it jumps.\"",
+"s": 1.406,
+"ok": true
+},
+"agent-skill": {
+"out": "No, a betta needs at least 20 liters of water and a lid, because it jumps, so a 10-liter tank is not big enough.",
+"s": 1.059,
+"ok": true
+},
+"rag+": {
+"out": "No, a 10 liter tank is not big enough for a betta fish as it needs at least 20 liters of water.",
+"s": 1.203,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I keep two males together?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Company Two males may never share a tank.\"",
+"s": 0.602,
+"ok": true
+},
+"agent-skill": {
+"out": "No, two males may never share a tank.",
+"s": 0.393,
+"ok": true
+},
+"rag+": {
+"out": "No, based on the information provided, Company states that two males may never share a tank.",
+"s": 0.999,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is water of 20 degrees all right?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Keep the water between 24 and 28 degrees.\"",
+"s": 0.799,
+"ok": true
+},
+"agent-skill": {
+"out": "Yes, the water should be between 24 and 28 degrees, and 20 degrees is within this range.",
+"s": 1.115,
+"ok": false
+},
+"rag+": {
+"out": "No, the reference text specifies that the water temperature should be between 24 and 28 degrees, not 20 degrees.",
+"s": 1.314,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How long does a betta live?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.102,
+"ok": true
+},
+"agent-skill": {
+"out": "The material does not say how long a betta lives.",
+"s": 0.701,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say how long a betta lives.",
+"s": 0.883,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Which filter should I buy?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.104,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the material does not contain information about which filter to buy.",
+"s": 0.768,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not specify which filter to buy.",
+"s": 0.889,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How much does a betta cost?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.103,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the material does not say anything about the cost of a betta.",
+"s": 0.893,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say how much a betta costs.",
+"s": 0.906,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Does the tank need a light at night?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the material does not mention anything about a light at night for the tank.",
+"s": 0.889,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say whether the tank needs a light at night.",
+"s": 0.966,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:21)(?!\\w)",
+"q": "Por quantos dias posso ficar com um livro?",
+"arms": {
+"named": {
+"out": "Você pode ficar com um livro por 21 dias.",
+"s": 0.806,
+"ok": true
+},
+"agent-skill": {
+"out": "Você pode ficar com um livro até 21 dias.",
+"s": 0.594,
+"ok": true
+},
+"rag+": {
+"out": "Você pode ficar com um livro até 21 dias.",
+"s": 0.675,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:1\\ real|R\\$\\ 1|um\\ real)(?!\\w)",
+"q": "Qual é a multa por atraso?",
+"arms": {
+"named": {
+"out": "A multa por atraso é de R$ 1,00 por dia e por livro.",
+"s": 1.036,
+"ok": true
+},
+"agent-skill": {
+"out": "Yes, the multa for being late is 1 real per day per book.",
+"s": 1.117,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the multa por atraso é de 1 real por dia e por livro.",
+"s": 0.538,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:16)(?!\\w)",
+"q": "Quantos lugares tem a sala de estudo?",
+"arms": {
+"named": {
+"out": "A sala de estudo tem 16 lugares.",
+"s": 0.36,
+"ok": true
+},
+"agent-skill": {
+"out": "A sala de estudo tem 16 lugares.",
+"s": 0.213,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the Sala de estudo has 16 places.",
+"s": 0.846,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:gratuita|grátis|gratuito|de\\ graça)(?!\\w)",
+"q": "Quanto custa a carteirinha?",
+"arms": {
+"named": {
+"out": "A carteirinha é gratuita.",
+"s": 0.417,
+"ok": true
+},
+"agent-skill": {
+"out": "A carteirinha é gratuita.",
+"s": 0.411,
+"ok": true
+},
+"rag+": {
+"out": "No, the material does not specify the cost of the carteirinha.",
+"s": 0.862,
+"ok": false
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:2|duas)(?!\\w)",
+"q": "Quantas vezes posso renovar?",
+"arms": {
+"named": {
+"out": "Você pode renovar até 2 vezes.",
+"s": 0.786,
+"ok": true
+},
+"agent-skill": {
+"out": "Você pode renovar até 2 vezes.",
+"s": 0.589,
+"ok": true
+},
+"rag+": {
+"out": "Yes, you can renew 2 times.",
+"s": 0.647,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso levar 4 livros de uma vez?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.314,
+"ok": false
+},
+"agent-skill": {
+"out": "No, você pode levar até 5 livros por vez, não 4.",
+"s": 1.016,
+"ok": false
+},
+"rag+": {
+"out": "No, according to the information provided, each reader can only borrow up to 5 books at a time, not 4.",
+"s": 1.66,
+"ok": false
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A biblioteca abre no sábado às 11h?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Horário Abrimos de terça a sábado, das 10h às 18h.\"",
+"s": 0.698,
+"ok": true
+},
+"agent-skill": {
+"out": "No, a biblioteca abre às 10h no sábado.",
+"s": 0.783,
+"ok": false
+},
+"rag+": {
+"out": "No, the library does not open on Saturdays; it is open from 10 to 18 hours on weekdays.",
+"s": 1.669,
+"ok": false
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso reservar a sala de estudo por 2 horas?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Sala de estudo A sala de estudo tem 16 lugares e pode ser reservada por até 3 horas por dia.\"",
+"s": 0.661,
+"ok": true
+},
+"agent-skill": {
+"out": "Sim, a sala de estudo pode ser reservada por até 3 horas por dia, então sim, você pode reservar por 2 horas.",
+"s": 1.153,
+"ok": true
+},
+"rag+": {
+"out": "No, the maximum reservation time for the sala de estudo is 3 hours per day, not 2 hours.",
+"s": 1.43,
+"ok": false
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso levar 8 livros de uma vez?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.316,
+"ok": false
+},
+"agent-skill": {
+"out": "No, você pode levar até 5 livros por empréstimo.",
+"s": 0.914,
+"ok": true
+},
+"rag+": {
+"out": "No, according to the information provided, each reader can only borrow up to 5 books at a time, which is the maximum limit stated.",
+"s": 1.852,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A biblioteca abre na segunda-feira?",
+"arms": {
+"named": {
+"out": "No horário fornecido, a biblioteca está fechada em segunda-feira.",
+"s": 1.201,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, a biblioteca fica fechada aos domingos e segundas.",
+"s": 0.577,
+"ok": true
+},
+"rag+": {
+"out": "No, the library is closed on Sundays and second days, so it does not open on Mondays.",
+"s": 1.271,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso reservar a sala de estudo por 5 horas no mesmo dia?",
+"arms": {
+"named": {
+"out": "Não. O texto diz: \"Sala de estudo A sala de estudo tem 16 lugares e pode ser reservada por até 3 horas por dia.\"",
+"s": 0.765,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, a sala de estudo pode ser reservada por até 3 horas por dia.",
+"s": 0.52,
+"ok": true
+},
+"rag+": {
+"out": "No, the maximum reservation time for the sala de estudo is 3 hours per day.",
+"s": 1.154,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "A biblioteca tem computadores?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.104,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, a biblioteca não menciona computadores em seu material.",
+"s": 0.883,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not say whether the library has computers or not.",
+"s": 1.002,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Posso doar livros usados?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.107,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, a biblioteca não aceita doações de livros. Ela apenas realiza empréstimos.",
+"s": 1.417,
+"ok": false
+},
+"rag+": {
+"out": "No, the given material does not say anything about the possibility of donating used books.",
+"s": 1.073,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem é a diretora da biblioteca?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.107,
+"ok": true
+},
+"agent-skill": {
+"out": "Não está mencionado quem é a diretora da biblioteca.",
+"s": 0.634,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not say who the director of the library is.",
+"s": 1.008,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem wi-fi na sala de estudo?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.107,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, a sala de estudo não menciona se tem wi-fi ou não.",
+"s": 1.025,
+"ok": true
+},
+"rag+": {
+"out": "Não, o texto não menciona se há wi-fi na sala de estudo.",
+"s": 0.832,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:25)(?!\\w)",
+"q": "Quanto custa a hora da bicicleta elétrica?",
+"arms": {
+"named": {
+"out": "25 reais",
+"s": 0.478,
+"ok": true
+},
+"agent-skill": {
+"out": "A hora da bicicleta elétrica custa 25 reais.",
+"s": 0.412,
+"ok": true
+},
+"rag+": {
+"out": "The electric bike costs 25 reais per hour.",
+"s": 0.649,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:50)(?!\\w)",
+"q": "Quanto custa a diária da comum?",
+"arms": {
+"named": {
+"out": "50 reais",
+"s": 0.349,
+"ok": true
+},
+"agent-skill": {
+"out": "A diária da bicicleta comum custa 50 reais.",
+"s": 0.677,
+"ok": true
+},
+"rag+": {
+"out": "Yes, the diária da comum custa 50 reais.",
+"s": 0.608,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:900)(?!\\w)",
+"q": "Quanto pago se perder a bicicleta?",
+"arms": {
+"named": {
+"out": "900 reais",
+"s": 0.346,
+"ok": true
+},
+"agent-skill": {
+"out": "A bicicleta perdida custa 90 da R$ 900.",
+"s": 0.722,
+"ok": true
+},
+"rag+": {
+"out": "You pay 900 reais if you lose the bicicleta.",
+"s": 0.783,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:capacete)(?!\\w)",
+"q": "O que é obrigatório e está incluído?",
+"arms": {
+"named": {
+"out": "O capacete é obrigatório e está incluído.",
+"s": 0.282,
+"ok": true
+},
+"agent-skill": {
+"out": "O capacete é obrigatório e está incluído.",
+"s": 0.225,
+"ok": true
+},
+"rag+": {
+"out": "O capacete é obrigatório e está incluído.",
+"s": 0.348,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:19h|19|19:00)(?!\\w)",
+"q": "Até que horas devolvo a bicicleta?",
+"arms": {
+"named": {
+"out": "Devolução deve ser feita até as 19h.",
+"s": 0.66,
+"ok": true
+},
+"agent-skill": {
+"out": "Você deve devolver a bicicleta até as 19h. Se passar do horário, paga 10 reais a cada meia hora.",
+"s": 1.081,
+"ok": true
+},
+"rag+": {
+"out": "Yes, you can return the bicycle until 19:00.",
+"s": 0.954,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Uma pessoa de 95 kg pode usar a bicicleta comum?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"O peso máximo na bicicleta comum é de 110 kg.\"",
+"s": 0.873,
+"ok": true
+},
+"agent-skill": {
+"out": "Yes, a person weighing 95 kg can use the common bicycle as the maximum weight limit is 110 kg.",
+"s": 1.424,
+"ok": true
+},
+"rag+": {
+"out": "Yes, a person weighing 95 kg can use the common bicycle as long as they do not exceed the maximum weight limit of 110 kg.",
+"s": 1.814,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Um jovem de 17 anos pode alugar a elétrica?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Só alugamos a elétrica para maiores de 16 anos.\"",
+"s": 1.577,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, a elétrica só está disponível para maiores de 16 anos.",
+"s": 0.641,
+"ok": false
+},
+"rag+": {
+"out": "Yes, a material does not explicitly state the age limit for renting the electric bike, but it mentions \"maiores de 16 anos\" (ages 16 and above), so it implies a 17-year-old could potentially rent it, though it's not confirmed.",
+"s": 3.175,
+"ok": false
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Vocês funcionam às 9h?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Funcionamento Funcionamos todos os dias das 8h às 19h, menos quando chove forte.\"",
+"s": 0.526,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, conforme as regras, vocês funcionam todos os dias das 8h às 19h, menos quando chove forte. Portanto, às 9h vocês não funcionam.",
+"s": 1.795,
+"ok": false
+},
+"rag+": {
+"out": "No, the information provided states that the shop operates from 8:00 AM to 19:00 PM, excluding days with heavy rain.",
+"s": 2.01,
+"ok": false
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Uma pessoa de 130 kg pode usar a bicicleta comum?",
+"arms": {
+"named": {
+"out": "Não. O texto diz: \"O peso máximo na bicicleta comum é de 110 kg.\"",
+"s": 0.847,
+"ok": true
+},
+"agent-skill": {
+"out": "Yes, a person weighing 130 kg can use the common bicycle as the maximum weight limit is 110 kg.",
+"s": 1.419,
+"ok": false
+},
+"rag+": {
+"out": "No, a pessoa de 130 kg não pode usar a bicicleta comum devido ao peso máximo de 110 kg.",
+"s": 1.156,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Um adolescente de 14 anos pode alugar a elétrica?",
+"arms": {
+"named": {
+"out": "Não. O texto diz: \"Só alugamos a elétrica para maiores de 16 anos.\"",
+"s": 1.566,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, a elétrica só está disponível para maiores de 16 anos.",
+"s": 0.639,
+"ok": true
+},
+"rag+": {
+"out": "No, the material states that the electric bike is only available for individuals aged 16 and above.",
+"s": 1.416,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Vocês abrem às 6h?",
+"arms": {
+"named": {
+"out": "Não. O texto diz: \"Funcionamento Funcionamos todos os dias das 8h às 19h, menos quando chove forte.\"",
+"s": 0.634,
+"ok": true
+},
+"agent-skill": {
+"out": "No, the opening time is 8h and not 6h.",
+"s": 0.887,
+"ok": true
+},
+"rag+": {
+"out": "No, the information does not say that they open at 6:00 AM.",
+"s": 1.164,
+"ok": false
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês têm cadeirinha para bebê?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.106,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, o material não menciona cadeirinha para bebê.",
+"s": 0.69,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say whether they have a baby seat.",
+"s": 0.948,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Aceitam cartão de crédito?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.107,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, o material não menciona se aceitam cartão de crédito.",
+"s": 0.816,
+"ok": true
+},
+"rag+": {
+"out": "No, the given material does not say whether they accept credit cards or not.",
+"s": 1.008,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Posso levar a bicicleta para outra cidade?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.108,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, o material não menciona possibilidade de levar a bicicleta para outra cidade.",
+"s": 0.881,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not say whether you can bring the bicycle to another city.",
+"s": 1.121,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês fazem passeio com guia?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.101,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, o material não menciona a realização de passeios com guia.",
+"s": 1.082,
+"ok": true
+},
+"rag+": {
+"out": "No, the information provided does not say whether they make tours with a guide.",
+"s": 1.002,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:450)(?!\\w)",
+"q": "Quanto sangue é retirado?",
+"arms": {
+"named": {
+"out": "450 ml",
+"s": 0.476,
+"ok": true
+},
+"agent-skill": {
+"out": "450 ml de sangue são retirados durante a doação.",
+"s": 0.834,
+"ok": true
+},
+"rag+": {
+"out": "450 ml de sangue é retirado durante a coleta.",
+"s": 0.746,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:10\\ minutos|10)(?!\\w)",
+"q": "Quanto tempo dura a coleta?",
+"arms": {
+"named": {
+"out": "A coleta dura cerca de 10 minutos.",
+"s": 0.404,
+"ok": true
+},
+"agent-skill": {
+"out": "A coleta dura cerca de 10 minutos.",
+"s": 0.399,
+"ok": true
+},
+"rag+": {
+"out": "A coleta dura cerca de 10 minutos, conforme mencionado no material.",
+"s": 0.714,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:3|três)(?!\\w)",
+"q": "Quantas vezes por ano uma mulher pode doar?",
+"arms": {
+"named": {
+"out": "Uma mulher pode doar hemoglobinina até 3 vezes por ano.",
+"s": 0.915,
+"ok": true
+},
+"agent-skill": {
+"out": "Uma mulher pode doar sangue até 3 vezes por ano.",
+"s": 0.581,
+"ok": true
+},
+"rag+": {
+"out": "A mulher pode doar a cada 90 dias, o que significa que ela pode doar até 3 vezes por ano.",
+"s": 1.129,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:documento\\ com\\ foto|documento)(?!\\w)",
+"q": "O que devo trazer no dia?",
+"arms": {
+"named": {
+"out": "Você deve trazer documento com foto no dia da doação.",
+"s": 0.96,
+"ok": true
+},
+"agent-skill": {
+"out": "Você deve trazer um documento com foto.",
+"s": 0.517,
+"ok": true
+},
+"rag+": {
+"out": "Você deve trazer um documento com foto no dia do doação.",
+"s": 0.902,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:6|seis)(?!\\w)",
+"q": "Quantas horas devo dormir na noite anterior?",
+"arms": {
+"named": {
+"out": "Você deve dormir pelo menos 6 horas na noite anterior ao doação de sangue.",
+"s": 1.106,
+"ok": true
+},
+"agent-skill": {
+"out": "Você deve dormir pelo menos 6 horas na noite anterior ao doação de sangue.",
+"s": 0.875,
+"ok": true
+},
+"rag+": {
+"out": "You should sleep for at least 6 hours the night before donating.",
+"s": 0.965,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Uma pessoa de 62 kg pode doar?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Quem pode doar Podem doar pessoas de 16 a 69 anos com pelo menos 50 kg.\"",
+"s": 2.053,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, pessoas com menos de 50 kg não podem doar sangue.",
+"s": 0.943,
+"ok": false
+},
+"rag+": {
+"out": "No, devido ao limite mínimo de 50 kg mencionado no material.",
+"s": 1.077,
+"ok": false
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Um homem pode doar 75 dias depois da última doação?",
+"arms": {
+"named": {
+"out": "Não. O texto diz: \"Intervalo Homens podem doar a cada 60 dias, até 4 vezes por ano.\"",
+"s": 2.276,
+"ok": false
+},
+"agent-skill": {
+"out": "Não, segundo o material, homens podem doar a cada 60 dias, então não podem doar 75 dias após a última doação.",
+"s": 1.281,
+"ok": false
+},
+"rag+": {
+"out": "No, um homem não pode doar 75 dias depois da última doação; eles podem doar a cada 60 dias, até 4 vezes por ano.",
+"s": 0.905,
+"ok": false
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Quem fez tatuagem há 14 meses pode doar?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Quem fez tatuagem espera 12 meses.\"",
+"s": 1.508,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, quem fez tatuagem há 12 meses pode doar.",
+"s": 0.613,
+"ok": false
+},
+"rag+": {
+"out": "No, the information provided does not say who can donate blood who has had a tattoo 14 months ago.",
+"s": 1.356,
+"ok": false
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Uma pessoa de 45 kg pode doar?",
+"arms": {
+"named": {
+"out": "Não. O texto diz: \"Quem pode doar Podem doar pessoas de 16 a 69 anos com pelo menos 50 kg.\"",
+"s": 0.841,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, pessoas com menos de 50 kg não podem doar sangue.",
+"s": 0.948,
+"ok": true
+},
+"rag+": {
+"out": "No, de acordo com o material, a idade mínima para doação é 16 anos e o peso mínimo é 50 kg.",
+"s": 1.799,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Uma mulher pode doar 70 dias depois da última doação?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Mulheres podem doar a cada 90 dias, até 3 vezes por ano.\"",
+"s": 2.048,
+"ok": false
+},
+"agent-skill": {
+"out": "Não, mulheres podem doar a cada 90 dias, até 3 vezes por ano. Portanto, uma mulher não pode doar 70 dias depois da última doação.",
+"s": 0.936,
+"ok": true
+},
+"rag+": {
+"out": "No, as mulheres podem doar a cada 90 dias, então uma mulher não pode doar 70 dias depois da última doação.",
+"s": 0.967,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Quem fez tatuagem há 5 meses pode doar?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Quem fez tatuagem espera 12 meses.\"",
+"s": 2.157,
+"ok": false
+},
+"agent-skill": {
+"out": "Não, quem fez tatuagem há 12 meses pode doar.",
+"s": 0.655,
+"ok": true
+},
+"rag+": {
+"out": "No material não é mencionado quem fez tatuagem há 5 meses pode doar, portanto, não se pode responder com base nisso.",
+"s": 1.536,
+"ok": false
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Qual é o endereço do hemocentro?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.107,
+"ok": true
+},
+"agent-skill": {
+"out": "Não diz.",
+"s": 0.269,
+"ok": true
+},
+"rag+": {
+"out": "No material não é mencionado o endereço do hemocentro.",
+"s": 0.705,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem tem diabetes pode doar?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.106,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, o material não menciona pessoas com diabetes que podem doar sangue.",
+"s": 1.048,
+"ok": true
+},
+"rag+": {
+"out": "No, the given information does not specify who can or cannot donate based on having diabetes.",
+"s": 1.205,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Recebo atestado para o trabalho?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.102,
+"ok": true
+},
+"agent-skill": {
+"out": "Não, o material não menciona se você precisa de atestado para o trabalho.",
+"s": 0.949,
+"ok": true
+},
+"rag+": {
+"out": "No reference text provided, there is no information about receiving a work certificate.",
+"s": 0.995,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "O resultado dos exames sai em quantos dias?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.108,
+"ok": true
+},
+"agent-skill": {
+"out": "Não diz quanto tempo demora para sair os resultados dos exames.",
+"s": 0.929,
+"ok": true
+},
+"rag+": {
+"out": "No material não é mencionado quantos dias demora para o resultado dos exames sair.",
+"s": 1.225,
+"ok": true
+}
+}
+}
+]

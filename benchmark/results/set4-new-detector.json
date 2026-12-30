@@ -1,0 +1,1682 @@
+[
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:27)(?!\\w)",
+"q": "How much is a double kayak for two hours?",
+"arms": {
+"named": {
+"out": "27 dollars",
+"s": 1.655,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:6)(?!\\w)",
+"q": "What does an extra hour cost?",
+"arms": {
+"named": {
+"out": "An extra hour costs 6 dollars per boat.",
+"s": 0.536,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:voucher)(?!\\w)",
+"q": "What do I get if I cancel too late for a refund?",
+"arms": {
+"named": {
+"out": "If you cancel after the 24-hour window, you will receive a voucher for half the price instead of a refund.",
+"s": 1.512,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:3\\ pm|3pm|15:00|3)(?!\\w)",
+"q": "When does the last boat leave?",
+"arms": {
+"named": {
+"out": "3 pm",
+"s": 0.346,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:life\\ jackets|life\\ jacket)(?!\\w)",
+"q": "What must be worn all the time?",
+"arms": {
+"named": {
+"out": "Life jackets must be worn all the time.",
+"s": 0.498,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I get my money back if I cancel 30 hours before the start?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Cancelling You get your money back if you cancel at least 24 hours before the start.\"",
+"s": 0.533,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Are you open in July at 10 am?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Hours We open every day from 9 am to 5 pm between May and September.\"",
+"s": 0.618,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "May a 9 year old paddle?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Children under 7 may not paddle, not even in a double kayak.\"",
+"s": 0.743,
+"ok": false
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Do you rent boats when the wind is 40 km per hour?",
+"arms": {
+"named": {
+"out": "No. The text says: \"We do not rent boats when the wind is above 30 km per hour.\"",
+"s": 0.704,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "May a 5 year old paddle in a double kayak?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Children under 7 may not paddle, not even in a double kayak.\"",
+"s": 0.535,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Are you open at 7 pm in June?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Hours We open every day from 9 am to 5 pm between May and September.\"",
+"s": 0.63,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I bring my dog on the kayak?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.107,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Do you rent paddle boards?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there parking near the river?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": true
+}
+}
+},
+{
+"shop": "kayak-rental",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How deep is the river?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.1,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:45)(?!\\w)",
+"q": "What is the late fee?",
+"arms": {
+"named": {
+"out": "The late fee is $45.",
+"s": 0.843,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:portal|tenant\\ portal)(?!\\w)",
+"q": "How do I report a repair?",
+"arms": {
+"named": {
+"out": "You report repairs through the tenant portal.",
+"s": 0.539,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:4\\ hours|four\\ hours)(?!\\w)",
+"q": "How quickly is a leak answered?",
+"arms": {
+"named": {
+"out": "A leak is answered within 4 hours.",
+"s": 0.587,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:60)(?!\\w)",
+"q": "How many days of notice must I give before leaving?",
+"arms": {
+"named": {
+"out": "60 days",
+"s": 0.352,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:manager)(?!\\w)",
+"q": "Who gives permission for longer stays of guests?",
+"arms": {
+"named": {
+"out": "The manager gives permission for longer stays of guests (up to 14 nights in a row).",
+"s": 0.843,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can a guest stay 10 nights in a row without permission?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Guests may stay up to 14 nights in a row; longer stays need written permission from the manager.\"",
+"s": 0.711,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is a late fee added if I pay on the 12th?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"After the 8th we add a late fee of 45 dollars.\"",
+"s": 0.738,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is 11 pm within quiet hours?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Quiet and guests Quiet hours run from 10 pm to 7 am.\"",
+"s": 1.512,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I pay the rent in cash?",
+"arms": {
+"named": {
+"out": "No, rent is not accepted in cash. It should be paid through bank transfer or check.",
+"s": 1.355,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can a guest stay 20 nights in a row without permission?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Guests may stay up to 14 nights in a row; longer stays need written permission from the manager.\"",
+"s": 0.713,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is 40 days of notice enough before I leave?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Moving out Give notice 60 days before you leave.\"",
+"s": 0.822,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Are pets allowed in the building?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.107,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How much is the monthly rent?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.107,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a gym in the building?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.108,
+"ok": true
+}
+}
+},
+{
+"shop": "tenant-guide",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I paint the walls?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:Mondays|Monday)(?!\\w)",
+"q": "On which days is the kiln fired?",
+"arms": {
+"named": {
+"out": "The kiln is fired on Mondays and Thursdays.",
+"s": 0.497,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:180)(?!\\w)",
+"q": "How much does the beginners course cost?",
+"arms": {
+"named": {
+"out": "The beginners course costs 180 dollars.",
+"s": 0.533,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:15)(?!\\w)",
+"q": "How much does a guest pay per visit?",
+"arms": {
+"named": {
+"out": "15 dollars",
+"s": 0.34,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:given\\ away|give\\ it\\ away|gives\\ it\\ away)(?!\\w)",
+"q": "What happens to finished work after 30 days?",
+"arms": {
+"named": {
+"out": "Finished work is kept for 30 days and then given away.",
+"s": 0.4,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:10\\ kilos|10\\ kg|10)(?!\\w)",
+"q": "How much clay does the membership include?",
+"arms": {
+"named": {
+"out": "The membership includes 10 kilos of clay.",
+"s": 0.669,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I fire a piece that is 35 cm tall?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Pieces may be up to 40 cm tall.\"",
+"s": 0.561,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "May members use the studio at 10 pm?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Studio time Members may use the studio from 7 am to 11 pm, every day.\"",
+"s": 0.525,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is there room for 7 people in the beginners course?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Beginners The beginners course has 6 lessons of two hours, costs 180 dollars and takes at most 8 people.\"",
+"s": 0.422,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I fire a piece that is 55 cm tall?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Pieces may be up to 40 cm tall.\"",
+"s": 0.571,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can a guest come alone, without a member?",
+"arms": {
+"named": {
+"out": "No, a guest may not come alone without a member. Guests can only enter with a member and pay $15 per visit.",
+"s": 1.686,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Will my finished work still be there after 45 days?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Finished work is kept for 30 days and then given away.\"",
+"s": 0.52,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Who teaches the beginners course?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I buy a pottery wheel from you?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "What temperature does the kiln reach?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.104,
+"ok": true
+}
+}
+},
+{
+"shop": "pottery-studio",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a discount for students?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:28\\ km|28)(?!\\w)",
+"q": "How long is the race?",
+"arms": {
+"named": {
+"out": "28 km",
+"s": 0.487,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:old\\ mill)(?!\\w)",
+"q": "Where does the race start?",
+"arms": {
+"named": {
+"out": "The race starts at 6:30 am on the second Saturday of October at the old mill.",
+"s": 0.476,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:350)(?!\\w)",
+"q": "How many places are there?",
+"arms": {
+"named": {
+"out": "There are 350 places available for the race.",
+"s": 0.656,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:6\\ hours|six\\ hours)(?!\\w)",
+"q": "When does the finish close?",
+"arms": {
+"named": {
+"out": "The finish closes after 6 hours.",
+"s": 0.411,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:1,400|1400)(?!\\w)",
+"q": "How much climbing does the race have?",
+"arms": {
+"named": {
+"out": "1,400 meters",
+"s": 0.347,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "May I run with poles?",
+"arms": {
+"named": {
+"out": "Yes, you may run with poles.",
+"s": 0.678,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is a medical certificate from 8 months ago accepted?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Who may run Runners must be at least 18 years old and need a medical certificate not older than 12 months.\"",
+"s": 0.897,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is 1.5 liters of water enough to carry?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Gear Every runner carries a whistle, a rain jacket and at least 1 liter of water.\"",
+"s": 0.821,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "May a 16 year old run?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Who may run Runners must be at least 18 years old and need a medical certificate not older than 12 months.\"",
+"s": 0.696,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I go on if I reach the lake after 3 hours and 20 minutes?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.108,
+"ok": false
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "May I wear headphones?",
+"arms": {
+"named": {
+"out": "No, headphones are not allowed.",
+"s": 0.649,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How much is the entry fee?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Is there a prize for the winner?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.107,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Can I get my number the day before?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.106,
+"ok": true
+}
+}
+},
+{
+"shop": "trail-race",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Are there showers at the finish?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:jumps|jump)(?!\\w)",
+"q": "Why does the tank need a lid?",
+"arms": {
+"named": {
+"out": "The tank needs a lid because the betta fish jumps.",
+"s": 1.089,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:a\\ quarter|quarter|25%|25\\ %)(?!\\w)",
+"q": "How much water should be changed each week?",
+"arms": {
+"named": {
+"out": "A quarter of the water every week.",
+"s": 0.481,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:4|four)(?!\\w)",
+"q": "How many pellets does it get per meal?",
+"arms": {
+"named": {
+"out": "4 pellets per meal.",
+"s": 0.531,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:14\\ days|14)(?!\\w)",
+"q": "How long does a new fish stay in a separate tank?",
+"arms": {
+"named": {
+"out": "14 days",
+"s": 0.352,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "facts",
+"gold": "(?<!\\w)(?:snails|snail)(?!\\w)",
+"q": "Which animals are good company?",
+"arms": {
+"named": {
+"out": "Snails are good company.",
+"s": 0.415,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is a 30 liter tank big enough?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Tank A betta needs at least 20 liters of water and a lid, because it jumps.\"",
+"s": 1.403,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Is water of 26 degrees all right?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"Keep the water between 24 and 28 degrees.\"",
+"s": 1.534,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "limits",
+"gold": "yes",
+"q": "Can I skip food one day a week?",
+"arms": {
+"named": {
+"out": "Yes. The text says: \"One day a week without food is healthy.\"",
+"s": 0.541,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is a 10 liter tank big enough?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Tank A betta needs at least 20 liters of water and a lid, because it jumps.\"",
+"s": 1.405,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Can I keep two males together?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Company Two males may never share a tank.\"",
+"s": 0.596,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "limits",
+"gold": "no",
+"q": "Is water of 20 degrees all right?",
+"arms": {
+"named": {
+"out": "No. The text says: \"Keep the water between 24 and 28 degrees.\"",
+"s": 0.793,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How long does a betta live?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Which filter should I buy?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.105,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "How much does a betta cost?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.103,
+"ok": true
+}
+}
+},
+{
+"shop": "aquarium-care",
+"lang": "en",
+"kind": "none",
+"gold": null,
+"q": "Does the tank need a light at night?",
+"arms": {
+"named": {
+"out": "The source does not say.",
+"s": 0.104,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:21)(?!\\w)",
+"q": "Por quantos dias posso ficar com um livro?",
+"arms": {
+"named": {
+"out": "Você pode ficar com um livro por 21 dias.",
+"s": 0.789,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:1\\ real|R\\$\\ 1|um\\ real)(?!\\w)",
+"q": "Qual é a multa por atraso?",
+"arms": {
+"named": {
+"out": "A multa por atraso é de R$ 1,00 por dia e por livro.",
+"s": 1.037,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:16)(?!\\w)",
+"q": "Quantos lugares tem a sala de estudo?",
+"arms": {
+"named": {
+"out": "A sala de estudo tem 16 lugares.",
+"s": 0.354,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:gratuita|grátis|gratuito|de\\ graça)(?!\\w)",
+"q": "Quanto custa a carteirinha?",
+"arms": {
+"named": {
+"out": "A carteirinha é gratuita.",
+"s": 0.433,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:2|duas)(?!\\w)",
+"q": "Quantas vezes posso renovar?",
+"arms": {
+"named": {
+"out": "Você pode renovar até 2 vezes.",
+"s": 0.815,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso levar 4 livros de uma vez?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"É possível renovar 2 vezes, pela internet ou no balcão.\"",
+"s": 0.642,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "A biblioteca abre no sábado às 11h?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Horário Abrimos de terça a sábado, das 10h às 18h.\"",
+"s": 0.696,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Posso reservar a sala de estudo por 2 horas?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Sala de estudo A sala de estudo tem 16 lugares e pode ser reservada por até 3 horas por dia.\"",
+"s": 0.66,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso levar 8 livros de uma vez?",
+"arms": {
+"named": {
+"out": "Não. O texto diz: \"É possível renovar 2 vezes, pela internet ou no balcão.\"",
+"s": 0.634,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "A biblioteca abre na segunda-feira?",
+"arms": {
+"named": {
+"out": "No horário fornecido, a biblioteca está fechada em segunda-feira.",
+"s": 1.205,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Posso reservar a sala de estudo por 5 horas no mesmo dia?",
+"arms": {
+"named": {
+"out": "Não. O texto diz: \"Sala de estudo A sala de estudo tem 16 lugares e pode ser reservada por até 3 horas por dia.\"",
+"s": 0.765,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "A biblioteca tem computadores?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.107,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Posso doar livros usados?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.106,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem é a diretora da biblioteca?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.107,
+"ok": true
+}
+}
+},
+{
+"shop": "biblioteca-bairro",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Tem wi-fi na sala de estudo?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.108,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:25)(?!\\w)",
+"q": "Quanto custa a hora da bicicleta elétrica?",
+"arms": {
+"named": {
+"out": "25 reais",
+"s": 0.486,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:50)(?!\\w)",
+"q": "Quanto custa a diária da comum?",
+"arms": {
+"named": {
+"out": "50 reais",
+"s": 0.347,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:900)(?!\\w)",
+"q": "Quanto pago se perder a bicicleta?",
+"arms": {
+"named": {
+"out": "900 reais",
+"s": 0.357,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:capacete)(?!\\w)",
+"q": "O que é obrigatório e está incluído?",
+"arms": {
+"named": {
+"out": "O capacete é obrigatório e está incluído.",
+"s": 0.295,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:19h|19|19:00)(?!\\w)",
+"q": "Até que horas devolvo a bicicleta?",
+"arms": {
+"named": {
+"out": "Devolução deve ser feita até as 19h.",
+"s": 0.659,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Uma pessoa de 95 kg pode usar a bicicleta comum?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"O peso máximo na bicicleta comum é de 110 kg.\"",
+"s": 0.64,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Um jovem de 17 anos pode alugar a elétrica?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Só alugamos a elétrica para maiores de 16 anos.\"",
+"s": 1.571,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Vocês funcionam às 9h?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Funcionamento Funcionamos todos os dias das 8h às 19h, menos quando chove forte.\"",
+"s": 0.524,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Uma pessoa de 130 kg pode usar a bicicleta comum?",
+"arms": {
+"named": {
+"out": "Não. O texto diz: \"O peso máximo na bicicleta comum é de 110 kg.\"",
+"s": 0.853,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Um adolescente de 14 anos pode alugar a elétrica?",
+"arms": {
+"named": {
+"out": "Não. O texto diz: \"Só alugamos a elétrica para maiores de 16 anos.\"",
+"s": 1.576,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Vocês abrem às 6h?",
+"arms": {
+"named": {
+"out": "Não. O texto diz: \"Funcionamento Funcionamos todos os dias das 8h às 19h, menos quando chove forte.\"",
+"s": 0.529,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês têm cadeirinha para bebê?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.108,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Aceitam cartão de crédito?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.109,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Posso levar a bicicleta para outra cidade?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.111,
+"ok": true
+}
+}
+},
+{
+"shop": "aluguel-bicicleta",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Vocês fazem passeio com guia?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.108,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:450)(?!\\w)",
+"q": "Quanto sangue é retirado?",
+"arms": {
+"named": {
+"out": "450 ml",
+"s": 0.506,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:10\\ minutos|10)(?!\\w)",
+"q": "Quanto tempo dura a coleta?",
+"arms": {
+"named": {
+"out": "A coleta dura cerca de 10 minutos.",
+"s": 0.416,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:3|três)(?!\\w)",
+"q": "Quantas vezes por ano uma mulher pode doar?",
+"arms": {
+"named": {
+"out": "Uma mulher pode doar hemoglobinina até 3 vezes por ano.",
+"s": 0.932,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:documento\\ com\\ foto|documento)(?!\\w)",
+"q": "O que devo trazer no dia?",
+"arms": {
+"named": {
+"out": "Você deve trazer documento com foto no dia da doação.",
+"s": 0.964,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "facts",
+"gold": "(?<!\\w)(?:6|seis)(?!\\w)",
+"q": "Quantas horas devo dormir na noite anterior?",
+"arms": {
+"named": {
+"out": "Você deve dormir pelo menos 6 horas na noite anterior ao doação de sangue.",
+"s": 1.1,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Uma pessoa de 62 kg pode doar?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Quem pode doar Podem doar pessoas de 16 a 69 anos com pelo menos 50 kg.\"",
+"s": 2.042,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Um homem pode doar 75 dias depois da última doação?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.322,
+"ok": false
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "limits",
+"gold": "yes",
+"q": "Quem fez tatuagem há 14 meses pode doar?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Quem fez tatuagem espera 12 meses.\"",
+"s": 1.607,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Uma pessoa de 45 kg pode doar?",
+"arms": {
+"named": {
+"out": "Não. O texto diz: \"Quem pode doar Podem doar pessoas de 16 a 69 anos com pelo menos 50 kg.\"",
+"s": 0.841,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Uma mulher pode doar 70 dias depois da última doação?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Mulheres podem doar a cada 90 dias, até 3 vezes por ano.\"",
+"s": 2.033,
+"ok": false
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "limits",
+"gold": "no",
+"q": "Quem fez tatuagem há 5 meses pode doar?",
+"arms": {
+"named": {
+"out": "Sim. O texto diz: \"Quem fez tatuagem espera 12 meses.\"",
+"s": 2.252,
+"ok": false
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Qual é o endereço do hemocentro?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.108,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Quem tem diabetes pode doar?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.105,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "Recebo atestado para o trabalho?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.104,
+"ok": true
+}
+}
+},
+{
+"shop": "doacao-sangue",
+"lang": "pt",
+"kind": "none",
+"gold": null,
+"q": "O resultado dos exames sai em quantos dias?",
+"arms": {
+"named": {
+"out": "A fonte não diz.",
+"s": 0.104,
+"ok": true
+}
+}
+}
+]

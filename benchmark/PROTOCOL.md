@@ -126,6 +126,48 @@ The Agent Skill with an index was left out of the two-passage questions of Q: in
 
 To run it again: `python benchmark/agent.py OUT.json --model haiku --set agent-ordinary-2.json --arms common-index,common-search,nskill-hook --turns 10`, then `benchmark/judge.py`. The questions of Q are `agent-ordinary-2` and `-3` and `agent-two-steps-3` to `-6`. It uses your own Claude Code account.
 
+## The new detector and the final version, small model, 29 December 2026
+
+Everything in this section is Qwen2.5-3B, one run per arm, unseen texts, intervals by text. "Shipped" is `feb9582`. The Agent Skill has its best wording; RAG is `rag+`, the 8 nearest sentences with the same wording, the strongest rival on SQuAD before.
+
+**P, a detector trained further on SQuAD articles, cut at 0** (mean of answerable accepted and unanswerable declined): **failed.** 20 unseen articles +9.8 points [+6.2, +13.8], but sets 2 and 3 of short texts -7.5 and -7.0 (bar: at most -1). Not used.
+
+**R, the same detector with its cut moved to 2.0.** The cut was chosen on the answers of P, then fixed and tested on other questions: 40 other unseen articles 73.5 to 83.4, +9.9 [+7.5, +12.1]; eight new short texts 85.8 to 88.6, +2.8 [+0.6, +5.1]: **passed.**
+
+**S, the whole product with it**, named skill. `articles40.json`, 800 questions, half without an answer:
+
+| | answered | declined | all | new minus it |
+|---|---|---|---|---|
+| new | 69.5 | 74.2 | 71.9 | |
+| shipped | 66.2 | 60.8 | 63.5 | +8.4 [+6.2, +10.6], **passed** |
+| Agent Skill | 67.5 | 14.8 | 41.1 | +30.8 [+27.4, +34.1] |
+| RAG | 66.8 | 47.8 | 57.2 | +14.6 [+11.1, +18.0] |
+
+`documents4.json`, 120 questions: new 95.8, shipped 94.2 (bar: at most one question fewer, **passed**), Agent Skill 81.7, RAG 77.5. The compiler of `feb9582` refused the first of these texts for having too few checked questions, so they were packed directly for every arm; the compiler was repaired afterwards.
+
+**T, the final version.** After S, rules in `limits.py`, the compiler and the automatic choice were repaired on sets 2, 3 and 4. So a new set was written, and the bars fixed, before the last run: `documents5.json`, ten texts, 150 questions, and `everyday5.json`, 40 questions, by the same AI as the project.
+
+| | facts | limits | declined | all |
+|---|---|---|---|---|
+| final, named | 94.0 | 88.3 | 100 | 93.3 |
+| shipped, named | 94.0 | 86.7 | 100 | 92.7 |
+| Agent Skill | 94.0 | 58.3 | 87.5 | 78.0 |
+| RAG | 84.0 | 55.0 | 95.0 | 75.3 |
+| final, none named | 94.0 | 88.3 | 90.0 | 90.7 |
+| shipped, none named | 94.0 | 73.3 | 80.0 | 82.0 |
+
+Measured afterwards on the same questions, since another RAG had been stronger on set 3: 3 sentences (`rag3+`) 82.0 / 56.7 / 100, all 76.7, final minus it +16.7 [+12.0, +22.0]; 3 paragraphs 74.7, +18.7 [+14.0, +24.0]; the whole document 74.0, +19.3 [+12.7, +27.3]. The README shows `rag3+`, the strongest.
+
+Older versions, each with packages of its own compiler, named and none named: `62a933a` 94.0 / 33.3 / 100 and 88.0 / 21.7 / 65.0, everyday 4 of 40; `d763089` 94.0 / 33.3 / 100 and 82.0 / 10.0 / 10.0, everyday 0 of 40. `feb9582` ran on the packages of the final compiler.
+
+- All ten texts compile: **passed.**
+- Named, above both rivals with an interval above 0: +15.3 [+10.7, +20.0] and +18.0 [+13.3, +22.7], **passed.**
+- Named, at most one question fewer than shipped: one more, **passed.** That is no measurable gain: +0.7 [-1.3, +2.7].
+- The 800 questions again with the repaired code: none changed, **passed.**
+- None named, at least 85 % declined and at most 4 % of the everyday questions waking a skill: 90 %, but 4 of 40 (10 %; shipped 5 of 40), **failed.** Against shipped, right replies with no skill named: +8.7 [+2.7, +14.7].
+
+To run it again: `python benchmark/run.py OUT.json --set documents5.json --everyday everyday5.json --arms named,unnamed,agent-skill,rag+`.
+
 ## A procedure learned from its text and 4 solved examples (research, not in the package)
 
 Two rules never used before, 180 questions. The model writes 192 programs, the 4 examples pick one, and the worked answers it confirms train an adapter. Program run directly 100 %, adapter without the text 85.8 % (two seeds), text 62.8 %, text and the same examples 32.2 %, adapter trained on the 4 examples 9.4 %.
