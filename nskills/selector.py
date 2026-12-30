@@ -24,6 +24,8 @@ def questions(q):
     out = []
     for t in (t.strip() for t in re.findall(r"[^?]*\?+|[^?]+$", q) if t.strip()):
         cut = _JOINED.split(t) if t.endswith("?") and re.match(rf"\W*{_ASKS}", t, re.I) else [t]
+        if min(len(c.split()) for c in cut) < 3:  # "What comes next and why?" is one question
+            cut = [t]
         out += [c.rstrip(" ,") + "?" for c in cut[:-1]] + cut[-1:]
     return out
 

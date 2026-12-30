@@ -58,6 +58,30 @@ def test_a_second_reader_removes_questions_that_the_text_does_answer(monkeypatch
         assert {x["q"] for x in qa if x["a"] is None} == want
 
 
+@pytest.mark.parametrize("rule,q,yes", [
+    ("As reservas são feitas pelo site com até 14 dias de antecedência.", "Posso reservar com 10 dias de antecedência?", True),
+    ("As reservas são feitas pelo site com até 14 dias de antecedência.", "Posso reservar com 20 dias de antecedência?", False),
+    ("Bookings are made on the site up to 14 days in advance.", "Can I book 20 days in advance?", False),
+    ("Bookings can be cancelled up to 2 days in advance.", "Can I cancel 5 days in advance?", True),
+    ("You can cancel up to 24 hours before the visit.", "Can I cancel 3 hours before?", False),
+    ("Pode-se provar até 2 sabores antes de escolher.", "Posso provar 5 sabores?", False),
+    ("Pode-se provar até 2 sabores antes de escolher.", "Posso provar 2 sabores?", True)])
+def test_up_to_is_a_most_for_bookings_and_a_least_for_deadlines(rule, q, yes):
+    assert limits.compare(q, rule, "pt" if q.startswith("Posso") else "en")[1] is yes
+
+
+def test_the_whole_statement_decides_when_the_model_copied_a_part():
+    s = "We are open from Monday to Friday from 8 am to 5 pm, on Wednesdays until 7 pm."
+    for rule in (s, "We are open from Monday to Friday from 8 am to 5 pm", "You are open on Wednesdays until 7 pm."):
+        assert limits.reply("Are you open on Wednesday at 6 pm?", rule, [s], None, None, "en", by_code=True).startswith("Yes")
+    assert limits.reply("Are you open on Friday at 6 pm?", "We are open from Monday to Friday from 8 am to 5 pm", [s], None, None, "en", by_code=True).startswith("No")
+
+
+def test_a_bare_question_word_is_not_a_question_of_its_own():
+    assert len(selector.questions("What comes next and why? 11, 13, 24")) == 2 and len(selector.questions("Who made you and why?")) == 1
+    assert len(selector.questions("What does it cost, and when do you open?")) == 2
+
+
 # ---- packages
 @pytest.mark.parametrize("over, man", [({}, {"language": ["en"]}), ({"title": 5}, {}), ({"title": ["t"]}, {}), ({"statements": [" "]}, {}), ({}, {"base_model": {"id": "tiny", "revision": [1]}})])
 def test_fields_of_a_wrong_type_are_refused_before_anything_is_installed(tmp_path, over, man):

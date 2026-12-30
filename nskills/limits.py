@@ -197,7 +197,9 @@ def bound(q, rule):
         return -1  # "can give blood every 60 days", "wait 12 months"
     number = r"\s+(?:the\s+|as\s+|às\s+|o\s+)?\d[\d.,:h]*"
     if m := re.search(rf"\b(?:{_MAX}){number}([^.]*)", rule.lower()):  # "up to 5 days before" means 5 or more
-        return -1 if re.match(r"\s*\w+\s+(?:before|ahead|in advance|antes|de antecedência)", m[1]) else 1
+        early = re.match(r"\s*(?:minut|hour|day|week|month|hora|dia|semana|mês|mes|h\b|min\b)\w*\s+(before|ahead|in advance|antes|de antecedência)", m[1])  # not "up to 2 flavours before you choose"
+        window = early and early[1] not in ("before", "antes") and re.search(r"\b(?:book|reserv|agend|schedul)", rule) and not re.search(r"cancel|chang|alter|remarc|desmarc|reschedul", rule)  # "book up to 14 days in advance": 14 is the most
+        return -1 if early and not window else 1
     if m := re.search(r"\b(?:(maximum|limit|máxim[oa]|limite)|minimum|mínim[oa])\b[^.,;:\d]{0,40}\b(?:is|are|é|são)(?: de)? \d", rule):  # "the maximum weight is 110 kg", "o peso máximo é de 110 kg"
         return 1 if m[1] else -1
     return -1 if re.search(rf"\b(?:{_MIN}){number}|\d\s*\w*\s*(?:or more|or older|ou mais)", rule.lower()) else 1 if re.search(r"\d[\d.,]*[ -]\w+ (?:guarantee|warranty)\b", rule.lower()) else None
@@ -276,6 +278,8 @@ def reply(q, rule, statements, tok, model, lang, by_code=False):
     hours = lambda t: sum(v[0] == "clock" for v in values(t))
     if clock and day is not None and day not in named_days(rule, day, lang):  # the hours of that day may stand in a sentence of their own
         rule = next((t for t in statements if hours(t) and day in named_days(t, day, lang) and day not in shut(t, lang)), rule)
+    if clock and day is not None and (whole := source(rule, statements)) and hours(whole) > hours(rule) and day in named_days(whole, day, lang):
+        rule = whole  # "You are open on Wednesdays until 7 pm" leaves out the hour of opening, which the same statement gives
     own, general = own_day(q, rule, lang)
     at = source(own or rule, statements)
     if at and own and not general and clock and len(_ends(q, own)) == 1 and re.search(r"\b(until|closes?|até|fecha(?:mos|m)?)\b", own.lower()):  # it closes at 8 pm: from when, a statement before it says
