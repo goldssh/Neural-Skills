@@ -1,0 +1,24 @@
+# Licenças e créditos, parte por parte
+
+[English](LICENSES.md) | **Português**
+
+Conferido em 29 de dezembro de 2026 nas fontes ligadas aqui. Isto não é orientação jurídica, e um ponto está em aberto.
+
+| parte | feita de | licença | o que significa |
+|---|---|---|---|
+| código, gráficos, documentação | trabalho próprio | [CC BY-NC-SA 4.0](../LICENSE) | não comercial, com crédito, mesma licença. Não é uma licença de código aberto no sentido da [OSI](https://opensource.org/osd) |
+| `nskills/detector/` | pesos treinados sobre o Qwen2.5-3B-Instruct; exemplos do SQuAD 2.0 e de 250 documentos (abaixo) | [Qwen Research License](../nskills/detector/LICENSE) | só uso não comercial, seja qual for a licença do resto |
+| `nskills/probe.json` | um vetor para o Qwen2.5-1.5B (Apache 2.0) e outro para o Qwen2.5-3B (Qwen Research License) | a do modelo | o vetor do 3B é não comercial |
+| `nskills/everyday.json`, `visitor.json` | 384 números cada, ajustados com perguntas próprias e perguntas escritas pelo Qwen2.5-3B | a do código | – |
+| textos de terceiros em `benchmark/` | SQuAD 2.0, HotpotQA | CC BY-SA 4.0 | veja [benchmark/NOTICE.md](../benchmark/NOTICE.md) |
+| Qwen2.5-3B, multilingual-e5-small | baixados por você, fora deste repositório | [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE), [MIT](https://huggingface.co/intfloat/multilingual-e5-small) | – |
+
+Built with Qwen.
+
+## O ponto em aberto: com o que o detector foi treinado
+
+- O **SQuAD 2.0** é CC BY-SA 4.0. A [Creative Commons](https://creativecommons.org/wp-content/uploads/2025/05/Using-CC-licensed-Works-for-AI-Training.pdf) não diz que pesos são sempre uma adaptação dos dados de treino, nem que nunca são: depende do país e do que o modelo memorizou. O conselho cauteloso dela é compartilhar o modelo sob a mesma licença. Aqui a licença do Qwen não permite isso. O crédito é dado; se ele basta, não está decidido.
+- **250 documentos** (manuais, skills e arquivos de texto de programas do computador do autor) foram conferidos depois. Cerca de quatro em cada cinco vêm de projetos sob MIT ou Apache 2.0. Nos demais, não encontramos licença, ou ela é copyleft, ou todos os direitos são reservados.
+- Nenhum desses textos está no repositório.
+
+Quem precisa de certeza deve usar os pacotes sem este detector.

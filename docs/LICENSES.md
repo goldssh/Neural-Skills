@@ -1,0 +1,24 @@
+# Licences and credits, part by part
+
+**English** | [Português](LICENSES.pt-BR.md)
+
+Checked on 29 December 2026 against the sources linked here. This is not legal advice, and one point is open.
+
+| part | made from | licence | what that means |
+|---|---|---|---|
+| code, charts, documentation | own work | [CC BY-NC-SA 4.0](../LICENSE) | non-commercial, credit, same licence. This is not an open-source licence in the sense of the [OSI](https://opensource.org/osd) |
+| `nskills/detector/` | weights trained on top of Qwen2.5-3B-Instruct; examples from SQuAD 2.0 and from 250 documents (below) | [Qwen Research License](../nskills/detector/LICENSE) | non-commercial only, whatever the rest of the project does |
+| `nskills/probe.json` | one vector each for Qwen2.5-1.5B (Apache 2.0) and Qwen2.5-3B (Qwen Research License) | as the model | the 3B vector is non-commercial |
+| `nskills/everyday.json`, `visitor.json` | 384 numbers each, fitted on own questions and on questions that Qwen2.5-3B wrote | as the code | – |
+| texts of others in `benchmark/` | SQuAD 2.0, HotpotQA | CC BY-SA 4.0 | see [benchmark/NOTICE.md](../benchmark/NOTICE.md) |
+| Qwen2.5-3B, multilingual-e5-small | downloaded by you, not in this repository | [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE), [MIT](https://huggingface.co/intfloat/multilingual-e5-small) | – |
+
+Built with Qwen.
+
+## The open point: what the detector was trained on
+
+- **SQuAD 2.0** is CC BY-SA 4.0. [Creative Commons](https://creativecommons.org/wp-content/uploads/2025/05/Using-CC-licensed-Works-for-AI-Training.pdf) does not say that weights are always an adaptation of the training data, nor that they never are: it depends on the country and on what the model memorised. Its cautious advice is to share such a model under the same licence. The Qwen licence does not allow that here. Credit is given; whether credit is enough is not settled.
+- **250 documents** (manuals, skills and text files of programs on the author's computer) were checked afterwards. About four in five come from projects under MIT or Apache 2.0. For the others no licence was found, or it is copyleft, or all rights are reserved.
+- None of these texts is in the repository.
+
+If you need certainty, use the packages without this detector.
