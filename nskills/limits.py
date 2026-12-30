@@ -144,7 +144,7 @@ def _ends(q, rule):
             continue
         if k == "number" and kind == "clock" and n <= 24:
             k = "clock"
-        elif k == "number" and kind == "time" and (len(u) < 4 or u in ("must", "only", "with", "podem", "need")):
+        elif k == "number" and kind == "time" and not _size(u) and (len(u) < 4 or u in ("must", "only", "with", "podem", "need")):
             k, n = "time", n * unit  # "under 14 may"
         elif k == kind == "number" and size:
             if (_size(u) or ("",))[0] != size[0]:
@@ -177,6 +177,8 @@ def bound(q, rule):
     number = r"\s+(?:the\s+|as\s+|às\s+|o\s+)?\d[\d.,:h]*"
     if m := re.search(rf"\b(?:{_MAX}){number}([^.]*)", rule.lower()):  # "up to 5 days before" means 5 or more
         return -1 if re.match(r"\s*\w+\s+(?:before|ahead|in advance|antes|de antecedência)", m[1]) else 1
+    if m := re.search(r"\b(?:(maximum|limit|máxim[oa]|limite)|minimum|mínim[oa])\b[^.,;:\d]{0,40}\b(?:is|are|é|são)(?: de)? \d", rule):  # "the maximum weight is 110 kg", "o peso máximo é de 110 kg"
+        return 1 if m[1] else -1
     return -1 if re.search(rf"\b(?:{_MIN}){number}|\d\s*\w*\s*(?:or more|or older|ou mais)", rule.lower()) else 1 if re.search(r"\d[\d.,]*[ -]\w+ (?:guarantee|warranty)\b", rule.lower()) else None
 
 

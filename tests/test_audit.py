@@ -15,6 +15,9 @@ from nskills import compiler, export, limits, nformat, runtime, selector
     ("Can I use the cuff if my arm is 35 cm around?", "The cuff fits arms from 22 to 42 cm around.", None, "en"), ("Can I smoke when the wind is 12 km/h?", "Hives must stand at least 3 metres from the edge.", None, "en"),
     ("Vocês entregam a 8 km da padaria?", "A entrega custa 9 reais e vai até 5 km da padaria.", False, "pt"), ("Is it possible to load 20 dollars on the card?", "The service costs 3 dollars per kg, with a minimum of 5 kg.", None, "en"),
     ("Can I use the voucher after 1 year?", "The voucher is valid for 12 months.", True, "en"), ("Can I join after 30 days?", "You must be a member for at least 1 month.", True, "en"),
+    ("Posso usar o pacote depois de 60 dias?", "O peso máximo é de 35 kg.", None, "pt"), ("Can I still collect my parcel after 3 days?", "The weight limit is 20 kg.", None, "en"),
+    ("Can a 130 kg person use it?", "The maximum weight for the basic bike is 110 kg.", False, "en"), ("Can I bring 8 guests?", "The maximum number of guests is 10.", True, "en"), ("Can I send 12 kg?", "The minimum weight is 15 kg.", False, "en"),
+    ("Uma pessoa de 95 kg pode usar a bicicleta comum?", "O peso máximo na bicicleta comum é de 110 kg. A devolução é feita até as 19h.", True, "pt"), ("Uma pessoa de 130 kg pode usar?", "O peso máximo é 110 kg.", False, "pt"),
     ("Posso cancelar 48h antes?", "O cancelamento é aceito até 24h antes.", True, "pt"), ("Posso cancelar 12h antes?", "O cancelamento é aceito até 24h antes.", False, "pt")])
 def test_a_rule_is_compared_with_the_value_it_is_about(q, rule, want, lang):
     assert limits.compare(q, rule, lang)[1] is want
