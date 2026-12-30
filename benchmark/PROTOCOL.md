@@ -174,3 +174,25 @@ Two rules never used before, 180 questions. The model writes 192 programs, the 4
 
 - The program picked is right on 300 of 300 inputs: **passed.** Program at least 20 points above text and examples: +67.8, **passed.** Adapter at least 10 above it: +53.6, **passed.** Against the text alone, the stronger rival: +37.2 and +23.1.
 - The same idea without the examples failed twice before: the model could not tell its right programs from the wrong ones.
+
+# Checks of 29 December 2026, after the results above
+
+## Does the training of the detector overlap with the questions?
+
+All training texts and questions of the detector were compared with every published set: runs of 13 words for the texts, equal words and closeness of the sentence vectors for the questions.
+
+| set | texts shared | equal questions | closeness of .95 or more |
+|---|---|---|---|
+| the short texts (all sets) | 0 | 0 | 0 |
+| `articles40.json` | no article; one sentence of census wording | 2 ("In what year did World War I start?" and "... end?") | 6 of 800 |
+| `squad2.json` | 0 | 0 | 1 of 200 |
+| `agent-two-steps-*`, `agent-ordinary` | 0 | 0 | not compared |
+| `agent-ordinary-2`, `-3` | **all** | 0 | not compared |
+
+- The texts of `agent-ordinary-2` and `-3` are SQuAD articles the detector was trained on. The Claude Code plugin does not use the detector, so those results do not change. Do not use these two sets to test the detector.
+- Of the 800 encyclopedia questions, 489 have a training question with a closeness of .85 or more. Without them the gain is not smaller: over `feb9582` +9.3 [+6.1, +12.6], over RAG +15.4 [+10.3, +20.6], over the Agent Skill +25.1.
+- **The encyclopedia is still the same kind of text as the training** (SQuAD 2.0, other articles). It is a test on unseen articles, not on an unseen kind of text. The 40 articles had also served to choose a setting one round before.
+
+## The large-model sessions were not fenced in
+
+In a later test, a session without the handbook found its rules in another file on the same disk. From then on every session is locked into its own folder and each call is logged. The sessions of the tables above were not. The plugin answered there in 1.0 to 1.2 turns on average, almost always without any tool, so it cannot have gained from this. A rival could have.
