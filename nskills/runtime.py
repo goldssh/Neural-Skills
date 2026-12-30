@@ -127,7 +127,11 @@ class Runtime:
         if not trained and not self.gate and self.tok.chat_template:
             self.detector = detector.Asker(self.model, self.tok, self.base_id)
         if trained:  # its scores are what the routing was fitted on
-            self.selector.check, self.asked = self._holder, selector.asked_reader()
+            self.selector.check, self.asked, self.about = self._holder, selector.asked_reader(), selector.about_reader(self.base_id)
+            if self.about and self.about["layer"] != self.detector.top:  # another detector may stop at another layer
+                self.about = None
+            if self.about:
+                self.about["w"] = torch.tensor(self.about["w"], device=self.device)
 
     @property
     def active(self):
@@ -137,7 +141,7 @@ class Runtime:
 
     def _holder(self, q, picks):
         """Routing for compiled documents. A question meant for a skill goes to the nearest ones that the detector accepts; several shops may answer "How long does it take?", so all that hold an answer
-        give theirs. If none is accepted, the nearest answers with a denial. Any other question wakes a skill only when the detector is sure.
+        give theirs. If none is accepted, the nearest answers with a denial. Any other question wakes the nearest one, and only when the detector is sure.
         Documents in the language of the question come first: two shops may say the same in two languages.
         shortcut: one compiled document per question, split two needs into two questions; upgrade when mixed questions are measured."""
         pool = {n: s for n, s in self.skills.items() if s["docs"].get("mode") == "compiled" and s["index"]}
@@ -147,11 +151,15 @@ class Runtime:
         sim = {n: float((s["index"].x @ x).max()) for n, s in pool.items()}
         near = sorted(pool, key=lambda n: -sim[n])
         words = [selector.shares_word(q, [pool[n]["docs"].get("title") or "", pool[n]["docs"]["text"]]) for n in near[:context.SHORTLIST]]
-        asked = self.asked(x, sim[near[0]], words[0], any(words))
+        score = self.asked(x, sim[near[0]], words[0], any(words))
+        if self.about and score > self.about["low"]:
+            score += self._about(q, near[0])
+        asked = score >= 0
         lang = selector.question_language(q) if asked else None
         if lang:
             near.sort(key=lambda n: pool[n]["manifest"].get("language", "en") != lang)
-        for n in near[:context.SHORTLIST]:
+        far = self.about and score <= self.about["low"]
+        for n in near[:context.SHORTLIST if asked else 0 if far else 1]:  # an everyday question is not worth four readings
             if self.accepted and lang and pool[n]["manifest"].get("language", "en") != lang:
                 break
             if not self._denied(q, n) and (asked or self.detector.last <= -context.SURE):
@@ -160,6 +168,18 @@ class Runtime:
                     break
         held = [n for n, p in self.accepted if p == q] or (near[:1] if asked else [])
         return [p for p in picks if p not in pool] + held
+
+    @torch.no_grad()
+    def _about(self, q, name):
+        """How much the question belongs to this text, answered there or not. Uses the state kept for the reply and the detector's shortened model, without the detector's weights."""
+        from transformers import DynamicCache
+        self.deactivate()
+        before, after = context.parts(self.tok, self.skills[name]["docs"], self.skills[name]["index"], q, about=True)
+        c = DynamicCache()
+        for i, (k, v) in enumerate(self.states.get(name, context.brief(before))[1][:self.about["layer"]]):
+            c.update(k, v, i)
+        h = self.detector.short(input_ids=self._ids(after), past_key_values=c, use_cache=True).last_hidden_state[0, -1]
+        return float(h.float() @ self.about["w"]) + self.about["b"]
 
     def _denied(self, q, name):
         """Does the detector find no answer in this document? A question about a limit is read in several wordings, the surest one counts and stays in detector.last."""

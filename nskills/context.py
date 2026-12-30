@@ -17,6 +17,7 @@ SURE = 3.0      # detector score that wakes a skill for a question that looks ev
 NO_ANSWER = "the document does not answer this"
 DENIAL = {"en": "The source does not say.", "pt": "A fonte não diz."}
 DENIAL_PART = {"en": "The parts of the source I read do not say.", "pt": "As partes da fonte que li não dizem."}  # a document over ROOM: not found is not the same as not there
+ABOUT = "Is this question about the subject of the reference above, even if the reference does not answer it? Reply with one word, yes or no."  # never answered: about.json reads the state behind it
 PROBE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "probe.json")
 
 
@@ -40,8 +41,8 @@ def load_probe(base_id, device):
     return lambda h: float(h[p["layer"]].float() @ w) + p["b"] > 0
 
 
-def parts(tok, docs, index, q):
-    """-> (text before, text after) the point where the kept state ends. A document over ROOM tokens is not kept: its three nearest passages take its place."""
+def parts(tok, docs, index, q, about=False):
+    """-> (text before, text after) the point where the kept state ends. A document over ROOM tokens is not kept: its three nearest passages take its place. about: ask whether the question belongs to the text, not for its answer."""
     near, q = [clean(tok, s) for s in index.top(q, NEAR)], clean(tok, q)
     if docs["tokens"] <= ROOM:
         body, tail = clean(tok, docs["text"]), ""
@@ -49,7 +50,7 @@ def parts(tok, docs, index, q):
         body, tail = None, clean(tok, "\n\n".join(passages(docs, index, q))) + "\n\nMost relevant parts:\n"
     head = "Reference:\n" + (body + "\n\nMost relevant parts:\n" if body else "")
     a, b = tok.apply_chat_template([{"role": "system", "content": SYSTEM}, {"role": "user", "content": "\0"}], tokenize=False, add_generation_prompt=True).split("\0")
-    return a + head, tail + "\n".join(near) + f"\n\nQuestion: {q}" + b
+    return a + head, tail + (f"\n\nMessage: {q}\n\n{ABOUT}" if about else "\n".join(near) + f"\n\nQuestion: {q}") + b
 
 
 def brief(before):

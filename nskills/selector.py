@@ -29,13 +29,21 @@ class Embedder:
 
 
 def asked_reader():
-    """-> f(embedding of a question, similarity of the nearest statement, does the nearest text share a word with it, does any near one) = True if the question is meant for a skill:
-    a visitor's "Do you take cards?" or one about the text. False for small talk and general knowledge. Fitted on own visitor questions and RepLiQA (CC BY 4.0) against everyday questions
+    """-> f(embedding of a question, similarity of the nearest statement, does the nearest text share a word with it, does any near one) = how much the question sounds meant for a skill:
+    from 0 on a visitor's "Do you take cards?" or one about the text, below it small talk and general knowledge. Fitted on own visitor questions and RepLiQA (CC BY 4.0) against everyday questions
     by people (OpenAssistant, Apache 2.0) and own ones, in English and Portuguese (research files r21_reader.py)."""
     import numpy as np  # here, not above: `export` must run on Python alone
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "asked.json"), encoding="utf-8") as o:
         f = json.load(o)
-    return lambda x, near, word, any_word: float(np.dot(f["coef"], x)) + f["near"] * near + f["word"] * word + f["any_word"] * any_word + f["intercept"] >= 0
+    return lambda x, near, word, any_word: float(np.dot(f["coef"], x)) + f["near"] * near + f["word"] * word + f["any_word"] * any_word + f["intercept"]
+
+
+def about_reader(base_id):
+    """What about.json holds for this base model, or None: a linear reading of its inner state with the nearest text and the question in view, added to asked_reader's score. "How deep is the river?" is
+    everyday on its own and belongs to the skill once the kayak rental is in view. Below `low` the question is everyday whatever the text says. Fitted on own question sets, RepLiQA (CC BY 4.0) and
+    Doc2Dial (CC BY 3.0) against OpenAssistant (Apache 2.0); research files r22_fit.py."""
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "about.json"), encoding="utf-8") as o:
+        return json.load(o).get("@".join(map(str, base_id)))
 
 
 PT = frozenset("o os um uma da dos das na nas em para pra por que qual quais quando quanto quanta quantos quantas como onde quem são tem posso pode podem vocês você eu meu minha se com ao vou preciso precisa".split())

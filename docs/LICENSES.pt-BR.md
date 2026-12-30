@@ -27,4 +27,4 @@ Quem precisa de certeza deve treinar o próprio detector com a receita abaixo.
 
 A pasta [`training/`](../training) treina o detector a partir do Qwen2.5-3B original e de um único conjunto de dados, o [RepLiQA](https://huggingface.co/datasets/ServiceNow/repliqa) (CC BY 4.0, que pede crédito). Na prova ele ficou igual ao atual ou melhor em textos inéditos, mas pior em pacotes longos no desenvolvimento ([números](../training/README.pt-BR.md)). Os pesos dele não fazem parte desta versão.
 
-Isso não derruba o limite de uso não comercial: ele vem da licença do Qwen2.5-3B, e nenhuma escolha de dados de treino muda isso. Para uso comercial, o modelo base também teria de mudar, por exemplo para o Qwen2.5-1.5B (Apache 2.0). Isso não foi medido.
+Isso não derruba o limite de uso não comercial: ele vem da licença do Qwen2.5-3B, e nenhuma escolha de dados de treino muda isso. Isso combina com o projeto, que é para pesquisa e uso não comercial.
