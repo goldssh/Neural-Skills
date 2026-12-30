@@ -10,7 +10,9 @@ Não é uma versão estável: veja [o que ainda falta](README.pt-BR.md#limites).
 - `python install.py` instala tudo em um comando.
 - O plugin do Claude Code distingue tarefa de pergunta. Uma tarefa ("escreva uma função que...") recebe mais trechos, as seções que esses trechos citam e a ordem de consultar o que não está definido. Perguntas funcionam como antes.
 - Tabelas de [o que funciona com o quê](docs/COMPATIBILITY.pt-BR.md) e de [licenças, parte por parte](docs/LICENSES.pt-BR.md); formato e guia de contribuição em português.
-- Um detector treinado também com artigos de enciclopédia, e uma escolha automática que exige uma palavra em comum antes de responder por uma skill.
+- Um detector treinado também com artigos de enciclopédia.
+- Uma escolha automática nova. 4 de 200 perguntas do dia a dia ativam uma skill, em vez de 23. O preço: quando você não diz a skill e nenhum texto tem a resposta, uma skill avisa em 25 de 40 casos, em vez de 33; as outras respostas saem marcadas como não vindas dos seus textos.
+- Uma receita pública para treinar um detector com um único conjunto de dados de licença conhecida (`training/`).
 - Mais regras comparadas por código: garantias, "a cada 60 dias", "menores de 7 não podem", exceções, horários de funcionamento.
 
 ### Correções

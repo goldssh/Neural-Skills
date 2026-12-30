@@ -32,13 +32,15 @@ Real answers from the [example](examples/bike-shop.txt) in this repository. The 
 | Neural Skills minus the rival | Agent Skill | best RAG |
 |---|---|---|
 | 150 questions on short texts (95% interval) | **+15.3** (+10.7 to +20.0) | **+16.7** (+12.0 to +22.0) |
+| 150 other questions, on 10 newer short texts | **+6.0** (+2.7 to +9.3) | **+13.3** (+6.7 to +20.7) |
 | 800 questions on 40 encyclopedia articles | **+30.8** (+27.4 to +34.1) | **+14.6** (+11.1 to +18.0) |
 
 What to know about this test:
 
+- **The gain depends on the texts.** On the newest 10 texts it got 91.3% right, the Agent Skill 85.3% and RAG 78.0%. There the Agent Skill found all 50 facts and Neural Skills 48.
 - **Finding a fact that is in the text is a tie** with the Agent Skill: 94% each on short texts, 70% against 68% on the encyclopedia.
 - The 10 short texts and their questions were written by the same AI that helped build the project. The encyclopedia questions (SQuAD 2.0) were written by other people.
-- The detector was trained on other SQuAD articles, so the encyclopedia is a kind of text it has practised on. On a different kind of prose the gain may be smaller.
+- The detector was trained on other SQuAD articles, so the encyclopedia is a kind of text it has practised on. On a different kind of prose the gain may be smaller. No article is shared between training and test. Two of the 800 questions also appear in training, about other articles; without all the questions that resemble a training one, the gain over RAG stays (+15.4) and the gain over the Agent Skill falls to +25.1.
 - **Correction:** versions of this page before 29 December 2026 showed the Agent Skill far lower, because our test gave it instructions that confused the small model. Those numbers are withdrawn.
 
 ### In Claude Code, with large models
@@ -50,7 +52,7 @@ python -m nskills export manual.txt manual-plugin --hook
 claude --plugin-dir manual-plugin
 ```
 
-**On questions that need two passages, the small Haiku gets many more right with it than with an Agent Skill. Everywhere else it gets about as many right, and it always costs less.**
+**On questions that need two passages, the small Haiku gets many more right with it than with an Agent Skill. On other questions it gets about as many right, at a lower cost. On [programming tasks](#programming-tasks) it saves nothing.**
 
 | 200 two-passage questions | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 |
 |---|---|---|---|
@@ -74,6 +76,17 @@ The second number is the cost of 100 questions.
 - The plugin guesses whether a message is about your text. In development it attached passages to about 1 in 7 unrelated messages, which costs a few tokens.
 - The questions were written by other people. Costs are the estimate Claude Code prints, with 10 questions per conversation.
 
+#### Programming tasks
+
+25 small functions to write in Python, each following rules that stand only in a 58,000-character company handbook. The code was run on hidden cases.
+
+| | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 |
+|---|---|---|---|
+| Tasks right: plugin, and both Agent Skills | all | all | all |
+| Cost of the plugin against the cheapest Agent Skill | **17% more** | **6% more** | **6% more** |
+
+**No advantage in quality, and our goal of 15% less cost was missed.** The tasks turned out too easy to tell the methods apart: without the handbook Haiku got none right; with it, every method got them all. The plugin did need fewer tool calls (1.5 to 1.8 per task instead of 3.8 to 5.0), and was 13 to 25% faster on Sonnet and Opus, but slower on Haiku. With 25 tasks in one long conversation it saved nothing either. On Haiku the count is for the 8 tasks that were new to the plugin. The tasks were written by the same AI as the project, and three of them could be read in two ways, so both readings count. [Tasks and results](benchmark/coding).
+
 <details>
 <summary><b>Full tables, one per model</b></summary>
 
@@ -89,12 +102,12 @@ The second number is the cost of 100 questions.
 
 ![Every version on 150 unseen questions. Applies the rule: 88.3% now, 86.7% in the previous version, 33.3% in the two before. Without naming the skill: 88.3, 73.3, 21.7 and 10.0%. Admits it is not in the text without naming the skill: 90, 80, 65 and 10%. Everyday questions that wake a skill: 4, 5, 4 and 0 of 40](docs/versions-en.svg)
 
-The previous version was tested with packages made by the new compiler; the two older ones with packages made by their own.
+This chart was made before the present way of choosing a skill by itself; for that, see [below](#asking-without-naming-the-skill-experimental). The previous version was tested with packages made by the new compiler; the two older ones with packages made by their own.
 
 What this version adds:
 
 - **A new detector** that decides whether the text answers the question: on the encyclopedia, 71.9% right against 63.5% before.
-- **Asking without naming the skill** works better: 90.7% right against 82.0%.
+- **Far fewer interruptions** when no skill is named: 4 of 200 everyday questions wake a skill, instead of 23. This has [a price](#asking-without-naming-the-skill-experimental).
 - **More rules compared by code**: guarantees, "every 60 days", "under 7 may not", exceptions, and opening hours.
 - **The compiler** accepts short texts that it used to refuse.
 - **The Claude Code plugin** finds both passages when a question needs two.
@@ -113,7 +126,18 @@ barbearia: Meia hora.
 
 (The question is "How long does it take?". The pet shop says about two hours; the barber shop says half an hour.)
 
-**One goal met, one missed.** It declined 90% of the questions with no answer (goal: 85%). But 4 of 40 everyday questions, such as "tell me a joke", still woke a skill (goal: 1 at most). Use `--skill NAME` whenever you know which one you want, or add `--only-skills`.
+Measured with 10 skills installed, 150 questions about them, and 200 everyday questions that people really typed:
+
+| | now | before this change |
+|---|---|---|
+| everyday questions that woke a skill (goal: 5 at most) | **4 of 200** | 23 of 200 |
+| the text has the answer: right | 97 of 110 | 98 of 110 |
+| the text has no answer: a skill says so | **25 of 40** | 33 of 40 |
+| all 150 questions | 81.3% | 87.3% |
+
+**One goal met, two missed.** Everyday questions are now left alone. But a question like "Do you iron shirts?" does not show that it is meant for the laundromat. If the text does not mention it, the plain model often replies from memory. The program marks such a reply as `NOT FROM YOUR TEXTS`. All in all it is 10 points below naming the skill (goal: 3 at most) and 6 below the old way of choosing.
+
+Use `--skill NAME` whenever you know which one you want. With `--only-skills`, the program says that no skill fits instead of answering from memory.
 
 ### In research: learning a procedure
 
@@ -155,16 +179,13 @@ You need Python 3.12 or newer and an NVIDIA card with 8 GB. Tested on Windows 11
 ```
 git clone https://github.com/goldssh/Neural-Skills.git
 cd Neural-Skills
-python -m venv .venv
+python install.py
 .venv\Scripts\activate
-pip install torch==2.14.0 --index-url https://download.pytorch.org/whl/cu126
-pip install -r requirements.txt
-python download_models.py
 ```
 
-On Linux, activate with `source .venv/bin/activate` and skip the `pip install torch` line: the regular package already supports the card.
+On Linux, activate with `source .venv/bin/activate`. The installer keeps everything inside the folder and downloads about 7 GB of models; run it again if it stops halfway.
 
-The last command downloads about 7 GB into the `models` folder.
+Only want the Claude Code plugin? Skip the installation: `export` needs Python and nothing else. [What works with what](docs/COMPATIBILITY.md).
 
 ## Usage
 
@@ -217,8 +238,9 @@ The source is available for non-commercial use. The full text in [LICENSE](LICEN
 
 - `nskills/detector/` is derived from Qwen2.5-3B-Instruct and follows the **Qwen Research License**, for non-commercial use only. The text is in `nskills/detector/LICENSE`.
 - The sets `squad2.json` and `agent-*.json` in `benchmark/` hold text and questions of SQuAD 2.0 and HotpotQA, both under **CC BY-SA 4.0**, cut and rearranged. So do `articles40.json` and the results made from it.
-- Part of the detector's training examples come from **SQuAD 2.0** (CC BY-SA 4.0).
-- The rest of the detector was trained on technical documentation, skills and text files of programs installed on the author's machine. Their licenses vary and **were not checked one by one**. Those texts are not distributed here.
+- The detector was trained on **SQuAD 2.0** (CC BY-SA 4.0) and on 250 manuals, skills and text files of programs on the author's machine. About four in five are MIT or Apache 2.0. **The others have no license we could find, or a copyleft one, or all rights reserved.** Those texts are not distributed here, and whether they bind the weights is an open legal question.
 - The downloaded models follow their own licenses: Qwen Research License (Qwen2.5-3B) and MIT (multilingual-e5-small).
+
+Part by part, with sources: [docs/LICENSES.md](docs/LICENSES.md).
 
 Built with Qwen.

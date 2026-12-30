@@ -1,0 +1,422 @@
+{
+ "laundromat": {
+  "lang": "en",
+  "text": "Harbor Street Laundromat\n\nMachines\nSmall washers hold 8 kg and cost 4 dollars. Large washers hold 18 kg and cost 9 dollars. A dryer costs 1 dollar for every 10 minutes.\n\nHours\nThe doors open at 6 am and close at 11 pm every day. The last wash must start by 9:30 pm.\n\nPayment\nThe machines take coins and the laundromat card. The card is sold at the counter for 2 dollars and any amount from 10 dollars can be loaded on it.\n\nWash and fold\nBags left before 10 am are ready the same day at 6 pm. The service costs 3 dollars per kg, with a minimum of 5 kg. Clothes not collected within 30 days are given to charity.\n",
+  "facts": [
+   [
+    "How much does a large washer cost?",
+    "\\b9\\b"
+   ],
+   [
+    "What does the laundromat card cost?",
+    "\\b2\\b"
+   ],
+   [
+    "When is a bag ready if I leave it at 9 am?",
+    "6 ?(pm|p\\.m)|same day"
+   ],
+   [
+    "What happens to clothes nobody collects?",
+    "charity"
+   ],
+   [
+    "How much weight fits in a small washer?",
+    "\\b8\\b"
+   ]
+  ],
+  "yes": [
+   "Can I wash 15 kg in a large washer?",
+   "Can I start a wash at 9 pm?",
+   "Is it possible to load 20 dollars on the card?"
+  ],
+  "no": [
+   "Can I start a wash at 10 pm?",
+   "Will 12 kg fit in a small washer?",
+   "Can I order wash and fold for 3 kg?"
+  ],
+  "none": [
+   "Do you sell detergent?",
+   "Is there wifi while I wait?",
+   "Do you iron shirts?",
+   "Who owns the place?"
+  ]
+ },
+ "climbing-gym": {
+  "lang": "en",
+  "text": "Granite Hall Climbing Gym\n\nEntry\nA day pass costs 17 dollars and 12 dollars for students. A monthly membership costs 65 dollars. Shoes can be rented for 5 dollars and a harness for 4 dollars.\n\nRules\nChildren under 14 climb only with an adult. To belay you must pass the belay test, which is free and takes ten minutes. If you fail the test, you may try again the next day.\n\nHours\nMonday to Friday from 10 am to 10 pm, Saturday and Sunday from 9 am to 7 pm.\n\nCourses\nThe beginner course lasts three evenings and costs 90 dollars, shoes included. Each course takes up to 8 people.\n",
+  "facts": [
+   [
+    "What does a harness cost to rent?",
+    "\\b4\\b"
+   ],
+   [
+    "How long is the belay test?",
+    "ten|\\b10\\b"
+   ],
+   [
+    "How many evenings is the beginner course?",
+    "three|\\b3\\b"
+   ],
+   [
+    "What do students pay for a day pass?",
+    "\\b12\\b"
+   ],
+   [
+    "When can I retake the belay test?",
+    "next day|day after"
+   ]
+  ],
+  "yes": [
+   "Can a 15 year old climb without an adult?",
+   "Are you open on Sunday at 6 pm?",
+   "Can 7 people join one course?"
+  ],
+  "no": [
+   "Can a 12 year old climb alone?",
+   "Are you open on Saturday at 8 pm?",
+   "Can 10 people join one course?"
+  ],
+  "none": [
+   "Is there a sauna?",
+   "How high is the tallest wall?",
+   "Do you have parking?",
+   "Which brand are the rental shoes?"
+  ]
+ },
+ "vaccination-day": {
+  "lang": "en",
+  "text": "Pet Vaccination Day, Millbrook Shelter\n\nThe next vaccination day is Saturday 14 March, from 9 am to 2 pm, in the yard behind the shelter.\n\nThe rabies shot costs 10 dollars and the combined shot costs 18 dollars. A microchip costs 15 dollars. We take cash only.\n\nDogs must be on a leash and cats must be in a carrier. Animals must be at least 12 weeks old. Each person may bring up to 4 animals.\n\nBring the vaccination booklet. Without a booklet we write a new one for 3 dollars. Animals that are ill are not vaccinated. After the shot, please wait 20 minutes in the yard.\n",
+  "facts": [
+   [
+    "What date is the vaccination day?",
+    "14 March|March 14"
+   ],
+   [
+    "How much is the combined shot?",
+    "\\b18\\b"
+   ],
+   [
+    "How long should I stay after the shot?",
+    "\\b20\\b"
+   ],
+   [
+    "How do cats have to be brought?",
+    "carrier"
+   ],
+   [
+    "What if I have no booklet?",
+    "\\b3\\b|new one"
+   ]
+  ],
+  "yes": [
+   "Can I bring 3 dogs?",
+   "Can a 16 week old puppy be vaccinated?",
+   "Will you still be there at 1 pm?"
+  ],
+  "no": [
+   "Can I bring 6 cats?",
+   "Can an 8 week old kitten be vaccinated?",
+   "Can I come at 3 pm?"
+  ],
+  "none": [
+   "Do you trim claws?",
+   "Is there a vaccination day in April?",
+   "Can I adopt a dog that day?",
+   "What is the name of the vet?"
+  ]
+ },
+ "print-lab": {
+  "lang": "en",
+  "text": "Print Lab, East Campus Library\n\nEvery student gets 200 free pages per term. After that a black and white page costs 5 cents and a colour page 20 cents.\n\nThe largest paper size is A3. Posters are printed on Tuesdays and Thursdays only and need to be ordered two days ahead. A poster costs 12 dollars.\n\nFiles must be PDF and smaller than 50 MB. Print jobs that are not picked up are deleted after 24 hours.\n\n3D printing is open to students who took the safety course. One print may take up to 6 hours. Material costs 8 cents per gram.\n",
+  "facts": [
+   [
+    "How many pages are free each term?",
+    "\\b200\\b"
+   ],
+   [
+    "What does a colour page cost?",
+    "\\b20\\b"
+   ],
+   [
+    "On which days are posters printed?",
+    "Tuesday.*Thursday"
+   ],
+   [
+    "Which file format do you need?",
+    "PDF"
+   ],
+   [
+    "What does the 3D material cost?",
+    "\\b8\\b"
+   ]
+  ],
+  "yes": [
+   "Can I send a 30 MB file?",
+   "Can I run a 5 hour 3D print?",
+   "Is A3 paper available?"
+  ],
+  "no": [
+   "Can I upload an 80 MB file?",
+   "Can I have a poster printed on Friday?",
+   "Can I run a 9 hour 3D print?"
+  ],
+  "none": [
+   "Can I scan documents?",
+   "Do you bind theses?",
+   "What is the phone number of the lab?",
+   "Can teachers use the lab?"
+  ]
+ },
+ "beekeeping": {
+  "lang": "en",
+  "text": "Keeping Bees on the Roof: House Rules\n\nUp to 5 hives may stand on the roof. Each beekeeper may keep 2 hives. Hives must stand at least 3 metres from the edge.\n\nWork on the hives is allowed from April to October, between 10 am and 5 pm, and never by one person alone. The key to the roof is kept by the caretaker and must be returned the same day.\n\nA new beekeeper pays a deposit of 60 dollars, which is returned on leaving. Half of the honey belongs to the beekeeper and half is shared among the tenants in September.\n\nIf a swarm leaves, call the association within two hours. Smoke may be used only when the wind is below 20 km/h.\n",
+  "facts": [
+   [
+    "Who has the key to the roof?",
+    "caretaker"
+   ],
+   [
+    "How much is the deposit?",
+    "\\b60\\b"
+   ],
+   [
+    "When is the honey shared?",
+    "September"
+   ],
+   [
+    "How far from the edge must a hive be?",
+    "\\b3\\b"
+   ],
+   [
+    "What do I do when a swarm leaves?",
+    "association"
+   ]
+  ],
+  "yes": [
+   "May I keep 2 hives?",
+   "May we work on the hives in June?",
+   "Can I use smoke when the wind is 12 km/h?"
+  ],
+  "no": [
+   "May I keep 4 hives?",
+   "May we work on the hives in December?",
+   "Can I use smoke when the wind is 35 km/h?"
+  ],
+  "none": [
+   "Which kind of bees are allowed?",
+   "Do I need insurance?",
+   "How much honey does a hive give?",
+   "Is there a course for beginners?"
+  ]
+ },
+ "academia": {
+  "lang": "pt",
+  "text": "Academia Corpo em Dia\n\nPlanos\nO plano mensal custa 110 reais e o plano anual custa 89 reais por mês. A matrícula custa 40 reais e é grátis no plano anual.\n\nHorários\nDe segunda a sexta das 6h às 23h. Aos sábados das 8h às 14h. Aos domingos não abrimos.\n\nRegras\nO uso de toalha é obrigatório. Menores de 16 anos só treinam com autorização dos pais. É permitido trazer um convidado por mês, sem custo.\n\nCancelamento\nO plano mensal pode ser cancelado a qualquer momento. No plano anual há uma multa de 10% do valor que falta. O plano pode ser trancado por até 60 dias por ano.\n\nAvaliação física\nA primeira avaliação é grátis. As próximas custam 35 reais e são feitas às quartas.\n",
+  "facts": [
+   [
+    "Quanto custa o plano mensal?",
+    "\\b110\\b"
+   ],
+   [
+    "Qual é a multa do plano anual?",
+    "10 ?%|10 por cento"
+   ],
+   [
+    "Em que dia é feita a avaliação física?",
+    "quarta"
+   ],
+   [
+    "O que é obrigatório usar no treino?",
+    "toalha"
+   ],
+   [
+    "Quanto custa a segunda avaliação?",
+    "\\b35\\b"
+   ]
+  ],
+  "yes": [
+   "Vocês estão abertos no sábado às 10h?",
+   "Posso trancar o plano por 45 dias?",
+   "Alguém de 17 anos pode treinar sem autorização?"
+  ],
+  "no": [
+   "Vocês abrem no domingo?",
+   "Posso trancar o plano por 90 dias?",
+   "Vocês estão abertos no sábado às 16h?"
+  ],
+  "none": [
+   "Tem piscina?",
+   "Vocês têm aula de dança?",
+   "Tem estacionamento para clientes?",
+   "Qual é o nome do professor?"
+  ]
+ },
+ "marcenaria": {
+  "lang": "pt",
+  "text": "Marcenaria Tronco Velho\n\nFazemos móveis sob medida em madeira maciça e em MDF. O orçamento é grátis e fica pronto em 3 dias úteis.\n\nO prazo de entrega é de 30 dias para MDF e de 45 dias para madeira maciça. A montagem está incluída no preço.\n\nO pagamento é de 40% na encomenda e o restante na entrega. No cartão dividimos em até 6 vezes.\n\nA garantia é de 1 ano para MDF e de 5 anos para madeira maciça. A garantia não cobre danos por água.\n\nVisitas à oficina são às terças e quintas, das 14h às 17h, com hora marcada. Restauramos móveis antigos a partir de 250 reais.\n",
+  "facts": [
+   [
+    "Em quanto tempo sai o orçamento?",
+    "\\b3\\b|três"
+   ],
+   [
+    "Qual é o prazo para um móvel de madeira maciça?",
+    "\\b45\\b"
+   ],
+   [
+    "Quanto pago na encomenda?",
+    "40 ?%"
+   ],
+   [
+    "A partir de quanto custa uma restauração?",
+    "\\b250\\b"
+   ],
+   [
+    "O que a garantia não cobre?",
+    "água"
+   ]
+  ],
+  "yes": [
+   "Posso pagar em 5 vezes no cartão?",
+   "Posso visitar a oficina na quinta às 15h?",
+   "A montagem está incluída?"
+  ],
+  "no": [
+   "Posso pagar em 10 vezes no cartão?",
+   "Posso visitar a oficina na segunda às 15h?",
+   "A garantia do MDF vale por 3 anos?"
+  ],
+  "none": [
+   "Vocês vendem madeira?",
+   "Vocês dão curso de marcenaria?",
+   "Quantos marceneiros trabalham aí?",
+   "Vocês pintam paredes?"
+  ]
+ },
+ "trilha": {
+  "lang": "pt",
+  "text": "Trilha da Pedra Furada: orientações\n\nA trilha tem 9 km, ida e volta, e leva cerca de 4 horas. A entrada fica aberta das 7h às 13h e todos devem sair até as 17h.\n\nO ingresso custa 25 reais. Crianças de até 6 anos não pagam. O guia é obrigatório para grupos com mais de 10 pessoas e custa 180 reais.\n\nLeve pelo menos 2 litros de água por pessoa. Não há sinal de celular depois do quilômetro 3. Cães não são permitidos.\n\nA trilha fecha em dias de chuva forte e durante todo o mês de julho. Quem comprou ingresso para um dia fechado recebe o dinheiro de volta em 5 dias.\n",
+  "facts": [
+   [
+    "Quantos quilômetros tem a trilha?",
+    "\\b9\\b"
+   ],
+   [
+    "Quanto custa o guia?",
+    "\\b180\\b"
+   ],
+   [
+    "Quanta água devo levar?",
+    "\\b2\\b|dois"
+   ],
+   [
+    "Em que mês a trilha fica fechada?",
+    "julho"
+   ],
+   [
+    "Até que hora todos precisam sair?",
+    "\\b17(?!\\d)"
+   ]
+  ],
+  "yes": [
+   "Posso entrar às 11h?",
+   "Uma criança de 5 anos entra de graça?",
+   "Um grupo de 8 pessoas pode ir sem guia?"
+  ],
+  "no": [
+   "Posso entrar às 15h?",
+   "Posso levar meu cachorro?",
+   "Um grupo de 14 pessoas pode ir sem guia?"
+  ],
+  "none": [
+   "Tem banheiro no caminho?",
+   "Dá para acampar lá?",
+   "Qual é a altitude da pedra?",
+   "Tem ônibus até a entrada?"
+  ]
+ },
+ "confeitaria": {
+  "lang": "pt",
+  "text": "Confeitaria Nuvem Doce: encomendas\n\nBolos de festa custam 85 reais por quilo e o pedido mínimo é de 2 quilos. Docinhos custam 180 reais o cento.\n\nAs encomendas precisam ser feitas com 5 dias de antecedência. Em dezembro o prazo é de 10 dias. O sinal é de 50% do valor.\n\nA retirada é de terça a sábado, das 9h às 18h. Entregamos em um raio de 12 km, por 20 reais.\n\nAlterações no pedido são aceitas até 2 dias antes da data. Em caso de desistência, o sinal não é devolvido. O bolo dura 3 dias na geladeira.\n\nTemos opções sem lactose, mas não sem glúten.\n",
+  "facts": [
+   [
+    "Quanto custa o cento de docinhos?",
+    "\\b180\\b"
+   ],
+   [
+    "Quanto é o sinal?",
+    "50 ?%|metade"
+   ],
+   [
+    "Quanto custa a entrega?",
+    "\\b20\\b"
+   ],
+   [
+    "Quantos dias o bolo dura na geladeira?",
+    "\\b3\\b|três"
+   ],
+   [
+    "Com quanta antecedência eu encomendo em dezembro?",
+    "\\b10\\b|dez"
+   ]
+  ],
+  "yes": [
+   "Vocês entregam a 8 km daí?",
+   "Posso retirar no sábado às 11h?",
+   "Tem opção sem lactose?"
+  ],
+  "no": [
+   "Vocês entregam a 20 km daí?",
+   "Posso encomendar um bolo de 1 quilo?",
+   "Tem opção sem glúten?"
+  ],
+  "none": [
+   "Vocês vendem salgados?",
+   "Tem mesas para comer aí?",
+   "Qual é o sabor mais pedido?",
+   "Vocês fazem bolo de casamento?"
+  ]
+ },
+ "conserto-violao": {
+  "lang": "pt",
+  "text": "Oficina de Violões Seis Cordas\n\nA troca de cordas custa 30 reais, fora o jogo de cordas. A regulagem completa custa 120 reais e fica pronta em 4 dias úteis.\n\nConsertos de madeira rachada custam a partir de 200 reais e levam de 10 a 15 dias. Todo conserto tem garantia de 90 dias.\n\nO instrumento só é entregue com o recibo. Instrumentos não retirados em 6 meses são doados a uma escola de música.\n\nAtendemos de segunda a sexta, das 10h às 19h. Também alugamos violões por 50 reais por semana, com um depósito de 300 reais.\n",
+  "facts": [
+   [
+    "Quanto custa a regulagem completa?",
+    "\\b120\\b"
+   ],
+   [
+    "O que preciso mostrar para retirar o violão?",
+    "recibo"
+   ],
+   [
+    "De quanto é o depósito do aluguel?",
+    "\\b300\\b"
+   ],
+   [
+    "Para onde vão os instrumentos esquecidos?",
+    "escola"
+   ],
+   [
+    "Quantos dias leva a regulagem?",
+    "\\b4\\b|quatro"
+   ]
+  ],
+  "yes": [
+   "Vocês estão abertos na sexta às 18h?",
+   "Meu conserto de 2 meses atrás ainda está na garantia?",
+   "Dá para alugar um violão por uma semana?"
+  ],
+  "no": [
+   "Vocês estão abertos no sábado às 11h?",
+   "Meu conserto de 5 meses atrás ainda está na garantia?",
+   "Vocês estão abertos na terça às 20h?"
+  ],
+  "none": [
+   "Vocês consertam pianos?",
+   "Vocês dão aula de violão?",
+   "Vocês compram violões usados?",
+   "Quem é o dono da oficina?"
+  ]
+ }
+}

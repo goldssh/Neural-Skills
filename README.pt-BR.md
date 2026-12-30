@@ -32,13 +32,15 @@ Saídas reais do [exemplo](examples/oficina.txt) deste repositório. O texto nã
 | Neural Skills menos o rival | Agent Skill | melhor RAG |
 |---|---|---|
 | 150 perguntas em textos curtos (intervalo de 95%) | **+15,3** (+10,7 a +20,0) | **+16,7** (+12,0 a +22,0) |
+| 150 outras perguntas, em 10 textos curtos mais novos | **+6,0** (+2,7 a +9,3) | **+13,3** (+6,7 a +20,7) |
 | 800 perguntas em 40 artigos de enciclopédia | **+30,8** (+27,4 a +34,1) | **+14,6** (+11,1 a +18,0) |
 
 O que você precisa saber sobre esta prova:
 
+- **A vantagem depende dos textos.** Nos 10 textos mais novos ele acertou 91,3%, a Agent Skill 85,3% e o RAG 78,0%. Ali a Agent Skill achou os 50 fatos, e o Neural Skills, 48.
 - **Achar um fato que está no texto é empate** com a Agent Skill: 94% cada nos textos curtos, 70% contra 68% na enciclopédia.
 - Os 10 textos curtos e as perguntas deles foram escritos pela mesma IA que ajudou a construir o projeto. As perguntas de enciclopédia (SQuAD 2.0) são de outras pessoas.
-- O detector foi treinado com outros artigos do SQuAD, então enciclopédia é um tipo de texto que ele já praticou. Em outro tipo de prosa, a vantagem pode ser menor.
+- O detector foi treinado com outros artigos do SQuAD, então enciclopédia é um tipo de texto que ele já praticou. Em outro tipo de prosa, a vantagem pode ser menor. Nenhum artigo se repete entre o treino e a prova. Duas das 800 perguntas também aparecem no treino, sobre outros artigos; sem todas as perguntas parecidas com alguma do treino, a vantagem sobre o RAG se mantém (+15,4) e a vantagem sobre a Agent Skill cai para +25,1.
 - **Correção:** versões desta página anteriores a 29 de dezembro de 2026 mostravam a Agent Skill bem pior, porque o nosso teste dava a ela instruções que confundiam o modelo pequeno. Aqueles números foram retirados.
 
 ### No Claude Code, com modelos grandes
@@ -50,7 +52,7 @@ python -m nskills export manual.txt plugin-manual --hook
 claude --plugin-dir plugin-manual
 ```
 
-**Nas perguntas que precisam de dois trechos, o Haiku, que é o modelo menor, acerta bem mais com ele do que com uma Agent Skill. No resto, acerta praticamente o mesmo, e sempre custa menos.**
+**Nas perguntas que precisam de dois trechos, o Haiku, que é o modelo menor, acerta bem mais com ele do que com uma Agent Skill. Nas outras perguntas, acerta praticamente o mesmo e custa menos. Em [tarefas de programação](#tarefas-de-programação) não economiza nada.**
 
 | 200 perguntas de dois trechos | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 |
 |---|---|---|---|
@@ -74,6 +76,17 @@ O segundo número é o custo de 100 perguntas.
 - O plugin adivinha se a mensagem é sobre o seu texto. No desenvolvimento, ele juntou trechos a cerca de 1 em cada 7 mensagens sem relação, o que gasta alguns tokens.
 - As perguntas são de outras pessoas. Os custos são a estimativa que o Claude Code mostra, com 10 perguntas por conversa.
 
+#### Tarefas de programação
+
+25 funções pequenas para escrever em Python, cada uma seguindo regras que só estão em um manual de empresa com 58.000 caracteres. O código foi executado em casos escondidos.
+
+| | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 |
+|---|---|---|---|
+| Tarefas certas: o plugin e as duas Agent Skills | todas | todas | todas |
+| Custo do plugin contra a Agent Skill mais barata | **17% a mais** | **6% a mais** | **6% a mais** |
+
+**Nenhuma vantagem em qualidade, e a nossa meta de custar 15% menos não foi cumprida.** As tarefas eram fáceis demais para separar os métodos: sem o manual, o Haiku não acertou nenhuma; com ele, todos os métodos acertaram todas. O plugin precisou de menos chamadas de ferramenta (1,5 a 1,8 por tarefa, em vez de 3,8 a 5,0) e foi de 13 a 25% mais rápido no Sonnet e no Opus, mas mais lento no Haiku. Com 25 tarefas em uma conversa longa, também não economizou. No Haiku, a conta vale para as 8 tarefas que eram novas para o plugin. As tarefas foram escritas pela mesma IA do projeto, e três delas podiam ser lidas de dois jeitos, então as duas leituras contam. [Tarefas e resultados](benchmark/coding).
+
 <details>
 <summary><b>Tabelas completas, uma por modelo</b></summary>
 
@@ -89,12 +102,12 @@ O segundo número é o custo de 100 perguntas.
 
 ![Todas as versões em 150 perguntas inéditas. Aplica a regra: 88,3% agora, 86,7% na versão anterior, 33,3% nas duas antes dela. Sem dizer a skill: 88,3, 73,3, 21,7 e 10,0%. Admite que não está no texto, sem dizer a skill: 90, 80, 65 e 10%. Perguntas comuns que ativam uma skill: 4, 5, 4 e 0 de 40](docs/versions-pt.svg)
 
-A versão anterior foi testada com pacotes feitos pelo compilador novo; as duas mais antigas, com pacotes feitos pelo compilador delas.
+Este gráfico foi feito antes do jeito atual de escolher a skill sozinho; sobre ele, veja [abaixo](#perguntar-sem-dizer-qual-skill-experimental). A versão anterior foi testada com pacotes feitos pelo compilador novo; as duas mais antigas, com pacotes feitos pelo compilador delas.
 
 O que esta versão acrescenta:
 
 - **Um detector novo**, que decide se o texto responde à pergunta: na enciclopédia, 71,9% de acertos contra 63,5% antes.
-- **Perguntar sem dizer a skill** funciona melhor: 90,7% de acertos contra 82,0%.
+- **Muito menos intromissão** quando você não diz a skill: 4 de 200 perguntas do dia a dia ativam uma skill, em vez de 23. Isso tem [um preço](#perguntar-sem-dizer-qual-skill-experimental).
 - **Mais regras comparadas por código**: garantias, "a cada 60 dias", "menores de 7 não podem", exceções e horários de funcionamento.
 - **O compilador** aceita textos curtos que antes recusava.
 - **O plugin do Claude Code** acha os dois trechos quando a pergunta precisa de dois.
@@ -111,7 +124,18 @@ petshop: O serviço leva cerca de duas horas.
 barbearia: Meia hora.
 ```
 
-**Uma meta cumprida, outra não.** Recusou 90% das perguntas sem resposta (meta: 85%). Mas 4 de 40 perguntas do dia a dia, como "conta uma piada", ainda ativaram uma skill (meta: no máximo 1). Use `--skill NOME` sempre que souber qual quer, ou acrescente `--only-skills`.
+Medido com 10 skills instaladas, 150 perguntas sobre elas e 200 perguntas do dia a dia digitadas por pessoas de verdade:
+
+| | agora | antes desta mudança |
+|---|---|---|
+| perguntas do dia a dia que ativaram uma skill (meta: no máximo 5) | **4 de 200** | 23 de 200 |
+| o texto tem a resposta: acertos | 97 de 110 | 98 de 110 |
+| o texto não tem a resposta: uma skill avisa | **25 de 40** | 33 de 40 |
+| todas as 150 perguntas | 81,3% | 87,3% |
+
+**Uma meta cumprida, duas não.** As perguntas do dia a dia agora ficam em paz. Mas uma pergunta como "Vocês pintam paredes?" não mostra que é para a marcenaria. Se o texto não fala disso, o modelo comum costuma responder de memória. O programa marca essa resposta com `NOT FROM YOUR TEXTS` (não veio dos seus textos). No total, fica 10 pontos abaixo de dizer a skill (meta: no máximo 3) e 6 abaixo do jeito antigo de escolher.
+
+Use `--skill NOME` sempre que souber qual quer. Com `--only-skills`, o programa diz que nenhuma skill serve, em vez de responder de memória.
 
 ### Em pesquisa: aprender um procedimento
 
@@ -153,16 +177,13 @@ Precisa de Python 3.12 ou mais novo e de uma placa NVIDIA com 8 GB. Testado no W
 ```
 git clone https://github.com/goldssh/Neural-Skills.git
 cd Neural-Skills
-python -m venv .venv
+python install.py
 .venv\Scripts\activate
-pip install torch==2.14.0 --index-url https://download.pytorch.org/whl/cu126
-pip install -r requirements.txt
-python download_models.py
 ```
 
-No Linux, ative com `source .venv/bin/activate` e pule a linha do `pip install torch`: o pacote comum já aceita a placa.
+No Linux, ative com `source .venv/bin/activate`. O instalador deixa tudo dentro da pasta e baixa cerca de 7 GB de modelos; se parar no meio, rode de novo.
 
-O último comando baixa cerca de 7 GB para a pasta `models`.
+Só quer o plugin do Claude Code? Pule a instalação: o `export` precisa só do Python. [O que funciona com o quê](docs/COMPATIBILITY.pt-BR.md).
 
 ## Uso
 
@@ -215,8 +236,9 @@ O código é aberto para uso não comercial. O texto completo em [LICENSE](LICEN
 
 - `nskills/detector/` é derivado do Qwen2.5-3B-Instruct e segue a **Qwen Research License**, só para uso não comercial. O texto está em `nskills/detector/LICENSE`.
 - Os conjuntos `squad2.json` e `agent-*.json` em `benchmark/` têm texto e perguntas do SQuAD 2.0 e do HotpotQA, ambos sob **CC BY-SA 4.0**, recortados e reorganizados. O mesmo vale para `articles40.json` e os resultados feitos com ele.
-- Parte dos exemplos de treino do detector vem do **SQuAD 2.0** (CC BY-SA 4.0).
-- O resto do detector foi treinado com documentação técnica, skills e arquivos de texto de programas instalados na máquina do autor. As licenças são variadas e **não foram conferidas uma a uma**. Os textos não são distribuídos aqui.
+- O detector foi treinado com o **SQuAD 2.0** (CC BY-SA 4.0) e com 250 manuais, skills e arquivos de texto de programas da máquina do autor. Cerca de quatro em cada cinco são MIT ou Apache 2.0. **Os outros não têm licença que encontrássemos, ou têm uma copyleft, ou reservam todos os direitos.** Esses textos não são distribuídos aqui, e se eles obrigam os pesos a algo é uma questão jurídica em aberto.
 - Os modelos baixados seguem as próprias licenças: Qwen Research License (Qwen2.5-3B) e MIT (multilingual-e5-small).
+
+Parte por parte, com as fontes: [docs/LICENSES.pt-BR.md](docs/LICENSES.pt-BR.md).
 
 Built with Qwen.

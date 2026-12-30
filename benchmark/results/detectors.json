@@ -1,0 +1,7274 @@
+[
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "What was the trade name of epinephrine?",
+  "answered_by_the_text": true,
+  "present": -9.386,
+  "clean": -6.556
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "Who is responsible for purification of compounds found in mineral sources?",
+  "answered_by_the_text": true,
+  "present": -6.897,
+  "clean": -2.511
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "What drugs were related to a kickback scheme?",
+  "answered_by_the_text": true,
+  "present": -10.327,
+  "clean": -6.131
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "What sleep aid was marketed in 1904?",
+  "answered_by_the_text": true,
+  "present": -8.422,
+  "clean": -7.766
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "Diabetes is caused by the removal of what organ?",
+  "answered_by_the_text": true,
+  "present": -0.971,
+  "clean": -4.276
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "What is phenobarbital used for?",
+  "answered_by_the_text": true,
+  "present": -8.376,
+  "clean": -5.139
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "Who created a vaccine to treat Japanese Encephalitis?",
+  "answered_by_the_text": true,
+  "present": -6.985,
+  "clean": -3.469
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "Were sulfonamides more or less toxic than arsphenamine?",
+  "answered_by_the_text": true,
+  "present": -9.279,
+  "clean": -4.227
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "The rabies vaccine was created in what year?",
+  "answered_by_the_text": true,
+  "present": -10.078,
+  "clean": -6.58
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "What is Amphetamine's market name?",
+  "answered_by_the_text": true,
+  "present": -4.497,
+  "clean": -1.505
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "What complications are associated with Bertheim?",
+  "answered_by_the_text": false,
+  "present": 5.263,
+  "clean": 3.815
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "Who was Glaxo named after?",
+  "answered_by_the_text": false,
+  "present": 3.927,
+  "clean": 3.607
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "Where was Glaxo extracted from?",
+  "answered_by_the_text": false,
+  "present": 6.017,
+  "clean": 4.088
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "Who synthesized the American Medical Association for asthma?",
+  "answered_by_the_text": false,
+  "present": 3.715,
+  "clean": 2.436
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "What drug killed 1900 people in 1937?",
+  "answered_by_the_text": false,
+  "present": 4.93,
+  "clean": 1.915
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "What is purification caused from?",
+  "answered_by_the_text": false,
+  "present": 0.641,
+  "clean": 3.251
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "In 1923, what was discovered to be safer to treat encephelitis?",
+  "answered_by_the_text": false,
+  "present": -0.878,
+  "clean": -2.83
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "What is Elixir Glycol commonly used for now?",
+  "answered_by_the_text": false,
+  "present": 3.401,
+  "clean": 3.616
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "Who discovered an acid reaction?",
+  "answered_by_the_text": false,
+  "present": 4.36,
+  "clean": 2.557
+ },
+ {
+  "set": "squad",
+  "doc": "pharmaceutical-industry",
+  "q": "Who developed commercial ulceration?",
+  "answered_by_the_text": false,
+  "present": 7.469,
+  "clean": 4.807
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What was Neptune before Pluto was discovered?",
+  "answered_by_the_text": true,
+  "present": -7.932,
+  "clean": -3.428
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What happens when Neptune goes retrograde?",
+  "answered_by_the_text": true,
+  "present": -6.801,
+  "clean": -3.766
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What is Neptune's largest moon?",
+  "answered_by_the_text": true,
+  "present": -4.407,
+  "clean": -0.816
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "Who did not deserve credit to co-discovery of Neptune?",
+  "answered_by_the_text": true,
+  "present": -6.831,
+  "clean": -5.029
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What did the extra data John Couch Adams received produce?",
+  "answered_by_the_text": true,
+  "present": 2.561,
+  "clean": -0.958
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "Who drew Neptune after observing it with a telescope?",
+  "answered_by_the_text": true,
+  "present": 0.683,
+  "clean": 0.959
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What is Neptune named after?",
+  "answered_by_the_text": true,
+  "present": -8.061,
+  "clean": -5.928
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What is the cloud tops on Neptune temperature?",
+  "answered_by_the_text": true,
+  "present": -10.082,
+  "clean": -4.485
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "How was Neptune found?",
+  "answered_by_the_text": true,
+  "present": -9.278,
+  "clean": -5.3
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "Who was Henrich d'Arrest?",
+  "answered_by_the_text": true,
+  "present": -2.486,
+  "clean": 1.676
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What name was opposed by the french?",
+  "answered_by_the_text": false,
+  "present": 0.44,
+  "clean": -3.589
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What three countries argued over credit for the discovery of Neptune?",
+  "answered_by_the_text": false,
+  "present": -3.488,
+  "clean": -2.5
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What is the exterior of Neptune composed of?",
+  "answered_by_the_text": false,
+  "present": 1.066,
+  "clean": 4.085
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "Who discovered Uranus?",
+  "answered_by_the_text": false,
+  "present": -3.018,
+  "clean": 1.893
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What did the Irish call Neptune?",
+  "answered_by_the_text": false,
+  "present": 7.438,
+  "clean": 4.084
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "Who took away John Couch Adams' data?",
+  "answered_by_the_text": false,
+  "present": 5.743,
+  "clean": 3.293
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What was 15 degrees away?",
+  "answered_by_the_text": false,
+  "present": 9.143,
+  "clean": 3.891
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What observed a hazy featureless atmosphere on Neptune",
+  "answered_by_the_text": false,
+  "present": 5.585,
+  "clean": 4.211
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What did ancient greeks call Neptune?",
+  "answered_by_the_text": false,
+  "present": -3.435,
+  "clean": -0.9
+ },
+ {
+  "set": "squad",
+  "doc": "neptune",
+  "q": "What \"rain\" makes up Neptune?",
+  "answered_by_the_text": false,
+  "present": 4.556,
+  "clean": 3.451
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "What region comprises of the Wallacea?",
+  "answered_by_the_text": true,
+  "present": -7.947,
+  "clean": -4.232
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "Which religion proved a positive force among the ruling & trading classes?",
+  "answered_by_the_text": true,
+  "present": -6.704,
+  "clean": -4.458
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "Where on Earth is the highest marine activity recorded?",
+  "answered_by_the_text": true,
+  "present": -6.677,
+  "clean": -4.099
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "Which country has created a system of national parks & preserves?",
+  "answered_by_the_text": true,
+  "present": -10.292,
+  "clean": -6.711
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "Geologically what is Indonesia's region most active for?",
+  "answered_by_the_text": true,
+  "present": -6.71,
+  "clean": -3.211
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "Where did the Austronesian people settle down in Indonesia?",
+  "answered_by_the_text": true,
+  "present": -3.475,
+  "clean": -4.14
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "Which countries are culturally a part of Southeast Asia?",
+  "answered_by_the_text": true,
+  "present": -4.332,
+  "clean": -2.195
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "Which religions were well established in the Malay peninsula by the beginning of the 1st century CE?",
+  "answered_by_the_text": true,
+  "present": -10.123,
+  "clean": -7.545
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "What does ASEAN mean?",
+  "answered_by_the_text": true,
+  "present": -2.178,
+  "clean": 0.83
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "Name the largest species of fish in the world.",
+  "answered_by_the_text": true,
+  "present": -8.985,
+  "clean": -5.24
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "North Vietnam and what other region have atropical climate?",
+  "answered_by_the_text": false,
+  "present": 2.035,
+  "clean": 1.476
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "What was the largest empire in Asian history?",
+  "answered_by_the_text": false,
+  "present": -0.987,
+  "clean": 1.093
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "What country has the least volcanic activity in Southeast Asia?",
+  "answered_by_the_text": false,
+  "present": 5.944,
+  "clean": 4.828
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "What is the smallest archipelago in the world?",
+  "answered_by_the_text": false,
+  "present": 7.385,
+  "clean": 5.284
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "What is the climate like in the souther mountain region?",
+  "answered_by_the_text": false,
+  "present": 3.409,
+  "clean": 4.789
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "What reached the region arounf 4500 years ago?",
+  "answered_by_the_text": false,
+  "present": 4.367,
+  "clean": 1.732
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "What is the largest country in Asia?",
+  "answered_by_the_text": false,
+  "present": 7.168,
+  "clean": 4.717
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "What colonies were attacked during WW I?",
+  "answered_by_the_text": false,
+  "present": 7.69,
+  "clean": 3.787
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "What kig converted from Islam in 1267?",
+  "answered_by_the_text": false,
+  "present": 4.277,
+  "clean": 3.882
+ },
+ {
+  "set": "squad",
+  "doc": "southeast-asia",
+  "q": "Who arrived in Indinesia around the 2nd century BC?",
+  "answered_by_the_text": false,
+  "present": 6.297,
+  "clean": 3.386
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "When does inflammatory diarrhea occur?",
+  "answered_by_the_text": true,
+  "present": -7.068,
+  "clean": -5.48
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "Why does living in poverty raise your risk of diarrhea?",
+  "answered_by_the_text": true,
+  "present": -6.464,
+  "clean": -3.528
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "What symptoms do you have with IBS?",
+  "answered_by_the_text": true,
+  "present": -2.615,
+  "clean": 0.879
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "What can cause inflammatory diarrhea?",
+  "answered_by_the_text": true,
+  "present": -8.64,
+  "clean": -5.41
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "How can symptoms be managed with IBS?",
+  "answered_by_the_text": true,
+  "present": -8.85,
+  "clean": -3.384
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "Is there any structural damage associated with secretory diarrhea?",
+  "answered_by_the_text": true,
+  "present": -4.622,
+  "clean": -3.269
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "HOw many cases of diarrhea are there a year?",
+  "answered_by_the_text": true,
+  "present": -8.604,
+  "clean": -6.047
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "What is the most common cause of diarrhea?",
+  "answered_by_the_text": true,
+  "present": -7.639,
+  "clean": -5.981
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "What is diarrhea?",
+  "answered_by_the_text": true,
+  "present": -9.376,
+  "clean": -3.621
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "If diarrhea is stopped, would could happen?",
+  "answered_by_the_text": true,
+  "present": -4.855,
+  "clean": -0.601
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "How does fructose malabsorption work?",
+  "answered_by_the_text": false,
+  "present": -3.837,
+  "clean": -4.179
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "What is damaged when color cancer occurs?",
+  "answered_by_the_text": false,
+  "present": 2.508,
+  "clean": 3.764
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "What sign begins with a loss of skin color and a fast heart rate?",
+  "answered_by_the_text": false,
+  "present": -0.929,
+  "clean": -2.65
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "What are other signs of diarrhea?",
+  "answered_by_the_text": false,
+  "present": 1.016,
+  "clean": 3.179
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "What is the diagnosis for patients with unusual stool?",
+  "answered_by_the_text": false,
+  "present": -2.795,
+  "clean": -1.044
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "What does enteritis lead to?",
+  "answered_by_the_text": false,
+  "present": -0.015,
+  "clean": 1.637
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "What did the researchers discover about shigellosis?",
+  "answered_by_the_text": false,
+  "present": -4.541,
+  "clean": -5.674
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "What happens to fluid secretion when there is oral food intake?",
+  "answered_by_the_text": false,
+  "present": 2.522,
+  "clean": 2.253
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "Why is a fully developed immune system important?",
+  "answered_by_the_text": false,
+  "present": -0.094,
+  "clean": 3.301
+ },
+ {
+  "set": "squad",
+  "doc": "diarrhea",
+  "q": "What long term issues can happen from frequent malnutrition?",
+  "answered_by_the_text": false,
+  "present": -0.566,
+  "clean": 3.346
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "What was John Cabot's sons first name?",
+  "answered_by_the_text": true,
+  "present": 2.732,
+  "clean": -0.541
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "In what language did Sebastian Cabot write his map from 1545?",
+  "answered_by_the_text": true,
+  "present": -3.761,
+  "clean": -4.801
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "How many Dutch warships were fended of by Christopher Martin in 1673?",
+  "answered_by_the_text": true,
+  "present": -4.871,
+  "clean": -5.51
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "Who destroyed Fort William in 1696?",
+  "answered_by_the_text": true,
+  "present": -0.618,
+  "clean": -1.903
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "In what year did St. John's have a population of 214,285?",
+  "answered_by_the_text": true,
+  "present": -5.49,
+  "clean": -4.973
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "What year was Bristol's Hope colony founded?",
+  "answered_by_the_text": true,
+  "present": -3.218,
+  "clean": 1.598
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "Where on the Avalon Peninsula is St. John's located?",
+  "answered_by_the_text": true,
+  "present": -7.637,
+  "clean": -5.074
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "When did censuses start being conducted in St. John's?",
+  "answered_by_the_text": true,
+  "present": -10.482,
+  "clean": -7.218
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "Where in St. John's did Alcock and Brown depart from in June 1919?",
+  "answered_by_the_text": true,
+  "present": -6.941,
+  "clean": -6.543
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "When did Irish men begin to operate inshore fishing boats in St. John's?",
+  "answered_by_the_text": true,
+  "present": -4.334,
+  "clean": -4.069
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "When did the Dutch plan to expand St. Johns fortifications?",
+  "answered_by_the_text": false,
+  "present": -4.433,
+  "clean": -4.479
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "Who was crossing the Atlantic annually by the 15th century?",
+  "answered_by_the_text": false,
+  "present": 5.185,
+  "clean": 3.312
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "What caused the population to decrease in the summer?",
+  "answered_by_the_text": false,
+  "present": 4.677,
+  "clean": 3.746
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "What city is London, England closer to than St. Johns?",
+  "answered_by_the_text": false,
+  "present": 3.174,
+  "clean": 2.771
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "What was the end point for the first transatlantic aircraft flight?",
+  "answered_by_the_text": false,
+  "present": -2.892,
+  "clean": -2.299
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "What is one of the colonies Besides St John's established in the 16th century?",
+  "answered_by_the_text": false,
+  "present": -0.43,
+  "clean": 2.59
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "What king did Reinel write to in 1527?",
+  "answered_by_the_text": false,
+  "present": -0.079,
+  "clean": -4.871
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "What city is the cloudiest, foggiest, and windiest in North America?",
+  "answered_by_the_text": false,
+  "present": 2.575,
+  "clean": 0.353
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "What is the oldest street in the America's?",
+  "answered_by_the_text": false,
+  "present": -5.556,
+  "clean": 0.807
+ },
+ {
+  "set": "squad",
+  "doc": "st-john-27s-newfoundland-and-labrador",
+  "q": "What is the most easterly city in the Americas?",
+  "answered_by_the_text": false,
+  "present": 1.323,
+  "clean": -0.042
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "Why did Sichuan see some communist activity?",
+  "answered_by_the_text": true,
+  "present": -6.886,
+  "clean": -2.832
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "What makes up majority of the eastern Sichuan province?",
+  "answered_by_the_text": true,
+  "present": -8.257,
+  "clean": -5.258
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "What are some reasons for the lack of accurate Japanese bombing during the Second Sino-Japanese War in the Sichuan Basin?",
+  "answered_by_the_text": true,
+  "present": -6.456,
+  "clean": -3.331
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "What is the range of average temperature in the Sichuan Basin?",
+  "answered_by_the_text": true,
+  "present": -9.358,
+  "clean": -4.903
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "Which river flows through the Sichuan Basin?",
+  "answered_by_the_text": true,
+  "present": -5.989,
+  "clean": -6.792
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "What group was the main antagonist during the Chinese Civil War?",
+  "answered_by_the_text": true,
+  "present": 1.686,
+  "clean": 1.994
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "Who was known as China's greatest poet and lived in Chengdu?",
+  "answered_by_the_text": true,
+  "present": -7.913,
+  "clean": -6.564
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "How many distinct parts make up Sichuan?",
+  "answered_by_the_text": true,
+  "present": -10.072,
+  "clean": -5.505
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "Where was the Qin dynasty based?",
+  "answered_by_the_text": true,
+  "present": -6.831,
+  "clean": -5.817
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "When were the Chronicles of Huayang compiled?",
+  "answered_by_the_text": true,
+  "present": -10.008,
+  "clean": -6.21
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "Why did the population of Yellow Tiger fall?",
+  "answered_by_the_text": false,
+  "present": 4.213,
+  "clean": 4.298
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "What ancient Chinese history was included in the kingdom of Ba?",
+  "answered_by_the_text": false,
+  "present": 4.644,
+  "clean": 1.884
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "Why were some municipalities eliminated?",
+  "answered_by_the_text": false,
+  "present": 7.057,
+  "clean": 4.239
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "What iron age city was discovered in 1986?",
+  "answered_by_the_text": false,
+  "present": 4.771,
+  "clean": 2.507
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "What are some major cities occupied by the Chinese during the foggy climate?",
+  "answered_by_the_text": false,
+  "present": 5.267,
+  "clean": 3.538
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "What area of China has the least amount of earthquakes?",
+  "answered_by_the_text": false,
+  "present": 5.661,
+  "clean": 4.161
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "Which Dynasty did Huguang declare himself an emperor of?",
+  "answered_by_the_text": false,
+  "present": 5.217,
+  "clean": 3.828
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "What river flows south of the Sichuan basin?",
+  "answered_by_the_text": false,
+  "present": -4.577,
+  "clean": 3.03
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "What river flows through eastern Sichuan?",
+  "answered_by_the_text": false,
+  "present": 2.389,
+  "clean": 0.902
+ },
+ {
+  "set": "squad",
+  "doc": "sichuan",
+  "q": "Who tried to control the Yangtze river?",
+  "answered_by_the_text": false,
+  "present": 4.403,
+  "clean": 3.047
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "What was done to make houses look more impressive from a distance?",
+  "answered_by_the_text": true,
+  "present": -10.064,
+  "clean": -5.269
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "Who were two leading exponent of the Greek Revival style?",
+  "answered_by_the_text": true,
+  "present": 0.408,
+  "clean": -0.148
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "What was the 19th century revival of Georgian architecture in the United States referred to as?",
+  "answered_by_the_text": true,
+  "present": -8.988,
+  "clean": -5.369
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "Between what years was Georgian architecture in style?",
+  "answered_by_the_text": true,
+  "present": -8.808,
+  "clean": -5.054
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "What years were William Halfpenny active?",
+  "answered_by_the_text": true,
+  "present": -10.368,
+  "clean": -6.313
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "What type of architecture did Georgian replace?",
+  "answered_by_the_text": true,
+  "present": -1.17,
+  "clean": -0.335
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "Where was very expensive wallpaper imported from?",
+  "answered_by_the_text": true,
+  "present": -4.772,
+  "clean": -3.18
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "Which architect was a transitional figure?",
+  "answered_by_the_text": true,
+  "present": -9.981,
+  "clean": -6.891
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "Which book did Colen Campbell write?",
+  "answered_by_the_text": true,
+  "present": -9.739,
+  "clean": -7.185
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "Where could sometimes overwhelming ornament be found?",
+  "answered_by_the_text": true,
+  "present": -8.282,
+  "clean": -4.463
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "What type of wood paneling became very common after 1500?",
+  "answered_by_the_text": false,
+  "present": -2.597,
+  "clean": -0.829
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "What is the American term Georgian restricted to?",
+  "answered_by_the_text": false,
+  "present": 0.807,
+  "clean": 2.715
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "What revised style dominated urban English architecture?",
+  "answered_by_the_text": false,
+  "present": 4.414,
+  "clean": 4.069
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "What type of courtyard became more popular at this time",
+  "answered_by_the_text": false,
+  "present": 1.475,
+  "clean": 1.748
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "What people were not allowed to use the discrete entrance to the area?",
+  "answered_by_the_text": false,
+  "present": 0.791,
+  "clean": 1.767
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "What common tour was not popular among wealthy patrons?",
+  "answered_by_the_text": false,
+  "present": 5.262,
+  "clean": 4.468
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "What type of building to do Georgian. Bring Renaissance architecture to?",
+  "answered_by_the_text": false,
+  "present": -4.266,
+  "clean": 0.148
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "What style architecture lost popularity after 1800?",
+  "answered_by_the_text": false,
+  "present": 5.65,
+  "clean": 0.851
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "What was done to make houses look more impressive from close-up?",
+  "answered_by_the_text": false,
+  "present": 4.782,
+  "clean": 3.738
+ },
+ {
+  "set": "squad",
+  "doc": "georgian-architecture",
+  "q": "Palladian architecture is a whimsical alternative to what other two styles?",
+  "answered_by_the_text": false,
+  "present": -5.196,
+  "clean": -2.511
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What releases toxins which product shock and sepsis?",
+  "answered_by_the_text": true,
+  "present": -7.178,
+  "clean": -5.423
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "Where does the herpes virus hide?",
+  "answered_by_the_text": true,
+  "present": -8.281,
+  "clean": -6.427
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What type of eggs may some viruses be grown in?",
+  "answered_by_the_text": true,
+  "present": -8.567,
+  "clean": -6.606
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What is Koch's second postulate?",
+  "answered_by_the_text": true,
+  "present": 4.713,
+  "clean": 3.459
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "Of the huge amount of microorganisms, how many cause disease in otherwise healthy individuals?",
+  "answered_by_the_text": true,
+  "present": -4.0,
+  "clean": -1.336
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What do clinicians classify infectious microorganisms according to the status of?",
+  "answered_by_the_text": true,
+  "present": -10.097,
+  "clean": -5.624
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What technique can be used to produce images of internal abnormalities?",
+  "answered_by_the_text": true,
+  "present": -10.135,
+  "clean": -5.907
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What can a microorganism cause tissue damage by releasing a variety of?",
+  "answered_by_the_text": true,
+  "present": -10.241,
+  "clean": -4.168
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What are most pathogenic bacteria easily grown on?",
+  "answered_by_the_text": true,
+  "present": -9.818,
+  "clean": -6.729
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What does diagnosis of an infectious sometimes involve identifying?",
+  "answered_by_the_text": true,
+  "present": -10.888,
+  "clean": -5.451
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What technique can be used to produce images of external abnormalities?",
+  "answered_by_the_text": false,
+  "present": 5.009,
+  "clean": 4.914
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What does Xenodiagnosis avoid doing?",
+  "answered_by_the_text": false,
+  "present": 1.25,
+  "clean": 1.447
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What releases toxins which produce joy and euphoria?",
+  "answered_by_the_text": false,
+  "present": 8.299,
+  "clean": 4.129
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What type of eggs may no viruses be grown in?",
+  "answered_by_the_text": false,
+  "present": 4.036,
+  "clean": 2.97
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What can a host's immune system allow from a host?",
+  "answered_by_the_text": false,
+  "present": 4.388,
+  "clean": 4.989
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What individuals are particularly safe to opportunistic infections?",
+  "answered_by_the_text": false,
+  "present": 3.696,
+  "clean": 5.544
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What is a planet of dead cells resulting from viral growth called?",
+  "answered_by_the_text": false,
+  "present": -7.691,
+  "clean": 0.951
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What will always rule out infection?",
+  "answered_by_the_text": false,
+  "present": 4.383,
+  "clean": 2.962
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What are few multicellular organisms colonized to some degree by?",
+  "answered_by_the_text": false,
+  "present": -1.486,
+  "clean": -1.495
+ },
+ {
+  "set": "squad",
+  "doc": "infection",
+  "q": "What disease similarly to Creutzfeldt–Jakob has never resulted in death?",
+  "answered_by_the_text": false,
+  "present": 4.324,
+  "clean": 3.793
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "When did the uniform theory of groups develop from different sources?",
+  "answered_by_the_text": true,
+  "present": -7.291,
+  "clean": -5.682
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "What two factors describe the large size of the project?",
+  "answered_by_the_text": true,
+  "present": -7.696,
+  "clean": -3.394
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "What are the symmetry groups utilized as a part of the Standard Model particle physics?",
+  "answered_by_the_text": true,
+  "present": -7.358,
+  "clean": -5.004
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "What shares an essential relationship to groups?",
+  "answered_by_the_text": true,
+  "present": -5.591,
+  "clean": -0.098
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "What are smaller and easier to understand groups broken down into?",
+  "answered_by_the_text": true,
+  "present": -6.764,
+  "clean": -1.702
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "What is the name used to describe the four conditions of closure, associativity, identity and invertibility?",
+  "answered_by_the_text": true,
+  "present": -5.758,
+  "clean": -3.209
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "What university class year belonged to the group of theorists?",
+  "answered_by_the_text": true,
+  "present": -7.528,
+  "clean": -4.212
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "When was announcement for the classification of finite simple groups?",
+  "answered_by_the_text": true,
+  "present": -9.158,
+  "clean": -5.966
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "What group includes the symmetries of degree 4 and denoted D4?",
+  "answered_by_the_text": true,
+  "present": -6.927,
+  "clean": -2.958
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "What theory did Hermann Weyl study in addition to locally compact groups?",
+  "answered_by_the_text": true,
+  "present": -1.692,
+  "clean": -1.861
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "Poincare groups are used to understand molecular what?",
+  "answered_by_the_text": false,
+  "present": -1.376,
+  "clean": 2.976
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "How does the second equality disprove the concept of isomorphic groups?",
+  "answered_by_the_text": false,
+  "present": 2.59,
+  "clean": 3.398
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "Groups do not need to respect structures in what sense?",
+  "answered_by_the_text": false,
+  "present": 5.876,
+  "clean": 4.989
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "What can be unclear for the G symbol?",
+  "answered_by_the_text": false,
+  "present": 0.851,
+  "clean": -0.452
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "What was shorter about this project as compared to other endeavors?",
+  "answered_by_the_text": false,
+  "present": 1.765,
+  "clean": 3.857
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "What was Augustin Louis Cauchy's nationality?",
+  "answered_by_the_text": false,
+  "present": 0.204,
+  "clean": 1.001
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "What was classified in 1960?",
+  "answered_by_the_text": false,
+  "present": 3.752,
+  "clean": 3.845
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "When did the geometric group theory become less active?",
+  "answered_by_the_text": false,
+  "present": 3.845,
+  "clean": 5.492
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "How many degrees is fh rotated?",
+  "answered_by_the_text": false,
+  "present": 1.757,
+  "clean": 0.922
+ },
+ {
+  "set": "squad",
+  "doc": "group-mathematics",
+  "q": "When are rotation operations considered?",
+  "answered_by_the_text": false,
+  "present": -3.494,
+  "clean": -2.285
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "What what happening to the words that were sent from programmers?",
+  "answered_by_the_text": true,
+  "present": -1.612,
+  "clean": -0.912
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "What was ASCII based on?",
+  "answered_by_the_text": true,
+  "present": -10.226,
+  "clean": -5.915
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "How many positions are in the first two columns?",
+  "answered_by_the_text": true,
+  "present": -10.2,
+  "clean": -6.075
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "What programming did IBM use in the 1970s?",
+  "answered_by_the_text": true,
+  "present": -7.171,
+  "clean": -2.3
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "What did Gary Kildall clone to create CP/M?",
+  "answered_by_the_text": true,
+  "present": -10.147,
+  "clean": -6.67
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "When was the introduction of PC DOS?",
+  "answered_by_the_text": true,
+  "present": -9.457,
+  "clean": -5.143
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "When was ISO's first acceptance of an international recommendation?",
+  "answered_by_the_text": true,
+  "present": -10.106,
+  "clean": -6.397
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "ASCII was incorporated into what other character set?",
+  "answered_by_the_text": true,
+  "present": -5.622,
+  "clean": -4.685
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "How many of the symbols are the same in the beginning of the ASCII and Unicode?",
+  "answered_by_the_text": true,
+  "present": -5.389,
+  "clean": -3.699
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "How many specific characters are there in the ASCII code?",
+  "answered_by_the_text": true,
+  "present": -2.713,
+  "clean": -3.514
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "Why did Telnet define an ASCII as EBCDIC?",
+  "answered_by_the_text": false,
+  "present": 6.012,
+  "clean": 4.298
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "What does ASCII graphic symbols allow digital devices to do?",
+  "answered_by_the_text": false,
+  "present": -5.579,
+  "clean": -3.284
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "What set is backward with 128 symbols?",
+  "answered_by_the_text": false,
+  "present": 2.654,
+  "clean": 2.854
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "What did Germans get used to?",
+  "answered_by_the_text": false,
+  "present": 1.87,
+  "clean": 1.64
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "What was causing the confusion and incompatibility of the shared characters?",
+  "answered_by_the_text": false,
+  "present": -6.407,
+  "clean": -4.27
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "ASCII specifies alphabetic characters by what?",
+  "answered_by_the_text": false,
+  "present": 1.024,
+  "clean": 0.719
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "What did TWX use because to counter slow loading times of ASCII?",
+  "answered_by_the_text": false,
+  "present": 5.45,
+  "clean": 3.654
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "What is impending overflow replaced by on some systems?",
+  "answered_by_the_text": false,
+  "present": -1.723,
+  "clean": -2.99
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "What is a UTF-8 file containing ISO-8859-1 identical to?",
+  "answered_by_the_text": false,
+  "present": 3.513,
+  "clean": 3.459
+ },
+ {
+  "set": "squad",
+  "doc": "ascii",
+  "q": "What was IBM's PC DOS marketed as by ASCII?",
+  "answered_by_the_text": false,
+  "present": 0.599,
+  "clean": 3.194
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "What is the most prevalent uranium ore?",
+  "answered_by_the_text": true,
+  "present": -8.185,
+  "clean": -4.772
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "Where is uranium naturally formed?",
+  "answered_by_the_text": true,
+  "present": -5.755,
+  "clean": -3.735
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "What trait causes depleted uranium to be used in gyroscopic compasses?",
+  "answered_by_the_text": true,
+  "present": -4.156,
+  "clean": -3.521
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "How many nuclei does uranium-235 usually divide into when bombarded with slow neutrons?",
+  "answered_by_the_text": true,
+  "present": -8.833,
+  "clean": -7.021
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "Along with silver, mercury, tin and cadmium, what metal is uranium more plentiful than?",
+  "answered_by_the_text": true,
+  "present": -6.757,
+  "clean": -4.843
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "What does a uranium(VI) cation form when it binds to two terminal oxides and three or more carbonates?",
+  "answered_by_the_text": true,
+  "present": -6.17,
+  "clean": -5.141
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "What is the natural abundance of uranium-235?",
+  "answered_by_the_text": true,
+  "present": -8.698,
+  "clean": -5.854
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "On what date did Breeder Reactor I first make electricity?",
+  "answered_by_the_text": true,
+  "present": -8.885,
+  "clean": -5.219
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "In what state is the X-10 Graphite Reactor located?",
+  "answered_by_the_text": true,
+  "present": -5.967,
+  "clean": -4.667
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "What is used to slow a chain reaction in a nuclear reactor?",
+  "answered_by_the_text": true,
+  "present": -5.52,
+  "clean": -3.616
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "Along with potassium-40 and uranium, the decay of what element is a primary cooling source driving plate tectonics?",
+  "answered_by_the_text": false,
+  "present": -4.469,
+  "clean": -3.158
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "How many nuclei does uranium-245 usually divide into when bombarded with slow neutrons?",
+  "answered_by_the_text": false,
+  "present": 5.805,
+  "clean": 2.59
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "What was the world's last artificial nuclear reactor?",
+  "answered_by_the_text": false,
+  "present": 7.948,
+  "clean": 5.224
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "What is BSAR-2 a strain of?",
+  "answered_by_the_text": false,
+  "present": 7.104,
+  "clean": 4.937
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "What is the unnatural abundance of uranium-235?",
+  "answered_by_the_text": false,
+  "present": 0.313,
+  "clean": 1.888
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "How is depleted uranium not used in missile re-entry vehicles?",
+  "answered_by_the_text": false,
+  "present": 2.964,
+  "clean": 4.867
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "In what state is Argonne National Laboratory's Experimental Breeder Reactor II located?",
+  "answered_by_the_text": false,
+  "present": 7.035,
+  "clean": 3.691
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "Where were ORNL's results unverified?",
+  "answered_by_the_text": false,
+  "present": 5.96,
+  "clean": 4.389
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "What kind of uranium is always used to shield radioactive materials in containers?",
+  "answered_by_the_text": false,
+  "present": 4.2,
+  "clean": 0.956
+ },
+ {
+  "set": "squad",
+  "doc": "uranium",
+  "q": "What was the price of uranium per kilo as of May 2003?",
+  "answered_by_the_text": false,
+  "present": 4.638,
+  "clean": 3.414
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "Which belief is expected to never try and visualize God?",
+  "answered_by_the_text": true,
+  "present": -4.892,
+  "clean": -2.668
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "What kind of religion is Hinduism considered?",
+  "answered_by_the_text": true,
+  "present": -3.268,
+  "clean": 1.448
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "What is the meaning behind the Muslim concept of tawhid?",
+  "answered_by_the_text": true,
+  "present": -9.616,
+  "clean": -7.772
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "What is the basis behind Catholic theology?",
+  "answered_by_the_text": true,
+  "present": -3.945,
+  "clean": -3.391
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "What do monotheists believe?",
+  "answered_by_the_text": true,
+  "present": -3.824,
+  "clean": -4.252
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "In what belief is God the creator and sustainer of the universe?",
+  "answered_by_the_text": true,
+  "present": -6.503,
+  "clean": -4.754
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "What are vocalizations of the name of God, YHWH?",
+  "answered_by_the_text": true,
+  "present": -7.556,
+  "clean": -4.658
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "What did Sagan argue was the only was to prove the existence of God?",
+  "answered_by_the_text": true,
+  "present": 1.169,
+  "clean": 1.552
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "How does a deistic God feel about us?",
+  "answered_by_the_text": true,
+  "present": -6.083,
+  "clean": -1.681
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "What does theism mean in general?",
+  "answered_by_the_text": true,
+  "present": -7.15,
+  "clean": -5.066
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "What are Christians not expected to do, since they are iconodules?",
+  "answered_by_the_text": false,
+  "present": 5.105,
+  "clean": 4.437
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "What did the 19th century non-theist Stephen Jay say specifically about God?",
+  "answered_by_the_text": false,
+  "present": -0.13,
+  "clean": 0.144
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "What are Yaweh and Jehovah used in Atenism as?",
+  "answered_by_the_text": false,
+  "present": 3.784,
+  "clean": 2.657
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "What view did Carl Sagan have about the question of the existence of God?",
+  "answered_by_the_text": false,
+  "present": -4.221,
+  "clean": -7.662
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "When you are an agnostic, what do you think doesn't exist?",
+  "answered_by_the_text": false,
+  "present": -0.532,
+  "clean": -1.375
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "What two things make it hard for theists to believe the universe is benevolent?",
+  "answered_by_the_text": false,
+  "present": -0.637,
+  "clean": 3.299
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "Related to the Midianite deity, what does the word remain in Edom?",
+  "answered_by_the_text": false,
+  "present": 5.025,
+  "clean": 2.501
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "In biological gender, what is the universe conceived of?",
+  "answered_by_the_text": false,
+  "present": 3.683,
+  "clean": 4.335
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "Where does the earliest masculine form of the English word for God come from?",
+  "answered_by_the_text": false,
+  "present": 1.142,
+  "clean": -5.115
+ },
+ {
+  "set": "squad",
+  "doc": "god",
+  "q": "What belief is common about deism in Pandeism?",
+  "answered_by_the_text": false,
+  "present": -0.51,
+  "clean": -1.751
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "Simon Ockley translated Philosophus Autodidactus into English, in what year did he do that?",
+  "answered_by_the_text": true,
+  "present": -9.545,
+  "clean": -5.761
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "Where was the House of Wisdom held?",
+  "answered_by_the_text": true,
+  "present": -7.873,
+  "clean": -4.941
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "What is the most widely known fictional work from the Islamic world?",
+  "answered_by_the_text": true,
+  "present": -7.956,
+  "clean": -6.98
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "When did the Islamic Golden age start?",
+  "answered_by_the_text": true,
+  "present": -8.122,
+  "clean": -5.934
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "What kind of book is Hayy ibn Yaqdha?",
+  "answered_by_the_text": true,
+  "present": -5.832,
+  "clean": -3.458
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "Who first translated Philosophus Autodidactus into latin?",
+  "answered_by_the_text": true,
+  "present": -9.719,
+  "clean": -5.945
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "Where would one find the earliest examples of opaque glazes in the Muslim world?",
+  "answered_by_the_text": true,
+  "present": -8.404,
+  "clean": -6.256
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "What was the life span of Ibn Sina?",
+  "answered_by_the_text": true,
+  "present": -9.792,
+  "clean": -4.454
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "Which year did a translation of Philosophus Autodidactus in Latin come to be?",
+  "answered_by_the_text": true,
+  "present": -7.407,
+  "clean": -6.372
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "Who was the main chracter of Philosophus Autodidactus?",
+  "answered_by_the_text": true,
+  "present": -1.073,
+  "clean": -0.852
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "What State was first established in the 6th century?",
+  "answered_by_the_text": false,
+  "present": 6.0,
+  "clean": 3.85
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "Whose works featured Arabian Characters?",
+  "answered_by_the_text": false,
+  "present": 4.113,
+  "clean": 2.585
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "What is the national epic of Persia?",
+  "answered_by_the_text": false,
+  "present": -7.736,
+  "clean": -2.101
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "What is often formed into utilitarian pottery?",
+  "answered_by_the_text": false,
+  "present": 6.277,
+  "clean": 3.705
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "What book by Ibn al-Nafis write about kamil?",
+  "answered_by_the_text": false,
+  "present": -2.096,
+  "clean": -2.87
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "Who is credited with further developing Illuinationist philosophy?",
+  "answered_by_the_text": false,
+  "present": -3.92,
+  "clean": 2.492
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "What caliph reigned in the 7th and 8th century?",
+  "answered_by_the_text": false,
+  "present": 3.041,
+  "clean": 0.826
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "What was inspired by Romeo and Juliet?",
+  "answered_by_the_text": false,
+  "present": -4.258,
+  "clean": -2.155
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "What was used in Islamic art from the 800's to the 1800's?",
+  "answered_by_the_text": false,
+  "present": -2.618,
+  "clean": -0.796
+ },
+ {
+  "set": "squad",
+  "doc": "muslim-world",
+  "q": "What ers dates to the 700's?",
+  "answered_by_the_text": false,
+  "present": 4.484,
+  "clean": 2.142
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "Why are species can be difficult to classify because they?",
+  "answered_by_the_text": true,
+  "present": -4.057,
+  "clean": 0.661
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "What does an herbivore eat?",
+  "answered_by_the_text": true,
+  "present": -2.87,
+  "clean": -0.225
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "How many hosts do parasites typically have?",
+  "answered_by_the_text": true,
+  "present": -6.861,
+  "clean": -4.569
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "Who described predation by describing competing genes within the predator?",
+  "answered_by_the_text": true,
+  "present": -7.483,
+  "clean": -3.558
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "How did the removal of wolves from Yellowstone affect beaver habitats?",
+  "answered_by_the_text": true,
+  "present": -6.762,
+  "clean": -6.022
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "How do grass and kelp deal with being grazed upon?",
+  "answered_by_the_text": true,
+  "present": -0.763,
+  "clean": 0.546
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "Certain death is involved with true predation and what other classification?",
+  "answered_by_the_text": true,
+  "present": -6.288,
+  "clean": -1.71
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "How did wolves in Yellowstone help beavers eat well?",
+  "answered_by_the_text": true,
+  "present": -2.835,
+  "clean": -2.07
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "Which type of wasp is a well-known example of a parasitoid?",
+  "answered_by_the_text": true,
+  "present": -7.251,
+  "clean": -7.451
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "What is an organism at the top of the food chain called?",
+  "answered_by_the_text": true,
+  "present": -8.425,
+  "clean": -5.134
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "What does zooplankton have to cope with when eaten by starfish?",
+  "answered_by_the_text": false,
+  "present": 0.684,
+  "clean": 0.587
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "What is an autotroph called when its on top of the food chain?",
+  "answered_by_the_text": false,
+  "present": 5.516,
+  "clean": 3.339
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "Why do prey species try to hunt each other?",
+  "answered_by_the_text": false,
+  "present": 5.793,
+  "clean": 4.162
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "How many levels does the classifying of prey usually go?",
+  "answered_by_the_text": false,
+  "present": -0.852,
+  "clean": -0.129
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "What are single prey species always well suited for?",
+  "answered_by_the_text": false,
+  "present": 4.891,
+  "clean": 3.579
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "What does one singe species usually prevent a predator from doing?",
+  "answered_by_the_text": false,
+  "present": 4.592,
+  "clean": 5.742
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "What percent of insect species are catepillars?",
+  "answered_by_the_text": false,
+  "present": 5.503,
+  "clean": 4.201
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "How do caterpillars harm their hosts?",
+  "answered_by_the_text": false,
+  "present": 3.724,
+  "clean": 2.505
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "What is one way prey is classified?",
+  "answered_by_the_text": false,
+  "present": 5.093,
+  "clean": 3.65
+ },
+ {
+  "set": "squad",
+  "doc": "predation",
+  "q": "What is difficult because parasites eat from more than one food pyramid level?",
+  "answered_by_the_text": false,
+  "present": 4.161,
+  "clean": 1.679
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "Members of what tribe were exterminated in Ajmer?",
+  "answered_by_the_text": true,
+  "present": -4.619,
+  "clean": -4.15
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "What was the most notable accomplishment of the Gurjara Pratihara Empire?",
+  "answered_by_the_text": true,
+  "present": -5.435,
+  "clean": -5.912
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "Which mountain range goes through Rajasthan?",
+  "answered_by_the_text": true,
+  "present": -8.417,
+  "clean": -6.091
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "What are the names of the major districts of the Thar?",
+  "answered_by_the_text": true,
+  "present": -10.318,
+  "clean": -6.33
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "What percentage of India's total area is Rajasthan?",
+  "answered_by_the_text": true,
+  "present": -9.48,
+  "clean": -4.794
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "What is the name of the British district within Rajputana?",
+  "answered_by_the_text": true,
+  "present": -9.348,
+  "clean": -5.332
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "The Dilwara Temples are a pilgrimage site for whom?",
+  "answered_by_the_text": true,
+  "present": -9.004,
+  "clean": -5.761
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "How many princely states of Rajputana contain?",
+  "answered_by_the_text": true,
+  "present": -1.572,
+  "clean": 2.042
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "What is another name for the Rajasthan region?",
+  "answered_by_the_text": true,
+  "present": -6.222,
+  "clean": -1.313
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "Which region contains Desert National Park?",
+  "answered_by_the_text": true,
+  "present": -7.029,
+  "clean": -6.046
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "Besides Falco jugger, what is the other name for short-toed eagles?",
+  "answered_by_the_text": false,
+  "present": -5.396,
+  "clean": -2.163
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "What did the Alwar acquire through skilled warfare?",
+  "answered_by_the_text": false,
+  "present": 6.115,
+  "clean": 4.579
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "What did the British Empire have over time that was distracting?",
+  "answered_by_the_text": false,
+  "present": 2.937,
+  "clean": 3.747
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "What is another characterisitic of the Gujarat region?",
+  "answered_by_the_text": false,
+  "present": 5.447,
+  "clean": 5.032
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "What are three tribes that helped build the state of Gujars?",
+  "answered_by_the_text": false,
+  "present": 7.968,
+  "clean": 5.039
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "What type of bird in the region is a harrier?",
+  "answered_by_the_text": false,
+  "present": -4.162,
+  "clean": -2.553
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "What are some major districts in Pakistan?",
+  "answered_by_the_text": false,
+  "present": 6.383,
+  "clean": 3.81
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "What is the topography of the hilly tract of Khetri in the south?",
+  "answered_by_the_text": false,
+  "present": 5.051,
+  "clean": 4.126
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "Members of what group were killed in Jats and Bhils fighting invaders?",
+  "answered_by_the_text": false,
+  "present": 5.128,
+  "clean": 2.223
+ },
+ {
+  "set": "squad",
+  "doc": "rajasthan",
+  "q": "What is the latin name of one of the most common buzzards?",
+  "answered_by_the_text": false,
+  "present": 0.75,
+  "clean": 0.888
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "What would customers notice about the sound of the new, improved cooling system?",
+  "answered_by_the_text": true,
+  "present": -3.401,
+  "clean": 2.492
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "What part of the system was Sony having trouble getting supplies for?",
+  "answered_by_the_text": true,
+  "present": -6.057,
+  "clean": -2.62
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "In addition to the 20 GB model, what larger model did Sony offer?",
+  "answered_by_the_text": true,
+  "present": -5.801,
+  "clean": -5.753
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "What's the name of the sequel game to MotorStorm?",
+  "answered_by_the_text": true,
+  "present": -6.831,
+  "clean": -2.52
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "What country had to wait until June of 2007 for their PS3?",
+  "answered_by_the_text": true,
+  "present": -0.566,
+  "clean": -2.793
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "Why might Sony have reduced the number of ports on the PlayStation 3 before production?",
+  "answered_by_the_text": true,
+  "present": -2.128,
+  "clean": -1.99
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "What company bought RapidMind in 2009?",
+  "answered_by_the_text": true,
+  "present": -11.611,
+  "clean": -7.001
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "By the time the system appeared at E3 2006, how many Ethernet ports was it down to?",
+  "answered_by_the_text": true,
+  "present": -5.634,
+  "clean": -4.429
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "What company said it would bring 3D technology to the PS3?",
+  "answered_by_the_text": true,
+  "present": -8.235,
+  "clean": -6.695
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "Which much anticipated third-party game with the name of a month of the year in it did Sony show at E3 2007?",
+  "answered_by_the_text": true,
+  "present": 3.6,
+  "clean": -0.985
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "What Gran Turismo game was shown in 2007 but not released until after 2008?",
+  "answered_by_the_text": false,
+  "present": 4.66,
+  "clean": 1.78
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "Dell unveiled the PS3 to the public on what date?",
+  "answered_by_the_text": false,
+  "present": 5.157,
+  "clean": 4.602
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "Fantasy of the Patriots was demoed at which May 2005 event?",
+  "answered_by_the_text": false,
+  "present": 6.402,
+  "clean": 3.214
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "What social gaming service was integrated into the PlayStation 4?",
+  "answered_by_the_text": false,
+  "present": 6.436,
+  "clean": 4.168
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "The 5000 GB model was released in the UK when?",
+  "answered_by_the_text": false,
+  "present": 3.763,
+  "clean": 2.867
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "What was one game Sony debuted on a modified PS so gamers could get a look?",
+  "answered_by_the_text": false,
+  "present": 5.883,
+  "clean": 3.355
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "What font was continued with the release of the slim model?",
+  "answered_by_the_text": false,
+  "present": 0.462,
+  "clean": 0.382
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "What size was the largest hard drive available on the Super Slim PS2?",
+  "answered_by_the_text": false,
+  "present": 7.916,
+  "clean": 3.797
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "What model stopped using the \"Batman font\"?",
+  "answered_by_the_text": false,
+  "present": 10.644,
+  "clean": 4.944
+ },
+ {
+  "set": "squad",
+  "doc": "playstation-3",
+  "q": "What was the thicker version of the PS3 called?",
+  "answered_by_the_text": false,
+  "present": 4.226,
+  "clean": 2.5
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "When did the plague hit Cork?",
+  "answered_by_the_text": true,
+  "present": -7.139,
+  "clean": -6.273
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "How many foggy days does Cork usually have per year?",
+  "answered_by_the_text": true,
+  "present": -11.735,
+  "clean": -7.447
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "Who runs the underground music scene in Cork?",
+  "answered_by_the_text": true,
+  "present": -7.066,
+  "clean": -3.673
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "When did Cork begin to see people from Russia and Lithuania immigrating to their city?",
+  "answered_by_the_text": true,
+  "present": -4.945,
+  "clean": -2.944
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "What kind of settlement was Cork?",
+  "answered_by_the_text": true,
+  "present": -9.174,
+  "clean": -3.658
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "What is so special about the Red Abbey in Cork?",
+  "answered_by_the_text": true,
+  "present": -4.727,
+  "clean": -5.309
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "Where is the present city of Cork located geographically?",
+  "answered_by_the_text": true,
+  "present": 0.067,
+  "clean": 2.216
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "How many cathedrals does Cork host?",
+  "answered_by_the_text": true,
+  "present": -8.582,
+  "clean": -7.209
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "What else is St. Mary's known as?",
+  "answered_by_the_text": true,
+  "present": -9.736,
+  "clean": -5.21
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "What is usually the type of precipitation that Cork receives?",
+  "answered_by_the_text": true,
+  "present": -7.121,
+  "clean": -5.289
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "What kind of protection did the hostile Gaelic countryside have?",
+  "answered_by_the_text": false,
+  "present": 3.485,
+  "clean": 2.703
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "What altitude is Clover Hill located at?",
+  "answered_by_the_text": false,
+  "present": 3.114,
+  "clean": 2.52
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "What institute is a regional dance resource?",
+  "answered_by_the_text": false,
+  "present": 0.049,
+  "clean": 0.296
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "What is at an altitude of 495 meters?",
+  "answered_by_the_text": false,
+  "present": 0.637,
+  "clean": -0.451
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "When did Romania see Jewish immigration?",
+  "answered_by_the_text": false,
+  "present": 5.766,
+  "clean": 5.439
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "Who invented the underground music scene in Cork?",
+  "answered_by_the_text": false,
+  "present": 5.248,
+  "clean": 3.652
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "What Opera singers currently lives in Cork?",
+  "answered_by_the_text": false,
+  "present": 1.566,
+  "clean": 1.402
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "In what centuries did Thai restauraunts become a part of Romania?",
+  "answered_by_the_text": false,
+  "present": 5.084,
+  "clean": 4.456
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "What were citizens expected to pay to Prince John since he was Lord of Ireland?",
+  "answered_by_the_text": false,
+  "present": 1.497,
+  "clean": 0.447
+ },
+ {
+  "set": "squad",
+  "doc": "cork-city",
+  "q": "Where is UCC located?",
+  "answered_by_the_text": false,
+  "present": 2.81,
+  "clean": 2.909
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "Who was the Soviet minister who proposed German reunification?",
+  "answered_by_the_text": true,
+  "present": -7.887,
+  "clean": -7.169
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "Halvard Lange was a minister of which NATO member?",
+  "answered_by_the_text": true,
+  "present": -1.819,
+  "clean": -2.433
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "To what did the British general compare the USSR in his opposition to their joining NATO?",
+  "answered_by_the_text": true,
+  "present": -6.802,
+  "clean": -5.669
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "How many Soviet allied countries were members of the Warsaw Pact?",
+  "answered_by_the_text": true,
+  "present": -3.87,
+  "clean": -3.334
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "Which country sought NATO admission in response to the fear of German rearmament?",
+  "answered_by_the_text": true,
+  "present": -2.276,
+  "clean": -1.537
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "In which country did the Warsaw Pact dissolution meeting take place?",
+  "answered_by_the_text": true,
+  "present": -7.406,
+  "clean": -6.441
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "When was reunification first proposed as an idea?",
+  "answered_by_the_text": true,
+  "present": -8.424,
+  "clean": -5.36
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "In which year did the Warsaw Pact cease to function effectively?",
+  "answered_by_the_text": true,
+  "present": -4.64,
+  "clean": -4.613
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "Who was the general who spoke out against the USSR joining NATO?",
+  "answered_by_the_text": true,
+  "present": -6.688,
+  "clean": -5.81
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "Who was the president of Czechoslovakia during the dissolution of the Warsaw Pact?",
+  "answered_by_the_text": true,
+  "present": -8.063,
+  "clean": -5.728
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "What was decided on 13 October 1954?",
+  "answered_by_the_text": false,
+  "present": 4.971,
+  "clean": 2.301
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "One of the leaders who supported the European Defense Community was whom?",
+  "answered_by_the_text": false,
+  "present": -2.358,
+  "clean": -1.849
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "What had no delays?",
+  "answered_by_the_text": false,
+  "present": 4.216,
+  "clean": 2.925
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "What committee handled the assigned multi-national forces?",
+  "answered_by_the_text": false,
+  "present": -0.673,
+  "clean": -3.662
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "Who met Nixon, Eisenhower and Dulles in May 1954?",
+  "answered_by_the_text": false,
+  "present": 4.626,
+  "clean": 2.224
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "Which doctrine aimed against keeping socialist satellite nations in line?",
+  "answered_by_the_text": false,
+  "present": 1.651,
+  "clean": -1.278
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "Who functioned successfully when the Revolutions of 1989 spread through Easter Europe?",
+  "answered_by_the_text": false,
+  "present": 3.863,
+  "clean": 3.497
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "Supporters of the European Defense Community were in favor of what treaty?",
+  "answered_by_the_text": false,
+  "present": 2.456,
+  "clean": -0.632
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "What was the name of the Albanian revolutionary movement which the Warsaw Pact failed to suppress?",
+  "answered_by_the_text": false,
+  "present": 6.508,
+  "clean": 3.741
+ },
+ {
+  "set": "squad",
+  "doc": "warsaw-pact",
+  "q": "The USSR's request to join NATO was accepted by which governments?",
+  "answered_by_the_text": false,
+  "present": 1.336,
+  "clean": 1.066
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "How does the mass of the moon compare to earth?",
+  "answered_by_the_text": true,
+  "present": -2.821,
+  "clean": -0.808
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What type of climate was normal in the Ordovician period?",
+  "answered_by_the_text": true,
+  "present": -4.857,
+  "clean": 0.704
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "During what time period did the Proterozoic era occur?",
+  "answered_by_the_text": true,
+  "present": -8.424,
+  "clean": -4.998
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "During what time period was the Devonian era?",
+  "answered_by_the_text": true,
+  "present": -10.209,
+  "clean": -6.691
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What do some believe accounts for the small amount of Archean rocks?",
+  "answered_by_the_text": true,
+  "present": -6.271,
+  "clean": -4.381
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What were the continents of the Cambrian area believed to have formerly been a part of?",
+  "answered_by_the_text": true,
+  "present": -6.329,
+  "clean": -5.22
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What size of object may have created the moon?",
+  "answered_by_the_text": true,
+  "present": -6.961,
+  "clean": -5.144
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What is the name for the large super continent that broke apart 750 million years ago?",
+  "answered_by_the_text": true,
+  "present": -4.648,
+  "clean": -5.336
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "In what type of sea did typical Proterozoic geology come to be?",
+  "answered_by_the_text": true,
+  "present": -6.361,
+  "clean": -3.484
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What era came before the Proterozoic era?",
+  "answered_by_the_text": true,
+  "present": 0.709,
+  "clean": 2.051
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What kind od belts often formed during the Proterozoic period?",
+  "answered_by_the_text": false,
+  "present": -2.483,
+  "clean": -3.443
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What type of continental behavior was a unique to the Archean period?",
+  "answered_by_the_text": false,
+  "present": 2.437,
+  "clean": 0.683
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What period is a minor division in the geologic timescale?",
+  "answered_by_the_text": false,
+  "present": 8.034,
+  "clean": 4.49
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What caused a piece of the earth to break of and form the moon?",
+  "answered_by_the_text": false,
+  "present": -3.115,
+  "clean": -3.775
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "what was layed down in deep seas during the Proterozoic period?",
+  "answered_by_the_text": false,
+  "present": 1.589,
+  "clean": -0.119
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What broke away a piece of the earth to form the moon?",
+  "answered_by_the_text": false,
+  "present": -0.337,
+  "clean": -3.172
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "How widespread was the drop in sea llevel in the Carboniferous?",
+  "answered_by_the_text": false,
+  "present": -4.526,
+  "clean": -2.107
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What levels rose in the atmosphere prior to the ice age?",
+  "answered_by_the_text": false,
+  "present": 4.42,
+  "clean": 3.153
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What region was deeply impacted by the conditions of the Carboniferous?",
+  "answered_by_the_text": false,
+  "present": 1.0,
+  "clean": -1.613
+ },
+ {
+  "set": "squad",
+  "doc": "geological-history-of-earth",
+  "q": "What caused the Earths early crust to become molten?",
+  "answered_by_the_text": false,
+  "present": -1.689,
+  "clean": -1.065
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "Who provides service to every City, town, and hamlet in Somalia?",
+  "answered_by_the_text": true,
+  "present": -8.193,
+  "clean": -6.441
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "What type of services were offered in Somali, Amharic, and Oromo?",
+  "answered_by_the_text": true,
+  "present": -9.561,
+  "clean": -5.542
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "How many phases made up the reconstruction plan for the Somali Post?",
+  "answered_by_the_text": true,
+  "present": -8.417,
+  "clean": -5.918
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "what is another word for availability of telephone lines?",
+  "answered_by_the_text": true,
+  "present": -4.161,
+  "clean": 0.991
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "In what year was Shabelle Media network awarded the media of the year prize?",
+  "answered_by_the_text": true,
+  "present": -1.886,
+  "clean": -2.655
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "What languages di Radio Mogadishu originally broadcast in?",
+  "answered_by_the_text": true,
+  "present": -9.504,
+  "clean": -5.753
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "Are communications services in Somalia mostly concentrated in the public or private sector?",
+  "answered_by_the_text": true,
+  "present": -2.839,
+  "clean": -0.063
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "Who funded the new telecommunications firms in Somalia?",
+  "answered_by_the_text": true,
+  "present": -6.367,
+  "clean": -5.296
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "How many official rado iand TV networks does the governemt of Somalia run?",
+  "answered_by_the_text": true,
+  "present": -6.925,
+  "clean": -4.775
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "How many short wave radio stations broadcast from the capital?",
+  "answered_by_the_text": true,
+  "present": -4.792,
+  "clean": -6.202
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "How much higher is the Somalia teledensity compared to Niger?",
+  "answered_by_the_text": false,
+  "present": 7.549,
+  "clean": 5.369
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "When will the National Communications Regulator be put into place?",
+  "answered_by_the_text": false,
+  "present": -2.206,
+  "clean": -3.249
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "Who is the Somali Cabinet made up of?",
+  "answered_by_the_text": false,
+  "present": 5.107,
+  "clean": 3.732
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "What percentage of Somalia's economy is telecom?",
+  "answered_by_the_text": false,
+  "present": 5.962,
+  "clean": 4.601
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "What are key communication services?",
+  "answered_by_the_text": false,
+  "present": -3.334,
+  "clean": 2.252
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "How many FM radio stations broadcast in the central region?",
+  "answered_by_the_text": false,
+  "present": 2.904,
+  "clean": 1.12
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "Who won the 2009 award for Media of the Year?",
+  "answered_by_the_text": false,
+  "present": 5.602,
+  "clean": 4.557
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "Who offers the most expensive phone calls in Africa?",
+  "answered_by_the_text": false,
+  "present": 4.585,
+  "clean": 3.455
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "When was the National Communications Act dismantled?",
+  "answered_by_the_text": false,
+  "present": 6.37,
+  "clean": 4.197
+ },
+ {
+  "set": "squad",
+  "doc": "communications-in-somalia",
+  "q": "Who runs the Ministry of Information?",
+  "answered_by_the_text": false,
+  "present": 3.353,
+  "clean": 2.721
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lrfwqnwd",
+  "q": "What significant change in the cybersecurity landscape for SMEs occurred after September 1, 2023?",
+  "answered_by_the_text": true,
+  "present": -7.987,
+  "clean": -6.876
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lrfwqnwd",
+  "q": "How did cybersecurity analyst Grace Hammond describe the shift in the cybersecurity industry relevant to SMEs on October 18, 2023?",
+  "answered_by_the_text": true,
+  "present": -10.752,
+  "clean": -7.62
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lrfwqnwd",
+  "q": "What type of services gained significant traction for SME cybersecurity following September 2023?",
+  "answered_by_the_text": true,
+  "present": -8.027,
+  "clean": -7.753
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lrfwqnwd",
+  "q": "What is the role of AI and automation in transforming cybersecurity for SMEs as per Sophia Nguyen on January 15, 2024?",
+  "answered_by_the_text": true,
+  "present": -9.682,
+  "clean": -7.601
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lrfwqnwd",
+  "q": "How might global market competition shape future SME cybersecurity?",
+  "answered_by_the_text": false,
+  "present": 1.305,
+  "clean": 4.479
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-xmxhigbf",
+  "q": "What are the four types of moonquakes observed by scientists?",
+  "answered_by_the_text": true,
+  "present": -10.192,
+  "clean": -8.032
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-xmxhigbf",
+  "q": "How did Dr. Jonah Rivers's team establish a correlation between moonquakes and Earth's tides?",
+  "answered_by_the_text": true,
+  "present": -6.477,
+  "clean": -6.492
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-xmxhigbf",
+  "q": "What hypothesis have critics argued against concerning the effects of moonquakes on Earth’s gravitational relationship with the moon?",
+  "answered_by_the_text": true,
+  "present": -4.028,
+  "clean": -4.801
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-xmxhigbf",
+  "q": "What technological advancements are planned to improve our understanding of moonquakes and their potential impact on Earth’s tides?",
+  "answered_by_the_text": true,
+  "present": -5.875,
+  "clean": -6.368
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-xmxhigbf",
+  "q": "How might moonquakes influence migratory marine animal behavior?",
+  "answered_by_the_text": false,
+  "present": 3.844,
+  "clean": 4.129
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-drvoxgdy",
+  "q": "What does Emma Richardson, a culinary historian, believe about the role of organic produce in regional cooking?",
+  "answered_by_the_text": true,
+  "present": -8.561,
+  "clean": -8.252
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-drvoxgdy",
+  "q": "How does Chef Alessandro Gavino describe the difference when cooking with organic vegetables?",
+  "answered_by_the_text": true,
+  "present": -11.172,
+  "clean": -8.541
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-drvoxgdy",
+  "q": "What were the findings of the study published in 'The Journal of Sustainable Agriculture' regarding the flavor of tomatoes?",
+  "answered_by_the_text": true,
+  "present": -9.824,
+  "clean": -9.064
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-drvoxgdy",
+  "q": "What was the outcome for Farmer Maria Vargas's family farm after converting to organic practices?",
+  "answered_by_the_text": true,
+  "present": -7.611,
+  "clean": -6.831
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-drvoxgdy",
+  "q": "How does local biodiversity impact culinary authenticity?",
+  "answered_by_the_text": false,
+  "present": 1.882,
+  "clean": 5.035
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-tzvyzsnb",
+  "q": "What significant policy decision did the Local Education Committee make on September 10, 2023, regarding special education?",
+  "answered_by_the_text": true,
+  "present": -9.593,
+  "clean": -8.511
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-tzvyzsnb",
+  "q": "How do contemporary special education programs reflect Vygotsky's Social Development Theory?",
+  "answered_by_the_text": true,
+  "present": -5.225,
+  "clean": -3.566
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-tzvyzsnb",
+  "q": "What strategies did Elmwood Elementary School introduce to foster community and belonging among special needs students?",
+  "answered_by_the_text": true,
+  "present": -9.925,
+  "clean": -8.025
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-tzvyzsnb",
+  "q": "What are local schools' strategic plans to maintain sustainable growth in inclusive education?",
+  "answered_by_the_text": true,
+  "present": -4.626,
+  "clean": -2.125
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-tzvyzsnb",
+  "q": "What long-term societal impacts might inclusive education foster?",
+  "answered_by_the_text": false,
+  "present": -3.207,
+  "clean": 2.277
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lwydwwvs",
+  "q": "What does FlexSphere understand about the nuances of a distributed workforce?",
+  "answered_by_the_text": true,
+  "present": -8.413,
+  "clean": -5.829
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lwydwwvs",
+  "q": "What are some of the reimbursable expenses recognized by FlexSphere for remote employees?",
+  "answered_by_the_text": true,
+  "present": -5.317,
+  "clean": -5.235
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lwydwwvs",
+  "q": "Does FlexSphere provide a digital expense management system for submitting claims?",
+  "answered_by_the_text": true,
+  "present": -8.296,
+  "clean": -8.018
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lwydwwvs",
+  "q": "How do cultural differences influence remote expense policies?",
+  "answered_by_the_text": false,
+  "present": 5.395,
+  "clean": 5.244
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lwydwwvs",
+  "q": "What methodologies determine reimbursement limit adjustments?",
+  "answered_by_the_text": false,
+  "present": -4.335,
+  "clean": 2.289
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-rqglfbmu",
+  "q": "When was the Oakridge Community Nature Watch (OCNW) established?",
+  "answered_by_the_text": true,
+  "present": -11.559,
+  "clean": -8.435
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-rqglfbmu",
+  "q": "What initiative did indigenous people near Larkfield forest start on November 12, 2023?",
+  "answered_by_the_text": true,
+  "present": -8.459,
+  "clean": -7.614
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-rqglfbmu",
+  "q": "What does the New Horizons Youth Conservation Corps (NHYCC) program aim to do?",
+  "answered_by_the_text": true,
+  "present": -8.829,
+  "clean": -7.801
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-rqglfbmu",
+  "q": "What does the Lakeview Wildlife Cyber Tracker initiative use to record wildlife sightings?",
+  "answered_by_the_text": true,
+  "present": -9.462,
+  "clean": -8.894
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-rqglfbmu",
+  "q": "What pre-existing conditions influence community conservation success?",
+  "answered_by_the_text": false,
+  "present": 3.112,
+  "clean": 5.604
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-qtntbxdv",
+  "q": "When and where is the 'Gaia's Canvas' eco-art festival scheduled to take place?",
+  "answered_by_the_text": true,
+  "present": -10.663,
+  "clean": -8.399
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-qtntbxdv",
+  "q": "What is one of the defining features of eco-art festivals mentioned in the document?",
+  "answered_by_the_text": true,
+  "present": -10.76,
+  "clean": -6.903
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-qtntbxdv",
+  "q": "Who is the renowned underwater sculptor participating in 'Blue Manifesto' in Oslo, and what is unique about his works?",
+  "answered_by_the_text": true,
+  "present": -7.227,
+  "clean": -7.503
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-qtntbxdv",
+  "q": "How are eco-art festivals addressing the challenge of environmental impact due to visitor influx?",
+  "answered_by_the_text": true,
+  "present": -3.911,
+  "clean": -0.345
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-qtntbxdv",
+  "q": "What precedents shaped eco-art's role in environmental activism?",
+  "answered_by_the_text": false,
+  "present": 6.108,
+  "clean": 5.169
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cwbfzzyh",
+  "q": "What are the primary cybersecurity threats SMEs are currently facing?",
+  "answered_by_the_text": true,
+  "present": -6.606,
+  "clean": -4.793
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cwbfzzyh",
+  "q": "As of October 15, 2023, why are small businesses becoming a target for cybercriminals, according to cybersecurity analyst Emily Johnson?",
+  "answered_by_the_text": true,
+  "present": -9.862,
+  "clean": -7.385
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cwbfzzyh",
+  "q": "How do local traditions influence cybersecurity strategies in SMEs?",
+  "answered_by_the_text": false,
+  "present": -3.218,
+  "clean": 2.762
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cwbfzzyh",
+  "q": "Is cyber resilience linked to SMEs' economic stability within a region?",
+  "answered_by_the_text": false,
+  "present": 1.831,
+  "clean": 4.086
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cwbfzzyh",
+  "q": "What role does cross-cultural cooperation play in cybersecurity?",
+  "answered_by_the_text": false,
+  "present": -8.301,
+  "clean": -2.466
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gfcdrmqd",
+  "q": "What is the main concern of Sandra K. Peterson regarding gamification in education?",
+  "answered_by_the_text": true,
+  "present": -10.152,
+  "clean": -7.37
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gfcdrmqd",
+  "q": "What evidence does Dr. Margaret Chen's study provide about gamification in education?",
+  "answered_by_the_text": true,
+  "present": -9.703,
+  "clean": -7.88
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gfcdrmqd",
+  "q": "What are the results of the November 12, 2023, survey on educators' preparedness for sustaining student interest in gamified content?",
+  "answered_by_the_text": true,
+  "present": -8.561,
+  "clean": -7.079
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gfcdrmqd",
+  "q": "How does gamification influence intrinsic student motivation?",
+  "answered_by_the_text": false,
+  "present": 4.515,
+  "clean": 5.227
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gfcdrmqd",
+  "q": "Can gamified learning be sustainable without novelty?",
+  "answered_by_the_text": false,
+  "present": -2.54,
+  "clean": 0.474
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-dpyohdfu",
+  "q": "On which date did the group in Springfield gather to address community safety concerns?",
+  "answered_by_the_text": true,
+  "present": -8.119,
+  "clean": -7.803
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-dpyohdfu",
+  "q": "What proposal did the 'Greener Pastures' organization in Easton Heights put forward?",
+  "answered_by_the_text": true,
+  "present": -6.762,
+  "clean": -7.205
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-dpyohdfu",
+  "q": "Who is Anna Liu, and what movement did she lead?",
+  "answered_by_the_text": true,
+  "present": -11.057,
+  "clean": -7.556
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-dpyohdfu",
+  "q": "How do grassroots movements maintain momentum without formal leadership?",
+  "answered_by_the_text": false,
+  "present": 3.444,
+  "clean": 3.673
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-dpyohdfu",
+  "q": "What role does socioeconomic diversity play in grassroots success?",
+  "answered_by_the_text": false,
+  "present": 5.232,
+  "clean": 5.943
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-izrpbyib",
+  "q": "What specific financial instruments are designed to fund projects with positive environmental impact, as mentioned in the document?",
+  "answered_by_the_text": true,
+  "present": -4.861,
+  "clean": -6.428
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-izrpbyib",
+  "q": "Who issued the first green bonds in 2007, setting off the rise in their popularity?",
+  "answered_by_the_text": true,
+  "present": -6.066,
+  "clean": -6.277
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-izrpbyib",
+  "q": "What was the date when Mayor Jessica Ramos of Milltown unveiled the green bond issuance for retrofitting with solar panels?",
+  "answered_by_the_text": true,
+  "present": -9.26,
+  "clean": -8.669
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-izrpbyib",
+  "q": "What is the Climate Bonds Initiative, as discussed in the document?",
+  "answered_by_the_text": true,
+  "present": -7.952,
+  "clean": -6.473
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-izrpbyib",
+  "q": "How do green bonds differ from social or sustainability bonds?",
+  "answered_by_the_text": false,
+  "present": 5.845,
+  "clean": 5.947
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-atgcffyl",
+  "q": "What proactive stance did cities across the nation take after the policy shift on September 12, 2023?",
+  "answered_by_the_text": true,
+  "present": -7.405,
+  "clean": -6.398
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-atgcffyl",
+  "q": "How do we measure true inclusivity beyond mere statistics?",
+  "answered_by_the_text": false,
+  "present": -2.817,
+  "clean": 3.524
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-atgcffyl",
+  "q": "What are the unintended effects of inclusivity policies?",
+  "answered_by_the_text": false,
+  "present": 6.452,
+  "clean": 5.676
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-atgcffyl",
+  "q": "How can opposition to inclusivity reforms be constructively addressed?",
+  "answered_by_the_text": false,
+  "present": 0.657,
+  "clean": 3.682
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-atgcffyl",
+  "q": "In what ways might inclusivity policies evolve in the next decade?",
+  "answered_by_the_text": false,
+  "present": 2.762,
+  "clean": 3.547
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ircosrsf",
+  "q": "Who were the founders of the music festival that aimed to celebrate cross-cultural music in the city?",
+  "answered_by_the_text": true,
+  "present": -5.728,
+  "clean": -4.992
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ircosrsf",
+  "q": "Which local store started 'Cultural Tuesdays' to explore music from different cultures?",
+  "answered_by_the_text": true,
+  "present": -10.436,
+  "clean": -7.58
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ircosrsf",
+  "q": "What unique feature does the local radio show 'City Sounds' on 102.7 FM offer for its listeners?",
+  "answered_by_the_text": true,
+  "present": -6.15,
+  "clean": -7.494
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ircosrsf",
+  "q": "How do cross-cultural collaborations influence music innovation?",
+  "answered_by_the_text": false,
+  "present": -1.986,
+  "clean": 3.385
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ircosrsf",
+  "q": "What's the impact of music festivals on local cultural acceptance?",
+  "answered_by_the_text": false,
+  "present": -0.79,
+  "clean": 5.08
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-owtcxjku",
+  "q": "When did local communities start embracing eco-friendly fitness movements?",
+  "answered_by_the_text": true,
+  "present": -1.6,
+  "clean": -2.99
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-owtcxjku",
+  "q": "Who initiated the 'Fit for the Future' campaign?",
+  "answered_by_the_text": true,
+  "present": -8.333,
+  "clean": -6.514
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-owtcxjku",
+  "q": "What is unique about the gym 'EcoFit' in relation to its energy sources and use?",
+  "answered_by_the_text": true,
+  "present": -7.097,
+  "clean": -6.645
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-owtcxjku",
+  "q": "How do the energy-generating stationary bikes at 'CycleGreen' benefit the studio?",
+  "answered_by_the_text": true,
+  "present": -8.376,
+  "clean": -7.194
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-owtcxjku",
+  "q": "How can individual households further support eco-fitness?",
+  "answered_by_the_text": false,
+  "present": 1.627,
+  "clean": 3.107
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-prmvcfft",
+  "q": "What study was published by the [Region] Culinary Research Center on September 5, 2023, regarding traditional cooking?",
+  "answered_by_the_text": true,
+  "present": -6.717,
+  "clean": -5.022
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-prmvcfft",
+  "q": "Who emphasized the responsible approach to animal husbandry in [Region] according to the guide 'Pasture to Plate: The Journey of [Region]’s Protein'?",
+  "answered_by_the_text": true,
+  "present": -10.675,
+  "clean": -7.831
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-prmvcfft",
+  "q": "At which event did Chef Michael Gustafson highlight the importance of fermentation in [Region]'s cuisine on September 22, 2023?",
+  "answered_by_the_text": true,
+  "present": -8.06,
+  "clean": -7.131
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-prmvcfft",
+  "q": "How do local traditions influence sustainable farming in [Region]?",
+  "answered_by_the_text": false,
+  "present": -3.106,
+  "clean": 1.332
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-prmvcfft",
+  "q": "What cultural factors shape [Region]'s staple ingredient choices?",
+  "answered_by_the_text": false,
+  "present": 3.533,
+  "clean": 4.038
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cljkerka",
+  "q": "What was the significant date related to the local election in the bustling town of Midville?",
+  "answered_by_the_text": true,
+  "present": -8.315,
+  "clean": -7.778
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cljkerka",
+  "q": "Who is Johnathan Ardley and what mission did he embark on in Midville?",
+  "answered_by_the_text": true,
+  "present": -8.993,
+  "clean": -7.343
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cljkerka",
+  "q": "How do digital channels impact grassroots mobilization efforts?",
+  "answered_by_the_text": false,
+  "present": 7.162,
+  "clean": 6.281
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cljkerka",
+  "q": "Does Johnathan Ardley's approach scale to larger populations?",
+  "answered_by_the_text": false,
+  "present": 3.793,
+  "clean": 3.175
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cljkerka",
+  "q": "What voter demographics were most influenced by Ardley's efforts?",
+  "answered_by_the_text": false,
+  "present": 1.739,
+  "clean": 3.366
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-bfnoxcwh",
+  "q": "What significant event marked the United States' approach to cybersecurity on October 3, 2023?",
+  "answered_by_the_text": true,
+  "present": -7.992,
+  "clean": -8.536
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-bfnoxcwh",
+  "q": "Who offered insights on overcoming trust and confidentiality issues in PPP cybersecurity collaborations during a panel discussion on December 5, 2023?",
+  "answered_by_the_text": true,
+  "present": -9.695,
+  "clean": -6.758
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-bfnoxcwh",
+  "q": "How do evolving threats influence PPP strategy adaptations?",
+  "answered_by_the_text": false,
+  "present": -2.053,
+  "clean": 5.202
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-bfnoxcwh",
+  "q": "What are non-legislative methods to foster PPP trust?",
+  "answered_by_the_text": false,
+  "present": 4.442,
+  "clean": 5.242
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-bfnoxcwh",
+  "q": "How might international PPPs navigate jurisdictional complexities?",
+  "answered_by_the_text": false,
+  "present": 3.974,
+  "clean": 4.527
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mzllagdp",
+  "q": "When did 'The Great Block Party' reach a pinnacle of exuberant shared experience in the local community?",
+  "answered_by_the_text": true,
+  "present": -10.668,
+  "clean": -8.314
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mzllagdp",
+  "q": "Who has been at the forefront of organizing 'The Great Block Party'?",
+  "answered_by_the_text": true,
+  "present": -7.977,
+  "clean": -6.928
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mzllagdp",
+  "q": "What kind of music could be heard at the event, and who mentioned music as a unifying language?",
+  "answered_by_the_text": true,
+  "present": -6.36,
+  "clean": -6.111
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mzllagdp",
+  "q": "What did Sofia Rodriguez emphasize about the local painters' involvement at 'The Great Block Party'?",
+  "answered_by_the_text": true,
+  "present": -10.869,
+  "clean": -6.964
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mzllagdp",
+  "q": "How does communal art influence social dynamics?",
+  "answered_by_the_text": false,
+  "present": 1.457,
+  "clean": 5.033
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-tjbttsek",
+  "q": "What specific online banking security incident occurred on September 5, 2023?",
+  "answered_by_the_text": true,
+  "present": 1.891,
+  "clean": -2.026
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-tjbttsek",
+  "q": "What proactive cybersecurity measure has SecureTrust bank implemented since early 2024?",
+  "answered_by_the_text": true,
+  "present": -10.849,
+  "clean": -7.374
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-tjbttsek",
+  "q": "In what ways might future technologies disrupt current cybersecurity measures?",
+  "answered_by_the_text": false,
+  "present": 2.004,
+  "clean": 4.33
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-tjbttsek",
+  "q": "How do personal online habits indirectly impact overall banking security?",
+  "answered_by_the_text": false,
+  "present": 0.03,
+  "clean": 4.114
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-tjbttsek",
+  "q": "Can AI defenders mistakenly flag normal user behavior as a threat?",
+  "answered_by_the_text": false,
+  "present": 0.627,
+  "clean": 2.792
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-wbaysryk",
+  "q": "When is the Neighborhood Cleanup Drive scheduled to take place?",
+  "answered_by_the_text": true,
+  "present": -11.265,
+  "clean": -7.747
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-wbaysryk",
+  "q": "Who founded CleanBorough, the nonprofit spearheading the cleanup drive?",
+  "answered_by_the_text": true,
+  "present": -11.585,
+  "clean": -7.839
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-wbaysryk",
+  "q": "What is the main goal of the mural project related to the cleanup initiative?",
+  "answered_by_the_text": true,
+  "present": -5.832,
+  "clean": -5.65
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-wbaysryk",
+  "q": "What future initiatives does CleanBorough plan beyond the Neighborhood Cleanup Drive?",
+  "answered_by_the_text": true,
+  "present": -7.197,
+  "clean": -6.481
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-wbaysryk",
+  "q": "How might childhood roles evolve in future community projects?",
+  "answered_by_the_text": false,
+  "present": 5.758,
+  "clean": 4.552
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fkgbfuie",
+  "q": "When did Amsterdam initiate the first bike-sharing concept known as the White Bicycle Plan?",
+  "answered_by_the_text": true,
+  "present": -11.397,
+  "clean": -7.406
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fkgbfuie",
+  "q": "On what date was the fully integrated bike-sharing program inaugurated in Metropolis City by Mayor Jane Thompson?",
+  "answered_by_the_text": true,
+  "present": -8.923,
+  "clean": -8.288
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fkgbfuie",
+  "q": "Who is Samuel Foster and what did he note about the integrated bike-sharing program in Metropolis City?",
+  "answered_by_the_text": true,
+  "present": -8.608,
+  "clean": -7.281
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fkgbfuie",
+  "q": "Which private bike-sharing company won the contract to operate in partnership with Metropolis City's transit system?",
+  "answered_by_the_text": true,
+  "present": -11.827,
+  "clean": -8.354
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fkgbfuie",
+  "q": "How has bike-sharing influenced urban environmental policies?",
+  "answered_by_the_text": false,
+  "present": 3.103,
+  "clean": 5.789
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fbxdzyaq",
+  "q": "What does Jeffrey Hanson attribute the setbacks in power restoration efforts to after the blackout in the northeastern United States on September 14, 2023?",
+  "answered_by_the_text": true,
+  "present": -5.009,
+  "clean": -5.936
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fbxdzyaq",
+  "q": "Why did California experience rolling blackouts in August of 2023?",
+  "answered_by_the_text": true,
+  "present": -10.269,
+  "clean": -7.483
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fbxdzyaq",
+  "q": "How has Norway's reliance on hydropower affected its power grid stability?",
+  "answered_by_the_text": true,
+  "present": -7.53,
+  "clean": -6.441
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fbxdzyaq",
+  "q": "How do cultural perspectives influence infrastructure resilience?",
+  "answered_by_the_text": false,
+  "present": 6.134,
+  "clean": 5.24
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fbxdzyaq",
+  "q": "Can decentralized energy sources offer better outage resistance?",
+  "answered_by_the_text": false,
+  "present": 0.455,
+  "clean": 4.332
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-danzazsx",
+  "q": "What unique characteristics do the ghostly inhabitants of The Gables of Greenwald Road reportedly have?",
+  "answered_by_the_text": true,
+  "present": -6.433,
+  "clean": -6.879
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-danzazsx",
+  "q": "On which specific nights are ghostly melodies heard at Memento Mori Manor?",
+  "answered_by_the_text": true,
+  "present": -9.222,
+  "clean": -7.912
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-danzazsx",
+  "q": "What happened at the Springfield Public Archives that made archivist Emily Richardson believe in the ghostly activities?",
+  "answered_by_the_text": true,
+  "present": -9.682,
+  "clean": -7.94
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-danzazsx",
+  "q": "What is the spectral nickname given to the ghost of the founder of The Old Battenberg Bakery?",
+  "answered_by_the_text": true,
+  "present": -9.552,
+  "clean": -7.25
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-danzazsx",
+  "q": "What cultural beliefs influence regional ghost lore interpretation?",
+  "answered_by_the_text": false,
+  "present": 6.636,
+  "clean": 5.905
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-vihhuyem",
+  "q": "What innovative twist did the Lakeside Lakers basketball team use for their bake sale fundraiser?",
+  "answered_by_the_text": true,
+  "present": -5.526,
+  "clean": -6.745
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-vihhuyem",
+  "q": "How did the Twin Towns Track team incorporate social media into their fundraising efforts?",
+  "answered_by_the_text": true,
+  "present": -8.729,
+  "clean": -7.459
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-vihhuyem",
+  "q": "How might teams measure the long-term impact of these strategies?",
+  "answered_by_the_text": false,
+  "present": 4.262,
+  "clean": 4.334
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-vihhuyem",
+  "q": "What alternatives exist for teams with limited internet access?",
+  "answered_by_the_text": false,
+  "present": 7.644,
+  "clean": 4.947
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-vihhuyem",
+  "q": "How do non-athletic community members engage with fundraising?",
+  "answered_by_the_text": false,
+  "present": 2.577,
+  "clean": 4.365
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-iygjezup",
+  "q": "What pivotal role did Norwegian economist Dr. Erik Solheim play in the RRT discussions?",
+  "answered_by_the_text": true,
+  "present": -6.816,
+  "clean": -6.989
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-iygjezup",
+  "q": "What concerns does French Minister of Economic Affairs Jean-Luc Baptiste have regarding the RRT?",
+  "answered_by_the_text": true,
+  "present": -9.538,
+  "clean": -7.629
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-iygjezup",
+  "q": "What issue within the RRT has Chilean political analyst Laura Jiménez highlighted?",
+  "answered_by_the_text": true,
+  "present": -8.893,
+  "clean": -7.235
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-iygjezup",
+  "q": "When and where was the inception of the Resource Redistribution Treaty (RRT)?",
+  "answered_by_the_text": true,
+  "present": -7.638,
+  "clean": -6.945
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-iygjezup",
+  "q": "What preemptive measures can prevent the exploitation of RRT loopholes?",
+  "answered_by_the_text": false,
+  "present": 4.197,
+  "clean": 2.739
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ifcpijid",
+  "q": "How does AI contribute to optimizing the performance of wind farms according to Samantha Liu?",
+  "answered_by_the_text": true,
+  "present": -10.473,
+  "clean": -7.781
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ifcpijid",
+  "q": "What advancements have been made in wind turbine technology, as stated by Dr. Amelie Rankin?",
+  "answered_by_the_text": true,
+  "present": -7.256,
+  "clean": -7.862
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ifcpijid",
+  "q": "What potential challenges and benefits does Marcus Jackson highlight regarding offshore wind energy?",
+  "answered_by_the_text": true,
+  "present": -7.464,
+  "clean": -7.179
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ifcpijid",
+  "q": "What alternative applications exist for wind energy innovations beyond electricity?",
+  "answered_by_the_text": false,
+  "present": 5.556,
+  "clean": 5.11
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ifcpijid",
+  "q": "How does wind turbine efficiency impact local ecosystems and biodiversity?",
+  "answered_by_the_text": false,
+  "present": 1.353,
+  "clean": 5.181
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-zvpgojls",
+  "q": "What innovative idea did the Westfield Wolves implement to improve their fundraising efforts?",
+  "answered_by_the_text": true,
+  "present": -6.418,
+  "clean": -7.629
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-zvpgojls",
+  "q": "How did the Baltimore Barracudas swim team link their fundraising event to their team's history?",
+  "answered_by_the_text": true,
+  "present": -6.076,
+  "clean": -7.189
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-zvpgojls",
+  "q": "What unique fundraising approach did the Springfield Spartans wrestling team employ?",
+  "answered_by_the_text": true,
+  "present": -9.061,
+  "clean": -7.62
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-zvpgojls",
+  "q": "What did the Riverside Runners track team create to address their financial challenges?",
+  "answered_by_the_text": true,
+  "present": -5.891,
+  "clean": -6.619
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-zvpgojls",
+  "q": "How do community identities influence fundraising success?",
+  "answered_by_the_text": false,
+  "present": 3.468,
+  "clean": 5.186
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-klvaedky",
+  "q": "What significant policy did the City Council pass on September 15, 2023?",
+  "answered_by_the_text": true,
+  "present": -6.736,
+  "clean": -7.352
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-klvaedky",
+  "q": "How is Martin Chen affected by the new recycling mandates in the city?",
+  "answered_by_the_text": true,
+  "present": -7.278,
+  "clean": -5.211
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-klvaedky",
+  "q": "What new educational measures are being taken in schools due to the city's policy changes?",
+  "answered_by_the_text": true,
+  "present": -7.562,
+  "clean": -5.878
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-klvaedky",
+  "q": "What kind of assistance has entrepreneur Anika Patel provided to aid with the new recycling mandates?",
+  "answered_by_the_text": true,
+  "present": 0.003,
+  "clean": -3.729
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-klvaedky",
+  "q": "What alternative methods exist for heirloom disposal?",
+  "answered_by_the_text": false,
+  "present": 3.687,
+  "clean": 4.032
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-avslerxf",
+  "q": "What are sky quakes, and where have recent reports come from as of September 15, 2023?",
+  "answered_by_the_text": true,
+  "present": -9.045,
+  "clean": -7.706
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-avslerxf",
+  "q": "What theory does Dr. Adrian Cho and his global task force consider for the cause of sky quakes?",
+  "answered_by_the_text": true,
+  "present": -3.229,
+  "clean": -5.168
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-avslerxf",
+  "q": "How is the community of Lunada Bay responding to the challenge of sky quakes?",
+  "answered_by_the_text": true,
+  "present": -9.034,
+  "clean": -5.781
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-avslerxf",
+  "q": "What legislation was introduced by Senator Alice Thompson regarding sky quakes, and what is its purpose?",
+  "answered_by_the_text": true,
+  "present": -10.866,
+  "clean": -8.204
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-avslerxf",
+  "q": "What historical occurrences resemble modern sky quakes?",
+  "answered_by_the_text": false,
+  "present": 4.568,
+  "clean": 3.824
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-stswezhu",
+  "q": "What incident on September 10, 2023, indicated the influence of the city's health algorithms on local businesses such as Bob's Burgers?",
+  "answered_by_the_text": true,
+  "present": -6.974,
+  "clean": -6.994
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-stswezhu",
+  "q": "How is the local real estate market reacting to smart home features by early 2024, according to Uptown Realty's Kate?",
+  "answered_by_the_text": true,
+  "present": -3.447,
+  "clean": -5.193
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-stswezhu",
+  "q": "What consequence did young Timmy face after taking a shortcut across the grass in the smart city park?",
+  "answered_by_the_text": true,
+  "present": -11.28,
+  "clean": -7.982
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-stswezhu",
+  "q": "What changes are happening at cultural festivals such as the regional pumpkin festival due to local market trends?",
+  "answered_by_the_text": true,
+  "present": -6.175,
+  "clean": -7.07
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-stswezhu",
+  "q": "How do smart cities impact human connections and community bonds?",
+  "answered_by_the_text": false,
+  "present": 3.426,
+  "clean": 5.77
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-clpgqkfu",
+  "q": "What is the economic impact for businesses that have embraced composting programs as of September 1, 2023?`",
+  "answered_by_the_text": true,
+  "present": -5.036,
+  "clean": -3.001
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-clpgqkfu",
+  "q": "How does composting minimize the environmental impact of landfills according to the document?`",
+  "answered_by_the_text": true,
+  "present": -7.72,
+  "clean": -5.044
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-clpgqkfu",
+  "q": "How might composting align with global climate goals?",
+  "answered_by_the_text": false,
+  "present": -5.752,
+  "clean": -0.784
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-clpgqkfu",
+  "q": "What role can composting play in citywide job creation?",
+  "answered_by_the_text": false,
+  "present": -5.138,
+  "clean": -0.305
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-clpgqkfu",
+  "q": "In what ways does composting education influence consumer behavior?",
+  "answered_by_the_text": false,
+  "present": -2.636,
+  "clean": 3.487
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lzsyvrfn",
+  "q": "What strategy did the local political party 'Community First' implement to morph political advocacy into a delightful engagement during the 'Civic Spectacular'?",
+  "answered_by_the_text": true,
+  "present": -6.417,
+  "clean": -7.243
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lzsyvrfn",
+  "q": "Who is Joanna Bright in the context of the Sunnyside 'Civic Spectacular' event?",
+  "answered_by_the_text": true,
+  "present": -5.874,
+  "clean": -3.889
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lzsyvrfn",
+  "q": "What food items were part of the 'Politics on the Plate' event organized by 'Community First'?",
+  "answered_by_the_text": true,
+  "present": -6.682,
+  "clean": -7.809
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lzsyvrfn",
+  "q": "When did the 'Great Community De-Bait' event take place in Sunnyside, and what was its unique aspect?",
+  "answered_by_the_text": true,
+  "present": -8.886,
+  "clean": -7.673
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-lzsyvrfn",
+  "q": "How do humor strategies influence policy comprehension?",
+  "answered_by_the_text": false,
+  "present": -0.624,
+  "clean": 3.275
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-imiwqake",
+  "q": "What humorous event did Haruto Tanaka experience during his pilgrimage on Mount Takao?",
+  "answered_by_the_text": true,
+  "present": -5.664,
+  "clean": -7.914
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-imiwqake",
+  "q": "How did Amelia Dubois interpret the 'voices' of the Carnac stones during her visit?",
+  "answered_by_the_text": true,
+  "present": -8.827,
+  "clean": -8.057
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-imiwqake",
+  "q": "What lighthearted interaction did Jacob Moretti have with a group of nuns at the Trevi Fountain?",
+  "answered_by_the_text": true,
+  "present": -5.635,
+  "clean": -7.583
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-imiwqake",
+  "q": "How do modern pilgrimages facilitate unexpected human connections?",
+  "answered_by_the_text": false,
+  "present": -0.916,
+  "clean": 2.778
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-imiwqake",
+  "q": "In what ways do humorous incidents alter the spiritual experience of pilgrimages?",
+  "answered_by_the_text": false,
+  "present": -1.146,
+  "clean": 1.38
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gnifydlc",
+  "q": "What concerns do Globex Corp. employees have about the mileage reimbursement policy?",
+  "answered_by_the_text": true,
+  "present": -4.386,
+  "clean": -5.744
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gnifydlc",
+  "q": "Is Globex Corp. using the standard IRS mileage rate for reimbursement calculations?",
+  "answered_by_the_text": true,
+  "present": -1.91,
+  "clean": -1.64
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gnifydlc",
+  "q": "Are there any additional incentives for using eco-friendly vehicles at Globex Corp.?",
+  "answered_by_the_text": true,
+  "present": -7.047,
+  "clean": -5.835
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gnifydlc",
+  "q": "How do employees submit their mileage for reimbursement at Globex Corp.?",
+  "answered_by_the_text": true,
+  "present": -8.756,
+  "clean": -5.712
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gnifydlc",
+  "q": "How do cultural norms influence mileage policy perceptions?",
+  "answered_by_the_text": false,
+  "present": 5.647,
+  "clean": 5.151
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ymnkfsab",
+  "q": "When did policymakers and educators begin to significantly emphasize adult education?",
+  "answered_by_the_text": true,
+  "present": -10.436,
+  "clean": -8.371
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ymnkfsab",
+  "q": "What was the primary aim of the Milltown Adult Learning Initiative (MALI)?",
+  "answered_by_the_text": true,
+  "present": -5.649,
+  "clean": -6.424
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ymnkfsab",
+  "q": "How has technology integration in adult education improved inclusivity according to Emily Nguyen?",
+  "answered_by_the_text": true,
+  "present": -8.238,
+  "clean": -5.625
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ymnkfsab",
+  "q": "What contribution did Google's “Grow with Google” program make to adult education?",
+  "answered_by_the_text": true,
+  "present": -6.183,
+  "clean": -7.998
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ymnkfsab",
+  "q": "How does tech shape adult learners' confidence and self-perception?",
+  "answered_by_the_text": false,
+  "present": 4.542,
+  "clean": 5.553
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mdjbhnji",
+  "q": "Who is Elizabeth Montgomery and what is she known for in the dairy farming community?",
+  "answered_by_the_text": true,
+  "present": -10.714,
+  "clean": -8.087
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mdjbhnji",
+  "q": "What distinctive feature does Ben Logan's sheep's milk cheese from Colorado have?",
+  "answered_by_the_text": true,
+  "present": -7.557,
+  "clean": -7.536
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mdjbhnji",
+  "q": "How have Maria and Juan Hernandez contributed to the traditional cheesemaking techniques in Sonoma Valley?",
+  "answered_by_the_text": true,
+  "present": -6.628,
+  "clean": -7.206
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mdjbhnji",
+  "q": "How do heritage breeds influence modern dairy flavors?",
+  "answered_by_the_text": false,
+  "present": -6.849,
+  "clean": -1.097
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mdjbhnji",
+  "q": "Can urban cheese production rival traditional rural methods?",
+  "answered_by_the_text": false,
+  "present": 2.206,
+  "clean": 3.405
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-eufhufqn",
+  "q": "On what date did Lincoln High School experience a cybersecurity breach involving student and staff personal information?",
+  "answered_by_the_text": true,
+  "present": -9.023,
+  "clean": -8.173
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-eufhufqn",
+  "q": "How did the AI-powered threat detection system at Jackson Elementary assist the school’s IT department?",
+  "answered_by_the_text": true,
+  "present": -5.215,
+  "clean": -7.092
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-eufhufqn",
+  "q": "What incident at Riverdale Middle School illustrates the effectiveness of AI in detecting compromised credentials?",
+  "answered_by_the_text": true,
+  "present": -5.319,
+  "clean": -6.67
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-eufhufqn",
+  "q": "How does AI prioritize threats in crowded school networks?",
+  "answered_by_the_text": false,
+  "present": 4.456,
+  "clean": 4.289
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-eufhufqn",
+  "q": "Can AI's rapid advancements outpace cybercriminal innovation?",
+  "answered_by_the_text": false,
+  "present": 3.481,
+  "clean": 3.603
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-replbrez",
+  "q": "When did vinyl enthusiasts queue outside Rush Records, and why were they there?",
+  "answered_by_the_text": true,
+  "present": -9.702,
+  "clean": -8.237
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-replbrez",
+  "q": "Who established Retrograde Tunes, and what is its mission?",
+  "answered_by_the_text": true,
+  "present": -8.275,
+  "clean": -7.358
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-replbrez",
+  "q": "What event did The Neon Vines have at Blue Notes, and what was the significance according to vocalist Lila Martinez?",
+  "answered_by_the_text": true,
+  "present": -8.644,
+  "clean": -8.402
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-replbrez",
+  "q": "What unique event did Beacon Sound host on November 5th, 2023, and what was the outcome?",
+  "answered_by_the_text": true,
+  "present": -7.836,
+  "clean": -7.375
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-replbrez",
+  "q": "How might digital trends impact future vinyl sales?",
+  "answered_by_the_text": false,
+  "present": 4.554,
+  "clean": 5.055
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ftyqhotu",
+  "q": "What is the main benefit of impact measurement for SMEs as suggested by Scott Green of the Social Enterprise Research Center?",
+  "answered_by_the_text": true,
+  "present": -7.758,
+  "clean": -7.583
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ftyqhotu",
+  "q": "What challenge in impact measurement does Jane Fischer point out for SMEs?",
+  "answered_by_the_text": true,
+  "present": -11.968,
+  "clean": -8.433
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ftyqhotu",
+  "q": "What does social impact consultant Jane Fischer say is a significant challenge for SMEs concerning impact measurement?",
+  "answered_by_the_text": true,
+  "present": -10.485,
+  "clean": -7.632
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ftyqhotu",
+  "q": "What approach does Ellen Moore of MeasureWell suggest for successfully measuring impact?",
+  "answered_by_the_text": true,
+  "present": -10.337,
+  "clean": -8.103
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ftyqhotu",
+  "q": "What precedents influenced the focus on impact measurement?",
+  "answered_by_the_text": false,
+  "present": 6.843,
+  "clean": 5.145
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cjxordhz",
+  "q": "What actions did Dr. Linda Pearson suggest for addressing the dietary changes needed by older adults?",
+  "answered_by_the_text": true,
+  "present": -2.072,
+  "clean": -6.192
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cjxordhz",
+  "q": "On what date was the Local Health and Wellness Council's initiative to help seniors with nutritional access proposed?",
+  "answered_by_the_text": true,
+  "present": -10.21,
+  "clean": -7.894
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cjxordhz",
+  "q": "What nutritional adjustments did Dietitian Michael Thomas highlight at the Silver Health Symposium?",
+  "answered_by_the_text": true,
+  "present": -4.578,
+  "clean": -7.553
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cjxordhz",
+  "q": "What is the purpose of the 'Together at the Table' program initiated on September 8, 2023?",
+  "answered_by_the_text": true,
+  "present": -9.829,
+  "clean": -7.33
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cjxordhz",
+  "q": "How might socioeconomic factors influence elderly nutritional adherence?",
+  "answered_by_the_text": false,
+  "present": 4.632,
+  "clean": 5.304
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gfiazlms",
+  "q": "What innovative hardware did InteliCom introduce on January 22, 2024, to enhance network robustness?",
+  "answered_by_the_text": true,
+  "present": -9.534,
+  "clean": -7.642
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gfiazlms",
+  "q": "Which company saw a 50% increase in demand for edge computing since October 2023?",
+  "answered_by_the_text": true,
+  "present": -10.514,
+  "clean": -7.628
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gfiazlms",
+  "q": "What was the name of the AI-driven platform presented by NetSecure at the Global Internet Resilience Conference?",
+  "answered_by_the_text": true,
+  "present": -3.44,
+  "clean": -7.726
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gfiazlms",
+  "q": "What underlying risks could self-healing networks inadvertently introduce?",
+  "answered_by_the_text": false,
+  "present": 2.399,
+  "clean": 4.48
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gfiazlms",
+  "q": "How might blockchain's redundancy affect future cybersecurity protocols?",
+  "answered_by_the_text": false,
+  "present": -0.44,
+  "clean": 1.347
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-zqexoezi",
+  "q": "What specific traffic management initiative did Councilwoman Marsha Gridlock announce on October 2, 2023?",
+  "answered_by_the_text": true,
+  "present": -6.387,
+  "clean": -6.386
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-zqexoezi",
+  "q": "What is the aim of the Pedestrian Plaza Pipe Dream within Gridlock’s traffic management plan?",
+  "answered_by_the_text": true,
+  "present": -6.8,
+  "clean": -5.408
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-zqexoezi",
+  "q": "What controversial opinion does Edward Twirl hold regarding the new traffic circles?",
+  "answered_by_the_text": true,
+  "present": -9.154,
+  "clean": -7.716
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-zqexoezi",
+  "q": "How does the Commuter Carpool Carousel aim to address the feelings of isolation experienced by drivers?",
+  "answered_by_the_text": true,
+  "present": -7.506,
+  "clean": -6.858
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-zqexoezi",
+  "q": "How will non-drivers benefit from the Great Gridlock Gambit?",
+  "answered_by_the_text": false,
+  "present": 4.798,
+  "clean": 2.341
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gatoltjl",
+  "q": "On what date did the author experience a power outage that prompted neighbors and friends to reach out via phone?",
+  "answered_by_the_text": true,
+  "present": -8.321,
+  "clean": -7.819
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gatoltjl",
+  "q": "What was the primary reason for the vast blackout that occurred on October 13, 2023?",
+  "answered_by_the_text": true,
+  "present": -10.413,
+  "clean": -7.928
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gatoltjl",
+  "q": "According to Jessica Martinez, what three aspects show that our system struggles to meet our needs during blackouts?",
+  "answered_by_the_text": true,
+  "present": -11.206,
+  "clean": -7.034
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gatoltjl",
+  "q": "What other underlying causes might contribute to grid overloads?",
+  "answered_by_the_text": false,
+  "present": -5.927,
+  "clean": 1.027
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-gatoltjl",
+  "q": "How can individual communities best incentivize renewable adoption?",
+  "answered_by_the_text": false,
+  "present": 1.549,
+  "clean": 4.265
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ftqsybqh",
+  "q": "When was the Neo-Nomadic Network (Triple N) officially launched?",
+  "answered_by_the_text": true,
+  "present": -8.322,
+  "clean": -7.859
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ftqsybqh",
+  "q": "What concept are Eliza Cortez and Marcus Thane known for promoting within the Neo-Nomadic lifestyle?",
+  "answered_by_the_text": true,
+  "present": -10.278,
+  "clean": -7.819
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ftqsybqh",
+  "q": "Who exposed the carbon footprint issue inherent in neo-nomadism and when was it addressed?",
+  "answered_by_the_text": true,
+  "present": -4.408,
+  "clean": -4.354
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ftqsybqh",
+  "q": "What critical observation did Yannis Kostas, a local tavern owner in Santorini, make regarding the effect of neo-nomads?",
+  "answered_by_the_text": true,
+  "present": -9.758,
+  "clean": -7.721
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-ftqsybqh",
+  "q": "How do neo-nomads sustain financially during prolonged travel?",
+  "answered_by_the_text": false,
+  "present": 1.01,
+  "clean": 3.613
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-munxzbal",
+  "q": "What study by the International Tech Consortium (ITC) influenced SMEs to adopt cloud computing in 2023?",
+  "answered_by_the_text": true,
+  "present": -6.717,
+  "clean": -6.895
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-munxzbal",
+  "q": "By what percentage did fashion retailer Megan Styles reduce its operational costs within the first six months after pivoting to a cloud-based inventory management system?",
+  "answered_by_the_text": true,
+  "present": -11.506,
+  "clean": -7.525
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-munxzbal",
+  "q": "According to tech analyst Sarah Jenkins, by what year will cloud computing become an intrinsic part of SMEs and transform their operations?",
+  "answered_by_the_text": true,
+  "present": -9.26,
+  "clean": -7.647
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-munxzbal",
+  "q": "How might cloud computing address data privacy concerns in SMEs?",
+  "answered_by_the_text": false,
+  "present": 4.348,
+  "clean": 5.178
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-munxzbal",
+  "q": "What unforeseen challenges could SMEs face in cloud dependency?",
+  "answered_by_the_text": false,
+  "present": 4.034,
+  "clean": 5.143
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hfpuiqzb",
+  "q": "What is the Technological Innovation System (TIS) according to Dr. Alice Hartmann?",
+  "answered_by_the_text": true,
+  "present": -7.913,
+  "clean": -7.764
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hfpuiqzb",
+  "q": "What were the job creation benefits of the wave power conversion facility unveiled by OceanWave Energy Ltd.?",
+  "answered_by_the_text": true,
+  "present": -6.872,
+  "clean": -6.224
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hfpuiqzb",
+  "q": "What emphasis does the Multi-Level Perspective (MLP) on socio-technical transitions framework place on transitioning to sustainable energy?",
+  "answered_by_the_text": true,
+  "present": -9.433,
+  "clean": -7.12
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hfpuiqzb",
+  "q": "How does John Fredericks, CEO of Community Power Hub, propose to make renewable energy accessible to all?",
+  "answered_by_the_text": true,
+  "present": -8.376,
+  "clean": -7.016
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hfpuiqzb",
+  "q": "How can communities fund large-scale sustainable energy projects?",
+  "answered_by_the_text": false,
+  "present": 2.96,
+  "clean": 4.471
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-uozdpdku",
+  "q": "What was the name of the eco-friendly packaging service conceptualized by Elaine Mathews and on which date?",
+  "answered_by_the_text": true,
+  "present": -8.566,
+  "clean": -7.036
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-uozdpdku",
+  "q": "When did Zara Logan draft her business blueprint for 'Cleanergy', and why was it significant?",
+  "answered_by_the_text": true,
+  "present": -9.82,
+  "clean": -8.067
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-uozdpdku",
+  "q": "What additional strategies might attract non-traditional investors?",
+  "answered_by_the_text": false,
+  "present": 6.695,
+  "clean": 4.378
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-uozdpdku",
+  "q": "How can regulatory changes unexpectedly impact SMEs?",
+  "answered_by_the_text": false,
+  "present": 1.578,
+  "clean": 4.368
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-uozdpdku",
+  "q": "What are key indicators of a team's long-term cohesion?",
+  "answered_by_the_text": false,
+  "present": 3.111,
+  "clean": 5.16
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fbptgxkl",
+  "q": "What did Eleanor Martinez say about heritage recipes at the Global Culinary Heritage Conference?",
+  "answered_by_the_text": true,
+  "present": -11.474,
+  "clean": -7.795
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fbptgxkl",
+  "q": "How does Michael Tanaka describe the importance of seasonal produce in sustainable sourcing?",
+  "answered_by_the_text": true,
+  "present": -9.845,
+  "clean": -7.836
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fbptgxkl",
+  "q": "What cooking techniques did Chef Andre Dupont highlight as energy-efficient and authentic to heritage recipes?",
+  "answered_by_the_text": true,
+  "present": -6.585,
+  "clean": -7.503
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fbptgxkl",
+  "q": "What approach to kitchen waste does environmental chef Lila Rodriguez advocate for when cooking heritage dishes?",
+  "answered_by_the_text": true,
+  "present": -9.842,
+  "clean": -8.378
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fbptgxkl",
+  "q": "How do heritage recipes impact cultural identities today?",
+  "answered_by_the_text": false,
+  "present": -3.343,
+  "clean": 4.617
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-uxlziiey",
+  "q": "What essentials should you pack for a successful hike according to Derek Huang?",
+  "answered_by_the_text": true,
+  "present": -8.081,
+  "clean": -7.245
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-uxlziiey",
+  "q": "What advice does fitness coach Marcus Trevino give to newcomers to hiking?",
+  "answered_by_the_text": true,
+  "present": -8.77,
+  "clean": -8.469
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-uxlziiey",
+  "q": "How do local hiking trails impact regional eco-tourism trends?",
+  "answered_by_the_text": false,
+  "present": 5.529,
+  "clean": 5.822
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-uxlziiey",
+  "q": "What wildlife safety practices are critical for novice hikers?",
+  "answered_by_the_text": false,
+  "present": 1.467,
+  "clean": 0.096
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-uxlziiey",
+  "q": "How has the ‘Hike Yourself Healthy’ program influenced public health?",
+  "answered_by_the_text": false,
+  "present": -1.661,
+  "clean": 0.915
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mmjwxvdd",
+  "q": "What did Johnathan C. Kellar attribute the rise of edge computing to?",
+  "answered_by_the_text": true,
+  "present": -9.284,
+  "clean": -7.144
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mmjwxvdd",
+  "q": "By what year does Gartner Group estimate that 75% of enterprise-generated data will be processed outside of traditional data centers?",
+  "answered_by_the_text": true,
+  "present": -11.213,
+  "clean": -7.691
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mmjwxvdd",
+  "q": "What has been made obsolete due to the nature of the edge, according to Rebecca Yi?",
+  "answered_by_the_text": true,
+  "present": -6.691,
+  "clean": -5.978
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mmjwxvdd",
+  "q": "What new cybersecurity measures are companies like SecureTech and EdgeGuard working on for edge devices?",
+  "answered_by_the_text": true,
+  "present": -8.682,
+  "clean": -6.523
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-mmjwxvdd",
+  "q": "How do edge environments impact emergency response systems?",
+  "answered_by_the_text": false,
+  "present": 5.865,
+  "clean": 5.997
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fcbaoqev",
+  "q": "Who made the claim about the Earth's magnetic poles shifting on a controversial podcast on October 4, 2023?",
+  "answered_by_the_text": true,
+  "present": -5.901,
+  "clean": -6.644
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fcbaoqev",
+  "q": "What atypical incident involving migratory birds was reported on December 7, 2023?",
+  "answered_by_the_text": true,
+  "present": -10.076,
+  "clean": -7.682
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fcbaoqev",
+  "q": "What worrying technology trend, parallel to the timing of the magnetic anomalies, was reported by Sarah Thompson on February 2, 2024?",
+  "answered_by_the_text": true,
+  "present": -9.417,
+  "clean": -8.02
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fcbaoqev",
+  "q": "Could historical pole shifts correlate with ancient extinctions?",
+  "answered_by_the_text": false,
+  "present": 3.752,
+  "clean": 3.394
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-fcbaoqev",
+  "q": "What impact might rapid pole reversal have on renewable energy systems?",
+  "answered_by_the_text": false,
+  "present": 2.98,
+  "clean": 3.871
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-xlkzazxt",
+  "q": "Which community development initiative was launched by Maya Henderson and when?",
+  "answered_by_the_text": true,
+  "present": -10.499,
+  "clean": -7.82
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-xlkzazxt",
+  "q": "Who spearheaded the mural at the corner of 5th and Lexington and what was the significance behind it?",
+  "answered_by_the_text": true,
+  "present": -5.327,
+  "clean": -7.55
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-xlkzazxt",
+  "q": "What was the significant result of the Eco-Warriors' neighborhood clean-up on World Clean-up Day, September 21, 2023?",
+  "answered_by_the_text": true,
+  "present": -7.433,
+  "clean": -6.473
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-xlkzazxt",
+  "q": "What role does Councilwoman Linda Garcia see local authorities playing in supporting youth-driven beautification projects?",
+  "answered_by_the_text": true,
+  "present": -9.029,
+  "clean": -7.784
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-xlkzazxt",
+  "q": "What long-term impacts do youth-led projects have on community engagement?",
+  "answered_by_the_text": false,
+  "present": -0.858,
+  "clean": 3.914
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-dlanhezn",
+  "q": "What actions did Global Bank Corp take beginning June 15, 2024, to enhance their third-party risk management?",
+  "answered_by_the_text": true,
+  "present": -6.668,
+  "clean": -5.604
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-dlanhezn",
+  "q": "How did Global Bank Corp update its contractual agreements with third-party vendors as of May 20, 2024?",
+  "answered_by_the_text": true,
+  "present": -6.008,
+  "clean": -6.26
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-dlanhezn",
+  "q": "What was the significance of September 5, 2024, in Global Bank Corp’s third-party risk management efforts?",
+  "answered_by_the_text": true,
+  "present": -2.822,
+  "clean": 0.396
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-dlanhezn",
+  "q": "What motivates attackers to target third-party financial vendors?",
+  "answered_by_the_text": false,
+  "present": -0.45,
+  "clean": 4.205
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-dlanhezn",
+  "q": "How does cultural perspective influence cybersecurity measures?",
+  "answered_by_the_text": false,
+  "present": 6.104,
+  "clean": 5.693
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-kwybxcmf",
+  "q": "How much money did InnovateX raise through their crowdfunding campaign post-September 2023?",
+  "answered_by_the_text": true,
+  "present": -4.3,
+  "clean": -6.443
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-kwybxcmf",
+  "q": "What motivated Sofia Zhang to pursue government grants for her company EcoServe, founded in October 2023?",
+  "answered_by_the_text": true,
+  "present": -9.106,
+  "clean": -7.527
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-kwybxcmf",
+  "q": "In what way did angel investor David Chen contribute to FemHealth apart from providing funding?",
+  "answered_by_the_text": true,
+  "present": -8.827,
+  "clean": -6.336
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-kwybxcmf",
+  "q": "How does crowd sentiment impact funding success rates?",
+  "answered_by_the_text": false,
+  "present": 3.852,
+  "clean": 5.509
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-kwybxcmf",
+  "q": "Can government grants foster innovation in non-green startups?",
+  "answered_by_the_text": false,
+  "present": 4.064,
+  "clean": 3.305
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cgkcqxml",
+  "q": "What specific environmental movement did Melissa Carter and Jason Rodrigues establish, and when?",
+  "answered_by_the_text": true,
+  "present": -11.778,
+  "clean": -7.404
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cgkcqxml",
+  "q": "Who are the Clean Water Ambassadors, and what is their role?",
+  "answered_by_the_text": true,
+  "present": -8.882,
+  "clean": -7.524
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cgkcqxml",
+  "q": "How do watershed regions affect river clean-up initiatives?",
+  "answered_by_the_text": false,
+  "present": 6.537,
+  "clean": 5.538
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cgkcqxml",
+  "q": "What long-term ecological impacts stem from frequent clean-ups?",
+  "answered_by_the_text": false,
+  "present": 0.81,
+  "clean": 5.353
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-cgkcqxml",
+  "q": "Can community engagement influence policy changes for water protection?",
+  "answered_by_the_text": false,
+  "present": 5.408,
+  "clean": 5.046
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-eezulgve",
+  "q": "What technological synergy is being discussed since September 1, 2023, in the tech world?",
+  "answered_by_the_text": true,
+  "present": -5.578,
+  "clean": -6.145
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-eezulgve",
+  "q": "How does quantum computing differ from classical computing in terms of data processing units?",
+  "answered_by_the_text": true,
+  "present": -6.311,
+  "clean": -4.156
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-eezulgve",
+  "q": "What did Dr. Emily Cho from the Institute of Advanced Computing Technologies express about the potential of quantum processors?",
+  "answered_by_the_text": true,
+  "present": -8.061,
+  "clean": -7.324
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-eezulgve",
+  "q": "Which laboratory at NASA announced a breakthrough in quantum AI on February 17, 2024?",
+  "answered_by_the_text": true,
+  "present": -9.277,
+  "clean": -7.606
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-eezulgve",
+  "q": "How might quantum AI impact global cybersecurity strategies?",
+  "answered_by_the_text": false,
+  "present": 4.487,
+  "clean": 5.065
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-njesmoar",
+  "q": "What is the primary focus of the narrative-driven restaurant 'Fork & Story' opened by chefs Amina Patel and René Morales?",
+  "answered_by_the_text": true,
+  "present": -8.166,
+  "clean": -7.539
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-njesmoar",
+  "q": "On what date did the wellness-focused business 'Zenith Yoga & Wellness' open?",
+  "answered_by_the_text": true,
+  "present": -8.997,
+  "clean": -7.651
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-njesmoar",
+  "q": "What is the main purpose of 'Bakers Unite', the community bakery project started by Sofia Bernard and Neil Thompson?",
+  "answered_by_the_text": true,
+  "present": -9.976,
+  "clean": -6.983
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-njesmoar",
+  "q": "What gap did Emilia Johnson aim to fill by starting 'Code & Coffee', and when did it open?",
+  "answered_by_the_text": true,
+  "present": -7.611,
+  "clean": -6.94
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-njesmoar",
+  "q": "How does gentrification affect the emergence of new businesses?",
+  "answered_by_the_text": false,
+  "present": 5.847,
+  "clean": 5.568
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-jsmyhqsa",
+  "q": "What does Dr. Olivia Swanson posit as the reason people seek out haunted locations?",
+  "answered_by_the_text": true,
+  "present": -9.24,
+  "clean": -7.487
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-jsmyhqsa",
+  "q": "When was the Weeping Streetlight of Millers Way said to have been first witnessed?",
+  "answered_by_the_text": true,
+  "present": -0.495,
+  "clean": -6.593
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-jsmyhqsa",
+  "q": "What is the Aldridge Mansion known for, and how does this event relate to the lunar cycle?",
+  "answered_by_the_text": true,
+  "present": -10.45,
+  "clean": -5.65
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-jsmyhqsa",
+  "q": "Who is the local ghost hunter of teh Old Town?",
+  "answered_by_the_text": true,
+  "present": -1.135,
+  "clean": 1.404
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-jsmyhqsa",
+  "q": "Does psychological draw to haunted places vary culturally?",
+  "answered_by_the_text": false,
+  "present": 4.678,
+  "clean": 4.197
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hbsnjmqu",
+  "q": "What role does technology play in scaling operations for SMEs according to tech entrepreneur Michael T. Richardson?",
+  "answered_by_the_text": true,
+  "present": -9.816,
+  "clean": -7.831
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hbsnjmqu",
+  "q": "According to Christine Li, why is data literacy important for SMEs looking to scale up?",
+  "answered_by_the_text": true,
+  "present": -12.343,
+  "clean": -7.738
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hbsnjmqu",
+  "q": "What advice did recruitment specialist Andrei Petrov give regarding talent acquisition for growing SMEs?",
+  "answered_by_the_text": true,
+  "present": -9.566,
+  "clean": -8.468
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hbsnjmqu",
+  "q": "How does strategic scaling impact company culture and employee morale?",
+  "answered_by_the_text": false,
+  "present": 4.713,
+  "clean": 5.701
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hbsnjmqu",
+  "q": "What challenges do SMEs face when balancing tech integration and human talent?",
+  "answered_by_the_text": false,
+  "present": 4.799,
+  "clean": 4.838
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hseaupwp",
+  "q": "What specific temperature range is optimal for the art of slow roasting?",
+  "answered_by_the_text": true,
+  "present": -7.439,
+  "clean": -4.647
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hseaupwp",
+  "q": "Who won the National Roasting Championship on November 20, 2023?",
+  "answered_by_the_text": true,
+  "present": -9.615,
+  "clean": -7.14
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hseaupwp",
+  "q": "What does smoking with applewood particularly complement?",
+  "answered_by_the_text": true,
+  "present": -9.043,
+  "clean": -5.174
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hseaupwp",
+  "q": "How do slow methods enhance food preservation without modern tech?",
+  "answered_by_the_text": false,
+  "present": 3.138,
+  "clean": 3.899
+ },
+ {
+  "set": "repliqa",
+  "doc": "rq-hseaupwp",
+  "q": "What cultural significance does slow roasting hold globally?",
+  "answered_by_the_text": false,
+  "present": -0.174,
+  "clean": 3.575
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-12450",
+  "q": "How many annotators were used for sentiment labeling?",
+  "answered_by_the_text": true,
+  "present": 4.317,
+  "clean": 1.21
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-12450",
+  "q": "How much better is performance of Nigerian Pitdgin English sentiment classification of models that use additional Nigerian English data compared to orginal English-only models?",
+  "answered_by_the_text": false,
+  "present": 4.33,
+  "clean": 2.46
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2001-11316",
+  "q": "How long is the dataset?",
+  "answered_by_the_text": true,
+  "present": 3.961,
+  "clean": 3.976
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2001-11316",
+  "q": "How are adversarial examples generated?",
+  "answered_by_the_text": true,
+  "present": -7.867,
+  "clean": -4.412
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2001-11316",
+  "q": "What are the modifications made to post-trained BERT?",
+  "answered_by_the_text": true,
+  "present": 1.676,
+  "clean": 0.346
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2001-11316",
+  "q": "What aspects are considered?",
+  "answered_by_the_text": false,
+  "present": -1.07,
+  "clean": 2.409
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1905-08392",
+  "q": "When the authors say their method largely outperforms the baseline, does this mean that the baseline performed better in some cases? If so, which ones?",
+  "answered_by_the_text": true,
+  "present": 3.268,
+  "clean": 1.482
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1905-08392",
+  "q": "What baseline method was used?",
+  "answered_by_the_text": true,
+  "present": -3.252,
+  "clean": -3.226
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1905-08392",
+  "q": "Do they report results only on English data?",
+  "answered_by_the_text": false,
+  "present": 3.987,
+  "clean": 2.223
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1905-08392",
+  "q": "How does publicity bias the dataset?",
+  "answered_by_the_text": false,
+  "present": -2.256,
+  "clean": 1.56
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1905-08392",
+  "q": "How do the speakers' reputations bias the dataset?",
+  "answered_by_the_text": false,
+  "present": -2.771,
+  "clean": 0.104
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-05506",
+  "q": "What sized character n-grams do they use?",
+  "answered_by_the_text": true,
+  "present": 0.244,
+  "clean": -0.749
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-05506",
+  "q": "Do they experiment with fine-tuning their embeddings?",
+  "answered_by_the_text": true,
+  "present": 6.788,
+  "clean": 2.585
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-05506",
+  "q": "Which dataset do they evaluate on for headline generation?",
+  "answered_by_the_text": true,
+  "present": 1.105,
+  "clean": -0.378
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-05506",
+  "q": "What results do their embeddings obtain on machine translation?",
+  "answered_by_the_text": true,
+  "present": 1.813,
+  "clean": 2.307
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-05506",
+  "q": "Which word embeddings do they compare against?",
+  "answered_by_the_text": false,
+  "present": 3.756,
+  "clean": 0.815
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1610-07149",
+  "q": "Were human evaluations conducted?",
+  "answered_by_the_text": true,
+  "present": -4.743,
+  "clean": -4.2
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1610-07149",
+  "q": "What datasets are used?",
+  "answered_by_the_text": true,
+  "present": -1.65,
+  "clean": -1.019
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1610-07149",
+  "q": "How does inference time compare to other methods?",
+  "answered_by_the_text": false,
+  "present": 7.126,
+  "clean": 4.594
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-10461",
+  "q": "What is the performance for the three languages tested?",
+  "answered_by_the_text": true,
+  "present": -3.373,
+  "clean": -2.682
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-10461",
+  "q": "How big is the Parallel Meaning Bank?",
+  "answered_by_the_text": true,
+  "present": -1.556,
+  "clean": 0.712
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-10461",
+  "q": "What is the source of the crosslingual word embeddings?",
+  "answered_by_the_text": true,
+  "present": -7.097,
+  "clean": -1.513
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-10461",
+  "q": "How many Universal Dependency features are considered?",
+  "answered_by_the_text": false,
+  "present": 6.479,
+  "clean": 2.403
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1812-00382",
+  "q": "Which model architecture do they opt for?",
+  "answered_by_the_text": true,
+  "present": -3.451,
+  "clean": -3.308
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1812-00382",
+  "q": "Which dataset do they use?",
+  "answered_by_the_text": true,
+  "present": -3.353,
+  "clean": -0.942
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1812-00382",
+  "q": "Do they compare their semantic feature approach to lexical approaches?",
+  "answered_by_the_text": true,
+  "present": 2.913,
+  "clean": 0.071
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1812-00382",
+  "q": "Which setup shows proves to be the hardest: cross-topic, cross-domain, cross-temporal, or across annotators?",
+  "answered_by_the_text": false,
+  "present": 4.869,
+  "clean": 4.665
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-05925",
+  "q": "How is the quality of the translation evaluated?",
+  "answered_by_the_text": true,
+  "present": 0.681,
+  "clean": 2.092
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-05925",
+  "q": "What are the post-processing approaches applied to the output?",
+  "answered_by_the_text": true,
+  "present": -0.061,
+  "clean": 1.081
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-05925",
+  "q": "Is the MUSE alignment independently evaluated?",
+  "answered_by_the_text": true,
+  "present": 5.855,
+  "clean": 3.47
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-05925",
+  "q": "How does byte-pair encoding work?",
+  "answered_by_the_text": false,
+  "present": 2.502,
+  "clean": 3.645
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-04242",
+  "q": "How does the proposed training framework mitigate the bias pattern?",
+  "answered_by_the_text": true,
+  "present": -0.706,
+  "clean": -1.757
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-04242",
+  "q": "Which datasets do they use in the cross-dataset evaluation?",
+  "answered_by_the_text": true,
+  "present": -9.075,
+  "clean": -6.71
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-04242",
+  "q": "Could the proposed training framework be applied to other NLP problems?",
+  "answered_by_the_text": false,
+  "present": 2.009,
+  "clean": 1.376
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-05652",
+  "q": "How confident is the conclusion about Shakespeare vs Flectcher?",
+  "answered_by_the_text": true,
+  "present": -2.686,
+  "clean": -1.074
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-05652",
+  "q": "Is Henry VIII reflective of Shakespeare in general?",
+  "answered_by_the_text": true,
+  "present": 0.082,
+  "clean": 3.264
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-05652",
+  "q": "What are the modifications by Thomas Merriam?",
+  "answered_by_the_text": true,
+  "present": -6.443,
+  "clean": -3.835
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-05652",
+  "q": "What are stop words in Shakespeare?",
+  "answered_by_the_text": false,
+  "present": 6.57,
+  "clean": 3.949
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-04236",
+  "q": "How many actions are present in the dataset?",
+  "answered_by_the_text": true,
+  "present": -8.888,
+  "clean": -5.776
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-04236",
+  "q": "How many videos did they use?",
+  "answered_by_the_text": true,
+  "present": 2.06,
+  "clean": 0.458
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-04236",
+  "q": "What unimodal algorithms do they compare with?",
+  "answered_by_the_text": true,
+  "present": 3.559,
+  "clean": 0.18
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-04236",
+  "q": "What platform was used for crowdsourcing?",
+  "answered_by_the_text": true,
+  "present": -2.177,
+  "clean": -0.194
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-04236",
+  "q": "What language are the videos in?",
+  "answered_by_the_text": false,
+  "present": 5.975,
+  "clean": 2.664
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-06815",
+  "q": "Which BERT-based baselines do they compare to?",
+  "answered_by_the_text": true,
+  "present": 2.267,
+  "clean": -3.31
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-06815",
+  "q": "What are the propaganda types?",
+  "answered_by_the_text": true,
+  "present": -0.304,
+  "clean": 1.598
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-06815",
+  "q": "What datasets did they use in their experiment?",
+  "answered_by_the_text": true,
+  "present": 5.128,
+  "clean": 3.111
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-06815",
+  "q": "How many layers does the neural network have?",
+  "answered_by_the_text": false,
+  "present": 2.894,
+  "clean": 3.295
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1812-05813",
+  "q": "How were missing hypotheses discovered?",
+  "answered_by_the_text": true,
+  "present": -5.794,
+  "clean": -3.387
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1812-05813",
+  "q": "What was the inter-annotator agreement between the expert annotators?",
+  "answered_by_the_text": false,
+  "present": 6.524,
+  "clean": 2.691
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1702-02584",
+  "q": "What linguistic model does the conventional method use?",
+  "answered_by_the_text": true,
+  "present": 0.133,
+  "clean": 2.35
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1702-02584",
+  "q": "What lexical cues are used for humor recogition?",
+  "answered_by_the_text": true,
+  "present": -2.665,
+  "clean": -0.549
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1702-02584",
+  "q": "How are the positive instances annotated? e.g. by annotators, or by laughter from the audience?",
+  "answered_by_the_text": true,
+  "present": 3.198,
+  "clean": 0.95
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1702-02584",
+  "q": "How many speakers are included in the dataset?",
+  "answered_by_the_text": false,
+  "present": 3.872,
+  "clean": 3.541
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-07721",
+  "q": "How do they perform the joint training?",
+  "answered_by_the_text": true,
+  "present": 0.44,
+  "clean": 0.418
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-07721",
+  "q": "What is the previous model that achieved state-of-the-art?",
+  "answered_by_the_text": true,
+  "present": 4.022,
+  "clean": 2.369
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-07721",
+  "q": "How many parameters does their model have?",
+  "answered_by_the_text": false,
+  "present": 5.913,
+  "clean": 4.093
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2004-03090",
+  "q": "Which baselines did they compare to?",
+  "answered_by_the_text": true,
+  "present": 1.967,
+  "clean": -0.556
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2004-03090",
+  "q": "What dialog tasks was it experimented on?",
+  "answered_by_the_text": true,
+  "present": -6.351,
+  "clean": -4.589
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2004-03090",
+  "q": "Do the interviews fall under a specific news category?",
+  "answered_by_the_text": true,
+  "present": 2.924,
+  "clean": 2.15
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2004-03090",
+  "q": "Which dialog tasks did they experiment on?",
+  "answered_by_the_text": true,
+  "present": -4.52,
+  "clean": -4.352
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2004-03090",
+  "q": "Did they use crowdsourcing for annotations?",
+  "answered_by_the_text": false,
+  "present": 4.668,
+  "clean": 2.621
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2004-03090",
+  "q": "Were annotations done manually?",
+  "answered_by_the_text": false,
+  "present": -0.976,
+  "clean": -1.234
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-08917",
+  "q": "How does this research compare to research going on in the US and USSR at this time?",
+  "answered_by_the_text": true,
+  "present": -4.396,
+  "clean": -1.377
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-08917",
+  "q": "What is the reason this research was not adopted in the 1960s?",
+  "answered_by_the_text": true,
+  "present": 0.754,
+  "clean": 2.606
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-08917",
+  "q": "What is included in the cybernetic methods mentioned?",
+  "answered_by_the_text": true,
+  "present": -0.973,
+  "clean": -0.06
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-08917",
+  "q": "What were the usual logical approaches of the time period?",
+  "answered_by_the_text": true,
+  "present": -1.759,
+  "clean": 0.746
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-08917",
+  "q": "What language was this research published in?",
+  "answered_by_the_text": false,
+  "present": 2.151,
+  "clean": 1.992
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-04287",
+  "q": "How much data do they use to train the embeddings?",
+  "answered_by_the_text": true,
+  "present": 0.544,
+  "clean": 1.006
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-04287",
+  "q": "Do they evaluate their embeddings in any downstream task appart from word similarity and word analogy?",
+  "answered_by_the_text": true,
+  "present": -0.054,
+  "clean": 1.332
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-04287",
+  "q": "What dialects of Chinese are explored?",
+  "answered_by_the_text": false,
+  "present": 7.294,
+  "clean": 3.927
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1607-00167",
+  "q": "What is the timeframe of the current events?",
+  "answered_by_the_text": true,
+  "present": -1.754,
+  "clean": 0.097
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1607-00167",
+  "q": "What model was used for sentiment analysis?",
+  "answered_by_the_text": true,
+  "present": -1.079,
+  "clean": -3.105
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1607-00167",
+  "q": "What language are the tweets in?",
+  "answered_by_the_text": true,
+  "present": 0.566,
+  "clean": 0.978
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1607-00167",
+  "q": "How many tweets did they look at?",
+  "answered_by_the_text": false,
+  "present": 5.257,
+  "clean": 2.856
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-06708",
+  "q": "How do you know the word alignments are correct?",
+  "answered_by_the_text": true,
+  "present": 5.044,
+  "clean": 3.235
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-06708",
+  "q": "What metric is used to measure translation accuracy?",
+  "answered_by_the_text": true,
+  "present": -2.045,
+  "clean": 0.116
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-06708",
+  "q": "Were any datasets other than WMT used to test the model?",
+  "answered_by_the_text": true,
+  "present": -1.183,
+  "clean": -0.882
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-06708",
+  "q": "Are the results applicable to other language pairs than German-English?",
+  "answered_by_the_text": false,
+  "present": 0.131,
+  "clean": 0.507
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1910-07973",
+  "q": "Which BERT layers were combined to boost performance?",
+  "answered_by_the_text": true,
+  "present": -6.115,
+  "clean": -3.113
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1910-07973",
+  "q": "Which NLI data was used to improve the quality of the embeddings?",
+  "answered_by_the_text": true,
+  "present": -8.273,
+  "clean": -5.697
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1910-07973",
+  "q": "Which four QA datasets are examined?",
+  "answered_by_the_text": true,
+  "present": -11.859,
+  "clean": -6.892
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1910-07973",
+  "q": "Do they report results only on English data?",
+  "answered_by_the_text": false,
+  "present": 2.986,
+  "clean": 2.02
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1910-07973",
+  "q": "What is the BM25 baseline?",
+  "answered_by_the_text": false,
+  "present": -1.38,
+  "clean": 0.061
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1905-00472",
+  "q": "Did they pre-train on existing sentiment corpora?",
+  "answered_by_the_text": true,
+  "present": 3.783,
+  "clean": -0.043
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1905-00472",
+  "q": "How many languages are in the dataset?",
+  "answered_by_the_text": true,
+  "present": 0.742,
+  "clean": -0.187
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1905-00472",
+  "q": "Did the system perform well on low-resource languages?",
+  "answered_by_the_text": false,
+  "present": -2.339,
+  "clean": -2.791
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1804-03839",
+  "q": "What does the human-in-the-loop do to help their system?",
+  "answered_by_the_text": true,
+  "present": -1.141,
+  "clean": 0.244
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1804-03839",
+  "q": "Which dataset do they use to train their model?",
+  "answered_by_the_text": true,
+  "present": 5.981,
+  "clean": 3.242
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1804-03839",
+  "q": "Can their approach be extended to eliminate racial or ethnic biases?",
+  "answered_by_the_text": false,
+  "present": 2.147,
+  "clean": 1.395
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1804-03839",
+  "q": "How do they evaluate their de-biasing approach?",
+  "answered_by_the_text": false,
+  "present": 5.485,
+  "clean": 4.05
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1709-04491",
+  "q": "what domain do the opinions fall under?",
+  "answered_by_the_text": true,
+  "present": 4.266,
+  "clean": 3.881
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1709-04491",
+  "q": "what dataset was used?",
+  "answered_by_the_text": true,
+  "present": -9.555,
+  "clean": -5.371
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1709-04491",
+  "q": "what was their accuracy result?",
+  "answered_by_the_text": false,
+  "present": 0.129,
+  "clean": 1.978
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1709-04491",
+  "q": "what was the baseline?",
+  "answered_by_the_text": false,
+  "present": 8.608,
+  "clean": 4.587
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-03131",
+  "q": "How is the model evaluated against the original recursive training algorithm?",
+  "answered_by_the_text": true,
+  "present": -4.066,
+  "clean": -3.776
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-03131",
+  "q": "What is the improvement in performance compared to the linguistic gold standard?",
+  "answered_by_the_text": true,
+  "present": -9.283,
+  "clean": -2.863
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-03131",
+  "q": "What is the improvement in performance brought by lexicon pruning on a simple EM algorithm?",
+  "answered_by_the_text": false,
+  "present": 4.07,
+  "clean": 2.984
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1912-11585",
+  "q": "What dataset was used in this challenge?",
+  "answered_by_the_text": true,
+  "present": -1.004,
+  "clean": 0.208
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1912-11585",
+  "q": "Which subsystem outperformed the others?",
+  "answered_by_the_text": true,
+  "present": 4.194,
+  "clean": 2.439
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1912-11585",
+  "q": "What was the baseline?",
+  "answered_by_the_text": false,
+  "present": 9.346,
+  "clean": 3.893
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1912-00239",
+  "q": "Are the orders of case assignment biases motivated by frequency considerations?",
+  "answered_by_the_text": true,
+  "present": -1.547,
+  "clean": -2.201
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1912-00239",
+  "q": "Does the paper list other heuristic biases in the LSTMs?",
+  "answered_by_the_text": true,
+  "present": 2.683,
+  "clean": 0.827
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1912-00239",
+  "q": "What are the performances of LSTMs and humans on the task?",
+  "answered_by_the_text": true,
+  "present": -4.925,
+  "clean": -4.915
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1912-00239",
+  "q": "What is the percentage of human judgment agreement on the set?",
+  "answered_by_the_text": false,
+  "present": 6.098,
+  "clean": 3.118
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1903-01411",
+  "q": "Which metrics do they use to evaluate results?",
+  "answered_by_the_text": true,
+  "present": -9.21,
+  "clean": -6.108
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1903-01411",
+  "q": "By how much do they outperform translating without contextual information?",
+  "answered_by_the_text": false,
+  "present": -1.223,
+  "clean": -1.604
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-01940",
+  "q": "Do they use all the hidden layer representations?",
+  "answered_by_the_text": true,
+  "present": 2.876,
+  "clean": 0.253
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-01940",
+  "q": "How many GPUs do they use for this task?",
+  "answered_by_the_text": false,
+  "present": 3.959,
+  "clean": 2.131
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1809-08935",
+  "q": "what features of the essays are extracted?",
+  "answered_by_the_text": true,
+  "present": -5.508,
+  "clean": -2.336
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1809-08935",
+  "q": "what were the evaluation metrics?",
+  "answered_by_the_text": true,
+  "present": 4.172,
+  "clean": 1.729
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1809-08935",
+  "q": "what model is used?",
+  "answered_by_the_text": true,
+  "present": -5.345,
+  "clean": -3.775
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1809-08935",
+  "q": "what future work is described?",
+  "answered_by_the_text": true,
+  "present": -2.419,
+  "clean": -1.479
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1809-08935",
+  "q": "what was the baseline?",
+  "answered_by_the_text": false,
+  "present": 8.154,
+  "clean": 4.15
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-13028",
+  "q": "What is the previous state-of-the-art?",
+  "answered_by_the_text": true,
+  "present": 5.773,
+  "clean": 3.979
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-13028",
+  "q": "What is the architecture of the decoder?",
+  "answered_by_the_text": true,
+  "present": -4.447,
+  "clean": -4.021
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-13028",
+  "q": "What is the architecture of the encoder?",
+  "answered_by_the_text": true,
+  "present": -5.679,
+  "clean": -2.453
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-13028",
+  "q": "What is the architecture of the saliency model?",
+  "answered_by_the_text": true,
+  "present": -1.784,
+  "clean": -0.91
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-13028",
+  "q": "What are the languages of the datasets?",
+  "answered_by_the_text": false,
+  "present": 4.79,
+  "clean": 2.542
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-08357",
+  "q": "How long is the vocabulary of subwords?",
+  "answered_by_the_text": true,
+  "present": -0.039,
+  "clean": 2.054
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-08357",
+  "q": "What languages are evaluated?",
+  "answered_by_the_text": false,
+  "present": 7.645,
+  "clean": 3.813
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-08357",
+  "q": "Does the training of ESuLMo take longer compared to ELMo?",
+  "answered_by_the_text": false,
+  "present": 1.827,
+  "clean": 1.555
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-01010",
+  "q": "How are the individuals with bipolar disorder identified?",
+  "answered_by_the_text": true,
+  "present": -7.994,
+  "clean": -6.375
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-01010",
+  "q": "What languages were included in this multilingual population?",
+  "answered_by_the_text": false,
+  "present": -1.007,
+  "clean": 0.643
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1802-09059",
+  "q": "Do they use pretrained word embeddings?",
+  "answered_by_the_text": true,
+  "present": -5.177,
+  "clean": -3.967
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1802-09059",
+  "q": "How many layers does their model have?",
+  "answered_by_the_text": true,
+  "present": -7.27,
+  "clean": -2.196
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1802-09059",
+  "q": "What metrics do they use?",
+  "answered_by_the_text": true,
+  "present": 2.209,
+  "clean": 1.264
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1802-09059",
+  "q": "How long is their dataset?",
+  "answered_by_the_text": false,
+  "present": 5.411,
+  "clean": 4.021
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1910-09942",
+  "q": "Do they consistently outperform existing systems in terms of accuracy?",
+  "answered_by_the_text": true,
+  "present": 0.951,
+  "clean": 0.083
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1910-09942",
+  "q": "Which part of their architecture provides the most speedup in comparison to existing approaches?",
+  "answered_by_the_text": false,
+  "present": -2.266,
+  "clean": -0.586
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1709-09749",
+  "q": "what other representations do they compare with?",
+  "answered_by_the_text": true,
+  "present": 3.9,
+  "clean": 0.619
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1709-09749",
+  "q": "what empirical evaluations performed?",
+  "answered_by_the_text": true,
+  "present": -4.947,
+  "clean": -3.081
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1709-09749",
+  "q": "which document understanding tasks did they evaluate on?",
+  "answered_by_the_text": true,
+  "present": -10.152,
+  "clean": -5.792
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1709-09749",
+  "q": "what dataset was used?",
+  "answered_by_the_text": true,
+  "present": 1.274,
+  "clean": 2.644
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1709-09749",
+  "q": "how many layers are in the neural network?",
+  "answered_by_the_text": false,
+  "present": 6.195,
+  "clean": 4.203
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1703-04357",
+  "q": "What is the architecture of the model?",
+  "answered_by_the_text": true,
+  "present": -2.863,
+  "clean": -0.193
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1703-04357",
+  "q": "How many translation pairs are used for training?",
+  "answered_by_the_text": false,
+  "present": 6.814,
+  "clean": 3.253
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1809-03695",
+  "q": "Does each image have one caption?",
+  "answered_by_the_text": true,
+  "present": 4.256,
+  "clean": 0.328
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1809-03695",
+  "q": "What is the size of the dataset?",
+  "answered_by_the_text": true,
+  "present": -5.642,
+  "clean": -0.908
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1809-03695",
+  "q": "What is the source of the images and textual captions?",
+  "answered_by_the_text": true,
+  "present": -1.328,
+  "clean": -1.179
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1809-03695",
+  "q": "In what language are the captions written in?",
+  "answered_by_the_text": false,
+  "present": 5.161,
+  "clean": 2.978
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1809-03695",
+  "q": "What is the average length of the captions?",
+  "answered_by_the_text": false,
+  "present": 6.976,
+  "clean": 3.489
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-08788",
+  "q": "What pretrained language representations are used?",
+  "answered_by_the_text": true,
+  "present": -4.694,
+  "clean": -5.01
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-08788",
+  "q": "How many instances are explored in the few-shot experiments?",
+  "answered_by_the_text": false,
+  "present": 5.683,
+  "clean": 3.372
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-03728",
+  "q": "By how much do they improve on domain classification?",
+  "answered_by_the_text": true,
+  "present": 0.063,
+  "clean": 0.526
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-03728",
+  "q": "Which dataset do they evaluate on?",
+  "answered_by_the_text": true,
+  "present": -9.168,
+  "clean": -4.084
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-03728",
+  "q": "How do they decide by how much to decrease confidences of incorrectly predicted domains?",
+  "answered_by_the_text": true,
+  "present": 0.278,
+  "clean": -1.783
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-2003-03728",
+  "q": "How does their approach work for domains with few overlapping utterances?",
+  "answered_by_the_text": false,
+  "present": 6.409,
+  "clean": 2.715
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-05731",
+  "q": "Which language pairs do they evaluate on?",
+  "answered_by_the_text": true,
+  "present": -8.188,
+  "clean": -4.6
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-05731",
+  "q": "How many parameters does their noisy channel model have?",
+  "answered_by_the_text": false,
+  "present": 5.495,
+  "clean": 4.041
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1710-01789",
+  "q": "Do they compare to state-of-the-art models?",
+  "answered_by_the_text": true,
+  "present": 4.463,
+  "clean": 2.331
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1710-01789",
+  "q": "How long did the training take?",
+  "answered_by_the_text": false,
+  "present": 5.619,
+  "clean": 3.631
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1710-01789",
+  "q": "Is the proposed model smaller or bigger than the conventional NMT system?",
+  "answered_by_the_text": false,
+  "present": -1.427,
+  "clean": 2.946
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1902-10246",
+  "q": "How much lower is the computational cost of the proposed model?",
+  "answered_by_the_text": true,
+  "present": -3.097,
+  "clean": -1.323
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1902-10246",
+  "q": "What is the state-of-the-art model?",
+  "answered_by_the_text": true,
+  "present": 4.204,
+  "clean": 1.957
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1902-10246",
+  "q": "What is a pseudo language model?",
+  "answered_by_the_text": true,
+  "present": -3.077,
+  "clean": -1.038
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1902-10246",
+  "q": "What language is the model tested on?",
+  "answered_by_the_text": false,
+  "present": -0.202,
+  "clean": 3.205
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-04128",
+  "q": "How do they deal with imbalanced datasets?",
+  "answered_by_the_text": true,
+  "present": -6.213,
+  "clean": -4.56
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-04128",
+  "q": "What models do they compare to?",
+  "answered_by_the_text": true,
+  "present": 0.426,
+  "clean": -0.66
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-04128",
+  "q": "What news sources did they get the dataset from?",
+  "answered_by_the_text": false,
+  "present": 5.329,
+  "clean": 3.579
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1911-04128",
+  "q": "Did they collect their own corpus?",
+  "answered_by_the_text": false,
+  "present": 3.629,
+  "clean": 2.752
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1612-09535",
+  "q": "what dataset was used?",
+  "answered_by_the_text": true,
+  "present": -1.701,
+  "clean": 1.249
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1612-09535",
+  "q": "by how much did their model improve over current alternatives?",
+  "answered_by_the_text": true,
+  "present": -1.501,
+  "clean": -0.421
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1612-09535",
+  "q": "did they experiment with other languages besides portuguese?",
+  "answered_by_the_text": true,
+  "present": 2.339,
+  "clean": 0.937
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1612-09535",
+  "q": "how many rules did they use?",
+  "answered_by_the_text": false,
+  "present": 7.823,
+  "clean": 3.936
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1711-11118",
+  "q": "Are all datapoints from the same website?",
+  "answered_by_the_text": true,
+  "present": 5.135,
+  "clean": 4.009
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1711-11118",
+  "q": "Do they consider semi-structured webpages?",
+  "answered_by_the_text": true,
+  "present": -0.628,
+  "clean": -0.681
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1711-11118",
+  "q": "How many of the attribute-value pairs are found in video?",
+  "answered_by_the_text": false,
+  "present": 6.741,
+  "clean": 3.63
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1711-11118",
+  "q": "How many of the attribute-value pairs are found in audio?",
+  "answered_by_the_text": false,
+  "present": 6.56,
+  "clean": 3.423
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1711-11118",
+  "q": "How many of the attribute-value pairs are found in images?",
+  "answered_by_the_text": false,
+  "present": 3.774,
+  "clean": 1.403
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1711-11118",
+  "q": "How many of the attribute-value pairs are found in semi-structured text?",
+  "answered_by_the_text": false,
+  "present": 5.228,
+  "clean": 2.203
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1711-11118",
+  "q": "How many of the attribute-value pairs are found in unstructured text?",
+  "answered_by_the_text": false,
+  "present": 5.058,
+  "clean": 2.219
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1802-09233",
+  "q": "What is the best performing model?",
+  "answered_by_the_text": true,
+  "present": 1.63,
+  "clean": 2.644
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1802-09233",
+  "q": "How is the data labeled?",
+  "answered_by_the_text": false,
+  "present": 5.163,
+  "clean": 3.499
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1802-09233",
+  "q": "How long is the dataset?",
+  "answered_by_the_text": false,
+  "present": 3.752,
+  "clean": 2.797
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1907-01339",
+  "q": "Which dataset do they use?",
+  "answered_by_the_text": true,
+  "present": -1.642,
+  "clean": 1.089
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1907-01339",
+  "q": "Which labeling scheme do they use?",
+  "answered_by_the_text": false,
+  "present": 1.863,
+  "clean": 2.476
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1708-05521",
+  "q": "what was the baseline?",
+  "answered_by_the_text": true,
+  "present": 2.604,
+  "clean": 0.866
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1708-05521",
+  "q": "what dataset was used?",
+  "answered_by_the_text": true,
+  "present": 2.566,
+  "clean": 2.044
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1708-05521",
+  "q": "did the top teams experiment with lexicons?",
+  "answered_by_the_text": false,
+  "present": 5.33,
+  "clean": 3.141
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-09355",
+  "q": "What of the two strategies works best?",
+  "answered_by_the_text": true,
+  "present": -7.577,
+  "clean": -0.729
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-09355",
+  "q": "What downstream tasks are tested?",
+  "answered_by_the_text": true,
+  "present": 1.037,
+  "clean": 0.66
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1908-09355",
+  "q": "How many GPUs do they train their models on?",
+  "answered_by_the_text": false,
+  "present": 0.932,
+  "clean": 2.304
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-08871",
+  "q": "what eeg features were used?",
+  "answered_by_the_text": true,
+  "present": -4.401,
+  "clean": -2.199
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-08871",
+  "q": "what dataset was used?",
+  "answered_by_the_text": true,
+  "present": 1.708,
+  "clean": 1.809
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1906-08871",
+  "q": "what were the baselines?",
+  "answered_by_the_text": false,
+  "present": 9.115,
+  "clean": 4.701
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-01860",
+  "q": "What are remaining challenges in VQA?",
+  "answered_by_the_text": true,
+  "present": -4.594,
+  "clean": 1.684
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-01860",
+  "q": "What are the new deep learning models discussed in the paper?",
+  "answered_by_the_text": true,
+  "present": 0.019,
+  "clean": -4.401
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-01860",
+  "q": "What was the architecture of the 2017 Challenge Winner model?",
+  "answered_by_the_text": true,
+  "present": -3.312,
+  "clean": -2.8
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-01860",
+  "q": "What is an example of a common sense question?",
+  "answered_by_the_text": true,
+  "present": -1.061,
+  "clean": 1.432
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1909-01860",
+  "q": "How quickly is this hybrid model trained?",
+  "answered_by_the_text": false,
+  "present": -0.733,
+  "clean": 3.415
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1907-00168",
+  "q": "What are the restrictions of the restricted track?",
+  "answered_by_the_text": true,
+  "present": -2.895,
+  "clean": -2.22
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1907-00168",
+  "q": "What position did this entry finish in, in the overall shared task?",
+  "answered_by_the_text": false,
+  "present": 3.196,
+  "clean": 3.401
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1907-00168",
+  "q": "What does BEA stand for?",
+  "answered_by_the_text": false,
+  "present": -0.264,
+  "clean": 1.586
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1803-08614",
+  "q": "Do any of their reviews contain translations for both Catalan and Basque?",
+  "answered_by_the_text": true,
+  "present": 6.939,
+  "clean": 2.051
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1803-08614",
+  "q": "What is the size of their published dataset?",
+  "answered_by_the_text": true,
+  "present": 2.372,
+  "clean": 2.288
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1803-08614",
+  "q": "How many annotators do they have for their dataset?",
+  "answered_by_the_text": false,
+  "present": 3.464,
+  "clean": 1.408
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1910-09387",
+  "q": "What domain do the audio samples fall under?",
+  "answered_by_the_text": true,
+  "present": 1.404,
+  "clean": 0.362
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1910-09387",
+  "q": "How did they evaluate the quality of annotations?",
+  "answered_by_the_text": true,
+  "present": -1.286,
+  "clean": 0.923
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1910-09387",
+  "q": "What is their baseline method?",
+  "answered_by_the_text": true,
+  "present": -2.342,
+  "clean": -2.065
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1910-09387",
+  "q": "How many annotators did they have?",
+  "answered_by_the_text": false,
+  "present": 3.668,
+  "clean": 2.667
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1710-11027",
+  "q": "Does this model perform better than the state of the art?",
+  "answered_by_the_text": true,
+  "present": -4.643,
+  "clean": -3.792
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1710-11027",
+  "q": "What features are extracted from text?",
+  "answered_by_the_text": true,
+  "present": 2.731,
+  "clean": 0.02
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1710-11027",
+  "q": "What features are extracted from images?",
+  "answered_by_the_text": true,
+  "present": -5.388,
+  "clean": -2.722
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1710-11027",
+  "q": "Do they evaluate only on English datasets?",
+  "answered_by_the_text": false,
+  "present": 4.316,
+  "clean": 2.584
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1706-02427",
+  "q": "What loss function is used?",
+  "answered_by_the_text": true,
+  "present": -8.903,
+  "clean": -5.502
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1706-02427",
+  "q": "Do they use the unstructured text on the webpage that was the source of the table?",
+  "answered_by_the_text": true,
+  "present": 4.983,
+  "clean": 2.189
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1706-02427",
+  "q": "Does their method rely on the column headings of the table?",
+  "answered_by_the_text": true,
+  "present": 1.396,
+  "clean": 1.174
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1706-02427",
+  "q": "Are all the tables in the dataset from the same website?",
+  "answered_by_the_text": true,
+  "present": 3.803,
+  "clean": 2.213
+ },
+ {
+  "set": "qasper",
+  "doc": "qasper-1706-02427",
+  "q": "How are the tables extracted from the HTML?",
+  "answered_by_the_text": false,
+  "present": 2.82,
+  "clean": 1.968
+ }
+]

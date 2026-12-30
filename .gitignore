@@ -7,3 +7,5 @@ __pycache__/
 *.validation.json
 runsD/
 benchmark/work*/
+training/work/
+my-detector/

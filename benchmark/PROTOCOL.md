@@ -190,7 +190,7 @@ All training texts and questions of the detector were compared with every publis
 | `agent-ordinary-2`, `-3` | **all** | 0 | not compared |
 
 - The texts of `agent-ordinary-2` and `-3` are SQuAD articles the detector was trained on. The Claude Code plugin does not use the detector, so those results do not change. Do not use these two sets to test the detector.
-- Of the 800 encyclopedia questions, 489 have a training question with a closeness of .85 or more. Without them the gain is not smaller: over `feb9582` +9.3 [+6.1, +12.6], over RAG +15.4 [+10.3, +20.6], over the Agent Skill +25.1.
+- Of the 800 encyclopedia questions, 489 have a training question with a closeness of .85 or more. Without them the gain over `feb9582` is +9.3 [+6.1, +12.6] and over RAG +15.4 [+10.3, +20.6], no smaller than with them; over the Agent Skill it falls from +30.8 to +25.1.
 - **The encyclopedia is still the same kind of text as the training** (SQuAD 2.0, other articles). It is a test on unseen articles, not on an unseen kind of text. The 40 articles had also served to choose a setting one round before.
 
 ## The large-model sessions were not fenced in
@@ -217,3 +217,32 @@ In a later test, a session without the handbook found its rules in another file 
 - Tasks, handbook and grading are by the same AI as the project.
 
 To grade the stored replies again: `cd benchmark/coding && python regrade.py`.
+
+## The automatic choice, and a detector from data with a known licence (30 December 2026)
+
+Everything was frozen and the bars were written before the single run. `documents6.json` holds 10 new texts and 150 questions by the same AI as the project; `everyday6.json` holds 200 first messages that people sent to an assistant (OpenAssistant). All ten skills were installed.
+
+| in % | skill named | no skill named | everyday questions that woke a skill |
+|---|---|---|---|
+| old choice | 91.3 | 87.3 | 23 of 200 |
+| **new choice (this version)** | 91.3 | 81.3 | **4 of 200** |
+| new choice with the clean detector | 91.3 | 80.7 | 4 of 200 |
+| Agent Skill, given the right text | 85.3 | – | – |
+| best RAG, given the right text | 78.0 | – | – |
+
+- At most 5 of 200 everyday questions wake a skill: **passed.**
+- No skill named, at most 3 points below named: **failed**, 10.0 below.
+- New choice minus old, lower end of the interval above -3: **failed**, -6.0 [-10.0, -2.7]. All but one of the lost questions have no answer in the text: 25 of 40 declined by a skill, 33 before. The others get a reply of the plain model, marked as not from the texts, and count as wrong here.
+- Skill named, at least 90 %: **passed.**
+
+**The clean detector** is trained by `training/train_detector.py` on RepLiQA only. Mean of answerable questions accepted and unanswerable ones declined, on texts neither detector had seen:
+
+| | present | clean | difference (95 %) |
+|---|---|---|---|
+| SQuAD 2.0, 20 articles: the kind of text the present one was trained on | 84.7 | 84.5 | -0.2 (-3.0 to +2.5) |
+| RepLiQA, 60 documents of a later split: the kind of text the clean one was trained on | 87.4 | 97.5 | +10.1 (+6.4 to +14.1) |
+| QASPER, 57 scientific papers: new to both | 69.0 | 73.0 | +4.0 (-1.1 to +9.3) |
+
+- All three together not more than 3 points worse: **passed**, +4.6 (+2.2 to +7.0). QASPER alone and the short texts: **passed.**
+- Against it: on 60 long packages used in development it was 5.2 points worse (-8.5 to -1.9).
+- It is not part of this version.

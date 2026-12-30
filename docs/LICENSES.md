@@ -21,4 +21,10 @@ Built with Qwen.
 - **250 documents** (manuals, skills and text files of programs on the author's computer) were checked afterwards. About four in five come from projects under MIT or Apache 2.0. For the others no licence was found, or it is copyleft, or all rights are reserved.
 - None of these texts is in the repository.
 
-If you need certainty, use the packages without this detector.
+If you need certainty, train your own detector with the recipe below.
+
+## A detector without this open point
+
+[`training/`](../training) trains the detector from the untouched Qwen2.5-3B and one dataset, [RepLiQA](https://huggingface.co/datasets/ServiceNow/repliqa) (CC BY 4.0, which asks for credit). In the test it was as good as the present one or better on unseen texts, but worse on long packages in development ([numbers](../training/README.md)). Its weights are not part of this version.
+
+It does not lift the non-commercial limit: that comes from the licence of Qwen2.5-3B, and no choice of training data changes it. For commercial use the base model would have to change too, for example to Qwen2.5-1.5B (Apache 2.0). That has not been measured.
