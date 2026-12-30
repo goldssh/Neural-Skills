@@ -98,6 +98,16 @@ def test_the_hook_survives_events_and_memories_of_another_form(tmp_path):
         assert r.returncode == 0 and b"907 degrees" in r.stdout, (memory, r.stderr[-300:])
 
 
+def test_an_agent_that_does_not_run_the_block_is_told_to_search(tmp_path):
+    (tmp_path / "kiln.txt").write_text("Kiln manual\n\n" + "\n\n".join(f"Glaze {i} is fired at {900 + i} degrees in the kiln and cools for {i + 2} hours before the potter on duty opens the door of the kiln and writes the glaze into the log." for i in range(60)), encoding="utf-8")
+    export.export(str(tmp_path / "kiln.txt"), str(tmp_path / "skill"))
+    export.export(str(tmp_path / "kiln.txt"), str(tmp_path / "plug"), hook=True)
+    note = export.UNRUN["en"].format(py=export.PY)
+    assert note in (tmp_path / "skill" / "SKILL.md").read_text(encoding="utf-8") and note not in (tmp_path / "plug" / "skills" / "kiln" / "SKILL.md").read_text(encoding="utf-8")
+    r = subprocess.run([sys.executable, "lookup.py", "At how many degrees is glaze 7 fired?"], cwd=tmp_path / "skill", capture_output=True)  # the command of the note, as it is written there
+    assert r.returncode == 0 and b"907 degrees" in r.stdout
+
+
 # ---- messages for two skills
 def test_two_questions_with_one_question_mark_are_told_apart():
     words = {"boat": ["boat", "lake"], "clay": ["clay", "class"]}

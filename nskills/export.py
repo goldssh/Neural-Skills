@@ -16,7 +16,10 @@ BODY = {"en": ("Use it for every question about: {topics}.", "Answer only from t
                "Os trechos do texto que mais combinam com a pergunta:", "O texto é longo, não abra text.json inteiro. Se os trechos acima são sobre o assunto perguntado e o detalhe não está neles, a fonte não diz: responda logo. "
                "Só se forem sobre outra coisa, ou se nenhum aparecer, rode `{py} \"{folder}/lookup.py\" \"outras palavras\"` uma vez, no idioma do texto. Seções do texto:")}
 # Claude Code runs a ```! block when the skill opens and puts its output there: the passages arrive without another round. The question is data for the shell only inside
-# a quoted here-document; its end mark is random, so no question can close it. Other agents see the block as text and run lookup.py themselves.
+# a quoted here-document; its end mark is random, so no question can close it. Other agents see the block as text: UNRUN tells them that they have not
+# seen the text yet. Without it GPT in Codex read only this far and said "the source does not say it" (0 of 13 right, against 11 of 12 when it did search).
+UNRUN = {"en": "If a command stands above instead of passages, your program did not run it and you have not seen the text yet. Then run it yourself before you answer, from the folder of this file: `{py} lookup.py \"the full question\"`.",
+         "pt": "Se acima aparece um comando em vez de trechos, o seu programa não o executou e você ainda não viu o texto. Então rode você mesmo antes de responder, na pasta deste arquivo: `{py} lookup.py \"a pergunta inteira\"`."}
 HOOK = {"en": ("Passages of \"{title}\" (skill {name}, already looked up) that fit the message best. If the question is about this text, answer only from them; compare numbers, days, hours and conditions exactly, and read exceptions before you say yes or no. Some questions need two passages: if one is missing, because these name the person, place or work the question leads to but do not describe it, or describe only one of the two things compared, open the skill with the missing name before you answer. "
                "If they are about the thing asked and the detail is not in them, do not search again: say that the source does not say it, and add nothing from general knowledge. If the message has nothing to do with this text, ignore them.",
                "More passages of \"{title}\", under the same rules. Those sent earlier in this conversation count too.",
@@ -211,7 +214,7 @@ def export(path, folder, hook=False):
     if whole:
         body, extra = text.strip(), ""
     else:
-        body = fit + "\n\n" + OPEN.format(py=PY, mark="Q" + secrets.token_hex(12)) + "\n\n" + long.format(py=PY, folder="${CLAUDE_SKILL_DIR}") + "\n\n" + "\n".join("- " + t for t in topics)
+        body = fit + "\n\n" + OPEN.format(py=PY, mark="Q" + secrets.token_hex(12)) + ("" if hook else "\n\n" + UNRUN[m.get("language", "en")].format(py=PY)) + "\n\n" + long.format(py=PY, folder="${CLAUDE_SKILL_DIR}") + "\n\n" + "\n".join("- " + t for t in topics)
         extra = f"allowed-tools: Bash({PY}:*)\n"
     if hook and whole:
         raise ValueError("the text is short and goes into SKILL.md whole: export it without the hook")
