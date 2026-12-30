@@ -131,14 +131,14 @@ def hook(event):
             if p == memory or name.startswith(os.path.basename(here) + "-") and name.endswith(".sent.json") and time.time() - os.path.getmtime(p) > 30 * 86400:
                 os.remove(p)
         return
-    q = str(event.get("prompt", ""))
+    q = str(event.get("prompt") or "")
     work = "?" not in q
     q = " ".join(s[:s.rfind("?") + 1][-600:] for s in q.split("\\n") if "?" in s) or q  # the other lines of a message mislead the search
     P, (first, later, nothing, task), gate = (json.load(open(os.path.join(here, name + ".json"), encoding="utf-8")) for name in ("text", "hook", "gate"))
     try:
         with open(memory, encoding="utf-8") as f:
-            sent = json.load(f)
-    except (OSError, ValueError):
+            sent = [k for k in json.load(f) if isinstance(k, str)]
+    except (OSError, ValueError, TypeError):  # missing, cut off, or something else in its place
         sent = []
     if q.startswith("/") or not about(P, q, gate, sent):
         return
@@ -160,7 +160,11 @@ def hook(event):
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     if sys.argv[1] == "--hook":
-        sys.exit(hook(json.loads(sys.stdin.buffer.read().decode("utf-8", "replace"))))
+        try:
+            event = json.loads(sys.stdin.buffer.read().decode("utf-8", "replace"))
+        except ValueError:
+            event = None
+        sys.exit(hook(event) if isinstance(event, dict) else 0)  # an event of another form is not the user's problem
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "text.json"), encoding="utf-8") as f:
         found = top(json.load(f), sys.stdin.buffer.read().decode("utf-8", "replace") if sys.argv[1] == "-" else sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 12)
     print("\\n\\n".join(found) or "no passage fits")
@@ -188,10 +192,10 @@ def load(path):
         name = "".join(c for c in unicodedata.normalize("NFD", os.path.splitext(os.path.basename(path))[0].lower()) if not unicodedata.combining(c))
         name = re.sub(r"[^a-z0-9]+", "-", name).strip("-")[:64].strip("-") or "skill"
         return {"name": name, "version": "0.1.0", "language": selector.question_language(text) or "en"}, text
-    if problems := nformat.verify(path):
+    m, f, problems = nformat.read_package(path)  # read once: what was checked is what is exported
+    if problems:
         raise ValueError("; ".join(problems))
-    f = nformat.read_files(path, "context/")
-    return nformat.read_manifest(path), json.loads(f["context/source.json"] if "context/source.json" in f else f["context/docs.json"])["text"]
+    return m, json.loads(f["context/source.json"] if "context/source.json" in f else f["context/docs.json"])["text"]
 
 
 def export(path, folder, hook=False):

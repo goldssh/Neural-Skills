@@ -265,7 +265,7 @@ def test_plan_keeps_inseparable_queries_whole():
     q = "Is Alphax bigger than Betax?"
     assert s.plan(q) == [(q, "a"), (q, "b")]
     assert s.plan("Tell me about Alphax, its age and its size, and then Betax.") == [("Tell me about Alphax, its age and its size", "a"), ("Betax.", "b")]
-    assert s.plan("O que é Alphax e quanto vale Betax?") == [("O que é Alphax", "a"), ("quanto vale Betax?", "b")]
+    assert s.plan("O que é Alphax e quanto vale Betax?") == [("O que é Alphax?", "a"), ("quanto vale Betax?", "b")]
     assert s.plan("Hello there") == [("Hello there", None)]
 
 

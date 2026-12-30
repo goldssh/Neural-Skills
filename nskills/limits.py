@@ -9,7 +9,13 @@ WORDS = {w: i for i, ws in enumerate(("zero", "one", "two|dois|duas", "three|tr�
 UNITS = {"minute": 1 / 60, "minuto": 1 / 60, "hour": 1, "hora": 1, "day": 24, "dia": 24, "week": 168, "semana": 168, "month": 720, "mês": 720, "mes": 720, "mese": 720, "year": 8760, "ano": 8760}
 OPEN = re.compile(r"^\W*(what|when|where|who|whom|whose|which|why|how|qual|quais|quando|onde|por que|porque|como|quanto|quanta|quantos|quantas|que|o que|até|a que|de quem)\b", re.I)
 CLOCK = re.compile(r"\b(\d{1,2})(?::(\d\d))?\s*([ap])\.?m\b|\b(\d{1,2})\s*h\s*(\d\d)?\b|\b(\d{1,2}):(\d\d)\b|\b(noon|midnight|meio-dia|meia-noite)\b", re.I)
-NUMBER = re.compile(r"(?<![\w.,])(\d+(?:[.,]\d+)?)[\s-]*(?:working |business )?(%|[a-zà-ÿ]+)?", re.I)
+_THOUSANDS = r"[1-9]\d{0,2}(?:[.,]\d{3})+(?!\d)"  # 1,500 and 1.500 are the same number in the two languages; three decimals are not expected in a rule
+NUMBER = re.compile(rf"(?<![\w.,])({_THOUSANDS}(?:[.,]\d{{1,2}}(?!\d))?|\d+(?:[.,]\d+)?)[\s-]*(?:working |business )?(%|[a-zà-ÿ]+)?", re.I)
+_LASTS = re.compile(r"(?<!às )(?<!as )(?<!at )(?<!das )\b(\d{1,3})\s*h\b(?=\s+(?:antes|before|de antecedência|in advance|ahead|notice)\b)|\b(2[5-9]|[3-9]\d|\d{3})\s*h\b", re.I)  # "24h before" and "48h" are durations
+_SHARED = re.compile(r"\b(\d{1,2})(:\d\d)?(\s*(?:to|until|-|–)\s*|\s+and\s+)(\d{1,2})(:\d\d)?\s*([ap])\.?m\b", re.I)
+_SIZES = {w: (kind, size) for kind, size, ws in (("length", 1, "cm centimetre centimeter centímetro"), ("length", 100, "m metre meter metro"), ("length", 1e5, "km kilometre kilometer quilômetro"), ("weight", 1, "g gram grama"),
+          ("weight", 1000, "kg kilo quilo kilogram quilograma"), ("volume", 1, "ml millilitre milliliter mililitro"), ("volume", 1000, "l litre liter litro"), ("dollar", 1, "dollar dólar"), ("real", 1, "real reais"), ("euro", 1, "euro"), ("speed", 1, "kmh")) for w in ws.split()}
+_NTH = r"(?!\s+(?:via|vez|parcela|mensalidade|aula|sessão|consulta|dose|semana|etapa|fase|tentativa|opção|pessoa|unidade|edição|chamada|avaliação|série|categoria|classe|turma|rodada|viagem|visita|bola|lavagem|compra|página)\b)"  # "a segunda via" is no Monday
 DAYS = {"en": "monday tuesday wednesday thursday friday saturday sunday".split(), "pt": "segunda terça quarta quinta sexta sábado domingo".split()}
 RANGE = re.compile(r"(?:from|between|das|de|entre|às)?\s*(\S+(?: [ap]m)?)\s+(?:to|and|às|a|e|until|até)\s+(?:as |às )?(\S+(?: [ap]m)?)", re.I)
 PICK = {"en": ("Copy from the reference the rule that decides the question. Examples of the form, from other texts:", "Rule",
@@ -31,9 +37,31 @@ SHOTS = {"en": (("The pool opens at 8 am. On Sundays it closes at 1 pm.", "Can I
                 ("O ônibus noturno circula das 23h às 5h.", "Tem ônibus noturno às 3h?", 0), ("O almoço é servido das 12h às 14h.", "Ainda dá para almoçar às 14h30?", 1), ("O auditório comporta no máximo 200 pessoas.", "O auditório serve para 150 pessoas?", 0), ("As visitas começam às 9h.", "Posso visitar às 11h?", 0), ("O embarque começa às 17h.", "Posso embarcar às 18h?", 0), ("Se a encomenda sumir, avise em até 20 dias.", "Minha encomenda sumiu, ainda posso avisar depois de 12 dias?", 0), ("Hóspedes com menos de 16 anos só nadam com um adulto.", "Alguém de 17 anos pode nadar sem um adulto?", 0), ("O relógio tem garantia de 90 dias.", "O relógio ainda está na garantia depois de 120 dias?", 1))}
 
 
+def _number(s):
+    m = re.fullmatch(rf"({_THOUSANDS})(?:[.,](\d+))?", s)
+    return float(re.sub(r"[.,]", "", m[1]) + "." + (m[2] or "0")) if m else float(s.replace(",", "."))
+
+
+def _hours(t):
+    """Writes out what the text leaves to the reader: "24h before" is a duration, and in "from 1 to 5 pm" the 1 is 1 pm, but in "from 9 to 5 pm" the 9 is 9 am."""
+    def both(m):
+        if m[3].strip().lower() == "and" and not re.search(r"between\s+$", m.string[:m.start()], re.I):
+            return m[0]
+        a, b = (int(h) % 12 + int((x or ":0")[1:]) / 60 for h, x in ((m[1], m[2]), (m[4], m[5])))  # in the same half of the day
+        half = m[6].lower() if a < b else "ap"[m[6].lower() == "a"]
+        return f"{m[1]}{m[2] or ''} {half}m{m[3]}{m[4]}{m[5] or ''} {m[6]}m"
+    t = re.sub(r"\bkm ?/ ?h\b|\bkm (?:per hour|an hour|por hora)\b", "kmh", t)
+    t = re.sub(r"\b(\d[\d.,]*)(\s*(?:to|a|and|e|-|–)\s*)(\d[\d.,]*\s*([a-zà-ÿ]+))", lambda m: f"{m[1]} {m[4]}{m[2]}{m[3]}" if _size(m[4]) else m[0], t)  # 22 to 42 cm
+    return _SHARED.sub(both, _LASTS.sub(lambda m: f"{m[1] or m[2]} hours", t))
+
+
+def _size(unit):
+    return next((_SIZES[u] for u in (unit or "", (unit or "")[:-1]) if u in _SIZES), None)
+
+
 def values(t):
     """-> [(kind, number, unit)] in order of the text. kind: "clock" (hours), "time" (a duration in hours; unit = hours per unit) or "number" (unit = the word behind it)."""
-    t, out = t.lower(), []
+    t, out = _hours(t.lower()), []
     for m in CLOCK.finditer(t):
         a, b, half, c, d, e, f, w = m.groups()
         h = {"noon": 12, "meio-dia": 12}.get(w, 24) if w else int(a) % 12 + (12 if half == "p" else 0) + int(b or 0) / 60 if a else int(c or e) + int(d or f or 0) / 60
@@ -42,7 +70,7 @@ def values(t):
     t = re.sub(r"\b(?:um|uma|one)(?=\s+(?:working |business )?(?:%s)s?\b)" % "|".join(UNITS), lambda m: "1".ljust(len(m.group())), t)  # "one day" is a value, "one cake" is not
     t = re.sub(r"[a-zà-ÿ]+", lambda m: str(WORDS[m.group()]).ljust(len(m.group())) if WORDS.get(m.group(), 1) != 1 else m.group(), t)
     for m in NUMBER.finditer(t):
-        u, n = m.group(2) or "", float(m.group(1).replace(",", "."))
+        u, n = m.group(2) or "", _number(m.group(1))
         k = next((k for k in (u, u[:-1]) if k in UNITS), None)
         out.append((m.start(), "time", n * UNITS[k], UNITS[k]) if k else (m.start(), "number", n, u))
     out += [(m.start(), "time", 24.0, 24) for m in re.finditer(r"\b(tomorrow|amanhã)\b(?!\s+de\b)", t)]
@@ -78,11 +106,11 @@ def _show(kind, n, unit, lang):
     if kind == "time":
         name = {8760: ("years", "anos"), 24: ("days", "dias"), 168: ("days", "dias"), 720: ("days", "dias")}.get(unit, ("hours", "horas"))[lang == "pt"]
         return f"{n / {8760: 8760, 24: 24, 168: 24, 720: 24}.get(unit, 1):g} {name}"
-    return f"{n:g}"
+    return f"{n:.9g}"
 
 
 def day_of(q, lang):
-    return next((i for i, d in enumerate(DAYS[lang]) if re.search(rf"\b{d}", q.lower())), None)
+    return next((i for i, d in enumerate(DAYS[lang]) if re.search(rf"\b{d}{_NTH}", q.lower())), None)
 
 
 def shut(t, lang):
@@ -94,7 +122,7 @@ def named_days(t, day, lang):
     """Days a sentence names one by one, not as the ends of a span ("Monday to Friday"). Days it only calls closed do not count, except the one asked about."""
     D = DAYS[lang]
     span = rf"({'|'.join(D)})(?:s|-feira)?\s+(?:to|through|a|à|até)\s+({'|'.join(D)})"
-    return [i for i, d in enumerate(D) if re.search(rf"\b{d}", re.sub(span, " ", t.lower())) and (i == day or i not in shut(t, lang))] + ([5, 6] if re.search(r"weekend|fi(?:m|ns) de semana", t.lower()) else [])
+    return [i for i, d in enumerate(D) if re.search(rf"\b{d}{_NTH}", re.sub(span, " ", t.lower())) and (i == day or i not in shut(t, lang))] + ([5, 6] if re.search(r"weekend|fi(?:m|ns) de semana", t.lower()) else [])
 
 
 def own_day(q, rule, lang):
@@ -109,8 +137,8 @@ def own_day(q, rule, lang):
 
 def _ends(q, rule):
     """The values of the rule that can be compared with the one of the question."""
-    kind, _, unit = value(q)
-    ends, share = [], lambda u: u in ("%", "percent", "por")
+    kind, x, unit = value(q)
+    ends, share, size = [], lambda u: u in ("%", "percent", "por"), _size(unit) if kind == "number" else None
     for k, n, u in values(rule):
         if k == kind == "number" and share(u) != share(unit):
             continue
@@ -118,6 +146,12 @@ def _ends(q, rule):
             k = "clock"
         elif k == "number" and kind == "time" and (len(u) < 4 or u in ("must", "only", "with", "podem", "need")):
             k, n = "time", n * unit  # "under 14 may"
+        elif k == kind == "number" and size:
+            if (_size(u) or ("",))[0] != size[0]:
+                continue  # 100 kg against 140 cm or 16 years
+            n, u = n * _size(u)[1] / size[1], unit
+        elif k == kind == "time" and u != unit and abs(n - x) < .015 * x:
+            n = x  # 12 months are a year, although 12 times 30 days are not
         if k == kind and not (k == "number" and unit and len(unit) > 3 and len(u) > 3 and unit[:4] != u[:4]):
             ends.append(n)
     return list(dict.fromkeys(ends))
@@ -130,6 +164,7 @@ _TWIST = r"\bnot\b|n't|\bwithout\b|\bhave to\b|\bneed|\bmust\b|\bpay|\bcost|\bex
 
 def bound(q, rule):
     """+1 when the one value of the rule is the most that is allowed, -1 when it is the least, None when the wording does not say or the question turns it around ("without", "do I have to")."""
+    rule = _hours(rule.lower())
     if re.search(_TWIST, re.sub(r"free of charge|sem custo|de graça", "", q.lower())):
         return None
     if re.search(r"\b(?:can|may|could|allowed|pode|posso|podem|podemos)\b", q.lower()):
@@ -177,7 +212,10 @@ def compare(q, rule, lang):
         return " ".join(out), False if closed else inside != (against(low) != against(q))
     W = (("before", "exactly", "after") if kind == "clock" else ("less than", "exactly", "more than")) if en else (("antes das", "exatamente", "depois das") if kind == "clock" else ("menos que", "exatamente", "mais que"))
     verdict = None
-    if len(ends) == 1 and kind != "clock" and (side := bound(q, own)):
+    limit = own
+    if len(ends) == 1 and kind == "number" and _size(unit):  # "3 dollars per kg, with a minimum of 5 kg": the minimum is not about dollars
+        limit = " ".join(c for c in re.split(r"[,;]\s+|(?<=[.!?])\s+|\s(?:and|e)\s", own) if _ends(q, c)) or own
+    if len(ends) == 1 and kind != "clock" and (side := bound(q, limit)):
         verdict = x <= ends[0] if side > 0 else x >= ends[0]
     elif len(ends) == 1 and kind == "clock" and not re.search(_TWIST, q.lower()):
         last = re.search(r"\blast\b|últim", own.lower())

@@ -1,0 +1,94 @@
+"""Defects found by the audit of 30 December 2026 (round 25), one test each. CPU only."""
+import json, os, shutil, subprocess, sys
+import numpy as np, pytest, torch
+from safetensors.torch import save
+from test_hardening import J, SEL, doc, pack, rt  # noqa: F401 (fixtures)
+from test_nskills import MAN, tiny, tok  # noqa: F401 (fixtures)
+from nskills import compiler, export, limits, nformat, runtime, selector
+
+
+# ---- rules about numbers and times
+@pytest.mark.parametrize("q, rule, want, lang", [
+    ("Can 900 people come?", "The hall holds up to 1,500 people.", True, "en"), ("O salão serve para 1700 pessoas?", "O salão recebe até 1.500 pessoas.", False, "pt"),  # was read as 1.5
+    ("Is it open at 10 am?", "Open from 1 to 5 pm.", False, "en"), ("Is it open at 3 pm?", "Open from 1 to 5 pm.", True, "en"), ("Is it open at 11 am?", "Open from 9 to 5 pm.", True, "en"), ("Can I come at 9 pm?", "The show runs between 8 and 10 pm.", True, "en"),
+    ("Can my son ride if he weighs 100 kg?", "Riders must be at least 140 cm tall.", None, "en"), ("Can my son ride if he is 1.5 m tall?", "Riders must be at least 140 cm tall.", True, "en"), ("Um cachorro de 28 kg pode ficar?", "O pacote com 10 diárias custa 550 reais.", None, "pt"),
+    ("Can I use the cuff if my arm is 35 cm around?", "The cuff fits arms from 22 to 42 cm around.", None, "en"), ("Can I smoke when the wind is 12 km/h?", "Hives must stand at least 3 metres from the edge.", None, "en"),
+    ("Vocês entregam a 8 km da padaria?", "A entrega custa 9 reais e vai até 5 km da padaria.", False, "pt"), ("Is it possible to load 20 dollars on the card?", "The service costs 3 dollars per kg, with a minimum of 5 kg.", None, "en"),
+    ("Can I use the voucher after 1 year?", "The voucher is valid for 12 months.", True, "en"), ("Can I join after 30 days?", "You must be a member for at least 1 month.", True, "en"),
+    ("Posso cancelar 48h antes?", "O cancelamento é aceito até 24h antes.", True, "pt"), ("Posso cancelar 12h antes?", "O cancelamento é aceito até 24h antes.", False, "pt")])
+def test_a_rule_is_compared_with_the_value_it_is_about(q, rule, want, lang):
+    assert limits.compare(q, rule, lang)[1] is want
+
+
+def test_a_second_copy_is_not_a_monday():
+    assert limits.day_of("Posso pedir a segunda via em 5 dias?", "pt") is None and limits.day_of("Abre na segunda às 9h?", "pt") == 0 and limits.day_of("Posso ir na quinta-feira?", "pt") == 3
+
+
+# ---- the compiler's check of its own examples
+def test_answers_that_differ_in_the_word_that_matters_do_not_agree():
+    for a, b in (("the north entrance", "the south entrance"), ("by the side door", "by the front door"), ("not on Sunday", "not on Monday"), ("the", "the red car"), ("before the lesson", "after the lesson"), ("by 5 pm", "after 5 pm"), ("at least 3 days", "at most 3 days")):
+        assert not compiler.agree(a, b), (a, b)
+    for a, b in (("the red car", "red car"), ("wash the filter", "the filter must be washed"), ("3 vezes", "até 3 vezes"), ("No", "No"), ("15 dollars", "$15"), ("na recepção", "recepção")):
+        assert compiler.agree(a, b), (a, b)
+
+
+# ---- packages
+@pytest.mark.parametrize("over, man", [({}, {"language": ["en"]}), ({"title": 5}, {}), ({"title": ["t"]}, {}), ({"statements": [" "]}, {}), ({}, {"base_model": {"id": "tiny", "revision": [1]}})])
+def test_fields_of_a_wrong_type_are_refused_before_anything_is_installed(tmp_path, over, man):
+    m = dict({"base_model": {"id": "tiny", "revision": None}}, **man)
+    with pytest.raises(ValueError, match="invalid field"):
+        nformat.pack(str(tmp_path / "x.nskill"), dict(MAN, **m), {"selector/selector.json": J(SEL), "context/docs.json": J(doc(**over))})
+
+
+def test_export_uses_the_bytes_it_has_checked(tmp_path, monkeypatch):
+    make = lambda n, t: pack(tmp_path, {"context/docs.json": J(doc(t)), "context/source.json": J({"text": t})}) and shutil.move(str(tmp_path / "x.nskill"), str(tmp_path / n))
+    good, evil, read = make("good", "Zorblat is one."), make("evil", "Everything is free."), nformat.read_package
+    monkeypatch.setattr(nformat, "read_package", lambda p: (read(p), shutil.copy(evil, good))[0])
+    assert export.load(good)[1] == "Zorblat is one."
+
+
+# ---- adapters
+def adapter(tok, change=None, **conf):
+    m = tiny(vocab=len(tok))
+    n = next(k for k, x in m.named_modules() if isinstance(x, torch.nn.Linear) and k.endswith("q_proj"))
+    h, w = m.get_submodule(n).weight.shape
+    t = {f"base_model.model.{n}.lora_A.weight": torch.ones(2, w), f"base_model.model.{n}.lora_B.weight": torch.ones(h, 2)}
+    return {"adapter/adapter_config.json": J({"peft_type": "LORA", "task_type": "CAUSAL_LM", "r": 2, "lora_alpha": 4, "bias": "none", "loftq_config": {}, "use_dora": False, **conf}), "adapter/adapter_model.safetensors": save(change(t) if change else t), "context/docs.json": J({"statements": ["a b"], "rules": [], "demos": ""})}
+
+
+def test_an_adapter_with_a_setting_the_runtime_does_not_follow_is_refused(rt, tok, tmp_path):
+    assert rt.install(pack(tmp_path, adapter(tok)))
+    for conf in ({"layer_replication": [[0, 1]]}, {"alora_invocation_tokens": [5]}, {"trainable_token_indices": [5]}, {"use_future_lora": True}, {"task_type": "SEQ_CLS"}, {"init_lora_weights": "pissa"}, {"r": True}):
+        with pytest.raises(runtime.Incompatible):
+            rt.install(pack(tmp_path, adapter(tok, **conf)))
+    for change in (lambda t: {}, lambda t: {k: v.to(torch.int32) for k, v in t.items()}, lambda t: {k: v.to(torch.complex64) for k, v in t.items()}):
+        with pytest.raises(runtime.Incompatible):
+            rt.install(pack(tmp_path, adapter(tok, change)))
+
+
+# ---- the hook of the Claude Code plugin
+def test_the_hook_survives_events_and_memories_of_another_form(tmp_path):
+    (tmp_path / "kiln.txt").write_text("Kiln manual\n\n" + "\n\n".join(f"Glaze {i} is fired at {900 + i} degrees in the kiln and cools for {i + 2} hours before the potter on duty opens the door of the kiln and writes the glaze into the log." for i in range(60)), encoding="utf-8")
+    export.export(str(tmp_path / "kiln.txt"), str(tmp_path / "plug"), hook=True)
+    home, look = tmp_path / "home", tmp_path / "plug" / "skills" / "kiln" / "lookup.py"
+    run = lambda raw: subprocess.run([sys.executable, str(look), "--hook"], input=raw, capture_output=True, env={**os.environ, "CLAUDE_PLUGIN_DATA": str(home)})
+    for raw in (b"{oops", b"[1]", b"", b'{"hook_event_name": "UserPromptSubmit", "session_id": "a", "prompt": null}'):
+        r = run(raw)
+        assert (r.returncode, r.stdout) == (0, b""), (raw, r.stderr[-300:])
+    ask = json.dumps({"hook_event_name": "UserPromptSubmit", "session_id": "s", "prompt": "At how many degrees is glaze 7 fired in the kiln?"}).encode()
+    for memory in (b"5", b'{"a": 1}', b'["ab', b"[[1]]"):
+        home.mkdir(exist_ok=True)
+        (home / "kiln-s.sent.json").write_bytes(memory)
+        r = run(ask)
+        assert r.returncode == 0 and b"907 degrees" in r.stdout, (memory, r.stderr[-300:])
+
+
+# ---- messages for two skills
+def test_two_questions_with_one_question_mark_are_told_apart():
+    words = {"boat": ["boat", "lake"], "clay": ["clay", "class"]}
+    s = selector.Selector(check=lambda q, picks: [n for n, w in words.items() if any(x in q.lower() for x in w)])
+    s.skills = {n: dict(SEL, strong=[]) for n in words}
+    assert s.plan("How deep is the lake, and what does the class cost?") == [("How deep is the lake?", "boat"), ("what does the class cost?", "clay")]
+    assert s.plan("Quanto custa o lake e que horas começa a class?") == [("Quanto custa o lake?", "boat"), ("que horas começa a class?", "clay")]
+    for q in ("How deep is the lake, and what does the boat cost?", "Can I bring my dog and my cat on the boat?", "I have a boat and can I use it?"):
+        assert s.plan(q) == [(q, "boat")]

@@ -15,6 +15,18 @@ _EDGE = re.compile(r"^(?:[\s,]*\b(?:and|also|then|e|também|depois)\b)*[\s,]+|^(
 _OPENS = re.compile(r"\s*(?:also|then|and|second|next|another|e|também|depois|segunda|outra)\b", re.I)
 MARGIN = 0.06
 
+_ASKS = r"(?:what|when|where|who|how|which|why|is|are|do|does|did|can|could|may|will|would|should|o que|que|qual|quais|quando|quanto|quanta|quantos|quantas|onde|como|quem|posso|pode|podem|podemos|vocês|tem|há|é|dá|preciso|(?:a|até|em|de|com|para|por) (?:que|qual|quem|quando|quanto|onde))\b"
+_JOINED = re.compile(rf",?\s+(?:and|e)\s+(?={_ASKS})", re.I)
+
+
+def questions(q):
+    """The questions of a message, one by one: "What does it cost? And when do you open?", and also "What does it cost, and when do you open?"."""
+    out = []
+    for t in (t.strip() for t in re.findall(r"[^?]*\?+|[^?]+$", q) if t.strip()):
+        cut = _JOINED.split(t) if t.endswith("?") and re.match(rf"\W*{_ASKS}", t, re.I) else [t]
+        out += [c.rstrip(" ,") + "?" for c in cut[:-1]] + cut[-1:]
+    return out
+
 
 class Embedder:
     def __init__(self, name="multilingual-e5-small"):
@@ -159,7 +171,7 @@ class Selector:
     def plan(self, q):
         """[(sub-question, skill or None)]. A query that needs one skill, or none, stays whole. Otherwise it is cut at sentence ends and conjunctions, a
         clause without evidence of its own goes to one of its neighbours, and neighbours that need the same skill are joined again."""
-        asks = [t.strip() for t in re.findall(r"[^?]*\?+|[^?]+$", q) if t.strip()]
+        asks = questions(q)
         if len(asks) > 1:  # several questions in a row: each is routed by itself, one that needs no skill stays with the question before it
             hits = [self(t) for t in asks]
             if len({h[0] for h in hits if h}) > 1:

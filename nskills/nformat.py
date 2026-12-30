@@ -65,13 +65,13 @@ def _schema(m, files):
     count = lambda x: isinstance(x, int) and not isinstance(x, bool) and x >= 0
     number = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool) and math.isfinite(x)
     each = lambda k, **f: all(isinstance(x, dict) and all(ok(x.get(n)) for n, ok in f.items()) for x in J[k])
-    need = [("base_model", isinstance(m.get("base_model"), dict) and text(m["base_model"].get("id"))), ("system_prompt", text(m.get("system_prompt")))]
+    need = [("base_model", isinstance(m.get("base_model"), dict) and text(m["base_model"].get("id")) and isinstance(m["base_model"].get("revision"), (str, type(None)))), ("system_prompt", text(m.get("system_prompt"))), ("language", text(m.get("language", "en")))]
     d = J.get("context/docs.json")
     if d is not None:
-        need += [("docs", isinstance(d, dict) and texts(d.get("statements", [])) and len(d.get("statements", [])) <= MAX_STATEMENTS and texts(d.get("rules", [])) and text(d.get("demos", "")))]
+        need += [("docs", isinstance(d, dict) and texts(d.get("statements", [])) and len(d.get("statements", [])) <= MAX_STATEMENTS and texts(d.get("rules", [])) and text(d.get("demos", "")) and isinstance(d.get("title"), (str, type(None))))]
         if isinstance(d, dict) and d.get("mode") == "compiled":
             p = d.get("passages")
-            need += [("docs.text", text(d.get("text"))), ("docs.tokens", count(d.get("tokens"))), ("docs.statements", bool(d.get("statements"))), ("docs.retrieval", d.get("retrieval") == "semantic"),
+            need += [("docs.text", text(d.get("text"))), ("docs.tokens", count(d.get("tokens"))), ("docs.statements", bool(d.get("statements")) and texts(d["statements"]) and all(s.strip() for s in d["statements"])), ("docs.retrieval", d.get("retrieval") == "semantic"),
                      ("docs.passages", isinstance(p, list) and all(map(count, p)) and sum(p) == len(d.get("statements", [])))]
     need += [("context/drafts.json", texts(J["context/drafts.json"]))] if "context/drafts.json" in J else []
     for k in ("precise/rules.json", "precise/lookup.json", "validation/selfcheck.json"):

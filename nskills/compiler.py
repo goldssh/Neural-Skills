@@ -65,13 +65,27 @@ def negated(s):
     return bool(_NOT.search(s))
 
 
+_FILL = frozenset("a an the of in on at to for from by with and is are was be it its o os as um uma de do da dos das no na nos nas em por para com e é são ser".split())
+_SIDES = [(frozenset("after following depois após".split()), frozenset("before by until till antes até".split())), (frozenset("more least over above minimum mais mínimo acima".split()), frozenset("less most under below maximum menos máximo abaixo".split()))]
+
+
+def _opposed(a, b):
+    """One says before, the other after; or one at least, the other at most."""
+    a, b = set(_norm(a)), set(_norm(b))
+    return any((a & s and not a & o and b & o and not b & s) or (a & o and not a & s and b & s and not b & o) for s, o in _SIDES)
+
+
 def agree(a, b):
-    """Two short answers say the same: equal numbers, neither denies what the other states, and most words of the shorter one occur in the other."""
-    x, y = (_norm(_NUMBER.sub(" ", t)) for t in (a, b))
-    if not _norm(a) or not _norm(b) or not (x and y or numbers(a)) or not _numbers_in(a, b) or not _numbers_in(b, a) or negated(a) != negated(b):
+    """Two short answers say the same: equal numbers, neither denies what the other states, no before against after, and most words of the shorter one occur in the other. "the", "at" and "not" are no
+    evidence: "the north entrance" is not "the south entrance"."""
+    x, y = ([w for w in _norm(_NOT.sub(" ", _NUMBER.sub(" ", t))) if w not in _FILL] for t in (a, b))
+    if not x and not y and not numbers(a) and not numbers(b):  # "No", "Never", "for it": nothing but the words left out above
+        return bool(_norm(a)) and _norm(a) == _norm(b)
+    if not _norm(a) or not _norm(b) or not (x and y or numbers(a)) or not _numbers_in(a, b) or not _numbers_in(b, a) or negated(a) != negated(b) or _opposed(a, b):
         return False
     s, l = sorted((set(x), set(y)), key=len)
-    return len(s & l) >= .6 * len(s)
+    same = lambda v, w: v == w or min(len(v), len(w)) > 3 and (v.startswith(w) or w.startswith(v))  # wash = washed
+    return sum(any(same(v, w) for w in l) for v in s) >= .6 * len(s)
 
 
 def holds(a, o, q=""):

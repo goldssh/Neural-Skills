@@ -62,18 +62,26 @@ def reference_text(docs, retrieved, facts, q):
     return "Reference:\n" + "\n".join(docs["rules"] + retrieved + facts) + demos + f"\n\nQuestion: {q}"
 
 
+# settings that may hold a value: they describe the training or repeat what the tensors say. Any other one may change the calculation, also one that a later PEFT adds
+INERT = frozenset("peft_type task_type peft_version auto_mapping base_model_name_or_path revision inference_mode r lora_alpha lora_dropout bias target_modules exclude_modules layers_to_transform layers_pattern init_lora_weights eva_config megatron_config megatron_core qalora_group_size runtime_config ensure_weight_tying".split())
+
+
 def lora_pairs(files):
     """{module path: (A, B)} and the scale of a plain LoRA adapter; anything that two matrices per layer cannot express is refused."""
     cfg = json.loads(files["adapter/adapter_config.json"])
-    odd = [k for k in ("use_dora", "fan_in_fan_out", "modules_to_save", "rank_pattern", "alpha_pattern", "use_rslora", "lora_bias") if cfg.get(k)]
-    if cfg.get("peft_type") != "LORA" or cfg.get("bias", "none") != "none" or odd:
+    odd = sorted(k for k, v in cfg.items() if v and k not in INERT)
+    if cfg.get("init_lora_weights", True) not in (True, False, None, "gaussian", "orthogonal", "eva"):  # the others change the base weights as well
+        odd.append("init_lora_weights")
+    if cfg.get("peft_type") != "LORA" or cfg.get("task_type") not in (None, "CAUSAL_LM") or cfg.get("bias", "none") != "none" or isinstance(cfg.get("r"), bool) or odd:
         raise Incompatible(f"unsupported adapter: {cfg.get('peft_type')} {odd}")
     t, pairs = safetensors.torch.load(files["adapter/adapter_model.safetensors"]), {}
     for k, a in t.items():
         if k.endswith("lora_A.weight"):
             pairs[k[:-len(".lora_A.weight")].removeprefix("base_model.model.")] = (a, t[k.replace("lora_A", "lora_B")])
-    if 2 * len(pairs) != len(t):
-        raise Incompatible("adapter holds tensors other than LoRA A/B pairs")
+    if not pairs or 2 * len(pairs) != len(t):
+        raise Incompatible("adapter holds no LoRA A/B pairs, or other tensors")
+    if not all(x.is_floating_point() for x in t.values()):
+        raise Incompatible("adapter weights are not real numbers")
     if not all(torch.isfinite(x).all() for x in t.values()):
         raise Incompatible("adapter holds values that are not finite")
     if any(a.ndim != 2 or b.ndim != 2 or a.shape[0] != cfg["r"] or b.shape[1] != cfg["r"] for a, b in pairs.values()):
@@ -160,7 +168,7 @@ class Runtime:
             near.sort(key=lambda n: pool[n]["manifest"].get("language", "en") != lang)
         far = self.about and score <= self.about["low"]
         for n in near[:context.SHORTLIST if asked else 0 if far else 1]:  # an everyday question is not worth four readings
-            if self.accepted and lang and pool[n]["manifest"].get("language", "en") != lang:
+            if lang and any(p == q for _, p in self.accepted) and pool[n]["manifest"].get("language", "en") != lang:
                 break
             if not self._denied(q, n) and (asked or self.detector.last <= -context.SURE):
                 self.accepted[n, q] = self.detector.last
