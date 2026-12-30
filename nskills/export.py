@@ -20,11 +20,15 @@ BODY = {"en": ("Use it for every question about: {topics}.", "Answer only from t
 HOOK = {"en": ("Passages of \"{title}\" (skill {name}, already looked up) that fit the message best. If the question is about this text, answer only from them; compare numbers, days, hours and conditions exactly, and read exceptions before you say yes or no. Some questions need two passages: if one is missing, because these name the person, place or work the question leads to but do not describe it, or describe only one of the two things compared, open the skill with the missing name before you answer. "
                "If they are about the thing asked and the detail is not in them, do not search again: say that the source does not say it, and add nothing from general knowledge. If the message has nothing to do with this text, ignore them.",
                "More passages of \"{title}\", under the same rules. Those sent earlier in this conversation count too.",
-               "The passages of \"{title}\" that fit this message best were sent earlier in this conversation. If you no longer see them, open the skill {name}."),
+               "The passages of \"{title}\" that fit this message best were sent earlier in this conversation. If you no longer see them, open the skill {name}.",
+               "Passages of \"{title}\" (skill {name}, already looked up) that fit the message best. If the task is about this text, follow every sentence of them that applies, exceptions included: nothing here is a mere example. Before you start, open the skill once for each term, table or rule that they use but do not define; "
+               "do not fill it in from general knowledge, and say so if the source does not define it. If the message has nothing to do with this text, ignore them."),
         "pt": ("Trechos de \"{title}\" (skill {name}, já consultada) que mais combinam com a mensagem. Se a pergunta é sobre este texto, responda só por eles; compare números, dias, horários e condições com exatidão, e leia as exceções antes de dizer sim ou não. Algumas perguntas precisam de dois trechos: se falta um, porque estes citam a pessoa, o lugar ou a obra a que a pergunta leva mas não a descrevem, ou descrevem só uma das duas coisas comparadas, abra a skill com o nome que falta antes de responder. "
                "Se eles são sobre o assunto perguntado e o detalhe não está neles, não busque de novo: diga que a fonte não diz, e não acrescente nada de conhecimento geral. Se a mensagem não tem a ver com este texto, ignore-os.",
                "Mais trechos de \"{title}\", com as mesmas regras. Os enviados antes nesta conversa também valem.",
-               "Os trechos de \"{title}\" que mais combinam com esta mensagem já foram enviados nesta conversa. Se você não os vê mais, abra a skill {name}.")}
+               "Os trechos de \"{title}\" que mais combinam com esta mensagem já foram enviados nesta conversa. Se você não os vê mais, abra a skill {name}.",
+               "Trechos de \"{title}\" (skill {name}, já consultada) que mais combinam com a mensagem. Se a tarefa é sobre este texto, siga cada frase deles que se aplica, inclusive as exceções: nada aqui é só um exemplo. Antes de começar, abra a skill uma vez para cada termo, tabela ou regra que eles usam e não definem; "
+               "não complete com conhecimento geral, e avise se a fonte não define. Se a mensagem não tem a ver com este texto, ignore-os.")}
 OPEN = """```!
 {py} "${{CLAUDE_SKILL_DIR}}/lookup.py" - <<'{mark}'
 $ARGUMENTS
@@ -54,8 +58,8 @@ def words(t):
     return [w if w.isdigit() else w[:5] for w in re.findall(r"[a-z]+|[0-9]+", t)]
 
 
-def top(passages, q, k=12, room=5000):
-    # at most k passages and about room characters, but never fewer than 3
+def top(passages, q, k=12, room=5000, work=False):
+    # at most k passages and about room characters, but never fewer than 3; work: a task, not a question: a heading of several words counts as named in small letters too
     D = [collections.Counter(words(p)) for p in passages]
     n, mean = len(D), sum(sum(d.values()) for d in D) / max(1, len(D))
     seen = collections.Counter(w for d in D for w in d)
@@ -70,7 +74,7 @@ def top(passages, q, k=12, room=5000):
             heads[h].append(i)
     def follow(j):
         for h, own in heads.items():
-            if len(own) <= 3 and j not in own and h in passages[j]:
+            if len(own) <= 3 and j not in own and (h in passages[j] or work and " " in h and h.lower() in passages[j].lower()):
                 for i in own:
                     more[i] = max(more[i], .6 * s[j])
     for j in sorted(range(n), key=lambda i: -s[i])[:3]:
@@ -115,9 +119,10 @@ def hook(event):
                 os.remove(p)
         return
     q = str(event.get("prompt", ""))
+    work = "?" not in q
     q = " ".join(s[:s.rfind("?") + 1][-600:] for s in q.split("\\n") if "?" in s) or q  # the other lines of a message mislead the search
     with open(os.path.join(here, "text.json"), encoding="utf-8") as f, open(os.path.join(here, "hook.json"), encoding="utf-8") as h:
-        P, (first, later, nothing) = json.load(f), json.load(h)
+        P, (first, later, nothing, task) = json.load(f), json.load(h)
     if q.startswith("/") or not about(P, q):
         return
     try:
@@ -127,11 +132,11 @@ def hook(event):
         sent = []
     key = lambda p: hashlib.sha256(p.encode()).hexdigest()[:16]
     new, room = [], 9000  # Claude Code hands over at most 10,000 characters
-    for p in top(P, q, 8, 5000):
+    for p in top(P, q, *((24, 8000, True) if work else (8, 5000))):
         if key(p) not in sent and room > 200:
             new.append(p[:room])
             room -= len(p)
-    print("\\n\\n".join([(later if new else nothing) if sent else first] + new))
+    print("\\n\\n".join([(later if new else nothing) if sent else task if work else first] + new))
     try:
         os.makedirs(home, exist_ok=True)
         with open(memory, "w", encoding="utf-8") as f:

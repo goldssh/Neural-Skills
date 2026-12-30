@@ -108,8 +108,27 @@ def test_the_hook_reads_the_whole_question(tmp_path, monkeypatch, message, kept)
     """A quotation mark after the question mark, initials and a sentence before the question must not cut the search short."""
     ns, asked = lookup(), []
     (tmp_path / "text.json").write_text(json.dumps(["a", "b"]), encoding="utf-8")
-    (tmp_path / "hook.json").write_text(json.dumps(["1", "2", "3"]), encoding="utf-8")
+    (tmp_path / "hook.json").write_text(json.dumps(["1", "2", "3", "4"]), encoding="utf-8")
     ns["__file__"] = str(tmp_path / "lookup.py")
     ns["about"] = lambda P, q: asked.append(q)
     ns["hook"]({"prompt": message + "\n\n(Reply in one sentence.)", "session_id": "a"})
     assert kept in asked[0] and "Reply" not in asked[0]
+
+
+def test_a_task_gets_its_own_wording_and_the_section_that_a_passage_names(tmp_path, capsys):
+    """A question keeps its wording and its passages; a task also gets the section whose heading a passage names in small letters."""
+    ns = lookup()
+    P = ["Order keys: The key of an order is the shop and the checksum of the canonical body.", "Canonical body: JSON without spaces."] + [f"Rule {i}: The clerk {i} files paper {i} at noon." for i in range(40)]
+    (tmp_path / "text.json").write_text(json.dumps(P), encoding="utf-8")
+    (tmp_path / "hook.json").write_text(json.dumps(["ASK", "LATER", "NOTHING", "WORK"]), encoding="utf-8")
+    ns["__file__"] = str(tmp_path / "lookup.py")
+    os.environ["CLAUDE_PLUGIN_DATA"] = str(tmp_path / "data")
+    try:
+        ns["hook"]({"prompt": "Write a function for the key of an order", "session_id": "a"})
+        out = capsys.readouterr().out
+        assert out.startswith("WORK") and P[0] in out and P[1] in out
+        ns["hook"]({"prompt": "What is the key of an order?", "session_id": "b"})
+        out = capsys.readouterr().out
+        assert out.startswith("ASK") and P[1] not in out
+    finally:
+        del os.environ["CLAUDE_PLUGIN_DATA"]
