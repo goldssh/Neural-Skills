@@ -196,3 +196,24 @@ All training texts and questions of the detector were compared with every publis
 ## The large-model sessions were not fenced in
 
 In a later test, a session without the handbook found its rules in another file on the same disk. From then on every session is locked into its own folder and each call is logged. The sessions of the tables above were not. The plugin answered there in 1.0 to 1.2 turns on average, almost always without any tool, so it cannot have gained from this. A rival could have.
+
+## Programming tasks in Claude Code
+
+25 small Python functions whose rules stand only in a company handbook of 58,000 characters (`coding/`). A task counts when the written code gives the right result on every hidden case. The bars were written before the first session.
+
+| one task per conversation | Haiku 5.5 (8 tasks) | Sonnet 5.5 (25) | Opus 5.5 (25) |
+|---|---|---|---|
+| Agent Skill with an index: done, dollars, tool calls, seconds per task | 8, 0.037, 5.0, 15 | 25, 1.82, 4.2, 15 | 25, 3.65, 4.8, 23 |
+| Agent Skill with search | 8, 0.035, 3.8, 16 | 25, 1.63, 4.0, 14 | 25, 3.37, 4.3, 24 |
+| Neural Skills plugin | 8, 0.041, 1.8, 18 | 25, 1.72, 1.5, 13 | 25, 3.55, 1.6, 18 |
+| no handbook | 0 | – | – |
+
+- Tasks done, the lower end of the interval above -10 points: **passed**, but only because everyone did everything. The tasks are too easy to tell the methods apart.
+- Cost at most 85 % of the cheapest rival: **failed.** The plugin cost 6 to 17 % more. It reads fewer tokens and calls fewer tools, but in a short session nearly all the money goes into opening the session and writing the code.
+- **Long session, all tasks in one conversation:** done, of 24, index / search / plugin: Haiku 23 / 24 / 22, Sonnet and Opus 24 each. Dollars: Haiku 0.078 / 0.065 / 0.068, Sonnet 0.59 / 0.58 / 0.57, Opus 1.41 / 1.19 / 1.28. No saving either.
+- **No harm:** 24 questions of mathematics, logic and code, with the plugin installed and without any skill: 24 of 24 both ways on all three models. **Passed.**
+- **Development, not proof:** on 17 of these tasks Haiku with the plugin as it was did 14, the rivals 16 and 15. The plugin then learned to treat tasks unlike questions, and did 15. The 8 tasks of the Haiku column were written after that.
+- **Faults of the test:** three tasks could be read in two ways; both count, for every method. With one reading only, the plugin is 1.7 points behind (-10.3 to +4.9). One case of `valid_event` has a space that the handbook does not mention; the task is left out of the long session, where it cost some sessions the point. A first run was thrown away because of the leak described above.
+- Tasks, handbook and grading are by the same AI as the project.
+
+To grade the stored replies again: `cd benchmark/coding && python regrade.py`.

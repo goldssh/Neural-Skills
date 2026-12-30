@@ -1,0 +1,39 @@
+Tarn warehouse rules
+(invented for this test; no such company or product exists)
+Bin codes
+
+A bin code is the hall as one capital letter from A to H, the aisle in two digits, a hyphen, the shelf in two digits and the slot as one small letter from a to f. Hall C has no aisles above 24. The other halls go up to 60. Aisle 00 and shelf 00 do not exist.
+Codes in the old form have a dot in place of the hyphen. They are still valid and are read as if the hyphen stood there.
+
+Walking order
+
+Pickers walk hall by hall in the order of the letters. In odd aisles they walk with rising shelves, in even aisles with falling shelves. Slots are always taken from a to f. Hall H is cold and always comes last, after a break, or first when the round has no other hall.
+
+Weights and classes
+
+A parcel is light up to 2000 grams, medium up to 15000 grams and heavy above that. The chargeable weight is the larger of the true weight and the volume weight. The volume weight in grams is length times width times height in millimetres divided by 5000, rounded up.
+A tube is charged as if it were a box with its diameter as width and height.
+
+Carton choice
+
+There are four cartons, S, M, L and X, that hold 4, 10, 24 and 60 units of space. An order is packed in the smallest carton that holds it with one tenth of the carton left empty. An order that fits no carton is split: X cartons are filled up to nine tenths first, and the rest takes the smallest carton that fits.
+Fragile orders need one quarter of the carton left empty instead, also when they are split.
+
+Stock counts
+
+The count of an item is the units on the shelf plus the units in returns that were checked, less the units reserved. Reservations older than 48 hours no longer count. Units in quarantine never count.
+A count below zero is reported as zero and the item is marked with an exclamation mark behind the number.
+
+Reorder point
+
+The reorder point is the daily demand times the lead time in days, plus the safety stock, rounded up to a full pallet layer. The safety stock is one third of the demand during the lead time, rounded up, but at least 5 units. For items of group Z there is no safety stock.
+Nothing is ordered while the count is above the reorder point. At or below it the order is twice the reorder point less the count, rounded up to a full layer.
+
+Batch labels
+
+A batch label is the item number without leading zeros, a slash, the week as two digits of the ISO year and two digits of the ISO week, a slash, and the check digit. The check digit is the sum of all digits before it, each multiplied by its place counted from the left starting at 1, modulo 11. The value 10 is written as X.
+
+Delivery windows
+
+A window begins on a full or half hour and lasts two hours. The first window begins at 07:00 and the last at 17:00. A customer who orders before 11:00 gets the first window that begins at least four hours after the order. A later order gets the first window of the next working day. The warehouse works from Monday to Saturday.
+On Saturdays the last window begins at 12:00.
