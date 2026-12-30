@@ -6,7 +6,6 @@ ordinary terms or one ambiguous term -> active if the skill's classifier over a 
 selector/selector.json: {"strong": [], "weak": [], "namespace": [], "ambiguous": [], "coef": [...], "intercept": b, "hi": x, "lo": y, "embedder": {...}}
 """
 import json, os, re
-import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EMBEDDERS = {"multilingual-e5-small": {"path": os.path.join(ROOT, "models", "emb", "e5s"), "prefix": "query: "}}
 _CLAUSE = re.compile(r"(?<=[.?!;])\s+|,?\s+(?:and|also|then|e|também|depois)\s+(?=\S)", re.I)
@@ -32,6 +31,7 @@ class Embedder:
 def everyday_filter():
     """-> f(embedding of a question) = True for small talk and general knowledge. One filter for all skills, fitted on questions about public documents against
     everyday ones in English and Portuguese (src/r15_every.py); a skill's own classifier has seen too few Portuguese ones to tell."""
+    import numpy as np  # here, not above: `export` must run on Python alone
     f = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "everyday.json"), encoding="utf-8"))
     return lambda x: float(np.dot(f["coef"], x)) + f["intercept"] < f["threshold"]
 
@@ -39,6 +39,7 @@ def everyday_filter():
 def visitor_reader():
     """-> f(embedding of a question, similarity of the nearest statement) = True for the question of a visitor or customer who names no subject ("Do you take cards?").
     To the everyday filter it looks like small talk; it belongs to the nearest skill. Fitted by src/r16_every.py."""
+    import numpy as np  # here, not above: `export` must run on Python alone
     f = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "visitor.json"), encoding="utf-8"))
     return lambda x, near, slack=0.0: float(np.dot(f["coef"], x)) + f["near"] * near + f["intercept"] >= f["threshold"] - slack
 
@@ -107,6 +108,7 @@ class Selector:
         return self.embed
 
     def _probs(self, q):
+        import numpy as np  # here, not above: `export` must run on Python alone
         sem = {n: s for n, s in self.skills.items() if s.get("coef") is not None}
         if not sem:
             return {}
@@ -193,6 +195,7 @@ class Selector:
 def fit(embed, positives, negatives, dev, terms, C=100.0):
     """One-vs-rest classifier of one skill. dev: [(text, is_positive)], used only for the thresholds: `hi` lies above 99.5 % of the dev negatives (min 0.5), `lo` at
     the 2nd percentile of dev positives that carry lexical evidence. terms: dict with strong/weak/namespace/ambiguous."""
+    import numpy as np  # here, not above: `export` must run on Python alone
     from sklearn.linear_model import LogisticRegression
     m = LogisticRegression(C=C, max_iter=2000, class_weight="balanced").fit(embed(positives + negatives), [1] * len(positives) + [0] * len(negatives))
     p = m.predict_proba(embed([t for t, _ in dev]))[:, 1]

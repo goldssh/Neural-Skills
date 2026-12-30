@@ -1,5 +1,7 @@
 # The .nskill format, version 2
 
+**English** | [Português](FORMAT.pt-BR.md)
+
 A `.nskill` file is a ZIP archive **without compression** that holds `manifest.json` and data files. It never holds code. This page describes what `nskills/nformat.py` accepts; where the two differ, that is a bug.
 
 ## Limits
@@ -53,4 +55,4 @@ A reader loads the file once, checks it, and uses exactly what it checked.
 | weights | none | only the base in `base_model`, with an equal `target` |
 | installs on another base | yes | no |
 
-Installing is not the same as being tested. See the [README](../README.md#limitations) for the bases that were measured.
+Installing is not the same as being tested. See the [compatibility table](COMPATIBILITY.md) for the bases that were measured.

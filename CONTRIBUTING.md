@@ -1,12 +1,13 @@
 # Contributing
 
+**English** | [Português](CONTRIBUTING.pt-BR.md)
+
 Contesting the results is as welcome as improving the code.
 
 ## Set up and test
 
-Follow the [installation](README.md#installation), then:
-
 ```
+python install.py
 python -m pytest tests -q
 ```
 
@@ -19,6 +20,7 @@ The tests run on the processor. To run only the quick ones, add `-k "not end_to_
 - Every published question set is spent. To claim that something got better, write new questions first, commit them with the bar you want to reach, and run once.
 - Report what got worse too.
 - `.nskill` packages come from strangers. A new field needs a check in `nformat.py` and a line in [docs/FORMAT.md](docs/FORMAT.md).
+- New data, for training or for tests, must come with its origin and licence. Without them it cannot go in.
 
 ## Especially useful
 
