@@ -17,6 +17,7 @@ Não é uma versão estável: veja [o que ainda falta](README.pt-BR.md#limites).
 
 ### Correções
 - O `export` pedia o numpy, embora a página dissesse que basta o Python.
+- O plugin juntava trechos a muitas mensagens sem relação: 30% em 7 textos inéditos, e não 1 em cada 7, como a página dizia. O `export` agora compara cada texto com mensagens do dia a dia, e sobram 2,3%. Exporte seus plugins de novo para ganhar isso.
 - O plugin gastava todo o espaço com uma metade de uma pergunta de duas partes.
 - O compilador recusava alguns textos curtos.
 

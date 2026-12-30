@@ -17,6 +17,7 @@ Not a stable release: see [what is still missing](README.md#limitations).
 
 ### Fixed
 - `export` asked for numpy, though the page said that Python alone is enough.
+- The plugin attached passages to many unrelated messages: 30% on 7 unseen texts, not 1 in 7 as the page said. `export` now measures each text against everyday messages, and 2.3% remain. Export your plugins again to get this.
 - The plugin gave all its room to one half of a two-part question.
 - The compiler refused some short texts.
 

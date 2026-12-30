@@ -74,8 +74,10 @@ The second number is the cost of 100 questions.
 - **100% is out of reach here.** In the test before this one, 5 of 100 two-passage questions were missed by every model and method. Several of the expected answers are themselves wrong.
 - **The first question is where most of the saving comes from** if your alternative is the whole text inside SKILL.md: later questions cost almost the same on Sonnet and Opus. We measured that with the previous version of the plugin only.
 - **Only tested with English texts here.** The Portuguese version of the plugin has the same rules, but was not measured on large models.
-- The plugin guesses whether a message is about your text. In development it attached passages to about 1 in 7 unrelated messages, which costs a few tokens.
-- These tables were measured before the plugin learned to treat tasks unlike questions. 392 of the 400 questions still get exactly the same passages; the other 8 have no question mark and now get more.
+- **The plugin now leaves unrelated messages alone:** on 7 long texts it had never seen, it attached passages to 2.3% of them (1 in 43), against 30% for the version before. General knowledge questions slip through more often (3.7%) than programming requests (0.2%). Once a conversation has been about your text it is less strict: 7%.
+- **The price:** it stays silent on 8% of the first questions that are about the text, and on 35% in a very broad text (35 encyclopedia articles in one). The agent then opens the skill by itself: in 30 such questions Haiku did so every time and got 25 right, against 24 with the version before, but took about 2 seconds longer. (The prompts named the text, which makes this easier than in real use.)
+- **Correction:** this page used to say 1 in 7 unrelated messages. That came from two texts only; on more texts the old version let through 15 to 80%.
+- These tables were measured before the plugin learned to treat tasks unlike questions. 392 of the 400 questions still get exactly the same passages; the other 8 have no question mark and now get more. With the stricter plugin below, 9 of the 400 would get nothing if they opened a conversation.
 - The questions were written by other people. Costs are the estimate Claude Code prints, with 10 questions per conversation.
 
 #### Programming tasks

@@ -272,3 +272,25 @@ The choice above lost questions that no text answers. The present one adds a rea
 - First messages by people to two offices that took no part in the fitting, share sent to a skill not more than 2 points below the choice of the section above: **passed**, 104 of 104 for both. A test where both reach the ceiling cannot show a gain. Everyday questions woken there: 9 of 400, before 19.
 - **Fault of the test:** one of the two offices first ran without any text, because no document had the 8 questions the rule asked for. That was seen from a printed time of 0 ms. The repair, 6 questions per document, was written down before it was run; the bar stayed. The other office had 7 such documents instead of the 8 planned, so 56 questions instead of 64; it stands as it ran.
 - Not bars, skill named: minus the Agent Skill +6.7 [-0.7, 14.7], which this set alone does not prove; minus RAG +10.7 [3.3, 18.7].
+
+## When the Claude Code plugin speaks up (30 December 2026)
+
+The plugin used to compare a message only with the text, so a word that is rare in the text but common everywhere counted as evidence. Now `export` weighs each word of the text against 6,297 messages that people sent to assistants, and sets a cut for that text. The formula was chosen among 11 on 13 texts; the code and the bars were fixed before the single run on 7 texts it had not seen and 500 messages nobody had read (300 general questions from Dolly, 200 programming requests from MBPP).
+
+| in % | about the text: kept | unrelated: let through | the version before: kept, let through |
+|---|---|---|---|
+| public office for veterans (Doc2Dial) | 92.0 | 1.2 | 94.4, 30.6 |
+| public office for student loans (Doc2Dial) | 92.0 | 1.4 | 96.7, 48.0 |
+| RepLiQA, local economy | 99.2 | 1.6 | 99.2, 14.6 |
+| RepLiQA, sports | 97.6 | 4.0 | 93.6, 20.6 |
+| RepLiQA, food | 100.0 | 3.0 | 96.0, 18.6 |
+| RepLiQA, health | 99.2 | 2.0 | 98.4, 19.2 |
+| SQuAD, 35 articles in one text | **64.7** | 3.0 | 97.0, 61.2 |
+| **mean** | **92.1** | **2.3** | 96.5, 30.4 |
+
+- Unrelated messages let through, mean at most 2.5 %: **passed**, 2.3. No text above 5 %: **passed**, 4.0. Questions kept, mean at least 90 %: **passed**, 92.1. At the wider cut, used once the conversation has been about the text, at least 95 %: **passed**, 97.2; it lets 7.3 % of the unrelated ones through.
+- The mean hides two things: general questions alone slip through at 3.7 %, above the 2.5; and the one very broad text loses a third of its first questions.
+- **What a silent plugin costs** (measured afterwards, not a bar): 30 questions of the broad text that the new version misses, asked to Haiku 5.5 in fresh conversations. It opened the skill by itself 30 of 30 times: 25 right, against 24 with the version before; 8.0 s against 5.8, and 0.25 against 0.21 dollars per 100 questions. As in all our agent tests, the prompt names the title of the text, which makes finding the skill easier than in real use.
+- On the 400 questions of the tables for Claude Code, 391 pass the first cut and 398 the wider one (before: 397). They were not asked again.
+- In Portuguese only messages were new, not the text: 1.0 % of 300 let through.
+- No text in a language other than that of the question was tried.

@@ -74,8 +74,10 @@ O segundo número é o custo de 100 perguntas.
 - **Aqui não dá para chegar a 100%.** Na prova anterior, 5 de 100 perguntas de dois trechos foram erradas por todos os modelos e métodos. Várias das respostas esperadas estão, elas mesmas, erradas.
 - **A maior parte da economia vem da primeira pergunta** quando a alternativa é o texto inteiro no SKILL.md: as seguintes custam quase o mesmo no Sonnet e no Opus. Medimos isso só com a versão anterior do plugin.
 - **Aqui só testamos textos em inglês.** A versão em português do plugin tem as mesmas regras, mas não foi medida em modelos grandes.
-- O plugin adivinha se a mensagem é sobre o seu texto. No desenvolvimento, ele juntou trechos a cerca de 1 em cada 7 mensagens sem relação, o que gasta alguns tokens.
-- Estas tabelas foram medidas antes de o plugin tratar tarefas de um jeito e perguntas de outro. 392 das 400 perguntas ainda recebem exatamente os mesmos trechos; as outras 8 não têm ponto de interrogação e agora recebem mais.
+- **O plugin agora deixa em paz as mensagens sem relação:** em 7 textos longos que ele nunca tinha visto, juntou trechos a 2,3% delas (1 em 43), contra 30% na versão anterior. Perguntas de conhecimento geral escapam mais (3,7%) do que pedidos de programação (0,2%). Quando a conversa já foi sobre o seu texto, ele é menos rígido: 7%.
+- **O preço:** ele se cala em 8% das primeiras perguntas que são sobre o texto, e em 35% num texto muito variado (35 artigos de enciclopédia juntos). O agente então abre a skill sozinho: em 30 perguntas assim, o Haiku fez isso todas as vezes e acertou 25, contra 24 com a versão anterior, mas levou uns 2 segundos a mais. (Os pedidos citavam o nome do texto, o que facilita em relação ao uso real.)
+- **Correção:** esta página dizia 1 em cada 7 mensagens sem relação. Isso vinha de só dois textos; em mais textos, a versão antiga deixava passar de 15 a 80%.
+- Estas tabelas foram medidas antes de o plugin tratar tarefas de um jeito e perguntas de outro. 392 das 400 perguntas ainda recebem exatamente os mesmos trechos; as outras 8 não têm ponto de interrogação e agora recebem mais. Com o plugin mais rígido descrito abaixo, 9 das 400 não receberiam nada se abrissem a conversa.
 - As perguntas são de outras pessoas. Os custos são a estimativa que o Claude Code mostra, com 10 perguntas por conversa.
 
 #### Tarefas de programação
