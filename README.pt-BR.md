@@ -39,7 +39,7 @@ Saídas reais do [exemplo](examples/oficina.txt) deste repositório. O texto nã
 O que você precisa saber sobre esta prova:
 
 - **A vantagem depende dos textos.** Nos 10 textos mais recentes ele acertou 90,7%, a Agent Skill 84,0% e o RAG 80,0%. Ali a vantagem sobre a Agent Skill ainda pode ser acaso, e a Agent Skill achou mais fatos: 49 de 50, contra 46.
-- **Achar um fato que está no texto é empate** com a Agent Skill: 94% cada nos textos curtos, 70% contra 68% na enciclopédia.
+- **Achar um fato que está no texto não é um ponto forte.** Nos 10 primeiros textos curtos ele empata com a Agent Skill (94% cada), e na enciclopédia também (70% contra 68%). Nos dois grupos mais novos de textos curtos a Agent Skill achou mais: 99 de 100 fatos, contra 94.
 - Os 10 textos curtos e as perguntas deles foram escritos pela mesma IA que ajudou a construir o projeto. As perguntas de enciclopédia (SQuAD 2.0) são de outras pessoas.
 - O detector foi treinado com outros artigos do SQuAD, então enciclopédia é um tipo de texto que ele já praticou. Em outro tipo de prosa, a vantagem pode ser menor. Nenhum artigo se repete entre o treino e a prova. Duas das 800 perguntas também aparecem no treino, sobre outros artigos; sem todas as perguntas parecidas com alguma do treino, a vantagem sobre o RAG se mantém (+15,4) e a vantagem sobre a Agent Skill cai para +25,1.
 - **Correção:** versões desta página anteriores a 29 de dezembro de 2026 mostravam a Agent Skill bem pior, porque o nosso teste dava a ela instruções que confundiam o modelo pequeno. Aqueles números foram retirados.

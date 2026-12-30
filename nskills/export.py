@@ -1,6 +1,6 @@
 """Turns a package, or a text file, into a folder that Claude Code and other agents open as an Agent Skill. No model and no installation: Python's standard library is enough.
 A short text goes into SKILL.md whole. Of a long one the agent sees the headings and asks lookup.py for the passages it needs."""
-import json, os, re, secrets, unicodedata
+import collections, json, math, os, re, secrets, unicodedata
 from nskills import nformat, selector, source
 
 PY = "python" if os.name == "nt" else "python3"  # Linux often has no "python", and on Windows "python3" can be a link to the store: export on the kind of system that will use the skill
@@ -97,14 +97,27 @@ ASKING = set(words("the of and a to in is was for what which who whom whose how 
                    "o a os as um uma de do da dos das em no na nos nas e ou que qual quais quem como onde quando quanto quantos por para com se eu me meu minha voce isso esta este sao foi ser tem"))
 
 
-def about(passages, q, bar=.44):
-    """Is the message about this text? The share of its rare words that one passage holds, times their weight, in units of a word that only one passage has. The bar kept 97 % of 800 questions about two
-    texts and let 12 to 15 % of small talk and coding requests through, which costs some tokens and no answer."""
-    D = [set(words(p)) for p in passages]
-    seen = collections.Counter(w for d in D for w in d)
-    W = {w: math.log(1 + (len(D) - seen[w] + .5) / (seen[w] + .5)) for w in set(words(q)) - ASKING}
-    held = max((sum(x for w, x in W.items() if w in d) for d in D), default=0)
-    return bool(W) and held * held / sum(W.values()) >= bar * math.log(1 + (len(D) - .5) / 1.5)
+def likeness(W, rel, where):
+    """How much more the words W belong to the text than to everyday messages. rel: the weight of each word of the text; where: the passages that hold it. The best single passage counts once more."""
+    held = collections.Counter()
+    for w in W:
+        for i in where.get(w, ()) if rel.get(w, 0) > 0 else ():
+            held[i] += rel[w]
+    return (sum(rel.get(w, 0) for w in W) + max(held.values(), default=0)) / (len(W) + 4)
+
+
+def places(passages):
+    where = collections.defaultdict(list)
+    for i, p in enumerate(passages):
+        for w in set(words(p)):
+            where[w].append(i)
+    return where
+
+
+def about(passages, q, gate, again=False):
+    """Is the message about this text? The cuts were set for this text when it was exported (gate.json): 2 % of everyday messages pass the first. Once the conversation has been about the text,
+    the second lets 10 % through, because later questions name their subject less."""
+    return likeness(set(words(q)) - ASKING, gate["words"], places(passages)) > gate["cuts"][bool(again)]
 
 
 def hook(event):
@@ -121,15 +134,14 @@ def hook(event):
     q = str(event.get("prompt", ""))
     work = "?" not in q
     q = " ".join(s[:s.rfind("?") + 1][-600:] for s in q.split("\\n") if "?" in s) or q  # the other lines of a message mislead the search
-    with open(os.path.join(here, "text.json"), encoding="utf-8") as f, open(os.path.join(here, "hook.json"), encoding="utf-8") as h:
-        P, (first, later, nothing, task) = json.load(f), json.load(h)
-    if q.startswith("/") or not about(P, q):
-        return
+    P, (first, later, nothing, task), gate = (json.load(open(os.path.join(here, name + ".json"), encoding="utf-8")) for name in ("text", "hook", "gate"))
     try:
         with open(memory, encoding="utf-8") as f:
             sent = json.load(f)
     except (OSError, ValueError):
         sent = []
+    if q.startswith("/") or not about(P, q, gate, sent):
+        return
     key = lambda p: hashlib.sha256(p.encode()).hexdigest()[:16]
     new, room = [], 9000  # Claude Code hands over at most 10,000 characters
     for p in top(P, q, *((24, 8000, True) if work else (8, 5000))):
@@ -153,6 +165,19 @@ if __name__ == "__main__":
         found = top(json.load(f), sys.stdin.buffer.read().decode("utf-8", "replace") if sys.argv[1] == "-" else sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 12)
     print("\\n\\n".join(found) or "no passage fits")
 '''
+
+
+def gate(P, language):
+    """What tells a message about the passages P from an everyday one: a weight for each word of the text, and two cuts. everyday.json holds the word beginnings of messages that people sent to assistants;
+    they give the counts and set the cuts, each one left out of its own count."""
+    ns = {"__name__": "lookup"}
+    exec(LOOKUP, ns)
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "everyday.json"), encoding="utf-8") as f:
+        every = [set(m.split()) for m in json.load(f)[language]]
+    where, common = ns["places"](P), collections.Counter(w for m in every for w in m)
+    rel = lambda w, own=0: math.log((len(where[w]) + .5) / (len(P) + 1) * (len(every) + 1) / (common[w] - own + .5))
+    s = sorted(ns["likeness"](m, {w: rel(w, 1) for w in m if w in where}, where) for m in every)
+    return {"words": {w: round(rel(w), 3) for w in sorted(where) if w not in ns["ASKING"]}, "cuts": [round(s[int(share * len(s))], 4) for share in (.98, .9)]}
 
 
 def load(path):
@@ -199,6 +224,9 @@ def export(path, folder, hook=False):
             json.dump([t.format(title=one(title), name=m["name"]) for t in HOOK[m.get("language", "en")]], f, ensure_ascii=False, indent=0)
     with open(os.path.join(folder, "SKILL.md"), "w", encoding="utf-8", newline="\n") as o:
         o.write(f"---\nname: {m['name']}\ndescription: {json.dumps(about[:900] + ("" if whole else args), ensure_ascii=False)}\n{extra}---\n\n{rule}\n\n{body}\n")
+    if hook:
+        with open(os.path.join(folder, "gate.json"), "w", encoding="utf-8", newline="\n") as o:
+            json.dump(gate(passages(text, title, heads), m.get("language", "en")), o, ensure_ascii=False, separators=(",", ":"))
     if not whole:
         with open(os.path.join(folder, "lookup.py"), "w", encoding="utf-8", newline="\n") as o:
             o.write(LOOKUP)

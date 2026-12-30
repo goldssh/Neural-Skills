@@ -39,7 +39,7 @@ Real answers from the [example](examples/bike-shop.txt) in this repository. The 
 What to know about this test:
 
 - **The gain depends on the texts.** On the newest 10 texts it got 90.7% right, the Agent Skill 84.0% and RAG 80.0%. There the lead over the Agent Skill could still be chance, and the Agent Skill found more facts: 49 of 50 against 46.
-- **Finding a fact that is in the text is a tie** with the Agent Skill: 94% each on short texts, 70% against 68% on the encyclopedia.
+- **Finding a fact that is in the text is not a strength.** On the first 10 short texts it ties with the Agent Skill (94% each), and on the encyclopedia too (70% against 68%). On the two newer groups of short texts the Agent Skill found more: 99 of 100 facts against 94.
 - The 10 short texts and their questions were written by the same AI that helped build the project. The encyclopedia questions (SQuAD 2.0) were written by other people.
 - The detector was trained on other SQuAD articles, so the encyclopedia is a kind of text it has practised on. On a different kind of prose the gain may be smaller. No article is shared between training and test. Two of the 800 questions also appear in training, about other articles; without all the questions that resemble a training one, the gain over RAG stays (+15.4) and the gain over the Agent Skill falls to +25.1.
 - **Correction:** versions of this page before 29 December 2026 showed the Agent Skill far lower, because our test gave it instructions that confused the small model. Those numbers are withdrawn.

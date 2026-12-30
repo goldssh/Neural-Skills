@@ -270,5 +270,5 @@ The choice above lost questions that no text answers. The present one adds a rea
 - This choice minus each earlier one, lower end of the interval above -3: **passed**, +4.7 [0.7, 9.3] and +0.7 [0.0, 2.0].
 - Skill named, at least 90 %: **passed**, by one question.
 - First messages by people to two offices that took no part in the fitting, share sent to a skill not more than 2 points below the choice of the section above: **passed**, 104 of 104 for both. A test where both reach the ceiling cannot show a gain. Everyday questions woken there: 9 of 400, before 19.
-- **Fault of the test:** one of the two offices first ran without any text, because no document had the 8 questions the rule asked for. That was seen from a printed time of 0 ms. The repair, 6 questions per document, was written down before it was run; the bar stayed.
+- **Fault of the test:** one of the two offices first ran without any text, because no document had the 8 questions the rule asked for. That was seen from a printed time of 0 ms. The repair, 6 questions per document, was written down before it was run; the bar stayed. The other office had 7 such documents instead of the 8 planned, so 56 questions instead of 64; it stands as it ran.
 - Not bars, skill named: minus the Agent Skill +6.7 [-0.7, 14.7], which this set alone does not prove; minus RAG +10.7 [3.3, 18.7].

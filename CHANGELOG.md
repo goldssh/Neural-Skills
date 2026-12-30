@@ -11,7 +11,7 @@ Not a stable release: see [what is still missing](README.md#limitations).
 - The Claude Code plugin tells tasks from questions. A task ("write a function that...") gets more passages, the sections those passages refer to, and the order to look up what is not defined. Anything without a question mark counts as a task; questions with one work as before.
 - Tables of [what works with what](docs/COMPATIBILITY.md) and [licences part by part](docs/LICENSES.md); format and contribution guide in Portuguese.
 - A detector further trained on encyclopedia articles.
-- A new automatic choice, which looks at the nearest text before it calls a question everyday. 2 of 200 everyday questions wake a skill, instead of 20, with as many right answers. Leaving an everyday question alone takes about 0.1 s instead of 0.45 s.
+- A new automatic choice, which looks at the nearest text before it calls a question everyday. 2 of 200 everyday questions wake a skill, instead of 20, with as many right answers.
 - A public recipe to train a detector from one dataset with a known licence (`training/`).
 - More rules compared by code: guarantees, "every 60 days", "under 7 may not", exceptions, opening hours.
 

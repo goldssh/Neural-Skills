@@ -11,7 +11,7 @@ Não é uma versão estável: veja [o que ainda falta](README.pt-BR.md#limites).
 - O plugin do Claude Code distingue tarefa de pergunta. Uma tarefa ("escreva uma função que...") recebe mais trechos, as seções que esses trechos citam e a ordem de consultar o que não está definido. O que não tem ponto de interrogação conta como tarefa; perguntas com ele funcionam como antes.
 - Tabelas de [o que funciona com o quê](docs/COMPATIBILITY.pt-BR.md) e de [licenças, parte por parte](docs/LICENSES.pt-BR.md); formato e guia de contribuição em português.
 - Um detector treinado também com artigos de enciclopédia.
-- Uma escolha automática nova, que olha o texto mais próximo antes de tratar a pergunta como comum. 2 de 200 perguntas do dia a dia ativam uma skill, em vez de 20, com tantos acertos quanto antes. Deixar passar uma pergunta comum leva cerca de 0,1 s, em vez de 0,45 s.
+- Uma escolha automática nova, que olha o texto mais próximo antes de tratar a pergunta como comum. 2 de 200 perguntas do dia a dia ativam uma skill, em vez de 20, com tantos acertos quanto antes.
 - Uma receita pública para treinar um detector com um único conjunto de dados de licença conhecida (`training/`).
 - Mais regras comparadas por código: garantias, "a cada 60 dias", "menores de 7 não podem", exceções, horários de funcionamento.
 

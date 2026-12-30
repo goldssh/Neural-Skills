@@ -110,7 +110,8 @@ def test_the_hook_reads_the_whole_question(tmp_path, monkeypatch, message, kept)
     (tmp_path / "text.json").write_text(json.dumps(["a", "b"]), encoding="utf-8")
     (tmp_path / "hook.json").write_text(json.dumps(["1", "2", "3", "4"]), encoding="utf-8")
     ns["__file__"] = str(tmp_path / "lookup.py")
-    ns["about"] = lambda P, q: asked.append(q)
+    (tmp_path / "gate.json").write_text("{}", encoding="utf-8")
+    ns["about"] = lambda P, q, gate, again: asked.append(q)
     ns["hook"]({"prompt": message + "\n\n(Reply in one sentence.)", "session_id": "a"})
     assert kept in asked[0] and "Reply" not in asked[0]
 
@@ -121,6 +122,7 @@ def test_a_task_gets_its_own_wording_and_the_section_that_a_passage_names(tmp_pa
     P = ["Order keys: The key of an order is the shop and the checksum of the canonical body.", "Canonical body: JSON without spaces."] + [f"Rule {i}: The clerk {i} files paper {i} at noon." for i in range(40)]
     (tmp_path / "text.json").write_text(json.dumps(P), encoding="utf-8")
     (tmp_path / "hook.json").write_text(json.dumps(["ASK", "LATER", "NOTHING", "WORK"]), encoding="utf-8")
+    (tmp_path / "gate.json").write_text(json.dumps(export.gate(P, "en")), encoding="utf-8")
     ns["__file__"] = str(tmp_path / "lookup.py")
     os.environ["CLAUDE_PLUGIN_DATA"] = str(tmp_path / "data")
     try:
@@ -132,3 +134,13 @@ def test_a_task_gets_its_own_wording_and_the_section_that_a_passage_names(tmp_pa
         assert out.startswith("ASK") and P[1] not in out
     finally:
         del os.environ["CLAUDE_PLUGIN_DATA"]
+
+
+def test_the_plugin_leaves_everyday_messages_alone():
+    """The old bar let 7 of 10 everyday messages through on long texts: a word that is rare in the text but common everywhere counted as evidence."""
+    P = [f"Permit {i}: The harbour master writes permit {i} for a crane at quay{i}." for i in range(60)] + ["Mooring fee: A boat of 12 metres pays 30 dollars.", "Visits: A good way to make friends. The best time to visit is spring.", "Repairs: Fix the rail first. Write a list."]
+    ns, g = lookup(), export.gate(P, "en")
+    about = lambda q, again=False: ns["about"](P, q, g, again)
+    assert about("What is the mooring fee for a boat?") and about("Does the harbour master need a permit for the crane?")
+    assert not any(map(about, ("What is a good way to make bread?", "Fix the failing test in app.py", "What is the best time to visit Rome?", "Write a function that sorts a list", "continue", "")))
+    assert g["cuts"][1] < g["cuts"][0] and about("And for a boat of 20 metres?", True)
