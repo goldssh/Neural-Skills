@@ -248,3 +248,33 @@ def test_a_list_of_days_with_commas_has_hours_of_its_own():
         assert limits.compare(q, en, "en")[1] is yes, q
     after = "Open 9 am to 5 pm, Monday to Friday, and 10 am to 2 pm on Saturdays."  # the hours before their days: not cut between them
     assert limits._clauses(after, "en")[0].startswith("Open 9 am to 5 pm, Monday to Friday")
+
+
+def test_a_day_the_place_is_closed_does_not_turn_the_hours_around():
+    en, pt = "The sauna is open Tuesday to Sunday, 7 am to 9 pm; it is closed on Mondays for cleaning.", "As termas funcionam todos os dias, exceto segunda-feira, das 8h às 18h."
+    for q, yes in (("Can I come in on a Saturday at 8 pm?", True), ("Are you open on Saturday at 10 pm?", False), ("Are you open on Monday at 10 am?", False), ("Are you open at 8 pm?", True)):
+        assert limits.compare(q, en, "en")[1] is yes, q
+    for q, yes in (("Vocês abrem no sábado às 10h?", True), ("Vocês abrem no sábado às 19h?", False), ("Vocês abrem na segunda às 10h?", False)):
+        assert limits.compare(q, pt, "pt")[1] is yes, q
+
+
+def test_only_up_to_days_before_and_the_floor_of_a_building():
+    rule = "If you cancel, you get a full refund only up to 21 days before the flight."
+    assert limits.compare("If I cancel 30 days before the flight, do I get all my money back?", rule, "en")[1] is True
+    assert limits.compare("If I cancel 10 days before the flight, do I get all my money back?", rule, "en")[1] is False
+    assert limits.compare("Can my 6-year-old son come on the flight?", rule, "en")[1] is None  # an age is no notice
+    assert limits.bound("Can I stay 3 days?", "Only members may stay up to 5 days.") is None  # this "only" is about who
+    rink = "A pista fica no 3º piso do shopping e abre de terça a sexta, das 14h às 22h, e aos sábados, domingos e feriados, das 10h às 22h."
+    assert limits.compare("Posso ir numa quarta às 15h?", rink, "pt")[1] is True and limits.compare("Posso ir numa quarta às 11h?", rink, "pt")[1] is False
+    assert limits.values("The desk on the 2nd floor") == [] and limits.values("5º dia") and limits.values("água a 30ºC")
+
+
+def test_more_wordings_of_a_comparison():
+    c = selector.compared
+    assert c("No domingo à noite, quem fica aberto até mais tarde, o observatório ou a pista?") == ("A que horas fecha o observatório no domingo à noite?", "A que horas fecha a pista no domingo à noite?")
+    assert c("Minha filha tem 5 anos, a idade mínima da pista de gelo é menor que a do observatório?") == ("Qual é a idade mínima da pista de gelo?", "Qual é a idade mínima do observatório?")
+    assert c("Is the minimum age for the wall higher than for the ferry?") == ("What is the minimum age for the wall?", "What is the minimum age for the ferry?")
+    assert c("My kid is 7. Is the wait for a passport longer than for a repair?") == ("How long does the wait for a passport take?", "How long does the wait for a repair take?")
+    assert c("On Sundays, is the sauna cheaper than the ice rink?") == ("How much does the sauna cost on Sundays?", "How much does the ice rink cost on Sundays?")
+    assert c("Does hiring an amp cost more than borrowing one of those skating penguins?") == ("How much does hiring an amp cost?", "How much does borrowing one of those skating penguins cost?")
+    assert c("Is the van cheaper than that one?") is None

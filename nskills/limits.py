@@ -61,7 +61,7 @@ def _size(unit):
 
 def values(t):
     """-> [(kind, number, unit)] in order of the text. kind: "clock" (hours), "time" (a duration in hours; unit = hours per unit) or "number" (unit = the word behind it)."""
-    t, out = _hours(t.lower()), []
+    t, out = _hours(re.sub(r"\b\d+ ?(?:º|ª|°|o|st|nd|rd|th)? (?:piso|andar|floor)\b", " ", t.lower())), []  # "on the 3rd floor" is no 3 o'clock
     for m in CLOCK.finditer(t):
         a, b, half, c, d, e, f, w = m.groups()
         h = {"noon": 12, "meio-dia": 12}.get(w, 24) if w else int(a) % 12 + (12 if half == "p" else 0) + int(b or 0) / 60 if a else int(c or e) + int(d or f or 0) / 60
@@ -113,9 +113,13 @@ def day_of(q, lang):
     return next((i for i, d in enumerate(DAYS[lang]) if re.search(rf"\b{d}{_NTH}", q.lower())), None)
 
 
+def _shut(d, lang):
+    return rf"(?:closed|not open|{'no' if lang == 'en' else 'nem'} \w+|não abre|não funciona|fechad[oa]|except|exceto|menos)(?: all day)?(?: on| at| for| na| no| nas| nos| às| aos| em)? (?:every |toda |todo )?{d}"
+
+
 def shut(t, lang):
     """Days the sentence names only to say that they are closed: "does not open on Mondays"."""
-    return [i for i, d in enumerate(DAYS[lang]) if re.search(rf"(?:closed|not open|{'no' if lang == 'en' else 'nem'} \w+|não abre|não funciona|fechad[oa]|except|exceto|menos)(?: all day)?(?: on| at| for| na| no| nas| nos| às| aos| em)? (?:every |toda |todo )?{d}", t.lower())]
+    return [i for i, d in enumerate(DAYS[lang]) if re.search(_shut(d, lang), t.lower())]
 
 
 def named_days(t, day, lang):
@@ -171,6 +175,8 @@ def _ends(q, rule):
             if (_size(u) or ("",))[0] != size[0]:
                 continue  # 100 kg against 140 cm or 16 years
             n, u = n * _size(u)[1] / size[1], unit
+        elif k == kind == "time" and u < 720 and re.search(r"\d+[- ]years?[- ]old|\btem \d+ anos|\bfilh[oa] de \d+ anos", q.lower()):
+            continue  # a child of 6 years against "21 days before the flight"
         elif k == kind == "time" and u != unit and abs(n - x) < .015 * x:
             n = x  # 12 months are a year, although 12 times 30 days are not
         if k == kind and not (k == "number" and unit and len(unit) > 3 and len(u) > 3 and unit[:4] != u[:4]):
@@ -185,7 +191,7 @@ _TWIST = r"\bnot\b|n't|\bwithout\b|\bhave to\b|\bneed|\bmust\b|\bpay|\bcost|\bex
 
 def bound(q, rule):
     """+1 when the one value of the rule is the most that is allowed, -1 when it is the least, None when the wording does not say or the question turns it around ("without", "do I have to")."""
-    rule = _hours(rule.lower())
+    rule = re.sub(rf"\b(?:only|só|somente|apenas) (?=(?:{_MAX})\s+\d)", "", _hours(rule.lower()))  # "only up to 21 days before" is "up to 21 days before"
     if re.search(_TWIST, re.sub(r"free of charge|sem custo|de graça", "", q.lower())):
         return None
     if re.search(r"\b(?:can|may|could|allowed|pode|posso|podem|podemos)\b", q.lower()):
@@ -234,7 +240,7 @@ def compare(q, rule, lang):
         inside = a <= x < b if a < b else x >= a or x < b
         out.append(f"{show(x)} is {'inside' if inside else 'outside'} {show(a)} to {show(b)}." if en else f"{show(x)} está {'dentro' if inside else 'fora'} de {show(a)} a {show(b)}.")
         against = lambda t: bool(re.search(r"\bnot\b|n't|\bno\b|never|closed|locked|forbidden|except" if en else r"\bnão\b|nunca|fechad|trancad|proibid|exceto", t.lower()))
-        return " ".join(out), False if closed else inside != (against(low) != against(q))
+        return " ".join(out), False if closed else inside != (against(re.sub(_shut(f"(?:{'|'.join(D)})", lang), " ", low)) != against(q))  # "closed on Mondays" says nothing about a Saturday; the day asked about is in `closed`
     W = (("before", "exactly", "after") if kind == "clock" else ("less than", "exactly", "more than")) if en else (("antes das", "exatamente", "depois das") if kind == "clock" else ("menos que", "exatamente", "mais que"))
     verdict = None
     limit = own

@@ -95,7 +95,7 @@ _COMPARED = {  # (what the comparison is about, the plain question about one thi
            (r"(?:(?:takes?|lasts?|runs?) )?(?:(?:for )?(?:longer|shorter)|quicker|faster|(?:more|less) time)", "How long does {0} take?"),
            (r"(?:higher|lower|bigger|larger|smaller)", "What is {0}?"), (r"(?:more|fewer) (?P<n>[a-z]+)", "How many {1} for {0}?")],
     "pt": [(r"(?:(?:é|são|sai|saem|fica|ficam) )?(?:mais|menos|tão) (?:car[oa]s?|barat[oa]s?|em conta)|(?:cust(?:a|am|ar)|pag(?:o|a|ar)|gast(?:o|a|ar)) (?:mais|menos)\b", "Quanto custa {0}?"),
-           (r"fecham? (?:mais (?:tarde|cedo)|depois|antes|primeiro|por último)", "A que horas fecha {0}?"), (r"abrem? (?:mais (?:tarde|cedo)|depois|antes|primeiro|por último)", "A que horas abre {0}?"),
+           (r"(?:fecham?|(?:fica|ficam|está|estão) abert[oa]s?(?: até)?) (?:mais (?:tarde|cedo)|depois|antes|primeiro|por último)", "A que horas fecha {0}?"), (r"abrem? (?:mais (?:tarde|cedo)|depois|antes|primeiro|por último)", "A que horas abre {0}?"),
            (r"(?:tem|têm) (?P<n>(?:[oa] )?[a-zà-ÿ]{3,}(?: [a-zà-ÿ]+)?) (?:maior|menor|mais (?:alt|baix|long|curt)[oa])", "Qual é {1} de {0}?"),
            (r"(?:(?:demora|leva|dura)m? (?:mais|menos)(?: tempo)?|(?:(?:é|são) )?mais (?:rápid|demorad|long|curt)[oa]s?|(?:mais|menos) tempo)", "Quanto tempo leva {0}?"),
            (r"(?:(?:é|são) )?(?:maior|menor|mais (?:alt|baix)[oa])(?:es)?", "Qual é {0}?"), (r"(?:mais|menos) (?P<n>[a-zà-ÿ]+)", "Quantos {1} para {0}?")]}
@@ -109,24 +109,30 @@ def compared(q):
     t = re.sub(r"^how much (?:more(?: expensive)?|less|cheaper) (?:does|do|is|are) (.+?)(?: costs?)? than ", r"\1 cheaper than ", t, flags=re.I)
     t = re.sub(r"^.*\b(?:difference in (?:price|cost)|(?:price|cost) difference) between (.+)", r"between \1, cheaper", t, flags=re.I)
     t = re.sub(r"^.*\bdiferença de (?:preço|valor) entre (.+)", r"entre \1, mais caro", t, flags=re.I)
+    t, when = re.split(r"(?<=[.!?])\s+", t)[-1], ""
+    if lead := re.match(r"((?:on|at|in|for|n[oa]s?|aos?|à|em|num|numa|par?a|pra) [^,]{2,30}),\s+", t, re.I):  # "On Sundays, is A cheaper than B?"
+        t, when = t[lead.end():], " " + lead[1][0].lower() + lead[1][1:]
     for about, plain in _COMPARED[lang]:
         if m := re.search(rf"\b{about}", t, re.I):
             break
     else:
         return None
-    before, after, when = t[:m.start()], t[m.end():], ""
+    before, after = t[:m.start()], t[m.end():]
     if len(x := re.split(_THAN[lang], after, flags=re.I)) == 2:
-        two = [_LEAD.sub("", before.strip()) or x[0], x[1]]
+        two = [_LEAD.sub("", before.split(", ")[-1].strip()) or x[0], x[1]]
+        short = re.match(r"\s*(?:(?:[oa]s?|that|the one) )?(for|of|at|d[eao]s?)\s", two[1], re.I)  # "the minimum age for A ... than for B", "a idade mínima da pista ... que a do observatório"
+        if short and (full := re.match(rf"(.*?\w)\s+{'(?:for|of|at)' if lang == 'en' else 'd[eao]s?'}\s", two[0], re.I)):
+            two[1] = f"{full[1]} {two[1][short.start(1):]}"
     elif re.search(_OR[lang], after, re.I):
         *head, tail = re.split(r"[,:]\s", after, maxsplit=1)
         two = re.split(_OR[lang], tail, flags=re.I)
-        when = head[0].rstrip() if head and re.match(r"\s(?:on|in|for|at|n?[oa]s?|aos?|em|para|de|d[ao])\s", head[0], re.I) else ""  # "open later on Fridays, A or B": the day belongs to both halves
+        when = head[0].rstrip() if head and re.match(r"\s(?:on|in|for|at|n?[oa]s?|aos?|em|para|de|d[ao])\s", head[0], re.I) else when  # "open later on Fridays, A or B": the day belongs to both halves
     elif c := re.match(r"(.+)[,:]\s", before) or re.match(rf"(?:does|do|is|are|will)\s(.+{_OR['en']}.+)", before, re.I):
         two = re.split(_OR[lang] + ("|\\s+(?:and|e)\\s+" if re.match(r"\W*(?:between|entre|of|out of)\b", before, re.I) else ""), c[1], flags=re.I)
     else:
         return None
     two = [_LEAD.sub("", x.strip(" ,:")) for x in two]
-    if len(two) != 2 or any(not re.search(r"[a-zà-ÿ]{3}", x, re.I) or len(x.split()) > 14 or _BACK.search(x) or re.match(r"\d", x) for x in two):
+    if len(two) != 2 or any(not re.search(r"[a-zà-ÿ]{3}", x, re.I) or len(x.split()) > 14 or len(x.split()) < 3 and _BACK.search(x) or re.match(r"\d", x) for x in two):
         return None
     two = [re.sub(r"^(?:A|An|The|O|Os|As|Um|Uma)\b", lambda a: a[0].lower(), x) for x in two]
     return tuple(f"How much does it cost {x}{when}?" if plain == "How much does {0} cost?" and x.startswith("to ") else plain.format(x, m.groupdict().get("n"))[:-1] + when + "?" for x in two)
