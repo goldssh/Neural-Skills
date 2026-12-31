@@ -51,7 +51,7 @@ def _hours(t):
         half = m[6].lower() if a < b else "ap"[m[6].lower() == "a"]
         return f"{m[1]}{m[2] or ''} {half}m{m[3]}{m[4]}{m[5] or ''} {m[6]}m"
     t = re.sub(r"\bkm ?/ ?h\b|\bkm (?:per hour|an hour|por hora)\b", "kmh", t)
-    t = re.sub(r"\b(\d[\d.,]*)(\s*(?:to|a|and|e|-|–)\s*)(\d[\d.,]*\s*([a-zà-ÿ]+))", lambda m: f"{m[1]} {m[4]}{m[2]}{m[3]}" if _size(m[4]) else m[0], t)  # 22 to 42 cm
+    t = re.sub(r"\b(\d[\d.,]*)(\s*(?:to|a|and|e|-|–)\s*)(\d(?:[\d.,]*\d)?\s*([a-zà-ÿ]+))", lambda m: f"{m[1]} {m[4]}{m[2]}{m[3]}" if _size(m[4]) or m[2].strip() in ("to", "a") and len(m[4]) > 3 and not {m[4], m[4][:-1]} & {*UNITS} else m[0], t)  # 22 to 42 cm, 8 to 20 players
     return _SHARED.sub(both, _LASTS.sub(lambda m: f"{m[1] or m[2]} hours", t))
 
 
@@ -113,20 +113,30 @@ def day_of(q, lang):
     return next((i for i, d in enumerate(DAYS[lang]) if re.search(rf"\b{d}{_NTH}", q.lower())), None)
 
 
-def _shut(d, lang):
-    return rf"(?:closed|not open|{'no' if lang == 'en' else 'nem'} \w+|não abre|não funciona|fechad[oa]|except|exceto|menos)(?: all day)?(?: on| at| for| na| no| nas| nos| às| aos| em)? (?:every |toda |todo )?{d}"
+def _closing(lang):
+    """Finds "closed on Mondays and Tuesdays", "closed Monday to Wednesday", "às segundas fica fechado"; the days are its one group that matched."""
+    one, on = rf"(?:{'|'.join(DAYS[lang])})(?:s|-feiras?)?\b", r"(?:(?:on|at|for|na|no|nas|nos|às|aos|em|every|toda|todo|the|a|as|os) )*"
+    days = rf"{one}(?: (?:to|through|a|à|até) {one}|(?:, {on}{one})*,? (?:and|or|nor|e|ou|nem) {on}{one}(?!,? (?:to|through|from|a|à|até|das?|\d)))?"  # not the Tuesday of "closed on Mondays and Tuesday to Friday from 9"
+    shut = r"(?:closed|not open|%s \w+|não abre|não funciona|fechad[oa])" % ("no" if lang == "en" else "nem")
+    return re.compile(rf"{shut}(?: all day)?(?: (?:for|para) (?!{one})\w+)? {on}({days})|(?:except|exceto|menos) {on}({days})|\b({days}),?(?: (?!and\b|but\b|e\b|mas\b|\d)\w+){{0,3}}? (?:is|are|fica|ficamos|está|estamos) (?:closed|fechad[oa]s?)\b(?!(?: \w+){{0,3}} (?:\d|{one}))")
 
 
 def shut(t, lang):
     """Days the sentence names only to say that they are closed: "does not open on Mondays"."""
-    return [i for i, d in enumerate(DAYS[lang]) if re.search(_shut(d, lang), t.lower())]
+    said = [next(filter(None, m.groups())) for m in _closing(lang).finditer(t.lower())]
+    return sorted({i for s in said for i in (_spans(s, lang) or [{i for i, d in enumerate(DAYS[lang]) if re.search(rf"\b{d}", s)}])[0]})
+
+
+def _open(t, day, lang):
+    """The sentence without the days it calls closed, unless the question is about one of them."""
+    return t if day in shut(t, lang) else _closing(lang).sub(" ", t.lower())
 
 
 def named_days(t, day, lang):
     """Days a sentence names one by one, not as the ends of a span ("Monday to Friday"). Days it only calls closed do not count, except the one asked about."""
     D = DAYS[lang]
     span = rf"({'|'.join(D)})(?:s|-feira)?\s+(?:to|through|a|à|até)\s+({'|'.join(D)})"
-    return [i for i, d in enumerate(D) if re.search(rf"\b{d}{_NTH}", re.sub(span, " ", t.lower())) and (i == day or i not in shut(t, lang))] + ([5, 6] if re.search(r"weekend|fi(?:m|ns) de semana", t.lower()) else [])
+    return [i for i, d in enumerate(D) if re.search(rf"\b{d}{_NTH}", re.sub(span, " ", _closing(lang).sub(" ", t.lower()))) or i == day and i in shut(t, lang)] + ([5, 6] if re.search(r"weekend|fi(?:m|ns) de semana", t.lower()) else [])
 
 
 def _spans(t, lang):
@@ -153,8 +163,8 @@ def own_day(q, rule, lang):
     S, day = _clauses(rule, lang), day_of(q, lang)
     if day is None:
         return rule, ""
-    if any(day in d for t in S for d in _spans(t, lang)):  # "Monday to Thursday until 6 pm, Friday to Saturday until 9 pm"
-        S = [t for t in S if not (P := _spans(t, lang)) or any(day in d for d in P)]
+    if any(day in d for t in S for d in _spans(_open(t, day, lang), lang)):  # "Monday to Thursday until 6 pm, Friday to Saturday until 9 pm"
+        S = [t for t in S if not (P := _spans(_open(t, day, lang), lang)) or any(day in d for d in P)]
     single = lambda t: named_days(t, day, lang)
     own, general = [t for t in S if day in single(t)], [t for t in S if not single(t)]
     return (" ".join(own), " ".join(general)) if own else (" ".join(general), "")
@@ -165,7 +175,7 @@ def _ends(q, rule):
     kind, x, unit = value(q)
     ends, share, size = [], lambda u: u in ("%", "percent", "por"), _size(unit) if kind == "number" else None
     for k, n, u in values(rule):
-        if k == kind == "number" and share(u) != share(unit):
+        if k == "number" and share(u) != (kind == "number" and share(unit)):
             continue
         if k == "number" and kind == "clock" and n <= 24:
             k = "clock"
@@ -175,15 +185,16 @@ def _ends(q, rule):
             if (_size(u) or ("",))[0] != size[0]:
                 continue  # 100 kg against 140 cm or 16 years
             n, u = n * _size(u)[1] / size[1], unit
-        elif k == kind == "time" and u < 720 and re.search(r"\d+[- ]years?[- ]old|\btem \d+ anos|\bfilh[oa] de \d+ anos", q.lower()):
+        elif k == kind == "time" and u < 720 and re.search(r"\d+[- ]years?[- ]old|\bt(?:em|enho) \d+ anos|\bfilh[oa] de \d+ anos", q.lower()):
             continue  # a child of 6 years against "21 days before the flight"
         elif k == kind == "time" and u != unit and abs(n - x) < .015 * x:
             n = x  # 12 months are a year, although 12 times 30 days are not
-        if k == kind and not (k == "number" and unit and len(unit) > 3 and len(u) > 3 and unit[:4] != u[:4]):
+        if k == kind and not (k == "number" and unit and len(unit) > 3 and len(u) > 3 and unit[:4] != u[:4] and not (_PEOPLE.match(unit) and _PEOPLE.match(u))):
             ends.append(n)
     return list(dict.fromkeys(ends))
 
 
+_PEOPLE = re.compile(r"(?:people|persons?|players?|friends?|guests?|visitors?|pessoas?|jogador(?:es)?|amig[oa]s?|convidad[oa]s?|visitantes?)$")
 _MAX = r"up to|at most|no more than|maximum of|max\.?|within|until|valid for|last for|kept for|keep [\w ]{0,20}for|até|no máximo|máximo de|dentro de|por até|val\w+ por|garantia (?:é )?de|(?:guarantee|warranty)(?: is| lasts)?(?: of| for)?|guard\w+ [\w ]{0,20}por"
 _MIN = r"at least|minimum of|minimum|from|pelo menos|no mínimo|mínimo de|mínimo|a partir d[eao]s?"
 _TWIST = r"\bnot\b|n't|\bwithout\b|\bhave to\b|\bneed|\bmust\b|\bpay|\bcost|\bextra\b|\bfee\b|\bcharge|\btoo\b|\blate\b|\bfine\b|\bexpire|\bnão\b|\bsem\b|\bprecis|\bpag|\bcust|\bmulta|\btaxa|\btarde\b|\bcobr|\bvence"
@@ -218,7 +229,7 @@ def compare(q, rule, lang):
     own, general = own_day(q, rule, lang)
     closed = not own or day in shut(own, lang)  # every sentence of the rule is about other days: "Lessons are on Tuesday and Thursday, from 7 pm to 8 pm"
     own = own or rule
-    low = own.lower()
+    low = _open(own, day, lang).lower()
     if day is not None:
         d = D[day]
         for a, b in re.findall(rf"\b({'|'.join(D)})(?:s|-feira)?\s+(?:to|through|a|à|até)\s+({'|'.join(D)})", low):
@@ -232,7 +243,7 @@ def compare(q, rule, lang):
     if kind == "clock" and len(ends) == 1 and re.search(r"\b(until|closes?|até|fecha(?:mos|m)?)\b", low) and (start := _ends(q, general)):
         ends = [start[0], ends[0]]  # that day only closes at another hour
         low = general.lower()
-    elif not (kind == "clock" and len(ends) == 2 and (re.search(span, low) or re.search(r"(opens?|abr(?:e|imos|em)).*(closes?|fecha)", low))):
+    elif not (kind == "clock" and len(ends) == 2 and (re.search(span, low) or re.search(r"(opens?|abr(?:e|imos|em)).*(closes?|fecha|lock|tranca)", low))):
         low = ""
     show = lambda n: _show(kind, n, unit, lang)
     if low:
@@ -240,7 +251,7 @@ def compare(q, rule, lang):
         inside = a <= x < b if a < b else x >= a or x < b
         out.append(f"{show(x)} is {'inside' if inside else 'outside'} {show(a)} to {show(b)}." if en else f"{show(x)} está {'dentro' if inside else 'fora'} de {show(a)} a {show(b)}.")
         against = lambda t: bool(re.search(r"\bnot\b|n't|\bno\b|never|closed|locked|forbidden|except" if en else r"\bnão\b|nunca|fechad|trancad|proibid|exceto", t.lower()))
-        return " ".join(out), False if closed else inside != (against(re.sub(_shut(f"(?:{'|'.join(D)})", lang), " ", low)) != against(q))  # "closed on Mondays" says nothing about a Saturday; the day asked about is in `closed`
+        return " ".join(out), False if closed else inside != (against(_closing(lang).sub(" ", low)) != against(q))  # "closed on Mondays" says nothing about a Saturday; the day asked about is in `closed`
     W = (("before", "exactly", "after") if kind == "clock" else ("less than", "exactly", "more than")) if en else (("antes das", "exatamente", "depois das") if kind == "clock" else ("menos que", "exatamente", "mais que"))
     verdict = None
     limit = own
@@ -248,6 +259,8 @@ def compare(q, rule, lang):
         limit = " ".join(c for c in re.split(r"[,;]\s+|(?<=[.!?])\s+|\s(?:and|e)\s", own) if _ends(q, c)) or own
     if len(ends) == 1 and kind != "clock" and (side := bound(q, limit)):
         verdict = x <= ends[0] if side > 0 else x >= ends[0]
+    elif len(ends) == 2 and kind == "number" and _PEOPLE.match(unit) and ends[0] < ends[1] and (r := re.search(r"\d (\w+) (?:to|a) \d", _hours(own.lower()))) and _PEOPLE.match(r[1]) and not re.search(_TWIST, q.lower()):
+        verdict = ends[0] <= x <= ends[1]  # "groups of 8 to 20 players"
     elif len(ends) == 1 and kind == "clock" and not re.search(_TWIST, q.lower()):
         last = re.search(r"\blast\b|últim", own.lower())
         verdict = x <= ends[0] if last else x < ends[0] if re.search(r"\bcloses?\b|\bopen until\b|\bfecha(?:mos|m)?\b", own.lower()) else False if x < ends[0] and re.search(r"\bopens?\b|\babr(?:e|imos|em)\b", own.lower()) else None

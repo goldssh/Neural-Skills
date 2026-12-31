@@ -278,3 +278,38 @@ def test_more_wordings_of_a_comparison():
     assert c("On Sundays, is the sauna cheaper than the ice rink?") == ("How much does the sauna cost on Sundays?", "How much does the ice rink cost on Sundays?")
     assert c("Does hiring an amp cost more than borrowing one of those skating penguins?") == ("How much does hiring an amp cost?", "How much does borrowing one of those skating penguins cost?")
     assert c("Is the van cheaper than that one?") is None
+
+
+@pytest.mark.parametrize("q, rule, lang, want", [
+    ("Are you open on Thursday at 5:30pm?", "The range is open Wednesday to Sunday, 10am to 6pm, and closed on Mondays and Tuesdays.", "en", True),
+    ("Are you open on Thursday at 7pm?", "The range is open Wednesday to Sunday, 10am to 6pm, and closed on Mondays and Tuesdays.", "en", False),
+    ("Are you open on Tuesday at 11am?", "The range is open Wednesday to Sunday, 10am to 6pm, and closed on Mondays and Tuesdays.", "en", False),
+    ("Are you open on Friday at 11am?", "Open Thursday to Sunday, 10am to 6pm, closed Monday to Wednesday.", "en", True),
+    ("Are you open on Tuesday at 11am?", "Open Thursday to Sunday, 10am to 6pm, closed Monday to Wednesday.", "en", False),
+    ("Are you open on Tuesday at 11am?", "Closed on Mondays, Tuesday to Friday from 9am to 5pm.", "en", True),
+    ("Posso subir numa quinta-feira às 10h?", "Funciona de terça a domingo, das 9h às 17h30; às segundas fica fechado para manutenção.", "pt", True),
+    ("Posso subir numa segunda-feira às 10h?", "Funciona de terça a domingo, das 9h às 17h30; às segundas fica fechado para manutenção.", "pt", False),
+    ("Posso subir no sábado às 10h?", "Funciona das 9h às 17h30, fechado às segundas e às terças.", "pt", True),
+    ("Posso subir na terça às 10h?", "Funciona das 9h às 17h30, fechado às segundas e às terças.", "pt", False),
+])
+def test_days_a_sentence_only_calls_closed_do_not_deny_the_open_ones(q, rule, lang, want):
+    assert limits.compare(q, rule, lang)[1] is want
+
+
+def test_a_share_is_no_duration():
+    assert limits.compare("Se eu cancelar 10 horas antes, recebo tudo de volta?", "Cancelamentos com até 24 horas de antecedência têm reembolso integral; depois disso, devolvemos 50%.", "pt")[1] is False
+
+
+def test_both_ends_of_a_range_have_the_same_unit():
+    rule = "As partidas acontecem em grupos de 8 a 20 jogadores."
+    for n, yes in ((25, False), (12, True), (5, False), (8, True), (20, True)):
+        assert limits.compare(f"Somos {n} pessoas, dá para jogar juntos?", rule, "pt")[1] is yes, n
+    assert limits.compare("Can 5 friends play?", "Groups of 8 to 20 players.", "en")[1] is False
+    assert limits.compare("Dá para levar 12 malas?", rule, "pt") == ("", None)
+    assert limits.compare("Does my 2 year old travel free?", "A ticket costs 5 dollars for children from 4 to 12. Children under 4 travel free.", "en")[1] is None
+    assert limits.compare("Can two people share it?", "The cuff fits arms from 22 to 42 cm around.", "en")[1] is None
+    assert limits.compare("Tenho 16 anos, posso jogar?", "A reserva é feita com no mínimo 48 horas.", "pt") == ("", None)  # an age is no notice
+
+
+def test_a_gate_that_is_locked_closes():
+    assert limits.compare("Are you open on Friday at 10 am?", "The gate opens at 8 am and we lock it at 6 pm. We are closed on Tuesdays.", "en")[1] is True
