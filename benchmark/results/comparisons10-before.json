@@ -1,0 +1,2830 @@
+[
+ {
+  "form": "marks",
+  "q": "What does a session cost for an adult? What time does the last tour start?",
+  "gold": [
+   "(?<![\\d.,])14(?!\\d|[.,]\\d)|fourteen",
+   "(?<![\\d.,])11(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "fjordlys-public-sauna-qwen3b",
+   "hollowmere-observatory-qwen3b"
+  ],
+  "used": [
+   "hollowmere-observatory"
+  ],
+  "ok": [
+   false,
+   true
+  ],
+  "out": "A session for an adult costs 11 pounds.\nThe last tour starts at 11 pm.",
+  "parts": [
+   [
+    "What does a session cost for an adult? What time does the last tour start?",
+    "hollowmere-observatory",
+    "A session for an adult costs 11 pounds.\nThe last tour starts at 11 pm."
+   ]
+  ],
+  "s": 4.099490404129028
+ },
+ {
+  "form": "and",
+  "q": "What does a session cost for an adult, and what time does the last tour start?",
+  "gold": [
+   "(?<![\\d.,])14(?!\\d|[.,]\\d)|fourteen",
+   "(?<![\\d.,])11(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "fjordlys-public-sauna-qwen3b",
+   "hollowmere-observatory-qwen3b"
+  ],
+  "used": [
+   "hollowmere-observatory"
+  ],
+  "ok": [
+   false,
+   true
+  ],
+  "out": "A session for an adult costs 11 pounds.\n\nThe last tour starts at 11 pm.",
+  "parts": [
+   [
+    "What does a session cost for an adult? what time does the last tour start?",
+    "hollowmere-observatory",
+    "A session for an adult costs 11 pounds.\n\nThe last tour starts at 11 pm."
+   ]
+  ],
+  "s": 2.3332154750823975
+ },
+ {
+  "form": "marks",
+  "q": "How much is the ten-session card? How much is a small room per hour?",
+  "gold": [
+   "(?<![\\d.,])120(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)|twelve"
+  ],
+  "want": [
+   "fjordlys-public-sauna-qwen3b",
+   "brickworks-rehearsal-rooms-qwen3b"
+  ],
+  "used": [
+   "fjordlys-public-sauna",
+   "brickworks-rehearsal-rooms"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The ten-session card costs 120 euros.\n12 dollars per hour",
+  "parts": [
+   [
+    "How much is the ten-session card?",
+    "fjordlys-public-sauna",
+    "The ten-session card costs 120 euros."
+   ],
+   [
+    "How much is a small room per hour?",
+    "brickworks-rehearsal-rooms",
+    "12 dollars per hour"
+   ]
+  ],
+  "s": 1.7689862251281738
+ },
+ {
+  "form": "and",
+  "q": "How much is the ten-session card, and how much is a small room per hour?",
+  "gold": [
+   "(?<![\\d.,])120(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)|twelve"
+  ],
+  "want": [
+   "fjordlys-public-sauna-qwen3b",
+   "brickworks-rehearsal-rooms-qwen3b"
+  ],
+  "used": [
+   "fjordlys-public-sauna",
+   "brickworks-rehearsal-rooms"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The ten-session card costs 120 euros.\nA small room costs $12 per hour.",
+  "parts": [
+   [
+    "How much is the ten-session card?",
+    "fjordlys-public-sauna",
+    "The ten-session card costs 120 euros."
+   ],
+   [
+    "how much is a small room per hour?",
+    "brickworks-rehearsal-rooms",
+    "A small room costs $12 per hour."
+   ]
+  ],
+  "s": 2.21003794670105
+ },
+ {
+  "form": "same",
+  "q": "How long does one sauna session last, and how much is the ten-session card?",
+  "gold": [
+   "(?<![\\d.,])90(?!\\d|[.,]\\d)|ninety",
+   "(?<![\\d.,])120(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "fjordlys-public-sauna-qwen3b",
+   "fjordlys-public-sauna-qwen3b"
+  ],
+  "used": [
+   "fjordlys-public-sauna"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "One sauna session lasts 90 minutes. The ten-session card costs 120 euros.",
+  "parts": [
+   [
+    "How long does one sauna session last, and how much is the ten-session card?",
+    "fjordlys-public-sauna",
+    "One sauna session lasts 90 minutes. The ten-session card costs 120 euros."
+   ]
+  ],
+  "s": 2.336609363555908
+ },
+ {
+  "form": "marks",
+  "q": "How many people can go on one tour? What's the shortest booking I can make?",
+  "gold": [
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|twenty",
+   "(?<![\\d.,])2(?!\\d|[.,]\\d)|two"
+  ],
+  "want": [
+   "hollowmere-observatory-qwen3b",
+   "brickworks-rehearsal-rooms-qwen3b"
+  ],
+  "used": [
+   "hollowmere-observatory",
+   "brickworks-rehearsal-rooms"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "20 people can go on one tour.\nThe shortest booking you can make is 2 hours.",
+  "parts": [
+   [
+    "How many people can go on one tour?",
+    "hollowmere-observatory",
+    "20 people can go on one tour."
+   ],
+   [
+    "What's the shortest booking I can make?",
+    "brickworks-rehearsal-rooms",
+    "The shortest booking you can make is 2 hours."
+   ]
+  ],
+  "s": 2.2758805751800537
+ },
+ {
+  "form": "and",
+  "q": "How many people can go on one tour, and what's the shortest booking I can make?",
+  "gold": [
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|twenty",
+   "(?<![\\d.,])2(?!\\d|[.,]\\d)|two"
+  ],
+  "want": [
+   "hollowmere-observatory-qwen3b",
+   "brickworks-rehearsal-rooms-qwen3b"
+  ],
+  "used": [
+   "hollowmere-observatory",
+   "brickworks-rehearsal-rooms"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "20 people can go on one tour.\nThe shortest booking you can make is 2 hours.",
+  "parts": [
+   [
+    "How many people can go on one tour?",
+    "hollowmere-observatory",
+    "20 people can go on one tour."
+   ],
+   [
+    "what's the shortest booking I can make?",
+    "brickworks-rehearsal-rooms",
+    "The shortest booking you can make is 2 hours."
+   ]
+  ],
+  "s": 2.2814431190490723
+ },
+ {
+  "form": "marks",
+  "q": "What time does the last tour start? How much does one seat cost?",
+  "gold": [
+   "(?<![\\d.,])11(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])195(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "hollowmere-observatory-qwen3b",
+   "skylark-balloon-flights-qwen3b"
+  ],
+  "used": [
+   "hollowmere-observatory",
+   "northgate-ice-rink",
+   "skylark-balloon-flights"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The last tour starts at 11 pm.\nThe last public skating tour starts at 9 pm on weekends.\nOne seat costs 195 euros.",
+  "parts": [
+   [
+    "What time does the last tour start?",
+    "hollowmere-observatory",
+    "The last tour starts at 11 pm."
+   ],
+   [
+    "What time does the last tour start?",
+    "northgate-ice-rink",
+    "The last public skating tour starts at 9 pm on weekends."
+   ],
+   [
+    "How much does one seat cost?",
+    "skylark-balloon-flights",
+    "One seat costs 195 euros."
+   ]
+  ],
+  "s": 3.0031087398529053
+ },
+ {
+  "form": "and",
+  "q": "What time does the last tour start, and how much does one seat cost?",
+  "gold": [
+   "(?<![\\d.,])11(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])195(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "hollowmere-observatory-qwen3b",
+   "skylark-balloon-flights-qwen3b"
+  ],
+  "used": [
+   "hollowmere-observatory",
+   "northgate-ice-rink",
+   "skylark-balloon-flights"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The last tour starts at 11 pm.\nThe last public skating tour starts at 9 pm on weekends.\nOne seat costs 195 euros.",
+  "parts": [
+   [
+    "What time does the last tour start?",
+    "hollowmere-observatory",
+    "The last tour starts at 11 pm."
+   ],
+   [
+    "What time does the last tour start?",
+    "northgate-ice-rink",
+    "The last public skating tour starts at 9 pm on weekends."
+   ],
+   [
+    "how much does one seat cost?",
+    "skylark-balloon-flights",
+    "One seat costs 195 euros."
+   ]
+  ],
+  "s": 2.856172800064087
+ },
+ {
+  "form": "same",
+  "q": "How much is a ticket for a student, and what time does the last tour start?",
+  "gold": [
+   "(?<![\\d.,])6(?!\\d|[.,]\\d)|six",
+   "(?<![\\d.,])11(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "hollowmere-observatory-qwen3b",
+   "hollowmere-observatory-qwen3b"
+  ],
+  "used": [
+   "hollowmere-observatory"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A ticket for a student costs 6 pounds with a valid card.\nThe last tour starts at 11 pm.",
+  "parts": [
+   [
+    "How much is a ticket for a student, and what time does the last tour start?",
+    "hollowmere-observatory",
+    "A ticket for a student costs 6 pounds with a valid card.\nThe last tour starts at 11 pm."
+   ]
+  ],
+  "s": 2.7690117359161377
+ },
+ {
+  "form": "marks",
+  "q": "How much is the monthly pass? How long are we actually up in the air?",
+  "gold": [
+   "(?<![\\d.,])180(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])1\\ hour|one\\ hour|an\\ hour|(?<![\\d.,])60(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "brickworks-rehearsal-rooms-qwen3b",
+   "skylark-balloon-flights-qwen3b"
+  ],
+  "used": [
+   "brickworks-rehearsal-rooms",
+   "skylark-balloon-flights"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The monthly pass costs 180 dollars.\nYou are in the air for 1 hour.",
+  "parts": [
+   [
+    "How much is the monthly pass?",
+    "brickworks-rehearsal-rooms",
+    "The monthly pass costs 180 dollars."
+   ],
+   [
+    "How long are we actually up in the air?",
+    "skylark-balloon-flights",
+    "You are in the air for 1 hour."
+   ]
+  ],
+  "s": 2.2013099193573
+ },
+ {
+  "form": "and",
+  "q": "How much is the monthly pass, and how long are we actually up in the air?",
+  "gold": [
+   "(?<![\\d.,])180(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])1\\ hour|one\\ hour|an\\ hour|(?<![\\d.,])60(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "brickworks-rehearsal-rooms-qwen3b",
+   "skylark-balloon-flights-qwen3b"
+  ],
+  "used": [
+   "brickworks-rehearsal-rooms",
+   "skylark-balloon-flights"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The monthly pass costs 180 dollars.\nYou are in the air for 1 hour.",
+  "parts": [
+   [
+    "How much is the monthly pass?",
+    "brickworks-rehearsal-rooms",
+    "The monthly pass costs 180 dollars."
+   ],
+   [
+    "how long are we actually up in the air?",
+    "skylark-balloon-flights",
+    "You are in the air for 1 hour."
+   ]
+  ],
+  "s": 2.1599600315093994
+ },
+ {
+  "form": "marks",
+  "q": "What's the shortest booking I can make? How much does it cost to hire skates?",
+  "gold": [
+   "(?<![\\d.,])2(?!\\d|[.,]\\d)|two",
+   "(?<![\\d.,])4(?!\\d|[.,]\\d)|four"
+  ],
+  "want": [
+   "brickworks-rehearsal-rooms-qwen3b",
+   "northgate-ice-rink-qwen3b"
+  ],
+  "used": [
+   "brickworks-rehearsal-rooms",
+   "northgate-ice-rink"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The shortest booking you can make is 2 hours.\n4 dollars",
+  "parts": [
+   [
+    "What's the shortest booking I can make?",
+    "brickworks-rehearsal-rooms",
+    "The shortest booking you can make is 2 hours."
+   ],
+   [
+    "How much does it cost to hire skates?",
+    "northgate-ice-rink",
+    "4 dollars"
+   ]
+  ],
+  "s": 2.091454029083252
+ },
+ {
+  "form": "and",
+  "q": "What's the shortest booking I can make, and how much does it cost to hire skates?",
+  "gold": [
+   "(?<![\\d.,])2(?!\\d|[.,]\\d)|two",
+   "(?<![\\d.,])4(?!\\d|[.,]\\d)|four"
+  ],
+  "want": [
+   "brickworks-rehearsal-rooms-qwen3b",
+   "northgate-ice-rink-qwen3b"
+  ],
+  "used": [
+   "northgate-ice-rink"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "What's the shortest booking I can make, and how much does it cost to hire skates?",
+    "northgate-ice-rink",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6334900856018066
+ },
+ {
+  "form": "same",
+  "q": "What time do you close on Sundays, and what's the shortest booking I can make?",
+  "gold": [
+   "(?<![\\d.,])6(?!\\d|[.,]\\d)|six",
+   "(?<![\\d.,])2(?!\\d|[.,]\\d)|two"
+  ],
+  "want": [
+   "brickworks-rehearsal-rooms-qwen3b",
+   "brickworks-rehearsal-rooms-qwen3b"
+  ],
+  "used": [
+   "brickworks-rehearsal-rooms"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "You close at 6 pm on Sundays. The shortest booking you can make is 2 hours.",
+  "parts": [
+   [
+    "What time do you close on Sundays, and what's the shortest booking I can make?",
+    "brickworks-rehearsal-rooms",
+    "You close at 6 pm on Sundays. The shortest booking you can make is 2 hours."
+   ]
+  ],
+  "s": 2.749889373779297
+ },
+ {
+  "form": "marks",
+  "q": "Where do the flights take off from? How much is entry for an adult?",
+  "gold": [
+   "Meadow\\ Field",
+   "(?<![\\d.,])9(?!\\d|[.,]\\d)|nine"
+  ],
+  "want": [
+   "skylark-balloon-flights-qwen3b",
+   "northgate-ice-rink-qwen3b"
+  ],
+  "used": [
+   "skylark-balloon-flights",
+   "hollowmere-observatory",
+   "northgate-ice-rink",
+   "fjordlys-public-sauna"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Meadow Field\n11 pounds\n9 dollars\nEntry for an adult costs 14 euros.",
+  "parts": [
+   [
+    "Where do the flights take off from?",
+    "skylark-balloon-flights",
+    "Meadow Field"
+   ],
+   [
+    "How much is entry for an adult?",
+    "hollowmere-observatory",
+    "11 pounds"
+   ],
+   [
+    "How much is entry for an adult?",
+    "northgate-ice-rink",
+    "9 dollars"
+   ],
+   [
+    "How much is entry for an adult?",
+    "fjordlys-public-sauna",
+    "Entry for an adult costs 14 euros."
+   ]
+  ],
+  "s": 2.4767119884490967
+ },
+ {
+  "form": "and",
+  "q": "Where do the flights take off from, and how much is entry for an adult?",
+  "gold": [
+   "Meadow\\ Field",
+   "(?<![\\d.,])9(?!\\d|[.,]\\d)|nine"
+  ],
+  "want": [
+   "skylark-balloon-flights-qwen3b",
+   "northgate-ice-rink-qwen3b"
+  ],
+  "used": [
+   "skylark-balloon-flights",
+   "hollowmere-observatory",
+   "fjordlys-public-sauna",
+   "northgate-ice-rink"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Meadow Field\n11 pounds\nEntry for an adult costs 14 euros.\n9 dollars",
+  "parts": [
+   [
+    "Where do the flights take off from?",
+    "skylark-balloon-flights",
+    "Meadow Field"
+   ],
+   [
+    "how much is entry for an adult?",
+    "hollowmere-observatory",
+    "11 pounds"
+   ],
+   [
+    "how much is entry for an adult?",
+    "fjordlys-public-sauna",
+    "Entry for an adult costs 14 euros."
+   ],
+   [
+    "how much is entry for an adult?",
+    "northgate-ice-rink",
+    "9 dollars"
+   ]
+  ],
+  "s": 2.5045788288116455
+ },
+ {
+  "form": "marks",
+  "q": "How long are we actually up in the air? How much does it cost to rent a towel?",
+  "gold": [
+   "(?<![\\d.,])1\\ hour|one\\ hour|an\\ hour|(?<![\\d.,])60(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])3(?!\\d|[.,]\\d)|three"
+  ],
+  "want": [
+   "skylark-balloon-flights-qwen3b",
+   "fjordlys-public-sauna-qwen3b"
+  ],
+  "used": [
+   "skylark-balloon-flights",
+   "fjordlys-public-sauna"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "You are in the air for 1 hour.\n3 euros",
+  "parts": [
+   [
+    "How long are we actually up in the air?",
+    "skylark-balloon-flights",
+    "You are in the air for 1 hour."
+   ],
+   [
+    "How much does it cost to rent a towel?",
+    "fjordlys-public-sauna",
+    "3 euros"
+   ]
+  ],
+  "s": 1.9103577136993408
+ },
+ {
+  "form": "and",
+  "q": "How long are we actually up in the air, and how much does it cost to rent a towel?",
+  "gold": [
+   "(?<![\\d.,])1\\ hour|one\\ hour|an\\ hour|(?<![\\d.,])60(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])3(?!\\d|[.,]\\d)|three"
+  ],
+  "want": [
+   "skylark-balloon-flights-qwen3b",
+   "fjordlys-public-sauna-qwen3b"
+  ],
+  "used": [
+   "skylark-balloon-flights"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "How long are we actually up in the air, and how much does it cost to rent a towel?",
+    "skylark-balloon-flights",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6364929676055908
+ },
+ {
+  "form": "same",
+  "q": "What's the weight limit per passenger, and how long are we actually up in the air?",
+  "gold": [
+   "(?<![\\d.,])120(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])1\\ hour|one\\ hour|an\\ hour|(?<![\\d.,])60(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "skylark-balloon-flights-qwen3b",
+   "skylark-balloon-flights-qwen3b"
+  ],
+  "used": [
+   "skylark-balloon-flights"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The weight limit per passenger is 120 kilograms. You are in the air for 1 hour.",
+  "parts": [
+   [
+    "What's the weight limit per passenger, and how long are we actually up in the air?",
+    "skylark-balloon-flights",
+    "The weight limit per passenger is 120 kilograms. You are in the air for 1 hour."
+   ]
+  ],
+  "s": 2.559954881668091
+ },
+ {
+  "form": "marks",
+  "q": "How long is one skating slot? How much is the ten-session card?",
+  "gold": [
+   "(?<![\\d.,])50(?!\\d|[.,]\\d)|fifty",
+   "(?<![\\d.,])120(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "northgate-ice-rink-qwen3b",
+   "fjordlys-public-sauna-qwen3b"
+  ],
+  "used": [
+   "northgate-ice-rink",
+   "fjordlys-public-sauna"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "One skating slot lasts 50 minutes.\nThe ten-session card costs 120 euros.",
+  "parts": [
+   [
+    "How long is one skating slot?",
+    "northgate-ice-rink",
+    "One skating slot lasts 50 minutes."
+   ],
+   [
+    "How much is the ten-session card?",
+    "fjordlys-public-sauna",
+    "The ten-session card costs 120 euros."
+   ]
+  ],
+  "s": 1.8713245391845703
+ },
+ {
+  "form": "and",
+  "q": "How long is one skating slot, and how much is the ten-session card?",
+  "gold": [
+   "(?<![\\d.,])50(?!\\d|[.,]\\d)|fifty",
+   "(?<![\\d.,])120(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "northgate-ice-rink-qwen3b",
+   "fjordlys-public-sauna-qwen3b"
+  ],
+  "used": [
+   "northgate-ice-rink",
+   "fjordlys-public-sauna"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "One skating slot lasts 50 minutes.\nA ten-session card costs 120 euros.",
+  "parts": [
+   [
+    "How long is one skating slot?",
+    "northgate-ice-rink",
+    "One skating slot lasts 50 minutes."
+   ],
+   [
+    "how much is the ten-session card?",
+    "fjordlys-public-sauna",
+    "A ten-session card costs 120 euros."
+   ]
+  ],
+  "s": 1.750788927078247
+ },
+ {
+  "form": "marks",
+  "q": "How much is entry for an adult? How much does the Sunday solar viewing cost?",
+  "gold": [
+   "(?<![\\d.,])9(?!\\d|[.,]\\d)|nine",
+   "(?<![\\d.,])4(?!\\d|[.,]\\d)|four"
+  ],
+  "want": [
+   "northgate-ice-rink-qwen3b",
+   "hollowmere-observatory-qwen3b"
+  ],
+  "used": [
+   "hollowmere-observatory",
+   "northgate-ice-rink"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "hollowmere-observatory: Entry for an adult costs 11 pounds.\nSunday solar viewing costs 4 pounds.\nnorthgate-ice-rink: Entry for an adult is 9 dollars. The cost for a Sunday solar viewing (presumably meant to be \"skating\") is not directly stated; however, it is part of the public skating schedule, which runs from 10 am to 9 pm on weekends.",
+  "parts": [
+   [
+    "How much is entry for an adult? How much does the Sunday solar viewing cost?",
+    "hollowmere-observatory",
+    "Entry for an adult costs 11 pounds.\nSunday solar viewing costs 4 pounds."
+   ],
+   [
+    "How much is entry for an adult? How much does the Sunday solar viewing cost?",
+    "northgate-ice-rink",
+    "Entry for an adult is 9 dollars. The cost for a Sunday solar viewing (presumably meant to be \"skating\") is not directly stated; however, it is part of the public skating schedule, which runs from 10 am to 9 pm on weekends."
+   ]
+  ],
+  "s": 5.4652793407440186
+ },
+ {
+  "form": "and",
+  "q": "How much is entry for an adult, and how much does the Sunday solar viewing cost?",
+  "gold": [
+   "(?<![\\d.,])9(?!\\d|[.,]\\d)|nine",
+   "(?<![\\d.,])4(?!\\d|[.,]\\d)|four"
+  ],
+  "want": [
+   "northgate-ice-rink-qwen3b",
+   "hollowmere-observatory-qwen3b"
+  ],
+  "used": [
+   "hollowmere-observatory"
+  ],
+  "ok": [
+   false,
+   true
+  ],
+  "out": "Entry for an adult costs 11 pounds.\nSunday solar viewing costs 4 pounds.",
+  "parts": [
+   [
+    "How much is entry for an adult, and how much does the Sunday solar viewing cost?",
+    "hollowmere-observatory",
+    "Entry for an adult costs 11 pounds.\nSunday solar viewing costs 4 pounds."
+   ]
+  ],
+  "s": 2.6369121074676514
+ },
+ {
+  "form": "same",
+  "q": "How much is it to borrow a penguin for my kid, and how much is entry for an adult?",
+  "gold": [
+   "(?<![\\d.,])3(?!\\d|[.,]\\d)|three",
+   "(?<![\\d.,])9(?!\\d|[.,]\\d)|nine"
+  ],
+  "want": [
+   "northgate-ice-rink-qwen3b",
+   "northgate-ice-rink-qwen3b"
+  ],
+  "used": [
+   "northgate-ice-rink"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "It costs 3 dollars to borrow a penguin for your kid. Entry for an adult is 9 dollars.",
+  "parts": [
+   [
+    "How much is it to borrow a penguin for my kid? how much is entry for an adult?",
+    "northgate-ice-rink",
+    "It costs 3 dollars to borrow a penguin for your kid. Entry for an adult is 9 dollars."
+   ]
+  ],
+  "s": 2.326941967010498
+ },
+ {
+  "form": "marks",
+  "q": "Quanto tempo dura a sessão de observação? Quanto sai para alugar uma toalha?",
+  "gold": [
+   "(?<![\\d.,])50(?!\\d|[.,]\\d)|cinquenta",
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)|doze"
+  ],
+  "want": [
+   "observatorio-serra-azul-qwen3b",
+   "termas-aguas-do-vale-qwen3b"
+  ],
+  "used": [
+   "observatorio-serra-azul",
+   "pista-de-gelo-polar",
+   "termas-aguas-do-vale"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A sessão de observação dura 50 minutos.\nA sessão dura 45 minutos.\nR$ 12",
+  "parts": [
+   [
+    "Quanto tempo dura a sessão de observação?",
+    "observatorio-serra-azul",
+    "A sessão de observação dura 50 minutos."
+   ],
+   [
+    "Quanto tempo dura a sessão de observação?",
+    "pista-de-gelo-polar",
+    "A sessão dura 45 minutos."
+   ],
+   [
+    "Quanto sai para alugar uma toalha?",
+    "termas-aguas-do-vale",
+    "R$ 12"
+   ]
+  ],
+  "s": 2.829369306564331
+ },
+ {
+  "form": "and",
+  "q": "Quanto tempo dura a sessão de observação e quanto sai para alugar uma toalha?",
+  "gold": [
+   "(?<![\\d.,])50(?!\\d|[.,]\\d)|cinquenta",
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)|doze"
+  ],
+  "want": [
+   "observatorio-serra-azul-qwen3b",
+   "termas-aguas-do-vale-qwen3b"
+  ],
+  "used": [
+   "observatorio-serra-azul",
+   "pista-de-gelo-polar",
+   "termas-aguas-do-vale"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A sessão de observação dura 50 minutos.\nA sessão dura 45 minutos.\nR$ 12",
+  "parts": [
+   [
+    "Quanto tempo dura a sessão de observação?",
+    "observatorio-serra-azul",
+    "A sessão de observação dura 50 minutos."
+   ],
+   [
+    "Quanto tempo dura a sessão de observação?",
+    "pista-de-gelo-polar",
+    "A sessão dura 45 minutos."
+   ],
+   [
+    "quanto sai para alugar uma toalha?",
+    "termas-aguas-do-vale",
+    "R$ 12"
+   ]
+  ],
+  "s": 2.1122374534606934
+ },
+ {
+  "form": "marks",
+  "q": "Quanto custa a entrada de um adulto? Quanto tempo dura uma sessão na pista?",
+  "gold": [
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)|quarenta\\ e\\ cinco",
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)|quarenta\\ e\\ cinco"
+  ],
+  "want": [
+   "observatorio-serra-azul-qwen3b",
+   "pista-de-gelo-polar-qwen3b"
+  ],
+  "used": [
+   "observatorio-serra-azul"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "R$ 45 custa a entrada de um adulto. Uma sessão na pista dura 50 minutos.",
+  "parts": [
+   [
+    "Quanto custa a entrada de um adulto? Quanto tempo dura uma sessão na pista?",
+    "observatorio-serra-azul",
+    "R$ 45 custa a entrada de um adulto. Uma sessão na pista dura 50 minutos."
+   ]
+  ],
+  "s": 2.25899338722229
+ },
+ {
+  "form": "and",
+  "q": "Quanto custa a entrada de um adulto e quanto tempo dura uma sessão na pista?",
+  "gold": [
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)|quarenta\\ e\\ cinco",
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)|quarenta\\ e\\ cinco"
+  ],
+  "want": [
+   "observatorio-serra-azul-qwen3b",
+   "pista-de-gelo-polar-qwen3b"
+  ],
+  "used": [
+   "observatorio-serra-azul"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "- R$ 45 para um adulto\n- 50 minutos dura uma sessão na pista",
+  "parts": [
+   [
+    "Quanto custa a entrada de um adulto? quanto tempo dura uma sessão na pista?",
+    "observatorio-serra-azul",
+    "- R$ 45 para um adulto\n- 50 minutos dura uma sessão na pista"
+   ]
+  ],
+  "s": 2.199073553085327
+ },
+ {
+  "form": "same",
+  "q": "Que horas o observatório abre e fecha e quanto custa a entrada de um adulto?",
+  "gold": [
+   "(?<![\\d.,])19h|(?<![\\d.,])19\\ horas|sete\\ da\\ noite",
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)|quarenta\\ e\\ cinco"
+  ],
+  "want": [
+   "observatorio-serra-azul-qwen3b",
+   "observatorio-serra-azul-qwen3b"
+  ],
+  "used": [
+   "observatorio-serra-azul"
+  ],
+  "ok": [
+   false,
+   true
+  ],
+  "out": "Observatório abre de 19:00 às 23:00 de quinta a domingo. Entrada para adulto custa R$ 45.",
+  "parts": [
+   [
+    "Que horas o observatório abre e fecha e quanto custa a entrada de um adulto?",
+    "observatorio-serra-azul",
+    "Observatório abre de 19:00 às 23:00 de quinta a domingo. Entrada para adulto custa R$ 45."
+   ]
+  ],
+  "s": 3.4251930713653564
+ },
+ {
+  "form": "marks",
+  "q": "Quanto tempo dura a massagem? Por quanto tempo a pista fecha para manutenção?",
+  "gold": [
+   "(?<![\\d.,])40(?!\\d|[.,]\\d)|quarenta",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte"
+  ],
+  "want": [
+   "termas-aguas-do-vale-qwen3b",
+   "pista-de-gelo-polar-qwen3b"
+  ],
+  "used": [
+   "termas-aguas-do-vale",
+   "pista-de-gelo-polar"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A massagem relaxante dura 40 minutos.\n20 minutos",
+  "parts": [
+   [
+    "Quanto tempo dura a massagem?",
+    "termas-aguas-do-vale",
+    "A massagem relaxante dura 40 minutos."
+   ],
+   [
+    "Por quanto tempo a pista fecha para manutenção?",
+    "pista-de-gelo-polar",
+    "20 minutos"
+   ]
+  ],
+  "s": 1.6983425617218018
+ },
+ {
+  "form": "and",
+  "q": "Quanto tempo dura a massagem e por quanto tempo a pista fecha para manutenção?",
+  "gold": [
+   "(?<![\\d.,])40(?!\\d|[.,]\\d)|quarenta",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte"
+  ],
+  "want": [
+   "termas-aguas-do-vale-qwen3b",
+   "pista-de-gelo-polar-qwen3b"
+  ],
+  "used": [
+   "termas-aguas-do-vale",
+   "pista-de-gelo-polar"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A massagem relaxante dura 40 minutos.\nA pista fecha por 20 minutos a cada duas horas para manutenção.",
+  "parts": [
+   [
+    "Quanto tempo dura a massagem?",
+    "termas-aguas-do-vale",
+    "A massagem relaxante dura 40 minutos."
+   ],
+   [
+    "por quanto tempo a pista fecha para manutenção?",
+    "pista-de-gelo-polar",
+    "A pista fecha por 20 minutos a cada duas horas para manutenção."
+   ]
+  ],
+  "s": 1.7389676570892334
+ },
+ {
+  "form": "marks",
+  "q": "Quanto sai para alugar uma toalha? Quanto custa uma sessão de 3 horas?",
+  "gold": [
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)|doze",
+   "(?<![\\d.,])900(?!\\d|[.,]\\d)|novecentos"
+  ],
+  "want": [
+   "termas-aguas-do-vale-qwen3b",
+   "estudio-tinta-viva-qwen3b"
+  ],
+  "used": [
+   "termas-aguas-do-vale",
+   "estudio-tinta-viva"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "R$ 12\nR$ 900",
+  "parts": [
+   [
+    "Quanto sai para alugar uma toalha?",
+    "termas-aguas-do-vale",
+    "R$ 12"
+   ],
+   [
+    "Quanto custa uma sessão de 3 horas?",
+    "estudio-tinta-viva",
+    "R$ 900"
+   ]
+  ],
+  "s": 1.974987506866455
+ },
+ {
+  "form": "and",
+  "q": "Quanto sai para alugar uma toalha e quanto custa uma sessão de 3 horas?",
+  "gold": [
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)|doze",
+   "(?<![\\d.,])900(?!\\d|[.,]\\d)|novecentos"
+  ],
+  "want": [
+   "termas-aguas-do-vale-qwen3b",
+   "estudio-tinta-viva-qwen3b"
+  ],
+  "used": [
+   "termas-aguas-do-vale",
+   "estudio-tinta-viva"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "R$ 12\nR$ 900",
+  "parts": [
+   [
+    "Quanto sai para alugar uma toalha?",
+    "termas-aguas-do-vale",
+    "R$ 12"
+   ],
+   [
+    "quanto custa uma sessão de 3 horas?",
+    "estudio-tinta-viva",
+    "R$ 900"
+   ]
+  ],
+  "s": 1.8983290195465088
+ },
+ {
+  "form": "same",
+  "q": "Quantas piscinas vocês têm e quanto sai para alugar uma toalha?",
+  "gold": [
+   "(?<![\\d.,])6(?!\\d|[.,]\\d)|seis",
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)|doze"
+  ],
+  "want": [
+   "termas-aguas-do-vale-qwen3b",
+   "termas-aguas-do-vale-qwen3b"
+  ],
+  "used": [
+   "termas-aguas-do-vale"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "You have 6 pools. A toalha can be rented for R$12.",
+  "parts": [
+   [
+    "Quantas piscinas vocês têm e quanto sai para alugar uma toalha?",
+    "termas-aguas-do-vale",
+    "You have 6 pools. A toalha can be rented for R$12."
+   ]
+  ],
+  "s": 2.9324257373809814
+ },
+ {
+  "form": "marks",
+  "q": "Qual o preço da aula para iniciante? Qual o preço mínimo de uma tatuagem?",
+  "gold": [
+   "(?<![\\d.,])80(?!\\d|[.,]\\d)|oitenta",
+   "(?<![\\d.,])250(?!\\d|[.,]\\d)|duzentos\\ e\\ cinquenta"
+  ],
+  "want": [
+   "pista-de-gelo-polar-qwen3b",
+   "estudio-tinta-viva-qwen3b"
+  ],
+  "used": [
+   "pista-de-gelo-polar",
+   "estudio-tinta-viva"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "O preço da aula para iniciante custa R$ 80.\nO preço mínimo de uma tatuagem é R$ 250.",
+  "parts": [
+   [
+    "Qual o preço da aula para iniciante?",
+    "pista-de-gelo-polar",
+    "O preço da aula para iniciante custa R$ 80."
+   ],
+   [
+    "Qual o preço mínimo de uma tatuagem?",
+    "estudio-tinta-viva",
+    "O preço mínimo de uma tatuagem é R$ 250."
+   ]
+  ],
+  "s": 2.137371301651001
+ },
+ {
+  "form": "and",
+  "q": "Qual o preço da aula para iniciante e qual o preço mínimo de uma tatuagem?",
+  "gold": [
+   "(?<![\\d.,])80(?!\\d|[.,]\\d)|oitenta",
+   "(?<![\\d.,])250(?!\\d|[.,]\\d)|duzentos\\ e\\ cinquenta"
+  ],
+  "want": [
+   "pista-de-gelo-polar-qwen3b",
+   "estudio-tinta-viva-qwen3b"
+  ],
+  "used": [
+   "pista-de-gelo-polar",
+   "estudio-tinta-viva"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "O preço da aula para iniciante custa R$ 80.\nO preço mínimo de uma tatuagem é R$ 250.",
+  "parts": [
+   [
+    "Qual o preço da aula para iniciante?",
+    "pista-de-gelo-polar",
+    "O preço da aula para iniciante custa R$ 80."
+   ],
+   [
+    "qual o preço mínimo de uma tatuagem?",
+    "estudio-tinta-viva",
+    "O preço mínimo de uma tatuagem é R$ 250."
+   ]
+  ],
+  "s": 2.1327593326568604
+ },
+ {
+  "form": "marks",
+  "q": "Por quanto tempo a pista fecha para manutenção? Qual o peso máximo para montar?",
+  "gold": [
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte",
+   "(?<![\\d.,])100(?!\\d|[.,]\\d)|cem"
+  ],
+  "want": [
+   "pista-de-gelo-polar-qwen3b",
+   "cavalgadas-recanto-do-ipe-qwen3b"
+  ],
+  "used": [
+   "pista-de-gelo-polar",
+   "cavalgadas-recanto-do-ipe"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "20 minutos\nO peso máximo para montar é 100 kg.",
+  "parts": [
+   [
+    "Por quanto tempo a pista fecha para manutenção?",
+    "pista-de-gelo-polar",
+    "20 minutos"
+   ],
+   [
+    "Qual o peso máximo para montar?",
+    "cavalgadas-recanto-do-ipe",
+    "O peso máximo para montar é 100 kg."
+   ]
+  ],
+  "s": 2.180762529373169
+ },
+ {
+  "form": "and",
+  "q": "Por quanto tempo a pista fecha para manutenção e qual o peso máximo para montar?",
+  "gold": [
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte",
+   "(?<![\\d.,])100(?!\\d|[.,]\\d)|cem"
+  ],
+  "want": [
+   "pista-de-gelo-polar-qwen3b",
+   "cavalgadas-recanto-do-ipe-qwen3b"
+  ],
+  "used": [
+   "pista-de-gelo-polar",
+   "cavalgadas-recanto-do-ipe"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "20 minutos\nO peso máximo para montar é 100 kg.",
+  "parts": [
+   [
+    "Por quanto tempo a pista fecha para manutenção?",
+    "pista-de-gelo-polar",
+    "20 minutos"
+   ],
+   [
+    "qual o peso máximo para montar?",
+    "cavalgadas-recanto-do-ipe",
+    "O peso máximo para montar é 100 kg."
+   ]
+  ],
+  "s": 2.097691297531128
+ },
+ {
+  "form": "same",
+  "q": "Quanto custa um par de luvas aí e por quanto tempo a pista fecha para manutenção?",
+  "gold": [
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)|quinze",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte"
+  ],
+  "want": [
+   "pista-de-gelo-polar-qwen3b",
+   "pista-de-gelo-polar-qwen3b"
+  ],
+  "used": [
+   "pista-de-gelo-polar"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Custo de um par de luvas: R$ 15\n\nTempo que a pista fecha para manutenção: 20 minutos",
+  "parts": [
+   [
+    "Quanto custa um par de luvas aí e por quanto tempo a pista fecha para manutenção?",
+    "pista-de-gelo-polar",
+    "Custo de um par de luvas: R$ 15\n\nTempo que a pista fecha para manutenção: 20 minutos"
+   ]
+  ],
+  "s": 3.0304858684539795
+ },
+ {
+  "form": "marks",
+  "q": "A partir de quanto sai um piercing? Quanto custa o passeio curto?",
+  "gold": [
+   "(?<![\\d.,])120(?!\\d|[.,]\\d)|cento\\ e\\ vinte",
+   "(?<![\\d.,])90(?!\\d|[.,]\\d)|noventa"
+  ],
+  "want": [
+   "estudio-tinta-viva-qwen3b",
+   "cavalgadas-recanto-do-ipe-qwen3b"
+  ],
+  "used": [
+   "estudio-tinta-viva",
+   "cavalgadas-recanto-do-ipe",
+   "pista-de-gelo-polar"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A partir de R$ 120\nO passeio curto custa R$ 90.\nO passeio curto custa R$ 55, já com aluguel de patins.",
+  "parts": [
+   [
+    "A partir de quanto sai um piercing?",
+    "estudio-tinta-viva",
+    "A partir de R$ 120"
+   ],
+   [
+    "Quanto custa o passeio curto?",
+    "cavalgadas-recanto-do-ipe",
+    "O passeio curto custa R$ 90."
+   ],
+   [
+    "Quanto custa o passeio curto?",
+    "pista-de-gelo-polar",
+    "O passeio curto custa R$ 55, já com aluguel de patins."
+   ]
+  ],
+  "s": 2.6235499382019043
+ },
+ {
+  "form": "and",
+  "q": "A partir de quanto sai um piercing e quanto custa o passeio curto?",
+  "gold": [
+   "(?<![\\d.,])120(?!\\d|[.,]\\d)|cento\\ e\\ vinte",
+   "(?<![\\d.,])90(?!\\d|[.,]\\d)|noventa"
+  ],
+  "want": [
+   "estudio-tinta-viva-qwen3b",
+   "cavalgadas-recanto-do-ipe-qwen3b"
+  ],
+  "used": [
+   "estudio-tinta-viva"
+  ],
+  "ok": [
+   true,
+   false
+  ],
+  "out": "A partir de R$ 120.\n\nO valor mínimo de qualquer tatuagem é R$ 250.",
+  "parts": [
+   [
+    "A partir de quanto sai um piercing e quanto custa o passeio curto?",
+    "estudio-tinta-viva",
+    "A partir de R$ 120.\n\nO valor mínimo de qualquer tatuagem é R$ 250."
+   ]
+  ],
+  "s": 1.2273063659667969
+ },
+ {
+  "form": "marks",
+  "q": "Qual o preço mínimo de uma tatuagem? Quantas pessoas cabem em cada sessão?",
+  "gold": [
+   "(?<![\\d.,])250(?!\\d|[.,]\\d)|duzentos\\ e\\ cinquenta",
+   "(?<![\\d.,])18(?!\\d|[.,]\\d)|dezoito"
+  ],
+  "want": [
+   "estudio-tinta-viva-qwen3b",
+   "observatorio-serra-azul-qwen3b"
+  ],
+  "used": [
+   "estudio-tinta-viva",
+   "cavalgadas-recanto-do-ipe",
+   "observatorio-serra-azul"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "O preço mínimo de uma tatuagem é R$ 250.\nCada sessão (grupo) pode ter no máximo 10 cavaleiros.\nCada sessão recebe no máximo 18 pessoas.",
+  "parts": [
+   [
+    "Qual o preço mínimo de uma tatuagem?",
+    "estudio-tinta-viva",
+    "O preço mínimo de uma tatuagem é R$ 250."
+   ],
+   [
+    "Quantas pessoas cabem em cada sessão?",
+    "cavalgadas-recanto-do-ipe",
+    "Cada sessão (grupo) pode ter no máximo 10 cavaleiros."
+   ],
+   [
+    "Quantas pessoas cabem em cada sessão?",
+    "observatorio-serra-azul",
+    "Cada sessão recebe no máximo 18 pessoas."
+   ]
+  ],
+  "s": 2.7553257942199707
+ },
+ {
+  "form": "and",
+  "q": "Qual o preço mínimo de uma tatuagem e quantas pessoas cabem em cada sessão?",
+  "gold": [
+   "(?<![\\d.,])250(?!\\d|[.,]\\d)|duzentos\\ e\\ cinquenta",
+   "(?<![\\d.,])18(?!\\d|[.,]\\d)|dezoito"
+  ],
+  "want": [
+   "estudio-tinta-viva-qwen3b",
+   "observatorio-serra-azul-qwen3b"
+  ],
+  "used": [
+   "estudio-tinta-viva",
+   "cavalgadas-recanto-do-ipe",
+   "observatorio-serra-azul"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "O preço mínimo de uma tatuagem é R$ 250.\nCada sessão (grupo) tem no máximo 10 cavaleiros.\nCada sessão recebe no máximo 18 pessoas.",
+  "parts": [
+   [
+    "Qual o preço mínimo de uma tatuagem?",
+    "estudio-tinta-viva",
+    "O preço mínimo de uma tatuagem é R$ 250."
+   ],
+   [
+    "quantas pessoas cabem em cada sessão?",
+    "cavalgadas-recanto-do-ipe",
+    "Cada sessão (grupo) tem no máximo 10 cavaleiros."
+   ],
+   [
+    "quantas pessoas cabem em cada sessão?",
+    "observatorio-serra-azul",
+    "Cada sessão recebe no máximo 18 pessoas."
+   ]
+  ],
+  "s": 2.609616756439209
+ },
+ {
+  "form": "same",
+  "q": "Até quantos dias depois o retoque é grátis e qual o preço mínimo de uma tatuagem?",
+  "gold": [
+   "(?<![\\d.,])60(?!\\d|[.,]\\d)|sessenta",
+   "(?<![\\d.,])250(?!\\d|[.,]\\d)|duzentos\\ e\\ cinquenta"
+  ],
+  "want": [
+   "estudio-tinta-viva-qwen3b",
+   "estudio-tinta-viva-qwen3b"
+  ],
+  "used": [
+   "estudio-tinta-viva"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Retoque é gratuito até 60 dias após a sessão. O preço mínimo de uma tatuagem é R$ 250.",
+  "parts": [
+   [
+    "Até quantos dias depois o retoque é grátis e qual o preço mínimo de uma tatuagem?",
+    "estudio-tinta-viva",
+    "Retoque é gratuito até 60 dias após a sessão. O preço mínimo de uma tatuagem é R$ 250."
+   ]
+  ],
+  "s": 1.5006592273712158
+ },
+ {
+  "form": "marks",
+  "q": "Quanto tempo leva o passeio da cachoeira? Quanto custa a entrada de um adulto?",
+  "gold": [
+   "(?<![\\d.,])2\\ horas\\ e\\ meia|duas\\ horas\\ e\\ meia|(?<![\\d.,])2h30(?!\\d|[.,]\\d)|duas\\ horas\\ e\\ trinta",
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)|quarenta\\ e\\ cinco"
+  ],
+  "want": [
+   "cavalgadas-recanto-do-ipe-qwen3b",
+   "observatorio-serra-azul-qwen3b"
+  ],
+  "used": [
+   "cavalgadas-recanto-do-ipe",
+   "observatorio-serra-azul"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "O passeio da cachoeira dura 2 horas e meia.\nR$ 45",
+  "parts": [
+   [
+    "Quanto tempo leva o passeio da cachoeira?",
+    "cavalgadas-recanto-do-ipe",
+    "O passeio da cachoeira dura 2 horas e meia."
+   ],
+   [
+    "Quanto custa a entrada de um adulto?",
+    "observatorio-serra-azul",
+    "R$ 45"
+   ]
+  ],
+  "s": 1.9359710216522217
+ },
+ {
+  "form": "and",
+  "q": "Quanto tempo leva o passeio da cachoeira e quanto custa a entrada de um adulto?",
+  "gold": [
+   "(?<![\\d.,])2\\ horas\\ e\\ meia|duas\\ horas\\ e\\ meia|(?<![\\d.,])2h30(?!\\d|[.,]\\d)|duas\\ horas\\ e\\ trinta",
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)|quarenta\\ e\\ cinco"
+  ],
+  "want": [
+   "cavalgadas-recanto-do-ipe-qwen3b",
+   "observatorio-serra-azul-qwen3b"
+  ],
+  "used": [
+   "cavalgadas-recanto-do-ipe",
+   "observatorio-serra-azul"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "O passeio da cachoeira dura 2 horas e meia.\nR$ 45",
+  "parts": [
+   [
+    "Quanto tempo leva o passeio da cachoeira?",
+    "cavalgadas-recanto-do-ipe",
+    "O passeio da cachoeira dura 2 horas e meia."
+   ],
+   [
+    "quanto custa a entrada de um adulto?",
+    "observatorio-serra-azul",
+    "R$ 45"
+   ]
+  ],
+  "s": 1.9327287673950195
+ },
+ {
+  "form": "marks",
+  "q": "Quanto custa o passeio curto? Até que horas eu posso entrar?",
+  "gold": [
+   "(?<![\\d.,])90(?!\\d|[.,]\\d)|noventa",
+   "(?<![\\d.,])16h30(?!\\d|[.,]\\d)|(?<![\\d.,])16:30(?!\\d|[.,]\\d)|quatro\\ e\\ meia"
+  ],
+  "want": [
+   "cavalgadas-recanto-do-ipe-qwen3b",
+   "termas-aguas-do-vale-qwen3b"
+  ],
+  "used": [
+   "cavalgadas-recanto-do-ipe"
+  ],
+  "ok": [
+   true,
+   false
+  ],
+  "out": "O passeio curto custa R$ 90.\n\nVocê pode entrar a partir das 8h.",
+  "parts": [
+   [
+    "Quanto custa o passeio curto? Até que horas eu posso entrar?",
+    "cavalgadas-recanto-do-ipe",
+    "O passeio curto custa R$ 90.\n\nVocê pode entrar a partir das 8h."
+   ]
+  ],
+  "s": 2.374415874481201
+ },
+ {
+  "form": "and",
+  "q": "Quanto custa o passeio curto e até que horas eu posso entrar?",
+  "gold": [
+   "(?<![\\d.,])90(?!\\d|[.,]\\d)|noventa",
+   "(?<![\\d.,])16h30(?!\\d|[.,]\\d)|(?<![\\d.,])16:30(?!\\d|[.,]\\d)|quatro\\ e\\ meia"
+  ],
+  "want": [
+   "cavalgadas-recanto-do-ipe-qwen3b",
+   "termas-aguas-do-vale-qwen3b"
+  ],
+  "used": [
+   "cavalgadas-recanto-do-ipe"
+  ],
+  "ok": [
+   true,
+   false
+  ],
+  "out": "O passeio curto custa R$ 90.\n\nVocê pode entrar a partir das 8h.",
+  "parts": [
+   [
+    "Quanto custa o passeio curto? até que horas eu posso entrar?",
+    "cavalgadas-recanto-do-ipe",
+    "O passeio curto custa R$ 90.\n\nVocê pode entrar a partir das 8h."
+   ]
+  ],
+  "s": 2.349815845489502
+ },
+ {
+  "form": "same",
+  "q": "Com quanto tempo de antecedência preciso chegar e quanto custa o passeio curto?",
+  "gold": [
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte",
+   "(?<![\\d.,])90(?!\\d|[.,]\\d)|noventa"
+  ],
+  "want": [
+   "cavalgadas-recanto-do-ipe-qwen3b",
+   "cavalgadas-recanto-do-ipe-qwen3b"
+  ],
+  "used": [
+   "cavalgadas-recanto-do-ipe"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Precisa chegar com 20 minutos de antecedência para o briefing de segurança. O passeio curto custa R$ 90.",
+  "parts": [
+   [
+    "Com quanto tempo de antecedência preciso chegar? quanto custa o passeio curto?",
+    "cavalgadas-recanto-do-ipe",
+    "Precisa chegar com 20 minutos de antecedência para o briefing de segurança. O passeio curto custa R$ 90."
+   ]
+  ],
+  "s": 2.2602035999298096
+ },
+ {
+  "form": "across",
+  "q": "Is a sauna session longer than a guided stargazing tour?",
+  "gold": [
+   "(?<![\\d.,])90\\ minutes|(?<![\\d.,])90\\ min|(?<![\\d.,])1\\.5\\ hours|an\\ hour\\ and\\ a\\ half",
+   "(?<![\\d.,])75\\ minutes|(?<![\\d.,])75\\ min|an\\ hour\\ and\\ a\\ quarter"
+  ],
+  "want": [
+   "fjordlys-public-sauna-qwen3b",
+   "hollowmere-observatory-qwen3b"
+  ],
+  "used": [
+   "hollowmere-observatory"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Is a sauna session longer than a guided stargazing tour?",
+    "hollowmere-observatory",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6325528621673584
+ },
+ {
+  "form": "across",
+  "q": "How does one skating slot compare in length to one of the stargazing tours?",
+  "gold": [
+   "(?<![\\d.,])50\\ minutes|(?<![\\d.,])50\\ min",
+   "(?<![\\d.,])75\\ minutes|(?<![\\d.,])75\\ min"
+  ],
+  "want": [
+   "northgate-ice-rink-qwen3b",
+   "hollowmere-observatory-qwen3b"
+  ],
+  "used": [
+   "northgate-ice-rink"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "How does one skating slot compare in length to one of the stargazing tours?",
+    "northgate-ice-rink",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.638768196105957
+ },
+ {
+  "form": "across",
+  "q": "My kid is 7. Old enough for the balloon ride, or only for the sauna? What are the minimum ages for each?",
+  "gold": [
+   "(?<![\\d.,])8\\ years|at\\ least\\ 8(?!\\d|[.,]\\d)|(?<![\\d.,])8(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])6(?!\\d|[.,]\\d)|under\\ 6(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "skylark-balloon-flights-qwen3b",
+   "fjordlys-public-sauna-qwen3b"
+  ],
+  "used": [
+   "fjordlys-public-sauna",
+   "skylark-balloon-flights"
+  ],
+  "ok": [
+   true,
+   false
+  ],
+  "out": "The source does not say.\nThe minimum age for each passenger is 8 years old.",
+  "parts": [
+   [
+    "My kid is 7. Old enough for the balloon ride, or only for the sauna?",
+    "fjordlys-public-sauna",
+    "The source does not say."
+   ],
+   [
+    "What are the minimum ages for each?",
+    "skylark-balloon-flights",
+    "The minimum age for each passenger is 8 years old."
+   ]
+  ],
+  "s": 2.911611318588257
+ },
+ {
+  "form": "across",
+  "q": "Which takes more people at once, a sauna room or a stargazing tour group?",
+  "gold": [
+   "(?<![\\d.,])12\\ people|(?<![\\d.,])12(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])20\\ visitors|(?<![\\d.,])20(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "fjordlys-public-sauna-qwen3b",
+   "hollowmere-observatory-qwen3b"
+  ],
+  "used": [
+   "fjordlys-public-sauna"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Which takes more people at once, a sauna room or a stargazing tour group?",
+    "fjordlys-public-sauna",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6337072849273682
+ },
+ {
+  "form": "across",
+  "q": "Can more people fit in the big rehearsal room or in one of the sauna rooms?",
+  "gold": [
+   "(?<![\\d.,])7\\ people|(?<![\\d.,])7(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])12\\ people|(?<![\\d.,])12(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "brickworks-rehearsal-rooms-qwen3b",
+   "fjordlys-public-sauna-qwen3b"
+  ],
+  "used": [
+   "fjordlys-public-sauna"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Can more people fit in the big rehearsal room or in one of the sauna rooms?",
+    "fjordlys-public-sauna",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.641185998916626
+ },
+ {
+  "form": "across",
+  "q": "Which costs less, the skating season pass or the monthly pass for the band rooms?",
+  "gold": [
+   "(?<![\\d.,])95\\ dollars|(?<![\\d.,])95(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])180\\ dollars|(?<![\\d.,])180(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "northgate-ice-rink-qwen3b",
+   "brickworks-rehearsal-rooms-qwen3b"
+  ],
+  "used": [
+   "northgate-ice-rink"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Which costs less, the skating season pass or the monthly pass for the band rooms?",
+    "northgate-ice-rink",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6433484554290771
+ },
+ {
+  "form": "across",
+  "q": "Which place stays open later on a Friday, the observatory or the rehearsal rooms?",
+  "gold": [
+   "midnight|(?<![\\d.,])12\\ am|(?<![\\d.,])12\\ pm",
+   "(?<![\\d.,])11\\ pm|(?<![\\d.,])11pm|(?<![\\d.,])23:00(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "hollowmere-observatory-qwen3b",
+   "brickworks-rehearsal-rooms-qwen3b"
+  ],
+  "used": [
+   "hollowmere-observatory"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Which place stays open later on a Friday, the observatory or the rehearsal rooms?",
+    "hollowmere-observatory",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6376385688781738
+ },
+ {
+  "form": "across",
+  "q": "How far ahead do I have to cancel to get my money back, the balloon flight versus a rehearsal room booking?",
+  "gold": [
+   "(?<![\\d.,])21\\ days|three\\ weeks|(?<![\\d.,])3\\ weeks",
+   "(?<![\\d.,])48\\ hours|(?<![\\d.,])2\\ days|two\\ days"
+  ],
+  "want": [
+   "skylark-balloon-flights-qwen3b",
+   "brickworks-rehearsal-rooms-qwen3b"
+  ],
+  "used": [
+   "skylark-balloon-flights"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "How far ahead do I have to cancel to get my money back, the balloon flight versus a rehearsal room booking?",
+    "skylark-balloon-flights",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.641709566116333
+ },
+ {
+  "form": "across",
+  "q": "Does hiring a guitar amp cost more than borrowing one of those skating penguins for beginners?",
+  "gold": [
+   "(?<![\\d.,])5\\ dollars|(?<![\\d.,])5(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])3\\ dollars|(?<![\\d.,])3(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "brickworks-rehearsal-rooms-qwen3b",
+   "northgate-ice-rink-qwen3b"
+  ],
+  "used": [
+   "northgate-ice-rink"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Does hiring a guitar amp cost more than borrowing one of those skating penguins for beginners?",
+    "northgate-ice-rink",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6432473659515381
+ },
+ {
+  "form": "across",
+  "q": "Who opens earlier in the morning, the sauna or the rehearsal studio?",
+  "gold": [
+   "(?<![\\d.,])7\\ am|(?<![\\d.,])7am|(?<![\\d.,])07:00(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])10\\ am|(?<![\\d.,])10am|(?<![\\d.,])10:00(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "fjordlys-public-sauna-qwen3b",
+   "brickworks-rehearsal-rooms-qwen3b"
+  ],
+  "used": [
+   "brickworks-rehearsal-rooms"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Who opens earlier in the morning, the sauna or the rehearsal studio?",
+    "brickworks-rehearsal-rooms",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6316056251525879
+ },
+ {
+  "form": "inside",
+  "q": "How much cheaper is a kid's sauna session than an adult one?",
+  "gold": [
+   "(?<![\\d.,])14(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])8(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "fjordlys-public-sauna-qwen3b",
+   "fjordlys-public-sauna-qwen3b"
+  ],
+  "used": [
+   "fjordlys-public-sauna"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A kid's sauna session costs 8 euros, while an adult session costs 14 euros. Therefore, a kid's session is 6 euros cheaper than an adult session.",
+  "parts": [
+   [
+    "How much cheaper is a kid's sauna session than an adult one?",
+    "fjordlys-public-sauna",
+    "A kid's sauna session costs 8 euros, while an adult session costs 14 euros. Therefore, a kid's session is 6 euros cheaper than an adult session."
+   ]
+  ],
+  "s": 2.5178160667419434
+ },
+ {
+  "form": "inside",
+  "q": "What's the difference between the adult and student price for the stargazing tour?",
+  "gold": [
+   "(?<![\\d.,])11(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])6(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "hollowmere-observatory-qwen3b",
+   "hollowmere-observatory-qwen3b"
+  ],
+  "used": [
+   "hollowmere-observatory"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The adult price for the stargazing tour is 11 pounds, while the student price with a valid card is 6 pounds.",
+  "parts": [
+   [
+    "What's the difference between the adult and student price for the stargazing tour?",
+    "hollowmere-observatory",
+    "The adult price for the stargazing tour is 11 pounds, while the student price with a valid card is 6 pounds."
+   ]
+  ],
+  "s": 1.9847502708435059
+ },
+ {
+  "form": "inside",
+  "q": "How much more per hour does a large rehearsal room cost compared to a small one?",
+  "gold": [
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "brickworks-rehearsal-rooms-qwen3b",
+   "brickworks-rehearsal-rooms-qwen3b"
+  ],
+  "used": [
+   "brickworks-rehearsal-rooms"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "18 dollars",
+  "parts": [
+   [
+    "How much more per hour does a large rehearsal room cost compared to a small one?",
+    "brickworks-rehearsal-rooms",
+    "18 dollars"
+   ]
+  ],
+  "s": 0.8361756801605225
+ },
+ {
+  "form": "inside",
+  "q": "For two people, is it cheaper to book two single balloon seats or the private basket?",
+  "gold": [
+   "(?<![\\d.,])195(?!\\d|[.,]\\d)|(?<![\\d.,])390(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])520(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "skylark-balloon-flights-qwen3b",
+   "skylark-balloon-flights-qwen3b"
+  ],
+  "used": [
+   "skylark-balloon-flights"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "For two people, the private basket costs 520 euros, while two single balloon seats cost 195 * 2 = 390 euros. Therefore, it is cheaper to book two single balloon seats.",
+  "parts": [
+   [
+    "For two people, is it cheaper to book two single balloon seats or the private basket?",
+    "skylark-balloon-flights",
+    "For two people, the private basket costs 520 euros, while two single balloon seats cost 195 * 2 = 390 euros. Therefore, it is cheaper to book two single balloon seats."
+   ]
+  ],
+  "s": 2.6516189575195312
+ },
+ {
+  "form": "inside",
+  "q": "Does public skating end later at weekends than on weekdays?",
+  "gold": [
+   "(?<![\\d.,])8\\ pm|(?<![\\d.,])8pm",
+   "(?<![\\d.,])9\\ pm|(?<![\\d.,])9pm"
+  ],
+  "want": [
+   "northgate-ice-rink-qwen3b",
+   "northgate-ice-rink-qwen3b"
+  ],
+  "used": [
+   "northgate-ice-rink"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Yes, public skating at weekends ends later than on weekdays. On weekdays, it runs from 3 pm to 8 pm, while at weekends it runs from 10 am to 9 pm.",
+  "parts": [
+   [
+    "Does public skating end later at weekends than on weekdays?",
+    "northgate-ice-rink",
+    "Yes, public skating at weekends ends later than on weekdays. On weekdays, it runs from 3 pm to 8 pm, while at weekends it runs from 10 am to 9 pm."
+   ]
+  ],
+  "s": 2.3366293907165527
+ },
+ {
+  "form": "missing",
+  "q": "Is the balloon flight more expensive than a tandem skydive?",
+  "gold": [],
+  "want": [],
+  "used": [
+   "skylark-balloon-flights"
+  ],
+  "ok": [],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Is the balloon flight more expensive than a tandem skydive?",
+    "skylark-balloon-flights",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6117448806762695
+ },
+ {
+  "form": "missing",
+  "q": "Does a skating ticket cost more than a movie ticket at the cinema in town?",
+  "gold": [],
+  "want": [],
+  "used": [
+   "northgate-ice-rink"
+  ],
+  "ok": [],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Does a skating ticket cost more than a movie ticket at the cinema in town?",
+    "northgate-ice-rink",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6245784759521484
+ },
+ {
+  "form": "missing",
+  "q": "Is the sauna session longer than the hot stone massage at the spa downtown?",
+  "gold": [],
+  "want": [],
+  "used": [
+   "fjordlys-public-sauna"
+  ],
+  "ok": [],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Is the sauna session longer than the hot stone massage at the spa downtown?",
+    "fjordlys-public-sauna",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6261417865753174
+ },
+ {
+  "form": "missing",
+  "q": "Is the stargazing tour cheaper than entry to the aquarium?",
+  "gold": [],
+  "want": [],
+  "used": [
+   "hollowmere-observatory"
+  ],
+  "ok": [],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Is the stargazing tour cheaper than entry to the aquarium?",
+    "hollowmere-observatory",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6365864276885986
+ },
+ {
+  "form": "missing",
+  "q": "Do the rehearsal rooms charge more per hour than the recording studio across the street?",
+  "gold": [],
+  "want": [],
+  "used": [
+   "brickworks-rehearsal-rooms"
+  ],
+  "ok": [],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Do the rehearsal rooms charge more per hour than the recording studio across the street?",
+    "brickworks-rehearsal-rooms",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.636498212814331
+ },
+ {
+  "form": "everyday",
+  "q": "Is tea or coffee better for staying focused in the afternoon?",
+  "gold": [],
+  "want": [],
+  "used": [
+   null
+  ],
+  "ok": [],
+  "out": "The effectiveness of tea or coffee in staying focused in the afternoon can vary depending on individual preferences, tolerance, and the specific type of tea or coffee consumed. Here are some factors to consider:\n\n### Coffee:\n- **Caffeine Content**: Coffee contains caffeine, which is a stimulant that can help increase alertness and focus. The amount of caffeine can vary depending on the type of coffee and how it is prepared.\n- **Tolerance**: Some people may be more sensitive to caffeine, which can lead to jitters, anxiety, or other side effects that might interfere with focus.\n- **Type of Coffee**: Dark roast coffee tends to have a stronger caffeine content compared to light roast. Decaf coffee is also an option for those who prefer not to consume caffeine.\n\n### Tea:\n- **Caffeine Content**: Tea also contains caffeine, but the amount can vary depending on the type of tea. For example, black tea has more caffeine than green tea",
+  "parts": [
+   [
+    "Is tea or coffee better for staying focused in the afternoon?",
+    null,
+    "The effectiveness of tea or coffee in staying focused in the afternoon can vary depending on individual preferences, tolerance, and the specific type of tea or coffee consumed. Here are some factors to consider:\n\n### Coffee:\n- **Caffeine Content**: Coffee contains caffeine, which is a stimulant that can help increase alertness and focus. The amount of caffeine can vary depending on the type of coffee and how it is prepared.\n- **Tolerance**: Some people may be more sensitive to caffeine, which can lead to jitters, anxiety, or other side effects that might interfere with focus.\n- **Type of Coffee**: Dark roast coffee tends to have a stronger caffeine content compared to light roast. Decaf coffee is also an option for those who prefer not to consume caffeine.\n\n### Tea:\n- **Caffeine Content**: Tea also contains caffeine, but the amount can vary depending on the type of tea. For example, black tea has more caffeine than green tea"
+   ]
+  ],
+  "s": 10.449884414672852
+ },
+ {
+  "form": "everyday",
+  "q": "Which lasts longer on a single charge, a laptop or a smartphone?",
+  "gold": [],
+  "want": [],
+  "used": [
+   null
+  ],
+  "ok": [],
+  "out": "The duration a device lasts on a single charge can vary significantly between a laptop and a smartphone, and it depends on several factors such as the device's specifications, usage patterns, and the settings and software used.\n\n### Smartphones:\nSmartphones are generally designed to be more power-efficient, and they are optimized to last for a longer period on a single charge. Modern smartphones can last anywhere from 8 to 12 hours or more on a single charge, depending on the model, usage, and settings. For example, a high-end smartphone might last up to 14-16 hours on a single charge, while a budget model might last around 8-10 hours.\n\n### Laptops:\nLaptops, on the other hand, are typically less power-efficient and can last for a shorter period on a single charge. A typical laptop might last between 2 to 4 hours on a single charge, depending on the model, usage,",
+  "parts": [
+   [
+    "Which lasts longer on a single charge, a laptop or a smartphone?",
+    null,
+    "The duration a device lasts on a single charge can vary significantly between a laptop and a smartphone, and it depends on several factors such as the device's specifications, usage patterns, and the settings and software used.\n\n### Smartphones:\nSmartphones are generally designed to be more power-efficient, and they are optimized to last for a longer period on a single charge. Modern smartphones can last anywhere from 8 to 12 hours or more on a single charge, depending on the model, usage, and settings. For example, a high-end smartphone might last up to 14-16 hours on a single charge, while a budget model might last around 8-10 hours.\n\n### Laptops:\nLaptops, on the other hand, are typically less power-efficient and can last for a shorter period on a single charge. A typical laptop might last between 2 to 4 hours on a single charge, depending on the model, usage,"
+   ]
+  ],
+  "s": 10.518885135650635
+ },
+ {
+  "form": "everyday",
+  "q": "Is it faster to travel from London to Paris by train or by plane?",
+  "gold": [],
+  "want": [],
+  "used": [
+   null
+  ],
+  "ok": [],
+  "out": "The speed of travel from London to Paris can vary depending on the mode of transportation and the specific journey taken. Here's a comparison:\n\n**By Train:**\n- The fastest train journey from London to Paris is the Eurostar, which runs on the high-speed Eurotunnel rail link.\n- The Eurostar departs from St Pancras International in London and arrives in Paris Gare du Nord in approximately 2 hours and 50 minutes.\n- This journey is considered very fast and comfortable, with the train traveling at speeds of up to 320 km/h (200 mph) on the Eurotunnel section.\n\n**By Plane:**\n- Flights from London to Paris typically take around 1 hour and 30 minutes to 2 hours, depending on the airline and the specific route.\n- The fastest commercial flights can reach Paris Charles de Gaulle (CDG) or Paris Orly (ORY) in about 1",
+  "parts": [
+   [
+    "Is it faster to travel from London to Paris by train or by plane?",
+    null,
+    "The speed of travel from London to Paris can vary depending on the mode of transportation and the specific journey taken. Here's a comparison:\n\n**By Train:**\n- The fastest train journey from London to Paris is the Eurostar, which runs on the high-speed Eurotunnel rail link.\n- The Eurostar departs from St Pancras International in London and arrives in Paris Gare du Nord in approximately 2 hours and 50 minutes.\n- This journey is considered very fast and comfortable, with the train traveling at speeds of up to 320 km/h (200 mph) on the Eurotunnel section.\n\n**By Plane:**\n- Flights from London to Paris typically take around 1 hour and 30 minutes to 2 hours, depending on the airline and the specific route.\n- The fastest commercial flights can reach Paris Charles de Gaulle (CDG) or Paris Orly (ORY) in about 1"
+   ]
+  ],
+  "s": 11.149277448654175
+ },
+ {
+  "form": "everyday",
+  "q": "Do cats or dogs live longer on average?",
+  "gold": [],
+  "want": [],
+  "used": [
+   null
+  ],
+  "ok": [],
+  "out": "On average, dogs tend to live longer than cats. The average lifespan of a dog can range from about 5 to 20 years, depending on the breed, while the average lifespan of a cat is typically between 12 and 18 years. However, it's important to note that both cats and dogs can live much longer than these averages, and the actual lifespan can vary greatly based on various factors such as genetics, diet, exercise, and overall health care.",
+  "parts": [
+   [
+    "Do cats or dogs live longer on average?",
+    null,
+    "On average, dogs tend to live longer than cats. The average lifespan of a dog can range from about 5 to 20 years, depending on the breed, while the average lifespan of a cat is typically between 12 and 18 years. However, it's important to note that both cats and dogs can live much longer than these averages, and the actual lifespan can vary greatly based on various factors such as genetics, diet, exercise, and overall health care."
+   ]
+  ],
+  "s": 5.8518617153167725
+ },
+ {
+  "form": "everyday",
+  "q": "Which is healthier for breakfast, oatmeal or yogurt with granola?",
+  "gold": [],
+  "want": [],
+  "used": [
+   null
+  ],
+  "ok": [],
+  "out": "Both oatmeal and yogurt with granola are nutritious options for breakfast, and the healthier choice can depend on your personal dietary needs and preferences. Here's a comparison of the nutritional aspects of each:\n\n### Oatmeal:\n- **Nutritional Profile:** Oatmeal is rich in fiber, which can help you feel full and satisfied. It also contains complex carbohydrates, which provide sustained energy. Oatmeal is a good source of vitamins and minerals, including iron, magnesium, and zinc.\n- **Health Benefits:** It can help lower cholesterol levels, improve heart health, and support digestive health. It's also lower in sugar compared to yogurt with granola.\n- **Variations:** You can add fruits, nuts, or seeds to increase its nutritional value.\n\n### Yogurt with Granola:\n- **Nutritional Profile:** Yogurt is a good source of protein, calcium, and probiotics, which can support gut health. Granola, while nutritious,",
+  "parts": [
+   [
+    "Which is healthier for breakfast, oatmeal or yogurt with granola?",
+    null,
+    "Both oatmeal and yogurt with granola are nutritious options for breakfast, and the healthier choice can depend on your personal dietary needs and preferences. Here's a comparison of the nutritional aspects of each:\n\n### Oatmeal:\n- **Nutritional Profile:** Oatmeal is rich in fiber, which can help you feel full and satisfied. It also contains complex carbohydrates, which provide sustained energy. Oatmeal is a good source of vitamins and minerals, including iron, magnesium, and zinc.\n- **Health Benefits:** It can help lower cholesterol levels, improve heart health, and support digestive health. It's also lower in sugar compared to yogurt with granola.\n- **Variations:** You can add fruits, nuts, or seeds to increase its nutritional value.\n\n### Yogurt with Granola:\n- **Nutritional Profile:** Yogurt is a good source of protein, calcium, and probiotics, which can support gut health. Granola, while nutritious,"
+   ]
+  ],
+  "s": 10.718642234802246
+ },
+ {
+  "form": "across",
+  "q": "A sessão no observatório dura mais que uma sessão de patinação no gelo?",
+  "gold": [
+   "(?<![\\d.,])50\\ minutos|(?<![\\d.,])50\\ min",
+   "(?<![\\d.,])45\\ minutos|(?<![\\d.,])45\\ min"
+  ],
+  "want": [
+   "observatorio-serra-azul-qwen3b",
+   "pista-de-gelo-polar-qwen3b"
+  ],
+  "used": [
+   "observatorio-serra-azul"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "A sessão no observatório dura mais que uma sessão de patinação no gelo?",
+    "observatorio-serra-azul",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.7667009830474854
+ },
+ {
+  "form": "across",
+  "q": "O que sai mais caro: a massagem nas termas ou o passeio curto de cavalo?",
+  "gold": [
+   "(?<![\\d.,])110(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])90(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "termas-aguas-do-vale-qwen3b",
+   "cavalgadas-recanto-do-ipe-qwen3b"
+  ],
+  "used": [
+   "cavalgadas-recanto-do-ipe"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "O que sai mais caro: a massagem nas termas ou o passeio curto de cavalo?",
+    "cavalgadas-recanto-do-ipe",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.7012314796447754
+ },
+ {
+  "form": "across",
+  "q": "Meu sobrinho tem 15 anos. A idade mínima pra tatuar é maior que a do passeio da cachoeira?",
+  "gold": [
+   "(?<![\\d.,])18\\ anos|maiores\\ de\\ 18(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])14\\ anos"
+  ],
+  "want": [
+   "estudio-tinta-viva-qwen3b",
+   "cavalgadas-recanto-do-ipe-qwen3b"
+  ],
+  "used": [
+   "cavalgadas-recanto-do-ipe",
+   "estudio-tinta-viva"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "cavalgadas-recanto-do-ipe: Sim. O texto diz: \"O peso máximo do cavaleiro é de 100 kg, e a idade mínima é de 8 anos no passeio curto e de 14 anos no passeio da cachoeira.\"\nestudio-tinta-viva: Sim. O texto diz: \"Só tatuamos maiores de 18 anos, com documento com foto, e não aceitamos autorização dos pais.\"",
+  "parts": [
+   [
+    "Meu sobrinho tem 15 anos. A idade mínima pra tatuar é maior que a do passeio da cachoeira?",
+    "cavalgadas-recanto-do-ipe",
+    "Sim. O texto diz: \"O peso máximo do cavaleiro é de 100 kg, e a idade mínima é de 8 anos no passeio curto e de 14 anos no passeio da cachoeira.\""
+   ],
+   [
+    "Meu sobrinho tem 15 anos. A idade mínima pra tatuar é maior que a do passeio da cachoeira?",
+    "estudio-tinta-viva",
+    "Sim. O texto diz: \"Só tatuamos maiores de 18 anos, com documento com foto, e não aceitamos autorização dos pais.\""
+   ]
+  ],
+  "s": 4.589822292327881
+ },
+ {
+  "form": "across",
+  "q": "Quem fecha mais tarde, as termas ou o estúdio de tatuagem?",
+  "gold": [
+   "(?<![\\d.,])18h|(?<![\\d.,])18\\ horas",
+   "(?<![\\d.,])20h|(?<![\\d.,])20\\ horas"
+  ],
+  "want": [
+   "termas-aguas-do-vale-qwen3b",
+   "estudio-tinta-viva-qwen3b"
+  ],
+  "used": [
+   "cavalgadas-recanto-do-ipe"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "Quem fecha mais tarde, as termas ou o estúdio de tatuagem?",
+    "cavalgadas-recanto-do-ipe",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.6985471248626709
+ },
+ {
+  "form": "across",
+  "q": "Pra um adulto, é mais barato ir no observatório ou passar o dia nas termas?",
+  "gold": [
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])70(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "observatorio-serra-azul-qwen3b",
+   "termas-aguas-do-vale-qwen3b"
+  ],
+  "used": [
+   "observatorio-serra-azul"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "Pra um adulto, é mais barato ir no observatório ou passar o dia nas termas?",
+    "observatorio-serra-azul",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.7170267105102539
+ },
+ {
+  "form": "across",
+  "q": "Qual grupo é maior: o de uma sessão no observatório ou o de uma cavalgada?",
+  "gold": [
+   "(?<![\\d.,])18\\ pessoas|(?<![\\d.,])18(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])10\\ cavaleiros|(?<![\\d.,])10(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "observatorio-serra-azul-qwen3b",
+   "cavalgadas-recanto-do-ipe-qwen3b"
+  ],
+  "used": [
+   "cavalgadas-recanto-do-ipe"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "Qual grupo é maior: o de uma sessão no observatório ou o de uma cavalgada?",
+    "cavalgadas-recanto-do-ipe",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.7298469543457031
+ },
+ {
+  "form": "across",
+  "q": "Esqueci as coisas em casa: alugar toalha nas termas ou comprar luva na pista de gelo, o que pesa mais no bolso?",
+  "gold": [
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "termas-aguas-do-vale-qwen3b",
+   "pista-de-gelo-polar-qwen3b"
+  ],
+  "used": [
+   "termas-aguas-do-vale"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "Esqueci as coisas em casa: alugar toalha nas termas ou comprar luva na pista de gelo, o que pesa mais no bolso?",
+    "termas-aguas-do-vale",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.7386910915374756
+ },
+ {
+  "form": "across",
+  "q": "Precisa de mais antecedência pra reservar o observatório ou pra remarcar a tatuagem sem pagar?",
+  "gold": [
+   "(?<![\\d.,])48\\ horas|(?<![\\d.,])48h",
+   "(?<![\\d.,])72\\ horas|(?<![\\d.,])72h"
+  ],
+  "want": [
+   "observatorio-serra-azul-qwen3b",
+   "estudio-tinta-viva-qwen3b"
+  ],
+  "used": [
+   "estudio-tinta-viva"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "Precisa de mais antecedência pra reservar o observatório ou pra remarcar a tatuagem sem pagar?",
+    "estudio-tinta-viva",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.7169983386993408
+ },
+ {
+  "form": "across",
+  "q": "A aula de patinação pra iniciante custa menos que um piercing?",
+  "gold": [
+   "(?<![\\d.,])80(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])120(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "pista-de-gelo-polar-qwen3b",
+   "estudio-tinta-viva-qwen3b"
+  ],
+  "used": [
+   "pista-de-gelo-polar"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "A aula de patinação pra iniciante custa menos que um piercing?",
+    "pista-de-gelo-polar",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.7161221504211426
+ },
+ {
+  "form": "across",
+  "q": "Numa quarta-feira, o que abre primeiro: as termas ou a pista de gelo?",
+  "gold": [
+   "(?<![\\d.,])8h|(?<![\\d.,])8\\ horas",
+   "(?<![\\d.,])14h|(?<![\\d.,])14\\ horas"
+  ],
+  "want": [
+   "termas-aguas-do-vale-qwen3b",
+   "pista-de-gelo-polar-qwen3b"
+  ],
+  "used": [
+   "pista-de-gelo-polar"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "Numa quarta-feira, o que abre primeiro: as termas ou a pista de gelo?",
+    "pista-de-gelo-polar",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.7156171798706055
+ },
+ {
+  "form": "across",
+  "q": "Minha filha tem 5 anos, a idade mínima da pista de gelo é menor que a do observatório?",
+  "gold": [
+   "(?<![\\d.,])4\\ anos",
+   "(?<![\\d.,])6\\ anos"
+  ],
+  "want": [
+   "pista-de-gelo-polar-qwen3b",
+   "observatorio-serra-azul-qwen3b"
+  ],
+  "used": [
+   "pista-de-gelo-polar"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "Minha filha tem 5 anos, a idade mínima da pista de gelo é menor que a do observatório?",
+    "pista-de-gelo-polar",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 1.9459388256072998
+ },
+ {
+  "form": "across",
+  "q": "Demora mais uma sessão grande de tatuagem ou o passeio da cachoeira?",
+  "gold": [
+   "(?<![\\d.,])3\\ horas|(?<![\\d.,])3h",
+   "(?<![\\d.,])2\\ horas\\ e\\ meia|(?<![\\d.,])2h30(?!\\d|[.,]\\d)|duas\\ horas\\ e\\ meia"
+  ],
+  "want": [
+   "estudio-tinta-viva-qwen3b",
+   "cavalgadas-recanto-do-ipe-qwen3b"
+  ],
+  "used": [
+   "cavalgadas-recanto-do-ipe"
+  ],
+  "ok": [
+   false,
+   true
+  ],
+  "out": "O passeio da cachoeira dura 2 horas e meia, enquanto o passeio curto dura 1 hora. Portanto, o passeio da cachoeira demora mais.",
+  "parts": [
+   [
+    "Demora mais uma sessão grande de tatuagem ou o passeio da cachoeira?",
+    "cavalgadas-recanto-do-ipe",
+    "O passeio da cachoeira dura 2 horas e meia, enquanto o passeio curto dura 1 hora. Portanto, o passeio da cachoeira demora mais."
+   ]
+  ],
+  "s": 1.9924874305725098
+ },
+ {
+  "form": "across",
+  "q": "Se nublar, a palestra do planetário é mais curta que a massagem das termas?",
+  "gold": [
+   "(?<![\\d.,])30\\ minutos|(?<![\\d.,])30\\ min",
+   "(?<![\\d.,])40\\ minutos|(?<![\\d.,])40\\ min"
+  ],
+  "want": [
+   "observatorio-serra-azul-qwen3b",
+   "termas-aguas-do-vale-qwen3b"
+  ],
+  "used": [
+   "observatorio-serra-azul"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "Se nublar, a palestra do planetário é mais curta que a massagem das termas?",
+    "observatorio-serra-azul",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.7307121753692627
+ },
+ {
+  "form": "across",
+  "q": "No sábado, patinar no gelo é mais barato que fazer o passeio curto a cavalo?",
+  "gold": [
+   "(?<![\\d.,])65(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])90(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "pista-de-gelo-polar-qwen3b",
+   "cavalgadas-recanto-do-ipe-qwen3b"
+  ],
+  "used": [
+   "pista-de-gelo-polar"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "No sábado, patinar no gelo é mais barato que fazer o passeio curto a cavalo?",
+    "pista-de-gelo-polar",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.7153403759002686
+ },
+ {
+  "form": "across",
+  "q": "No domingo à noite, quem fica aberto até mais tarde, o observatório ou a pista de gelo?",
+  "gold": [
+   "(?<![\\d.,])23h|(?<![\\d.,])23\\ horas",
+   "(?<![\\d.,])22h|(?<![\\d.,])22\\ horas"
+  ],
+  "want": [
+   "observatorio-serra-azul-qwen3b",
+   "pista-de-gelo-polar-qwen3b"
+  ],
+  "used": [
+   "observatorio-serra-azul"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "No domingo à noite, quem fica aberto até mais tarde, o observatório ou a pista de gelo?",
+    "observatorio-serra-azul",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.7230660915374756
+ },
+ {
+  "form": "inside",
+  "q": "No observatório, quanto um adulto paga a mais que uma criança de 8 anos?",
+  "gold": [
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "observatorio-serra-azul-qwen3b",
+   "observatorio-serra-azul-qwen3b"
+  ],
+  "used": [
+   "observatorio-serra-azul"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Sim. O texto diz: \"A sessão de observação dura 50 minutos e custa R$ 45 por adulto; crianças de 6 a 12 anos pagam R$ 20, e menores de 6 anos não podem participar.\"",
+  "parts": [
+   [
+    "No observatório, quanto um adulto paga a mais que uma criança de 8 anos?",
+    "observatorio-serra-azul",
+    "Sim. O texto diz: \"A sessão de observação dura 50 minutos e custa R$ 45 por adulto; crianças de 6 a 12 anos pagam R$ 20, e menores de 6 anos não podem participar.\""
+   ]
+  ],
+  "s": 3.89098858833313
+ },
+ {
+  "form": "inside",
+  "q": "Nas termas, a massagem custa mais que o passe do dia inteiro?",
+  "gold": [
+   "(?<![\\d.,])110(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])70(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "termas-aguas-do-vale-qwen3b",
+   "termas-aguas-do-vale-qwen3b"
+  ],
+  "used": [
+   "termas-aguas-do-vale"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Yes, the massage relaxante costs R$110, which is more than the R$70 daily pass.",
+  "parts": [
+   [
+    "Nas termas, a massagem custa mais que o passe do dia inteiro?",
+    "termas-aguas-do-vale",
+    "Yes, the massage relaxante costs R$110, which is more than the R$70 daily pass."
+   ]
+  ],
+  "s": 2.129680633544922
+ },
+ {
+  "form": "inside",
+  "q": "Na pista de gelo, quanto fica mais caro ir no fim de semana em vez de dia útil?",
+  "gold": [
+   "(?<![\\d.,])55(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])65(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "pista-de-gelo-polar-qwen3b",
+   "pista-de-gelo-polar-qwen3b"
+  ],
+  "used": [
+   "pista-de-gelo-polar"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "No fim de semana, o valor fica mais caro em R$ 10 em relação ao dia útil.",
+  "parts": [
+   [
+    "Na pista de gelo, quanto fica mais caro ir no fim de semana em vez de dia útil?",
+    "pista-de-gelo-polar",
+    "No fim de semana, o valor fica mais caro em R$ 10 em relação ao dia útil."
+   ]
+  ],
+  "s": 1.8963513374328613
+ },
+ {
+  "form": "inside",
+  "q": "No estúdio, qual a diferença entre a tattoo mais barata e uma sessão de 3 horas?",
+  "gold": [
+   "(?<![\\d.,])250(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])900(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "estudio-tinta-viva-qwen3b",
+   "estudio-tinta-viva-qwen3b"
+  ],
+  "used": [
+   "estudio-tinta-viva"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Sim. O texto diz: \"O valor mínimo de qualquer tatuagem é R$ 250, e trabalhos maiores são cobrados por sessão de 3 horas, a R$ 900.\"",
+  "parts": [
+   [
+    "No estúdio, qual a diferença entre a tattoo mais barata e uma sessão de 3 horas?",
+    "estudio-tinta-viva",
+    "Sim. O texto diz: \"O valor mínimo de qualquer tatuagem é R$ 250, e trabalhos maiores são cobrados por sessão de 3 horas, a R$ 900.\""
+   ]
+  ],
+  "s": 3.1098012924194336
+ },
+ {
+  "form": "inside",
+  "q": "Na cavalgada, a idade mínima do passeio curto é bem menor que a do passeio da cachoeira?",
+  "gold": [
+   "(?<![\\d.,])8\\ anos",
+   "(?<![\\d.,])14\\ anos"
+  ],
+  "want": [
+   "cavalgadas-recanto-do-ipe-qwen3b",
+   "cavalgadas-recanto-do-ipe-qwen3b"
+  ],
+  "used": [
+   "cavalgadas-recanto-do-ipe"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Sim, na cavalgada, a idade mínima do passeio curto é bem menor que a do passeio da cachoeira. Passeio curto: 8 anos; Passeio da cachoeira: 14 anos.",
+  "parts": [
+   [
+    "Na cavalgada, a idade mínima do passeio curto é bem menor que a do passeio da cachoeira?",
+    "cavalgadas-recanto-do-ipe",
+    "Sim, na cavalgada, a idade mínima do passeio curto é bem menor que a do passeio da cachoeira. Passeio curto: 8 anos; Passeio da cachoeira: 14 anos."
+   ]
+  ],
+  "s": 2.163776397705078
+ }
+]

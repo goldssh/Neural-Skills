@@ -20,6 +20,14 @@ Real answers from the [example](examples/bike-shop.txt) in this repository. The 
 
 ## Results
 
+### Every model tested
+
+![Every model tested, right answers, Neural Skills against an ordinary Agent Skill. Qwen 3B: 90.1 and 83.1%; encyclopedia: 71.9 and 41.1%. Haiku 5.5: 90.5 and 87.5%. Sonnet 5.5: 93.5 and 94.5%. Opus 5.5: 95.5 and 96%. GPT-6 Luna: 88 and 86%. Newest test: Haiku 83.8 and 72.7, Sonnet 85.9 and 90.9, Opus 89.9 and 92.9%. Cost of 100 questions: $0.07 and 0.15, 1.14 and 2.01, 2.35 and 3.49](docs/models-en.svg)
+
+- **Small local model: more right answers.** In seven tests with unseen short texts, 997 of 1,106 against 919 for the Agent Skill: +7.1 points (95% interval +4.7 to +9.4).
+- **Claude: about as many right answers for roughly half to two thirds of the price**, and faster. More right answers are shown only on Haiku. In the newest test Sonnet and Opus got slightly fewer.
+- **GPT: too early to tell.** One small test after a repair, a loss before it. Gemini was not tested.
+
 ### On a small local model
 
 ![On a small local model, all questions of 10 short texts: Neural Skills 93.3%, Agent Skill 78.0%, best RAG 76.7%. Encyclopedia: 71.9, 41.1 and 57.2%](docs/local-en.svg)
@@ -33,13 +41,19 @@ Real answers from the [example](examples/bike-shop.txt) in this repository. The 
 |---|---|---|
 | 150 questions on short texts (95% interval) | **+15.3** (+10.7 to +20.0) | **+16.7** (+12.0 to +22.0) |
 | 150 other questions, on 10 newer short texts | **+6.0** (+2.7 to +9.3) | **+13.3** (+6.7 to +20.7) |
-| 150 more, on the 10 newest short texts | +6.7 (−0.7 to +14.7) | **+10.7** (+3.3 to +18.7) |
+| 150 more, on 10 other short texts | +6.7 (−0.7 to +14.7) | **+10.7** (+3.3 to +18.7) |
+| 150 more | **+8.0** (+2.7 to +14.0) | **+11.3** (+6.0 to +16.7) |
+| 150 more | +2.7 (−3.3 to +9.3) | **+7.3** (+1.3 to +12.7) |
+| 150 more | +4.0 (−0.7 to +7.3) | **+8.7** (+4.0 to +14.0) |
+| 206 more, the newest | **+6.8** (+0.5 to +13.1) | not measured |
+| **All seven tests on short texts together** | **+7.1** (+4.7 to +9.4) | **+11.6** (+8.9 to +14.2) |
 | 800 questions on 40 encyclopedia articles | **+30.8** (+27.4 to +34.1) | **+14.6** (+11.1 to +18.0) |
 
 What to know about this test:
 
-- **The gain depends on the texts.** On the newest 10 texts it got 90.7% right, the Agent Skill 84.0% and RAG 80.0%. There the lead over the Agent Skill could still be chance, and the Agent Skill found more facts: 49 of 50 against 46.
-- **Finding a fact that is in the text is not a strength.** On the first 10 short texts it ties with the Agent Skill (94% each), and on the encyclopedia too (70% against 68%). On the two newer groups of short texts the Agent Skill found more: 99 of 100 facts against 94.
+- **The gain depends on the texts.** The lead over the Agent Skill was between 2.7 and 15.3 points, and in three of the seven tests on short texts it could be chance. The program changed a little between the tests.
+- **It refuses too often.** In the newest test it said "the source does not say" to 18 of 170 questions that the text answers; the Agent Skill did so 3 times. In return it made nothing up in 36 questions without an answer, against 3 times.
+- **Finding a fact that is in the text is not a strength.** On the first 10 short texts it ties with the Agent Skill (94% each), and on the encyclopedia too (70% against 68%). On the next two groups of short texts the Agent Skill found more: 99 of 100 facts against 94.
 - The 10 short texts and their questions were written by the same AI that helped build the project. The encyclopedia questions (SQuAD 2.0) were written by other people.
 - The detector was trained on other SQuAD articles, so the encyclopedia is a kind of text it has practised on. On a different kind of prose the gain may be smaller. No article is shared between training and test. Two of the 800 questions also appear in training, about other articles; without all the questions that resemble a training one, the gain over RAG stays (+15.4) and the gain over the Agent Skill falls to +25.1.
 - **Correction:** versions of this page before 29 December 2026 showed the Agent Skill far lower, because our test gave it instructions that confused the small model. Those numbers are withdrawn.
@@ -93,8 +107,7 @@ The second number is the cost of 100 questions.
 
 **No advantage in quality, and our goal of 15% less cost was missed.** The tasks turned out too easy to tell the methods apart: without the handbook Haiku got none right; with it, every method got them all. The plugin did need fewer tool calls (1.5 to 1.8 per task instead of 3.8 to 5.0), and was 13 to 25% faster on Sonnet and Opus, but slower on Haiku. With 25 tasks in one long conversation it saved nothing either. On Haiku the count is for the 8 tasks that were new to the plugin. The tasks were written by the same AI as the project, and three of them could be read in two ways, so both readings count. [Tasks and results](benchmark/coding).
 
-<details>
-<summary><b>Full tables, one per model</b></summary>
+#### Full tables, one per model
 
 ![In Claude Code, Haiku 5.5](docs/agent-haiku-en.svg)
 
@@ -102,9 +115,13 @@ The second number is the cost of 100 questions.
 
 ![In Claude Code, Opus 5.5](docs/agent-opus-en.svg)
 
-</details>
+### What got better
 
-### Every version, same questions
+![This version against the one before, small local model. Skill named: 86.4 and 82.5%. Not named: 83 and 74.3%. Applying a rule: 76.7 and 70%. Encyclopedia: 71.9 and 63.5%. Comparing two texts: 48.1 and 4%. Unrelated messages that got passages from the plugin: 2.3 and 30.4%. Everyday questions that woke a skill: 3.3 and 6.7%](docs/improvement-en.svg)
+
+On 206 unseen questions about 10 new texts, this version got more right than the one that was here before: **+3.9 points with the skill named** (95% interval +1.9 to +6.4) and **+8.7 without naming it** (+4.4 to +13.6). For the plugin on Claude, what is shown to be better is that it leaves unrelated messages alone; the two versions were not asked the same questions, so there is no figure for right answers.
+
+#### Every version, same questions
 
 ![Every version on 150 unseen questions. Applies the rule: 88.3% now, 86.7% in the previous version, 33.3% in the two before. Without naming the skill: 88.3, 73.3, 21.7 and 10.0%. Admits it is not in the text without naming the skill: 90, 80, 65 and 10%. Everyday questions that wake a skill: 4, 5, 4 and 0 of 40](docs/versions-en.svg)
 
@@ -119,7 +136,7 @@ What this version adds:
 - **The compiler** accepts short texts that it used to refuse.
 - **The Claude Code plugin** finds both passages when a question needs two.
 
-With the skill named, short texts did not get measurably better (+1 question of 150).
+On an earlier set of 150 short questions the gain with the skill named was only one question.
 
 ### Asking without naming the skill (experimental)
 

@@ -20,6 +20,14 @@ Saídas reais do [exemplo](examples/oficina.txt) deste repositório. O texto nã
 
 ## Resultados
 
+### Todos os modelos testados
+
+![Todos os modelos testados, respostas certas, Neural Skills contra uma Agent Skill comum. Qwen 3B: 90,1 e 83,1%; enciclopédia: 71,9 e 41,1%. Haiku 5.5: 90,5 e 87,5%. Sonnet 5.5: 93,5 e 94,5%. Opus 5.5: 95,5 e 96%. GPT-6 Luna: 88 e 86%. Teste mais novo: Haiku 83,8 e 72,7, Sonnet 85,9 e 90,9, Opus 89,9 e 92,9%. Custo de 100 perguntas: US$ 0,07 e 0,15, 1,14 e 2,01, 2,35 e 3,49](docs/models-pt.svg)
+
+- **Modelo pequeno, local: mais respostas certas.** Em sete testes com textos curtos inéditos, 997 de 1.106 contra 919 da Agent Skill: +7,1 pontos (intervalo de 95%: +4,7 a +9,4).
+- **Claude: mais ou menos os mesmos acertos por cerca de metade a dois terços do preço**, e mais rápido. Mais acertos, só no Haiku ficou demonstrado. No teste mais novo, Sonnet e Opus acertaram um pouco menos.
+- **GPT: cedo para dizer.** Um teste pequeno depois de um conserto, e uma derrota antes dele. O Gemini não foi testado.
+
 ### No modelo pequeno, local
 
 ![No modelo pequeno, todas as perguntas de 10 textos curtos: Neural Skills 93,3%, Agent Skill 78,0%, melhor RAG 76,7%. Enciclopédia: 71,9, 41,1 e 57,2%](docs/local-pt.svg)
@@ -33,13 +41,19 @@ Saídas reais do [exemplo](examples/oficina.txt) deste repositório. O texto nã
 |---|---|---|
 | 150 perguntas em textos curtos (intervalo de 95%) | **+15,3** (+10,7 a +20,0) | **+16,7** (+12,0 a +22,0) |
 | 150 outras perguntas, em 10 textos curtos mais novos | **+6,0** (+2,7 a +9,3) | **+13,3** (+6,7 a +20,7) |
-| Mais 150, nos 10 textos curtos mais recentes | +6,7 (−0,7 a +14,7) | **+10,7** (+3,3 a +18,7) |
+| Mais 150, em outros 10 textos curtos | +6,7 (−0,7 a +14,7) | **+10,7** (+3,3 a +18,7) |
+| Mais 150 | **+8,0** (+2,7 a +14,0) | **+11,3** (+6,0 a +16,7) |
+| Mais 150 | +2,7 (−3,3 a +9,3) | **+7,3** (+1,3 a +12,7) |
+| Mais 150 | +4,0 (−0,7 a +7,3) | **+8,7** (+4,0 a +14,0) |
+| Mais 206, o mais novo | **+6,8** (+0,5 a +13,1) | não medido |
+| **Os sete testes em textos curtos juntos** | **+7,1** (+4,7 a +9,4) | **+11,6** (+8,9 a +14,2) |
 | 800 perguntas em 40 artigos de enciclopédia | **+30,8** (+27,4 a +34,1) | **+14,6** (+11,1 a +18,0) |
 
 O que você precisa saber sobre esta prova:
 
-- **A vantagem depende dos textos.** Nos 10 textos mais recentes ele acertou 90,7%, a Agent Skill 84,0% e o RAG 80,0%. Ali a vantagem sobre a Agent Skill ainda pode ser acaso, e a Agent Skill achou mais fatos: 49 de 50, contra 46.
-- **Achar um fato que está no texto não é um ponto forte.** Nos 10 primeiros textos curtos ele empata com a Agent Skill (94% cada), e na enciclopédia também (70% contra 68%). Nos dois grupos mais novos de textos curtos a Agent Skill achou mais: 99 de 100 fatos, contra 94.
+- **A vantagem depende dos textos.** A diferença para a Agent Skill ficou entre 2,7 e 15,3 pontos, e em três dos sete testes em textos curtos ela pode ser acaso. O programa mudou um pouco entre os testes.
+- **Ele recusa demais.** No teste mais novo, respondeu "a fonte não diz" a 18 de 170 perguntas que o texto responde; a Agent Skill fez isso 3 vezes. Em troca, não inventou nada em 36 perguntas sem resposta, contra 3 vezes.
+- **Achar um fato que está no texto não é um ponto forte.** Nos 10 primeiros textos curtos ele empata com a Agent Skill (94% cada), e na enciclopédia também (70% contra 68%). Nos dois grupos seguintes de textos curtos a Agent Skill achou mais: 99 de 100 fatos, contra 94.
 - Os 10 textos curtos e as perguntas deles foram escritos pela mesma IA que ajudou a construir o projeto. As perguntas de enciclopédia (SQuAD 2.0) são de outras pessoas.
 - O detector foi treinado com outros artigos do SQuAD, então enciclopédia é um tipo de texto que ele já praticou. Em outro tipo de prosa, a vantagem pode ser menor. Nenhum artigo se repete entre o treino e a prova. Duas das 800 perguntas também aparecem no treino, sobre outros artigos; sem todas as perguntas parecidas com alguma do treino, a vantagem sobre o RAG se mantém (+15,4) e a vantagem sobre a Agent Skill cai para +25,1.
 - **Correção:** versões desta página anteriores a 29 de dezembro de 2026 mostravam a Agent Skill bem pior, porque o nosso teste dava a ela instruções que confundiam o modelo pequeno. Aqueles números foram retirados.
@@ -93,8 +107,7 @@ O segundo número é o custo de 100 perguntas.
 
 **Nenhuma vantagem em qualidade, e a nossa meta de custar 15% menos não foi cumprida.** As tarefas eram fáceis demais para separar os métodos: sem o manual, o Haiku não acertou nenhuma; com ele, todos os métodos acertaram todas. O plugin precisou de menos chamadas de ferramenta (1,5 a 1,8 por tarefa, em vez de 3,8 a 5,0) e foi de 13 a 25% mais rápido no Sonnet e no Opus, mas mais lento no Haiku. Com 25 tarefas em uma conversa longa, também não economizou. No Haiku, a conta vale para as 8 tarefas que eram novas para o plugin. As tarefas foram escritas pela mesma IA do projeto, e três delas podiam ser lidas de dois jeitos, então as duas leituras contam. [Tarefas e resultados](benchmark/coding).
 
-<details>
-<summary><b>Tabelas completas, uma por modelo</b></summary>
+#### Tabelas completas, uma por modelo
 
 ![No Claude Code, Haiku 5.5](docs/agent-haiku-pt.svg)
 
@@ -102,9 +115,13 @@ O segundo número é o custo de 100 perguntas.
 
 ![No Claude Code, Opus 5.5](docs/agent-opus-pt.svg)
 
-</details>
+### O que melhorou
 
-### Todas as versões, mesmas perguntas
+![Esta versão contra a anterior, modelo pequeno local. Dizendo a skill: 86,4 e 82,5%. Sem dizer: 83 e 74,3%. Aplicar uma regra: 76,7 e 70%. Enciclopédia: 71,9 e 63,5%. Comparar dois textos: 48,1 e 4%. Mensagens sem relação que receberam trechos do plugin: 2,3 e 30,4%. Perguntas do dia a dia que ativaram uma skill: 3,3 e 6,7%](docs/improvement-pt.svg)
+
+Em 206 perguntas inéditas sobre 10 textos novos, esta versão acertou mais que a que estava aqui antes: **+3,9 pontos dizendo a skill** (intervalo de 95%: +1,9 a +6,4) e **+8,7 sem dizer** (+4,4 a +13,6). No plugin para o Claude, o que ficou demonstrado é que ele deixa em paz as mensagens sem relação; as duas versões não responderam às mesmas perguntas, então não há número para acertos.
+
+#### Todas as versões, mesmas perguntas
 
 ![Todas as versões em 150 perguntas inéditas. Aplica a regra: 88,3% agora, 86,7% na versão anterior, 33,3% nas duas antes dela. Sem dizer a skill: 88,3, 73,3, 21,7 e 10,0%. Admite que não está no texto, sem dizer a skill: 90, 80, 65 e 10%. Perguntas comuns que ativam uma skill: 4, 5, 4 e 0 de 40](docs/versions-pt.svg)
 
@@ -119,7 +136,7 @@ O que esta versão acrescenta:
 - **O compilador** aceita textos curtos que antes recusava.
 - **O plugin do Claude Code** acha os dois trechos quando a pergunta precisa de dois.
 
-Dizendo a skill, os textos curtos não melhoraram de forma mensurável (+1 pergunta em 150).
+Num conjunto anterior, de 150 perguntas curtas, o ganho dizendo a skill foi de uma pergunta só.
 
 ### Perguntar sem dizer qual skill (experimental)
 

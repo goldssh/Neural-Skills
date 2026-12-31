@@ -1,0 +1,422 @@
+{
+ "campsite": {
+  "lang": "en",
+  "text": "Pine Bend Campsite\n\nArrival and departure\nPitches can be used from 1 pm. On the day you leave, the pitch must be empty by 11 am. The reception is open from 8 am to 9 pm; the barrier stays shut from 10 pm to 6 am.\n\nPrices per night\nA tent pitch costs 18 dollars, a pitch for a camper van 29 dollars. Electricity costs 4 dollars extra. Children under 6 stay free.\n\nRules\nFires are allowed only in the stone rings by the river. Quiet hours begin at 10 pm. No more than 6 people may sleep on one pitch. Dogs are welcome but may not enter the wash house.\n\nCancelling\nUp to 7 days before arrival you get everything back, later only half.\n",
+  "facts": [
+   [
+    "What does a pitch for a camper van cost?",
+    "\\b29\\b"
+   ],
+   [
+    "By what time do I have to leave the pitch?",
+    "\\b11\\b"
+   ],
+   [
+    "Where are fires allowed?",
+    "stone ring|river"
+   ],
+   [
+    "How much do I get back if I cancel 3 days before arrival?",
+    "half|50"
+   ],
+   [
+    "What does electricity cost?",
+    "\\b4\\b"
+   ]
+  ],
+  "yes": [
+   "Can 5 people sleep on one pitch?",
+   "Does a 4 year old stay free?",
+   "Is the reception open at 8 pm?"
+  ],
+  "no": [
+   "Can 8 people sleep on one pitch?",
+   "Can I drive in at 11 pm?",
+   "May my dog come into the wash house?"
+  ],
+  "none": [
+   "Is there wifi?",
+   "How deep is the river?",
+   "Can I rent a tent?",
+   "Is there a shop?"
+  ]
+ },
+ "piano-lessons": {
+  "lang": "en",
+  "text": "Piano lessons with Mrs Okafor\n\nLessons last 45 minutes and cost 38 dollars. A block of ten lessons costs 340 dollars and is valid for 5 months. The first lesson is a trial and costs 15 dollars.\n\nI teach from Monday to Thursday between 2 pm and 8 pm at my home on Mill Lane. Pupils start at the age of 7. Adults are welcome.\n\nPlease cancel at least 24 hours before the lesson, otherwise it has to be paid. If I am ill, the lesson is made up for within four weeks.\n\nPractise at least 20 minutes a day. A keyboard is enough for the first year; after that you need a real piano. The pupils' concert takes place every June.\n",
+  "facts": [
+   [
+    "How long is a lesson?",
+    "\\b45\\b"
+   ],
+   [
+    "What does the trial lesson cost?",
+    "\\b15\\b"
+   ],
+   [
+    "How long is a block of ten lessons valid?",
+    "\\b5\\b|five"
+   ],
+   [
+    "When is the concert?",
+    "June"
+   ],
+   [
+    "Where do the lessons take place?",
+    "Mill Lane|home"
+   ]
+  ],
+  "yes": [
+   "Can my 9 year old start?",
+   "Is a lesson on Wednesday at 5 pm possible?",
+   "Can I cancel 30 hours before for free?"
+  ],
+  "no": [
+   "Can my 5 year old start?",
+   "Is a lesson on Friday possible?",
+   "Can I cancel 5 hours before for free?"
+  ],
+  "none": [
+   "Do you teach jazz?",
+   "Do you also teach online?",
+   "Which book do we use?",
+   "Do you prepare for exams?"
+  ]
+ },
+ "robot-vacuum": {
+  "lang": "en",
+  "text": "Dusty R2 robot vacuum: short manual\n\nCharge the robot for 5 hours before the first run. A full battery lasts 110 minutes. When the battery falls below 15 percent, the robot drives back to its station by itself.\n\nPlace the station against a wall, with 50 cm free on each side. Pick up cables and socks before each run. The robot climbs thresholds of up to 2 cm. It does not go onto carpets with long fringes.\n\nEmpty the dust box after every run. Wash the filter once a month and let it dry for 24 hours. Replace the filter every 6 months and the side brush every 12 months.\n\nA red light means that the robot is stuck. A blue light means that it is charging. Never use it on wet floors.\n",
+  "facts": [
+   [
+    "How long does a full battery last?",
+    "\\b110\\b"
+   ],
+   [
+    "What does the red light mean?",
+    "stuck"
+   ],
+   [
+    "How long do I charge it before the first run?",
+    "\\b5\\b|five"
+   ],
+   [
+    "How often do I wash the filter?",
+    "month"
+   ],
+   [
+    "How much space does the station need on each side?",
+    "\\b50\\b"
+   ]
+  ],
+  "yes": [
+   "Can it get over a threshold of 1.5 cm?",
+   "Does it go back to the station by itself?",
+   "Should I empty the dust box after every run?"
+  ],
+  "no": [
+   "Can it get over a threshold of 3 cm?",
+   "Can I use it on a wet floor?",
+   "Can I put the filter back 10 hours after washing it?"
+  ],
+  "none": [
+   "How loud is it?",
+   "Can I control it with my phone?",
+   "What does a new filter cost?",
+   "Does it also mop?"
+  ]
+ },
+ "blood-pressure": {
+  "lang": "en",
+  "text": "Using the Vita 3 blood pressure monitor\n\nSit down and rest for 5 minutes before you measure. Do not smoke or drink coffee during the 30 minutes before. Put the cuff on the bare left arm, two finger widths above the elbow. Keep still and do not talk.\n\nPress the round button. The cuff fills and empties by itself; this takes about 40 seconds. Wait 2 minutes before you measure again.\n\nThe device keeps the last 90 readings for each of two people. It runs on four AA batteries, which last for about 250 readings.\n\nThe cuff fits arms from 22 to 42 cm around. Clean it with a dry cloth. Have the device checked every 2 years. It is not suitable for children under 12.\n",
+  "facts": [
+   [
+    "How long should I rest before measuring?",
+    "\\b5\\b|five"
+   ],
+   [
+    "On which arm do I put the cuff?",
+    "left"
+   ],
+   [
+    "How many readings does it keep per person?",
+    "\\b90\\b"
+   ],
+   [
+    "What batteries does it need?",
+    "AA"
+   ],
+   [
+    "How often should it be checked?",
+    "2 years|two years"
+   ]
+  ],
+  "yes": [
+   "Can I use the cuff if my arm is 35 cm around?",
+   "Can two people keep their readings on it?",
+   "Can I use it for a 15 year old?"
+  ],
+  "no": [
+   "Can I use the cuff if my arm is 48 cm around?",
+   "Can I talk while it measures?",
+   "Can I use it for an 8 year old?"
+  ],
+  "none": [
+   "What reading is normal?",
+   "Can I send the readings to my doctor?",
+   "Is it waterproof?",
+   "What does the letter E mean?"
+  ]
+ },
+ "chess-club": {
+  "lang": "en",
+  "text": "Corner Pawn chess club\n\nWe meet every Tuesday from 6:30 pm to 10 pm in the back room of the Swan Inn. Guests may come three times before they join. Membership costs 60 dollars a year, 25 dollars for pupils and students.\n\nBoards and clocks are provided. In club games each side has 90 minutes. Whoever arrives more than 30 minutes late loses the game. Phones must be switched off.\n\nThe club championship runs from October to March and has seven rounds. You must be a member to play in it. The winner gets a cup and pays no fee the next year.\n\nBeginners' lessons take place at 5:30 pm on the first Tuesday of the month and are free.\n",
+  "facts": [
+   [
+    "Where do you meet?",
+    "Swan"
+   ],
+   [
+    "What does membership cost for students?",
+    "\\b25\\b"
+   ],
+   [
+    "How many rounds does the championship have?",
+    "seven|\\b7\\b"
+   ],
+   [
+    "How much time does each side have in a club game?",
+    "\\b90\\b"
+   ],
+   [
+    "When are the lessons for beginners?",
+    "5[:.]30|first Tuesday"
+   ]
+  ],
+  "yes": [
+   "Can I come twice as a guest?",
+   "Are the beginners' lessons free?",
+   "Can I still play if I arrive 20 minutes late?"
+  ],
+  "no": [
+   "Can I play in the championship as a guest?",
+   "Do you meet on Thursdays?",
+   "Can I still play if I arrive 45 minutes late?"
+  ],
+  "none": [
+   "How many members do you have?",
+   "Is there a team for children?",
+   "Can we play online?",
+   "Who won last year?"
+  ]
+ },
+ "clinica-veterinaria": {
+  "lang": "pt",
+  "text": "Clínica Veterinária Quatro Patas\n\nA consulta custa 130 reais e o retorno em até 15 dias é gratuito. Fora do horário normal, a consulta custa 220 reais.\n\nAtendemos de segunda a sexta das 8h às 19h e aos sábados das 8h às 13h. Emergências são atendidas a qualquer hora pelo telefone que fica na porta.\n\nPara cirurgias, o animal precisa ficar 8 horas sem comer e 4 horas sem beber. O dono pode visitar o animal internado das 16h às 18h.\n\nA vacina contra a raiva é anual e pode ser dada a partir dos 4 meses de idade. Cães devem vir com guia e gatos em caixa de transporte. Parcelamos em até 3 vezes.\n",
+  "facts": [
+   [
+    "Quanto custa a consulta?",
+    "\\b130\\b"
+   ],
+   [
+    "Quantas horas o animal fica sem comer antes da cirurgia?",
+    "\\b8\\b|oito"
+   ],
+   [
+    "Qual é o horário de visita ao animal internado?",
+    "\\b16(?!\\d)"
+   ],
+   [
+    "Como os gatos devem vir?",
+    "caixa"
+   ],
+   [
+    "Em quantas vezes posso parcelar?",
+    "\\b3\\b|três"
+   ]
+  ],
+  "yes": [
+   "Vocês atendem no sábado às 10h?",
+   "O retorno depois de 10 dias é de graça?",
+   "Um filhote de 5 meses pode tomar a vacina da raiva?"
+  ],
+  "no": [
+   "Vocês atendem no sábado às 16h em horário normal?",
+   "O retorno depois de 20 dias é de graça?",
+   "Um filhote de 2 meses pode tomar a vacina da raiva?"
+  ],
+  "none": [
+   "Vocês dão banho e tosa?",
+   "Vocês atendem coelhos?",
+   "Quanto custa a castração?",
+   "Vocês vendem ração?"
+  ]
+ },
+ "salao-festas": {
+  "lang": "pt",
+  "text": "Salão de festas Jardim Azul\n\nO aluguel custa 900 reais de segunda a quinta e 1.500 reais de sexta a domingo. O preço vale para 6 horas de festa. Cada hora a mais custa 200 reais.\n\nO salão recebe até 120 pessoas. Mesas e cadeiras estão incluídas; toalhas e louça, não. A cozinha tem fogão e duas geladeiras.\n\nPara reservar, paga-se um sinal de 30 por cento. Quem cancela até 60 dias antes recebe o sinal de volta. O restante deve ser pago até 10 dias antes da festa.\n\nA música precisa parar à meia-noite. Fogos e velas de faísca são proibidos. A decoração pode ser montada a partir das 9h do mesmo dia. A limpeza é por nossa conta.\n",
+  "facts": [
+   [
+    "Quanto custa o aluguel num sábado?",
+    "1\\.?500"
+   ],
+   [
+    "Quanto custa cada hora a mais?",
+    "\\b200\\b"
+   ],
+   [
+    "De quanto é o sinal?",
+    "\\b30\\b"
+   ],
+   [
+    "Quantas geladeiras tem a cozinha?",
+    "duas|\\b2\\b"
+   ],
+   [
+    "A que horas a música precisa parar?",
+    "meia-noite"
+   ]
+  ],
+  "yes": [
+   "Cabem 100 pessoas?",
+   "As cadeiras estão incluídas?",
+   "Se eu cancelar 90 dias antes, recebo o sinal de volta?"
+  ],
+  "no": [
+   "Cabem 150 pessoas?",
+   "A louça está incluída?",
+   "Se eu cancelar 20 dias antes, recebo o sinal de volta?"
+  ],
+  "none": [
+   "Tem estacionamento?",
+   "Vocês indicam um bufê?",
+   "Tem ar-condicionado?",
+   "Qual é o endereço?"
+  ]
+ },
+ "padaria-encomendas": {
+  "lang": "pt",
+  "text": "Padaria Grão Dourado: encomendas\n\nEncomendas são aceitas até as 17h do dia anterior. Para mais de 50 pães, peça com 3 dias de antecedência. O pedido mínimo é de 25 reais.\n\nO pão francês custa 1 real a unidade e a baguete 7 reais. O pão de centeio sai só às terças e sextas. O cento de minipães custa 85 reais.\n\nA entrega custa 9 reais e vai até 5 km da padaria. Acima de 150 reais a entrega é gratuita. Entregamos das 6h às 11h.\n\nO pagamento é feito na retirada ou na entrega. Pedidos não retirados até as 19h são doados. Todos os pães contêm glúten.\n",
+  "facts": [
+   [
+    "Quanto custa a baguete?",
+    "\\b7\\b"
+   ],
+   [
+    "Em que dias tem pão de centeio?",
+    "ter[çc]a"
+   ],
+   [
+    "Quanto custa a entrega?",
+    "\\b9\\b"
+   ],
+   [
+    "O que acontece com os pedidos não retirados?",
+    "doad"
+   ],
+   [
+    "Qual é o pedido mínimo?",
+    "\\b25\\b"
+   ]
+  ],
+  "yes": [
+   "Posso encomendar hoje às 15h para amanhã?",
+   "Vocês entregam a 4 km da padaria?",
+   "Com um pedido de 180 reais a entrega é grátis?"
+  ],
+  "no": [
+   "Posso encomendar hoje às 18h para amanhã?",
+   "Vocês entregam a 8 km da padaria?",
+   "Vocês têm pão sem glúten?"
+  ],
+  "none": [
+   "Vocês fazem bolo de aniversário?",
+   "O pão leva leite?",
+   "Vocês abrem no domingo?",
+   "Posso pagar com cartão?"
+  ]
+ },
+ "chaveiro": {
+  "lang": "pt",
+  "text": "Chaveiro Boa Volta\n\nA cópia de uma chave comum custa 12 reais e fica pronta em 5 minutos. A chave tetra custa 28 reais. Chaves de carro com chip custam 190 reais e levam um dia.\n\nAbrimos portas de casa por 90 reais durante o dia. Entre 22h e 6h o serviço custa 160 reais. Só abrimos a porta para quem mostra um documento e prova que mora ali.\n\nA troca de uma fechadura custa 75 reais, sem a peça. O serviço tem garantia de 90 dias. A loja abre de segunda a sábado, das 8h às 18h.\n\nAtendemos em toda a cidade e chegamos em até 40 minutos. Também afiamos facas e tesouras por 10 reais cada.\n",
+  "facts": [
+   [
+    "Quanto custa a chave tetra?",
+    "\\b28\\b"
+   ],
+   [
+    "Quanto tempo leva uma chave de carro com chip?",
+    "um dia|\\b1 dia"
+   ],
+   [
+    "Quanto custa abrir a porta às 23h?",
+    "\\b160\\b"
+   ],
+   [
+    "Em quanto tempo vocês chegam?",
+    "\\b40\\b"
+   ],
+   [
+    "Qual é a garantia do serviço?",
+    "\\b90\\b"
+   ]
+  ],
+  "yes": [
+   "Vocês afiam tesouras?",
+   "A loja abre no sábado às 10h?",
+   "O serviço feito há 60 dias ainda está na garantia?"
+  ],
+  "no": [
+   "A loja abre no domingo?",
+   "Vocês abrem a porta sem ver um documento?",
+   "A peça está incluída na troca da fechadura?"
+  ],
+  "none": [
+   "Vocês consertam cofres?",
+   "Aceitam pix?",
+   "Vocês vendem cadeados?",
+   "Vocês instalam câmeras?"
+  ]
+ },
+ "feira-livros": {
+  "lang": "pt",
+  "text": "Feira de Livros Usados do Largo\n\nA feira acontece no primeiro sábado de cada mês, das 9h às 16h, no Largo da Matriz. Se chover, passa para o sábado seguinte. A entrada é livre.\n\nCada banca paga 35 reais por dia e mede 2 metros. A inscrição vai até o dia 20 do mês anterior. São no máximo 45 bancas. Cada expositor traz a própria mesa.\n\nSó podem ser vendidos livros, revistas, discos e gibis. Livros novos não são permitidos. Os expositores montam as bancas das 7h às 8h30.\n\nNa tenda da troca, três livros valem dois. Às 11h há leitura para crianças. Livros que sobram podem ser doados à escola do bairro.\n",
+  "facts": [
+   [
+    "Quanto custa uma banca?",
+    "\\b35\\b"
+   ],
+   [
+    "Onde acontece a feira?",
+    "Largo|Matriz"
+   ],
+   [
+    "O que acontece se chover?",
+    "seguinte"
+   ],
+   [
+    "A que horas é a leitura para crianças?",
+    "\\b11(?!\\d)"
+   ],
+   [
+    "Quantas bancas cabem no máximo?",
+    "\\b45\\b"
+   ]
+  ],
+  "yes": [
+   "Posso vender discos?",
+   "Posso me inscrever no dia 15 do mês anterior?",
+   "A feira ainda está aberta às 15h?"
+  ],
+  "no": [
+   "Posso vender livros novos?",
+   "Posso me inscrever no dia 25 do mês anterior?",
+   "Vocês fornecem a mesa?"
+  ],
+  "none": [
+   "Tem comida na feira?",
+   "Quantas pessoas visitam a feira?",
+   "Tem banheiro?",
+   "Posso levar meu cachorro?"
+  ]
+ }
+}

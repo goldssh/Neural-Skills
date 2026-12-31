@@ -1,0 +1,5664 @@
+[
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b80\\b",
+  "q": "What does a cleaning cost?",
+  "arms": {
+   "named": {
+    "out": "A cleaning costs 80 dollars.",
+    "s": 1.689,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A cleaning costs 80 dollars.",
+    "s": 1.332,
+    "ok": true,
+    "skills": [
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "A cleaning costs 80 dollars.",
+    "s": 0.399,
+    "ok": true
+   },
+   "rag+": {
+    "out": "A cleaning costs 80 dollars.",
+    "s": 0.542,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b2\\b|two",
+  "q": "How long should I not eat after a filling?",
+  "arms": {
+   "named": {
+    "out": "You should not eat for 2 hours after a filling.",
+    "s": 0.718,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "You should not eat for 2 hours after a filling.",
+    "s": 1.22,
+    "ok": true,
+    "skills": [
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "After a filling, you should not eat for 2 hours.",
+    "s": 0.52,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, you should not eat for 2 hours after a filling.",
+    "s": 0.724,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b40\\b",
+  "q": "What does a missed appointment cost?",
+  "arms": {
+   "named": {
+    "out": "A missed appointment costs 40 dollars.",
+    "s": 0.423,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A missed appointment costs 40 dollars.",
+    "s": 0.826,
+    "ok": true,
+    "skills": [
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "A missed appointment costs 40 dollars.",
+    "s": 0.4,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, a missed appointment costs 40 dollars.",
+    "s": 0.482,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "Harbour",
+  "q": "Where do I go in an emergency at night?",
+  "arms": {
+   "named": {
+    "out": "In an emergency at night, ring the bell of the clinic on Harbour Road.",
+    "s": 0.405,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "In an emergency at night, ring the bell of the clinic on Harbour Road.",
+    "s": 0.824,
+    "ok": true,
+    "skills": [
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "In an emergency at night, you should ring the bell of the clinic on Harbour Road.",
+    "s": 0.639,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, you ring the bell of the clinic on Harbour Road in an emergency at night.",
+    "s": 0.597,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b15\\b",
+  "q": "How early should new patients arrive?",
+  "arms": {
+   "named": {
+    "out": "New patients should arrive 15 minutes early.",
+    "s": 0.408,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "New patients should arrive 15 minutes early.",
+    "s": 0.828,
+    "ok": true,
+    "skills": [
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "New patients should arrive 15 minutes early to fill in a form.",
+    "s": 0.328,
+    "ok": true
+   },
+   "rag+": {
+    "out": "New patients should arrive 15 minutes early to fill in a form.",
+    "s": 0.294,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Are you open on Wednesday at 6 pm?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"We are open from Monday to Friday from 8 am to 5 pm, on Wednesdays until 7 pm.\"",
+    "s": 0.718,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "No. The text says: \"We are open from Monday to Friday from 8 am to 5 pm, on Wednesdays until 7 pm.\"",
+    "s": 2.055,
+    "ok": false,
+    "skills": [
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, Lindqvist Dental Practice is open until 7 pm on Wednesdays, not at 6 pm.",
+    "s": 1.069,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, the given information states that the clinic is open until 7 pm on Wednesdays, not at 6 pm.",
+    "s": 1.316,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Is the check-up free for my 8 year old?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"Both are free for children under 12.\"",
+    "s": 0.739,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"Both are free for children under 12.\"",
+    "s": 1.776,
+    "ok": true,
+    "skills": [
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the check-up is not free for your 8 year old. It costs 55 dollars.",
+    "s": 1.165,
+    "ok": false
+   },
+   "rag+": {
+    "out": "Yes, the check-up costs 55 dollars, which is not free for a child under 12 as stated in the reference text.",
+    "s": 1.391,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I cancel 2 days before for free?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.308,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 1.607,
+    "ok": false,
+    "skills": [
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the cancellation policy requires at least 24 hours before the appointment for free cancellation.",
+    "s": 0.938,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, the information provided states that you need to cancel at least 24 hours before your appointment, not 2 days, and it is not free under these conditions.",
+    "s": 1.795,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Are you open on Saturday at 10 am?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"We are open from Monday to Friday from 8 am to 5 pm, on Wednesdays until 7 pm.\"",
+    "s": 0.674,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"We are open from Monday to Friday from 8 am to 5 pm, on Wednesdays until 7 pm.\"",
+    "s": 1.944,
+    "ok": true,
+    "skills": [
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, Lindqvist Dental Practice is open from Monday to Friday from 8 am to 5 pm, on Wednesdays until 7 pm. They are not open on Saturdays.",
+    "s": 0.997,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given information states that the service is open from Monday to Friday from 8 am to 5 pm, with Wednesday until 7 pm, and does not mention any opening on Saturday.",
+    "s": 1.719,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Is the check-up free for my 14 year old?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"Both are free for children under 12.\"",
+    "s": 0.733,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"Both are free for children under 12.\"",
+    "s": 1.778,
+    "ok": true,
+    "skills": [
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the check-up costs 55 dollars and is not free for children under 12.",
+    "s": 0.765,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the check-up costs 55 dollars and is not free for a 14-year-old child.",
+    "s": 1.167,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Are you open on Thursday at 6 pm?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"We are open from Monday to Friday from 8 am to 5 pm, on Wednesdays until 7 pm.\"",
+    "s": 0.567,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"We are open from Monday to Friday from 8 am to 5 pm, on Wednesdays until 7 pm.\"",
+    "s": 1.847,
+    "ok": true,
+    "skills": [
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, Lindqvist Dental Practice is open from Monday to Friday from 8 am to 5 pm, on Wednesdays until 7 pm. It is not open at 6 pm on Thursday.",
+    "s": 1.152,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given information states that you are open from Monday to Friday from 8 am to 5 pm, on Wednesdays until 7 pm, and does not mention any opening on Thursday at 6 pm.",
+    "s": 1.369,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you do braces?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.684,
+    "ok": true,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "The material does not say whether Lindqvist Dental Practice does braces.",
+    "s": 0.773,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not say whether the establishment does braces.",
+    "s": 0.879,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I pay in instalments?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.683,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "The material does not say anything about paying in instalments.",
+    "s": 0.705,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given materials do not say anything about the option to pay in instalments.",
+    "s": 1.081,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "What is the name of the dentist's assistant?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.107,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "I'm sorry, but I don't have information about a specific dentist's assistant's name as I don't have access to real-world databases or specific individuals. However, the name of the dentist's assistant could be any name, depending on the individual. If you're looking for a generic term, you might refer to them as \"the assistant\" or \"the dental assistant.\" If you have a particular dentist in mind, you could ask for the assistant's name directly from that dentist's office.",
+    "s": 5.777,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   },
+   "agent-skill": {
+    "out": "The material does not say the name of the dentist's assistant.",
+    "s": 0.548,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the reference text does not mention the name of the dentist's assistant.",
+    "s": 0.787,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "dentist",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you whiten teeth?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.103,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.596,
+    "ok": true,
+    "skills": [
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the material does not mention any teeth whitening services.",
+    "s": 0.77,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given materials do not say anything about teeth whitening.",
+    "s": 0.947,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b40\\b",
+  "q": "How long is a lesson?",
+  "arms": {
+   "named": {
+    "out": "A lesson is 40 minutes long.",
+    "s": 0.765,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A lesson is 40 minutes long.",
+    "s": 1.114,
+    "ok": true,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "A lesson is 40 minutes long.",
+    "s": 0.59,
+    "ok": true
+   },
+   "rag+": {
+    "out": "A lesson is 40 minutes long, as stated in the reference text.",
+    "s": 1.02,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b110\\b",
+  "q": "What do brothers and sisters pay?",
+  "arms": {
+   "named": {
+    "out": "Brothers and sisters pay $110.",
+    "s": 0.712,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Brothers and sisters pay $110.",
+    "s": 1.138,
+    "ok": true,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "Brothers and sisters pay 110 dollars.",
+    "s": 0.397,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, brothers and sisters pay 110 dollars.",
+    "s": 0.477,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b30\\b",
+  "q": "How warm is the water?",
+  "arms": {
+   "named": {
+    "out": "The water has 30 degrees.",
+    "s": 0.411,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The water has 30 degrees.",
+    "s": 0.808,
+    "ok": true,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "The water has 30 degrees.",
+    "s": 0.326,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the water has 30 degrees.",
+    "s": 0.474,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b6\\b",
+  "q": "What does the badge test cost?",
+  "arms": {
+   "named": {
+    "out": "The badge test costs 6 dollars.",
+    "s": 0.624,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The badge test costs 6 dollars.",
+    "s": 1.021,
+    "ok": true,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "The badge test costs 6 dollars.",
+    "s": 0.465,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the badge test costs 6 dollars.",
+    "s": 0.603,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "Saturday",
+  "q": "When can a missed lesson be made up?",
+  "arms": {
+   "named": {
+    "out": "A missed lesson can be made up on Saturdays at 9 am.",
+    "s": 0.537,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A missed lesson can be made up on Saturdays at 9 am.",
+    "s": 0.949,
+    "ok": true,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "A missed lesson can be made up once per course on Saturdays at 9 am.",
+    "s": 0.337,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, a missed lesson can be made up once per course on Saturdays at 9 am.",
+    "s": 0.606,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can my 5 year old start?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"Children can start at the age of 4.\"",
+    "s": 0.535,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"Children can start at the age of 4.\" / Yes. The text says: \"Both are free for children under 12.\"",
+    "s": 1.799,
+    "ok": true,
+    "skills": [
+     "swim-school",
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, children can start at the age of 4 as stated in the material.",
+    "s": 0.768,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the reference states that children can start at the age of 4, not 5.",
+    "s": 0.954,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Are goggles allowed?",
+  "arms": {
+   "named": {
+    "out": "Yes, goggles are allowed but not needed.",
+    "s": 0.527,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, goggles are allowed but not needed.",
+    "s": 0.937,
+    "ok": true,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, goggles are allowed but not needed.",
+    "s": 0.325,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, goggles are allowed but not needed.",
+    "s": 0.41,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I watch in the last week?",
+  "arms": {
+   "named": {
+    "out": "Yes, parents can watch in the last week.",
+    "s": 0.642,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, parents can watch in the last week.",
+    "s": 1.111,
+    "ok": true,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, parents may watch in the pool hall during the lesson, but they are required to stay outside the pool hall and may only watch in the last week.",
+    "s": 1.445,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, according to the reference material, parents can watch in the pool hall during the last week of the course.",
+    "s": 1.221,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can my 3 year old start?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"Children can start at the age of 4.\"",
+    "s": 0.758,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"Children can start at the age of 4.\" / Yes. The text says: \"Both are free for children under 12.\"",
+    "s": 2.177,
+    "ok": true,
+    "skills": [
+     "swim-school",
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, children can start at the age of 4 according to the material.",
+    "s": 0.706,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, a child as young as 3 is not eligible to start according to the given information, which states that children must be at least 4 years old.",
+    "s": 2.116,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I watch the second lesson?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.107,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.693,
+    "ok": false,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, parents are required to stay outside the pool hall during the lesson and may only watch in the last week.",
+    "s": 0.885,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, according to the reference material, parents are not allowed to watch the pool hall during the lesson and must stay outside.",
+    "s": 1.312,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can two missed lessons be made up in one course?",
+  "arms": {
+   "named": {
+    "out": "No, two missed lessons cannot be made up in one course. According to the reference text, a missed lesson can be made up once per course, on Saturdays at 9 am.",
+    "s": 1.788,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, two missed lessons cannot be made up in one course. According to the reference text, a missed lesson can be made up once per course, on Saturdays at 9 am.",
+    "s": 2.769,
+    "ok": true,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, a missed lesson can only be made up once per course, on Saturdays at 9 am.",
+    "s": 0.64,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the reference text states that a missed lesson can be made up once per course, not twice.",
+    "s": 0.885,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you teach adults?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.103,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.627,
+    "ok": true,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the material does not mention teaching adults; it only talks about courses for children.",
+    "s": 1.036,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not indicate that the course is for adults; it specifies that children start at the age of 4.",
+    "s": 1.412,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Who is the teacher?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "As an AI assistant, I don't have access to real-time information about your current environment or context. However, if you're asking about a specific teacher, you can identify them by their role or by asking someone directly. If you're looking for information about a particular teacher, please provide more details so I can assist you better.",
+    "s": 4.377,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   },
+   "agent-skill": {
+    "out": "The material does not specify who the teacher is.",
+    "s": 0.661,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the reference text does not provide information about the teacher.",
+    "s": 0.892,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "How deep is the pool?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.591,
+    "ok": true,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "The material does not say how deep the pool is.",
+    "s": 0.703,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given information does not say how deep the pool is.",
+    "s": 0.895,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "swim-school",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Is there parking?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.103,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.669,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the material does not mention anything about parking.",
+    "s": 0.62,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not say anything about parking.",
+    "s": 0.759,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b42\\b",
+  "q": "What does a half plot cost?",
+  "arms": {
+   "named": {
+    "out": "A half plot costs 42 dollars.",
+    "s": 0.607,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A half plot costs 42 dollars.",
+    "s": 1.011,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "A half plot costs 42 dollars a year.",
+    "s": 0.569,
+    "ok": true
+   },
+   "rag+": {
+    "out": "A half plot costs 42 dollars a year, according to the given information.",
+    "s": 0.871,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b2\\b|two",
+  "q": "How long is the waiting list?",
+  "arms": {
+   "named": {
+    "out": "The waiting list is about 2 years long.",
+    "s": 0.705,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The waiting list is about 2 years long.",
+    "s": 1.117,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "The waiting list is about 2 years.",
+    "s": 0.514,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the waiting list is about 2 years long, as stated in the reference text.",
+    "s": 1.069,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "January",
+  "q": "When is the rent due?",
+  "arms": {
+   "named": {
+    "out": "The rent is due by the end of January.",
+    "s": 0.417,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The rent is due by the end of January.",
+    "s": 0.808,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "The rent is due by the end of January.",
+    "s": 0.268,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the rent is due by the end of January.",
+    "s": 0.477,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b6\\b|six",
+  "q": "How many hours does each member work for the paths?",
+  "arms": {
+   "named": {
+    "out": "Each member works 6 hours a year for the common paths.",
+    "s": 0.409,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Each member works 6 hours a year for the common paths.",
+    "s": 0.825,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "Each member works 6 hours a year for the common paths.",
+    "s": 0.211,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, each member works 6 hours a year for the common paths, as stated in material 1.",
+    "s": 0.893,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "consent|neighbou?r",
+  "q": "What do I need to keep bees?",
+  "arms": {
+   "named": {
+    "out": "To keep bees, you need the consent of the neighbors.",
+    "s": 0.759,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "To keep bees, you need the consent of the neighbors.",
+    "s": 1.218,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, bees need the consent of the neighbours.",
+    "s": 0.39,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not specifically state that you need the consent of the neighbors to keep bees.",
+    "s": 1.14,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I keep 4 chickens?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"Chickens are allowed, but no more than 5.\"",
+    "s": 0.542,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"Chickens are allowed, but no more than 5.\"",
+    "s": 1.808,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, you can keep up to 5 chickens, but not more than 5.",
+    "s": 0.959,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, you can keep 4 chickens as it is allowed but no more than 5.",
+    "s": 0.89,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Is a bonfire allowed in December?",
+  "arms": {
+   "named": {
+    "out": "No, bonfires are not allowed in December. They are only allowed from November to February.",
+    "s": 1.198,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "No, bonfires are not allowed in December. They are only allowed from November to February.",
+    "s": 1.617,
+    "ok": false,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, bonfires are allowed only from November to February.",
+    "s": 0.384,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, according to the given information, bonfires are only allowed from November to February, so they are not allowed in December.",
+    "s": 1.563,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "May my shed be 1.8 metres high?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"Sheds may be up to 2 metres high.\"",
+    "s": 0.437,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"Sheds may be up to 2 metres high.\"",
+    "s": 1.496,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, sheds may be up to 2 meters high, not 1.8 meters.",
+    "s": 0.865,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, the shed may not be 1.8 meters high as it is specified that the shed may be up to 2 meters high, not 1.8 meters.",
+    "s": 1.626,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I keep 9 chickens?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"Chickens are allowed, but no more than 5.\"",
+    "s": 0.55,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"Chickens are allowed, but no more than 5.\" / No. The text says: \"Pets are welcome at outdoor sessions but not in the studio.\"",
+    "s": 3.358,
+    "ok": true,
+    "skills": [
+     "allotment",
+     "photo-studio"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the maximum number of chickens allowed is 5, according to the material.",
+    "s": 1.152,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, you are not allowed to keep 9 chickens as the maximum allowed is 5.",
+    "s": 1.138,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Is a bonfire allowed in June?",
+  "arms": {
+   "named": {
+    "out": "No, bonfires are not allowed in June. They are only allowed from November to February.",
+    "s": 1.201,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, bonfires are not allowed in June. They are only allowed from November to February.",
+    "s": 1.613,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, bonfires are allowed only from November to February.",
+    "s": 0.385,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, a bonfire is not allowed in June as it is only permitted from November to February.",
+    "s": 1.111,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "May I use a hose?",
+  "arms": {
+   "named": {
+    "out": "No, Hoses are forbidden; use the water tanks.",
+    "s": 0.446,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, Hoses are forbidden; use the water tanks.",
+    "s": 0.874,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, hoses are forbidden; use the water tanks.",
+    "s": 0.384,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, hoses are forbidden; use the water tanks.",
+    "s": 0.47,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I sell my vegetables?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.101,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.617,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the material does not say anything about selling vegetables.",
+    "s": 0.693,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, based on the information provided, it does not say that you can sell your vegetables.",
+    "s": 1.14,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Is there a toilet?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.103,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.611,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the material does not say anything about toilets.",
+    "s": 0.645,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given information does not mention anything about toilets.",
+    "s": 0.821,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I sleep in the shed?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.616,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, it does not say whether you can sleep in the shed.",
+    "s": 0.695,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the reference text only states that sheds may be up to 2 meters high, but it does not mention if sleeping in the shed is allowed.",
+    "s": 1.624,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "allotment",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "What is the soil like?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.625,
+    "ok": true,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "The material does not say anything about the soil like.",
+    "s": 0.642,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not say anything about the soil type.",
+    "s": 0.892,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b78\\b",
+  "q": "What does the large van cost per day?",
+  "arms": {
+   "named": {
+    "out": "78 dollars",
+    "s": 0.413,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "78 dollars",
+    "s": 0.762,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "The large van costs 78 dollars per day.",
+    "s": 0.688,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the large van costs 78 dollars per day.",
+    "s": 0.759,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b250\\b",
+  "q": "How much is the deposit?",
+  "arms": {
+   "named": {
+    "out": "The deposit is 250 dollars.",
+    "s": 0.417,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The deposit is 250 dollars.",
+    "s": 0.816,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, the deposit is 250 dollars.",
+    "s": 0.47,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the deposit is 250 dollars.",
+    "s": 0.489,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "2\\.6",
+  "q": "How high is the large van?",
+  "arms": {
+   "named": {
+    "out": "2.6 metres",
+    "s": 0.34,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "2.6 metres",
+    "s": 0.753,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "The large van is 2.6 metres high.",
+    "s": 0.395,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the large van is 2.6 metres high.",
+    "s": 0.486,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b25\\b",
+  "q": "What does each further kilometre cost?",
+  "arms": {
+   "named": {
+    "out": "Each further kilometre costs 0.25 dollars.",
+    "s": 0.86,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Each further kilometre costs 0.25 dollars.",
+    "s": 1.261,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "Each further kilometre costs 25 dollars.",
+    "s": 0.47,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, each further kilometre costs 25 cents.",
+    "s": 0.471,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b7\\b",
+  "q": "What does a trolley cost?",
+  "arms": {
+   "named": {
+    "out": "A trolley costs 7 dollars.",
+    "s": 0.735,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A trolley costs 7 dollars.",
+    "s": 1.168,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "A trolley costs 7 dollars.",
+    "s": 0.531,
+    "ok": true
+   },
+   "rag+": {
+    "out": "A trolley costs 7 dollars.",
+    "s": 0.615,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can a 25 year old rent a van?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"Drivers must be at least 21 years old and have had their licence for 2 years.\"",
+    "s": 0.754,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"Drivers must be at least 21 years old and have had their licence for 2 years.\"",
+    "s": 1.759,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, according to the information provided, drivers must be at least 21 years old.",
+    "s": 0.81,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, based on the information provided, a 25-year-old would not be able to rent a van as they must be at least 21 years old.",
+    "s": 1.555,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Are blankets free?",
+  "arms": {
+   "named": {
+    "out": "Yes, blankets are free.",
+    "s": 0.6,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, blankets are free.",
+    "s": 0.986,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, blankets are free.",
+    "s": 0.473,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the material states that blankets are free.",
+    "s": 0.726,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I bring the van back at 7 pm?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"Bring it back by 8 pm with a full tank.\"",
+    "s": 1.007,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"Bring it back by 8 pm with a full tank.\"",
+    "s": 2.079,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, according to the instructions, you need to bring it back by 8 pm with a full tank.",
+    "s": 0.865,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, the instruction specifies bringing it back by 8 pm, not 7 pm.",
+    "s": 0.898,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can a 19 year old rent a van?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"Drivers must be at least 21 years old and have had their licence for 2 years.\"",
+    "s": 0.532,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"Drivers must be at least 21 years old and have had their licence for 2 years.\"",
+    "s": 1.572,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, according to the information provided, drivers must be at least 21 years old.",
+    "s": 0.803,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, a 19 year old is not eligible to rent a van as they must be at least 21 years old.",
+    "s": 1.021,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I drive abroad?",
+  "arms": {
+   "named": {
+    "out": "No, trips abroad are not allowed.",
+    "s": 0.593,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No, trips abroad are not allowed.",
+    "s": 0.99,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, it does not say that trips abroad are not allowed.",
+    "s": 0.577,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, based on the information provided, trips abroad are not allowed.",
+    "s": 0.831,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I collect the van at 6 am?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"Collect the van from 7:30 am.\"",
+    "s": 0.64,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"Collect the van from 7:30 am.\"",
+    "s": 1.671,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the van must be collected from 7:30 am.",
+    "s": 0.649,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the van can only be collected at 7:3ml at the earliest, as stated in the reference text.",
+    "s": 1.569,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you deliver the van?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.103,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.627,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the van is collected from the location and returned by the user.",
+    "s": 1.017,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, the information provided does not indicate that the van is being delivered; rather, it specifies when and how the van should be used.",
+    "s": 1.797,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Does it have air conditioning?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.603,
+    "ok": true,
+    "skills": [
+     "swim-school"
+    ]
+   },
+   "agent-skill": {
+    "out": "The material does not say whether it has air conditioning.",
+    "s": 0.74,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not say whether the van has air conditioning or not.",
+    "s": 1.074,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I tow a trailer?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.107,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.607,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "The material does not say whether you can tow a trailer.",
+    "s": 0.706,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not say anything about towing a trailer.",
+    "s": 0.887,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "van-rental",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Is the van electric?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.1,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.603,
+    "ok": true,
+    "skills": [
+     "van-rental"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, it does not say whether the van is electric or not.",
+    "s": 0.823,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the van's type and specifications do not mention it being electric.",
+    "s": 1.004,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b95\\b",
+  "q": "What does a portrait session cost?",
+  "arms": {
+   "named": {
+    "out": "A portrait session costs $95 for one hour with 5 finished pictures.",
+    "s": 0.968,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A portrait session costs $95 for one hour with 5 finished pictures.",
+    "s": 1.386,
+    "ok": true,
+    "skills": [
+     "photo-studio"
+    ]
+   },
+   "agent-skill": {
+    "out": "A portrait session lasts one hour and costs 95 dollars with 5 finished pictures. Each further picture costs 12 dollars.",
+    "s": 0.207,
+    "ok": true
+   },
+   "rag+": {
+    "out": "A portrait session costs 95 dollars with 5 finished pictures, as stated in the reference material.",
+    "s": 0.916,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b10\\b|ten",
+  "q": "When are passport photos ready?",
+  "arms": {
+   "named": {
+    "out": "Passport photos are ready in 10 minutes.",
+    "s": 0.564,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Passport photos are ready in 10 minutes.",
+    "s": 0.945,
+    "ok": true,
+    "skills": [
+     "photo-studio"
+    ]
+   },
+   "agent-skill": {
+    "out": "Passport photos are ready in 10 minutes.",
+    "s": 0.442,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Passport photos are ready in 10 minutes.",
+    "s": 0.422,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "one year|1 year|a year",
+  "q": "How long do you keep the files?",
+  "arms": {
+   "named": {
+    "out": "We keep the files for one year.",
+    "s": 0.427,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "We keep the files for one year.",
+    "s": 0.831,
+    "ok": true,
+    "skills": [
+     "photo-studio"
+    ]
+   },
+   "agent-skill": {
+    "out": "The studio keeps the files for one year.",
+    "s": 0.46,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the studio keeps the files for one year.",
+    "s": 0.652,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b3\\b|three",
+  "q": "How many outfits can I bring?",
+  "arms": {
+   "named": {
+    "out": "You can bring at most 3 outfits.",
+    "s": 0.598,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "You can bring at most 3 outfits.",
+    "s": 1.011,
+    "ok": true,
+    "skills": [
+     "photo-studio"
+    ]
+   },
+   "agent-skill": {
+    "out": "You can bring at most 3 outfits.",
+    "s": 0.393,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, you can bring at most 3 outfits as specified in material 1.",
+    "s": 0.942,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "facts",
+  "gold": "\\b12\\b",
+  "q": "What does a further picture cost?",
+  "arms": {
+   "named": {
+    "out": "A further picture costs 12 dollars.",
+    "s": 0.537,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A further picture costs 12 dollars.",
+    "s": 0.937,
+    "ok": true,
+    "skills": [
+     "photo-studio"
+    ]
+   },
+   "agent-skill": {
+    "out": "A further picture costs 12 dollars.",
+    "s": 0.336,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, a further picture costs 12 dollars.",
+    "s": 0.474,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can my dog come to an outdoor session?",
+  "arms": {
+   "named": {
+    "out": "Yes, your dog can come to an outdoor session. However, it is not allowed in the studio.",
+    "s": 1.271,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, your dog can come to an outdoor session. However, it is not allowed in the studio.",
+    "s": 1.671,
+    "ok": true,
+    "skills": [
+     "photo-studio"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, your dog is welcome at outdoor sessions but not in the studio.",
+    "s": 0.499,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, according to the information provided, pets are welcome at outdoor sessions but not in the studio.",
+    "s": 0.817,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Can I move my session for free 3 days before?",
+  "arms": {
+   "named": {
+    "out": "Yes. The text says: \"Sessions can be moved free of charge up to 48 hours before; after that we charge 30 dollars.\"",
+    "s": 0.514,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes. The text says: \"Sessions can be moved free of charge up to 48 hours before; after that we charge 30 dollars.\"",
+    "s": 1.532,
+    "ok": true,
+    "skills": [
+     "photo-studio"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, sessions can be moved free of charge up to 48 hours before; after that we charge 30 dollars. You cannot move it 3 days before.",
+    "s": 0.939,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, the session can be moved free of charge up to 48 hours before, not 3 days, as stated in the reference text.",
+    "s": 1.209,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Is the studio open on Tuesday?",
+  "arms": {
+   "named": {
+    "out": "Yes, the studio is open on Tuesday.",
+    "s": 0.716,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, the studio is open on Tuesday. / Yes, the studio is open on Tuesday from 8 AM to 5 PM.",
+    "s": 2.111,
+    "ok": true,
+    "skills": [
+     "photo-studio",
+     "dentist"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, the studio is open on Tuesday.",
+    "s": 0.579,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the studio is closed on Mondays, so it does not say if the studio is open on Tuesday.",
+    "s": 1.057,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can my dog come into the studio?",
+  "arms": {
+   "named": {
+    "out": "Yes, your dog can come into the outdoor sessions but not into the studio.",
+    "s": 1.029,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "Yes, your dog can come into the outdoor sessions but not into the studio.",
+    "s": 1.427,
+    "ok": false,
+    "skills": [
+     "photo-studio"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, pets are welcome at outdoor sessions but not in the studio.",
+    "s": 0.385,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, based on the information provided, pets are not allowed in the studio.",
+    "s": 0.999,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Can I move my session for free 5 hours before?",
+  "arms": {
+   "named": {
+    "out": "No. The text says: \"Sessions can be moved free of charge up to 48 hours before; after that we charge 30 dollars.\"",
+    "s": 0.511,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "No. The text says: \"Sessions can be moved free of charge up to 48 hours before; after that we charge 30 dollars.\"",
+    "s": 1.554,
+    "ok": true,
+    "skills": [
+     "photo-studio"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, sessions can be moved free of charge up to 48 hours before; after that we charge 30 dollars. You cannot move it 5 hours before.",
+    "s": 0.875,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided states that sessions can be moved free of charge up to 48 hours before, not 5 hours before.",
+    "s": 1.035,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Is the studio open on Monday?",
+  "arms": {
+   "named": {
+    "out": "Yes, the studio is closed on Mondays.",
+    "s": 0.599,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "Yes, the studio is closed on Mondays.",
+    "s": 0.999,
+    "ok": false,
+    "skills": [
+     "photo-studio"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the studio is closed on Mondays.",
+    "s": 0.399,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the studio is closed on Mondays as stated in the reference text.",
+    "s": 0.862,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you photograph weddings?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.101,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.591,
+    "ok": true,
+    "skills": [
+     "photo-studio"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the information provided does not mention wedding photography.",
+    "s": 0.743,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given information does not mention anything about photographing weddings.",
+    "s": 0.946,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Can I have the raw files?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.627,
+    "ok": true,
+    "skills": [
+     "photo-studio"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the studio does not say that they provide raw files.",
+    "s": 0.831,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the reference material does not say that you can have the raw files.",
+    "s": 0.928,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Do you sell frames?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "The source does not say.",
+    "s": 0.619,
+    "ok": true,
+    "skills": [
+     "allotment"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the material does not say anything about frames.",
+    "s": 0.639,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given information does not say anything about selling frames.",
+    "s": 0.85,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "photo-studio",
+  "lang": "en",
+  "kind": "none",
+  "gold": null,
+  "q": "Which camera do you use?",
+  "arms": {
+   "named": {
+    "out": "The source does not say.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "As an AI, I don't have physical access to devices or cameras. However, I can help you choose a camera or provide information about different types of cameras if you're interested! What kind of camera are you looking for?",
+    "s": 3.106,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the material does not mention which camera is used.",
+    "s": 0.707,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given information does not say which camera is used.",
+    "s": 0.819,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b75\\b",
+  "q": "Quanto custa a lavagem completa?",
+  "arms": {
+   "named": {
+    "out": "A lavagem completa custa 75 reais.",
+    "s": 0.47,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A lavagem completa custa 75 reais.",
+    "s": 1.05,
+    "ok": true,
+    "skills": [
+     "lava-rapido"
+    ]
+   },
+   "agent-skill": {
+    "out": "A lavagem completa custa 75 reais.",
+    "s": 0.417,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the lavagem completa custa 75 reais.",
+    "s": 0.533,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b30\\b",
+  "q": "Quanto tempo leva a lavagem simples?",
+  "arms": {
+   "named": {
+    "out": "A lavagem simples leva 30 minutos.",
+    "s": 0.676,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A lavagem simples leva 30 minutos.",
+    "s": 1.174,
+    "ok": true,
+    "skills": [
+     "lava-rapido"
+    ]
+   },
+   "agent-skill": {
+    "out": "A lavagem simples leva 30 minutos.",
+    "s": 0.407,
+    "ok": true
+   },
+   "rag+": {
+    "out": "A lavagem simples leva 30 minutos, according to the reference text.",
+    "s": 0.941,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b280\\b",
+  "q": "Quanto custa o polimento?",
+  "arms": {
+   "named": {
+    "out": "O polimento custa 280 reais e só é feito com hora marcada.",
+    "s": 0.419,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O polimento custa 280 reais e só é feito com hora marcada.",
+    "s": 0.828,
+    "ok": true,
+    "skills": [
+     "lava-rapido"
+    ]
+   },
+   "agent-skill": {
+    "out": "O polimento custa 280 reais.",
+    "s": 0.419,
+    "ok": true
+   },
+   "rag+": {
+    "out": "O polimento custa 280 reais.",
+    "s": 0.29,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b17(?!\\d)",
+  "q": "A que horas entra o último carro?",
+  "arms": {
+   "named": {
+    "out": "A última carros entra às 17h.",
+    "s": 0.648,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A última carros entra às 17h.",
+    "s": 1.076,
+    "ok": true,
+    "skills": [
+     "lava-rapido"
+    ]
+   },
+   "agent-skill": {
+    "out": "O último carro entra às 17h.",
+    "s": 0.405,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the last car enters at 17:00.",
+    "s": 0.944,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "chuva",
+  "q": "De onde vem a água que vocês usam?",
+  "arms": {
+   "named": {
+    "out": "A água vem dos dois tanques de água da chuva guardada.",
+    "s": 0.84,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A água vem dos dois tanques de água da chuva guardada.",
+    "s": 1.253,
+    "ok": true,
+    "skills": [
+     "lava-rapido"
+    ]
+   },
+   "agent-skill": {
+    "out": "A água usada vem da água da chuva guardada em dois tanques.",
+    "s": 0.567,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the water comes from two tanks that are stored after rain.",
+    "s": 0.934,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Vocês abrem no domingo às 10h?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Abrimos de terça a domingo, das 8h às 18h.\"",
+    "s": 1.227,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Abrimos de terça a domingo, das 8h às 18h.\" / Não. O texto diz: \"Abrimos todos os dias das 11h às 22h; no inverno fechamos às 20h.\"",
+    "s": 3.873,
+    "ok": true,
+    "skills": [
+     "lava-rapido",
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, vocês abrem de terça a domingo, das 8h às 18h, o último carro entra às 17h.",
+    "s": 0.887,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, the opening hours do not specify opening on Sunday at 10 AM.",
+    "s": 1.059,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Vocês lavam motos?",
+  "arms": {
+   "named": {
+    "out": "Sim, vocês pagam R$25 reais para lavar motos.",
+    "s": 1.189,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, vocês pagam R$25 reais para lavar motos.",
+    "s": 1.633,
+    "ok": true,
+    "skills": [
+     "lava-rapido"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, motorcycles pay 25 reais for the simple wash.",
+    "s": 0.739,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, Motos pagam 25 reais, indicating that motos are indeed washed at the service.",
+    "s": 1.141,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "O polimento precisa de hora marcada?",
+  "arms": {
+   "named": {
+    "out": "Sim, o polimento precisa de hora marcada.",
+    "s": 0.589,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, o polimento precisa de hora marcada.",
+    "s": 1.022,
+    "ok": true,
+    "skills": [
+     "lava-rapido"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, the polishing service requires a scheduled time.",
+    "s": 0.673,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the polimento needs a scheduled time.",
+    "s": 0.734,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Vocês abrem na segunda?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.105,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.684,
+    "ok": false,
+    "skills": [
+     "quadra-tenis"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, Lava-rápido Espuma abre de terça a domingo, não na segunda.",
+    "s": 0.824,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided states that the service is open from Wednesday to Sunday, from 8:00 to 18:00, indicating they do not open on Tuesday.",
+    "s": 2.249,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Vocês lavam caminhões?",
+  "arms": {
+   "named": {
+    "out": "Não, vocês não lavam caminhões.",
+    "s": 0.696,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não, vocês não lavam caminhões.",
+    "s": 1.125,
+    "ok": true,
+    "skills": [
+     "lava-rapido"
+    ]
+   },
+   "agent-skill": {
+    "out": "No",
+    "s": 0.145,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, they do wash trucks as stated in the reference text: \"Não lavamos caminhões.\"",
+    "s": 1.129,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Posso chegar às 17h30 para lavar o carro?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"O último carro entra às 17h.\"",
+    "s": 1.647,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"O último carro entra às 17h.\"",
+    "s": 2.671,
+    "ok": true,
+    "skills": [
+     "lava-rapido"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, o último carro entra às 17h.",
+    "s": 0.456,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, according to the information provided, the last car can only enter at 17:00, and arriving at 17:30 would be after the service is completed for the last car.",
+    "s": 2.383,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês lavam o motor?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.103,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.62,
+    "ok": true,
+    "skills": [
+     "lava-rapido"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, o material não menciona se eles lavam o motor.",
+    "s": 0.833,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given information does not say whether they wash the engine or not.",
+    "s": 1.026,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Aceitam cartão?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.101,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.622,
+    "ok": true,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, o material não menciona se eles aceitam cartão.",
+    "s": 0.868,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given reference materials do not mention whether they accept credit cards.",
+    "s": 0.984,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês fazem troca de óleo?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.105,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.604,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, o material não menciona nenhum serviço de troca de óleo.",
+    "s": 0.948,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given material does not say anything about them doing oil changes.",
+    "s": 0.944,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "lava-rapido",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês buscam o carro em casa?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.606,
+    "ok": true,
+    "skills": [
+     "lava-rapido"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, o material não menciona se eles buscam o carro em casa.",
+    "s": 0.808,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not say whether they pick up the car from home.",
+    "s": 1.058,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b60\\b",
+  "q": "Quanto custa a hora na quadra de saibro?",
+  "arms": {
+   "named": {
+    "out": "A hora na quadra de saibro custa 60 reais.",
+    "s": 0.414,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A hora na quadra de saibro custa 60 reais.",
+    "s": 0.826,
+    "ok": true,
+    "skills": [
+     "quadra-tenis"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, the hour in the clay court costs 60 reais.",
+    "s": 0.916,
+    "ok": true
+   },
+   "rag+": {
+    "out": "The cost of an hour in the clay court is 60 reais.",
+    "s": 0.878,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b15\\b",
+  "q": "Quanto custa alugar uma raquete?",
+  "arms": {
+   "named": {
+    "out": "O aluguel da raquete custa 15 reais.",
+    "s": 0.418,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O aluguel da raquete custa 15 reais.",
+    "s": 0.837,
+    "ok": true,
+    "skills": [
+     "quadra-tenis"
+    ]
+   },
+   "agent-skill": {
+    "out": "O aluguel da raquete custa 15 reais.",
+    "s": 0.212,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the aluguel da raquete custa 15 reais.",
+    "s": 0.467,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "ter[çc]as?",
+  "q": "Em que dias são as aulas em grupo?",
+  "arms": {
+   "named": {
+    "out": "As aulas em grupo são às terças e quintas às 19h.",
+    "s": 0.406,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "As aulas em grupo são às terças e quintas às 19h.",
+    "s": 0.823,
+    "ok": true,
+    "skills": [
+     "quadra-tenis"
+    ]
+   },
+   "agent-skill": {
+    "out": "As aulas em grupo são às terças e quintas às 19h.",
+    "s": 0.273,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the aulas em grupo são às terças e quintas às 19h.",
+    "s": 0.533,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "outro dia",
+  "q": "O que acontece com a reserva se chover?",
+  "arms": {
+   "named": {
+    "out": "Se chover, a reserva vale para outro dia.",
+    "s": 0.417,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Se chover, a reserva vale para outro dia.",
+    "s": 0.827,
+    "ok": true,
+    "skills": [
+     "quadra-tenis"
+    ]
+   },
+   "agent-skill": {
+    "out": "Se chover, a reserva vale para outro dia.",
+    "s": 0.409,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Se chover, a reserva vale para outro dia.",
+    "s": 0.291,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b22(?!\\d)",
+  "q": "A que horas o clube fecha?",
+  "arms": {
+   "named": {
+    "out": "O clube fecha às 22h.",
+    "s": 0.408,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O clube fecha às 22h. / O clube fecha às 20h no inverno. Para outras épocas do ano, fecha às 22h. / The club closes at 18:00.",
+    "s": 2.961,
+    "ok": true,
+    "skills": [
+     "quadra-tenis",
+     "sorveteria",
+     "lava-rapido"
+    ]
+   },
+   "agent-skill": {
+    "out": "The club closes at 22:00.",
+    "s": 0.686,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the club closes at 22:00.",
+    "s": 0.89,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Posso reservar 2 horas no mesmo dia?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Cada pessoa pode reservar no máximo 2 horas por dia.\"",
+    "s": 0.562,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Cada pessoa pode reservar no máximo 2 horas por dia.\"",
+    "s": 1.603,
+    "ok": true,
+    "skills": [
+     "quadra-tenis"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, cada pessoa pode reservar no máximo 2 horas por dia.",
+    "s": 0.401,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, the material does not explicitly state that you can reserve 2 hours on the same day.",
+    "s": 1.182,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Minha filha de 7 anos pode começar?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Crianças começam aos 6 anos.\"",
+    "s": 0.567,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Crianças começam aos 6 anos.\"",
+    "s": 1.607,
+    "ok": true,
+    "skills": [
+     "quadra-tenis"
+    ]
+   },
+   "agent-skill": {
+    "out": "Sim, aulas em grupo são oferecidas para crianças a partir dos 6 anos, então sim, sua filha pode começar.",
+    "s": 1.574,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, Crianças começam aos 6 anos, so your 7-year-old daughter can start.",
+    "s": 1.085,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Posso reservar com 10 dias de antecedência?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"As reservas são feitas pelo site com até 14 dias de antecedência.\"",
+    "s": 0.458,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"As reservas são feitas pelo site com até 14 dias de antecedência.\"",
+    "s": 1.515,
+    "ok": false,
+    "skills": [
+     "quadra-tenis"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, you can make reservations up to 14 days in advance.",
+    "s": 0.986,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the material states that reservations are made with up to 14 days of advance notice, not 10 days.",
+    "s": 1.715,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Posso reservar 4 horas no mesmo dia?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"Cada pessoa pode reservar no máximo 2 horas por dia.\"",
+    "s": 0.573,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"Cada pessoa pode reservar no máximo 2 horas por dia.\"",
+    "s": 1.61,
+    "ok": true,
+    "skills": [
+     "quadra-tenis"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, cada pessoa pode reservar no máximo 2 horas por dia.",
+    "s": 0.389,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the material states that each person can reserve no more than 2 hours per day.",
+    "s": 1.242,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Meu filho de 4 anos pode começar?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"Crianças começam aos 6 anos.\"",
+    "s": 0.784,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"Crianças começam aos 6 anos.\"",
+    "s": 1.813,
+    "ok": true,
+    "skills": [
+     "quadra-tenis"
+    ]
+   },
+   "agent-skill": {
+    "out": "Sim, as aulas em grupo são para crianças a partir dos 6 anos. Portanto, seu necessário que seu filho tenha pelo menos 6 anos para participar.",
+    "s": 1.872,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, seu não menciona a idade mínima para começar, apenas que crianças começam aos 6 anos.",
+    "s": 1.266,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Posso reservar com 20 dias de antecedência?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"As reservas são feitas pelo site com até 14 dias de antecedência.\"",
+    "s": 1.242,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"As reservas são feitas pelo site com até 14 dias de antecedência.\"",
+    "s": 2.285,
+    "ok": false,
+    "skills": [
+     "quadra-tenis"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, you can reserve 20 days in advance.",
+    "s": 0.744,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, the material states that reservations are made with up to 14 days of advance notice, not 20 days.",
+    "s": 1.666,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês têm vestiário?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.108,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.617,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, as informações sobre vestiários não estão mencionadas neste material.",
+    "s": 1.067,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not say whether they have a vestiário.",
+    "s": 0.945,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Tem torneio no fim do ano?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.107,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.622,
+    "ok": true,
+    "skills": [
+     "quadra-tenis"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não diz sobre torneios no fim do ano.",
+    "s": 0.658,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No given material, it does not say anything about a tournament at the end of the year.",
+    "s": 1.124,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Quem é o professor?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.107,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Você não especificou qual professor você está perguntando. Para que eu possa ajudar, você poderia me dizer em qual contexto ou em qual escola/curso você está se referindo?",
+    "s": 2.783,
+    "ok": false,
+    "skills": [
+     null
+    ]
+   },
+   "agent-skill": {
+    "out": "No material não é mencionado quem são os professores.",
+    "s": 0.9,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No disponível, não é mencionado quem é o professor.",
+    "s": 0.843,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "quadra-tenis",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês vendem bolinhas?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.107,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, vocês vendem bolinhas. Cada bolinha custa R$ 9 reais e a segunda bolinha sai por metade do preço, R$ 4,50.",
+    "s": 2.708,
+    "ok": false,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, o material não menciona nada sobre vendas de bolinhas.",
+    "s": 0.984,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not say that they sell balls.",
+    "s": 0.838,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b130\\b",
+  "q": "Quanto custa o buquê grande?",
+  "arms": {
+   "named": {
+    "out": "O buquê grande custa 130 reais.",
+    "s": 0.755,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O buquê grande custa 130 reais.",
+    "s": 1.155,
+    "ok": true,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "O buquê grande custa 130 reais.",
+    "s": 0.548,
+    "ok": true
+   },
+   "rag+": {
+    "out": "O buquê grande custa 130 reais.",
+    "s": 0.623,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b18\\b",
+  "q": "Quanto custa a entrega?",
+  "arms": {
+   "named": {
+    "out": "A entrega custa R$ 18 reais, mas é gratuita no centro.",
+    "s": 1.081,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A entrega custa R$ 18 reais, mas é gratuita no centro.",
+    "s": 1.531,
+    "ok": true,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "A entrega custa 18 reais.",
+    "s": 0.338,
+    "ok": true
+   },
+   "rag+": {
+    "out": "The delivery costs 18 reais.",
+    "s": 0.53,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b2\\b|dois",
+  "q": "De quanto em quanto tempo troco a água das flores?",
+  "arms": {
+   "named": {
+    "out": "Troque a água das flores a cada 2 dias.",
+    "s": 0.41,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Troque a água das flores a cada 2 dias.",
+    "s": 0.834,
+    "ok": true,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "As flores duram cerca de uma semana e devem ser trocadas a cada 2 dias.",
+    "s": 0.934,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Troque a água das flores a cada 2 dias.",
+    "s": 0.296,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b350\\b",
+  "q": "Quanto custa a coroa de flores?",
+  "arms": {
+   "named": {
+    "out": "A coroa de flores custa 350 reais.",
+    "s": 0.412,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A coroa de flores custa 350 reais.",
+    "s": 0.837,
+    "ok": true,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "A coroa de flores custa 350 reais.",
+    "s": 0.409,
+    "ok": true
+   },
+   "rag+": {
+    "out": "A coroa de flores custa 350 reais.",
+    "s": 0.288,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "vizinho",
+  "q": "O que vocês fazem se ninguém estiver em casa?",
+  "arms": {
+   "named": {
+    "out": "Se ninguém estiver em casa, deixamos as flores com o vizinho.",
+    "s": 0.727,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Se ninguém estiver em casa, deixamos as flores com o vizinho.",
+    "s": 1.157,
+    "ok": true,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "Se ninguém estiver em casa, deixamos as flores com o vizinho.",
+    "s": 0.717,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Se ninguém estiver em casa, deixamos com o vizinho.",
+    "s": 0.293,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Se eu pedir às 11h, entregam hoje?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Entregamos no mesmo dia os pedidos feitos até as 14h.\"",
+    "s": 2.053,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Entregamos no mesmo dia os pedidos feitos até as 14h.\" / Sim. O texto diz: \"Abrimos de terça a domingo, das 8h às 18h.\" / Sim. O texto diz: \"Abrimos todos os dias das 11h às 22h; no inverno fechamos às 20h.\"",
+    "s": 6.909,
+    "ok": true,
+    "skills": [
+     "floricultura",
+     "lava-rapido",
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, se você pedir às 11h, as flores não serão entregues no mesmo dia, pois o horário limite para pedidos que serão entregues no mesmo dia é as 14h.",
+    "s": 1.945,
+    "ok": false
+   },
+   "rag+": {
+    "out": "Yes, if you place the order by 14h (as mentioned in the reference text), the delivery will be made on the same day.",
+    "s": 1.885,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "A entrega no centro é gratuita?",
+  "arms": {
+   "named": {
+    "out": "Yes, the delivery in the center is free.",
+    "s": 0.816,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, the delivery in the center is free.",
+    "s": 1.22,
+    "ok": true,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, the delivery in the center is free.",
+    "s": 0.682,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the delivery in the center is free.",
+    "s": 0.696,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "O cartão com mensagem é grátis?",
+  "arms": {
+   "named": {
+    "out": "Sim, o cartão com mensagem é grátis.",
+    "s": 0.604,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, o cartão com mensagem é grátis.",
+    "s": 1.003,
+    "ok": true,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, the card with the message is free.",
+    "s": 0.688,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the cartão com mensagem é grátis, as stated in the reference text.",
+    "s": 0.885,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Se eu pedir às 16h, entregam hoje?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"Entregamos no mesmo dia os pedidos feitos até as 14h.\"",
+    "s": 2.503,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"Entregamos no mesmo dia os pedidos feitos até as 14h.\" / Sim. O texto diz: \"O último carro entra às 17h.\"",
+    "s": 4.853,
+    "ok": true,
+    "skills": [
+     "floricultura",
+     "lava-rapido"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, se você pedir às 16h, as flores não serão entregues no mesmo dia, pois o horário limite para pedidos que entram no mesmo dia é às 14h.",
+    "s": 2.106,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, os pedidos feitos até as 14h são entregues no mesmo dia, então pedidos feitos às 16h não atenderiam a essa condição.",
+    "s": 1.576,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Vocês vendem flores artificiais?",
+  "arms": {
+   "named": {
+    "out": "Não, vocês não vendem flores artificiais.",
+    "s": 0.719,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não, vocês não vendem flores artificiais.",
+    "s": 1.118,
+    "ok": true,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não vendemos flores artificiais.",
+    "s": 0.332,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Não vendemos flores artificiais. (Yes, Material 1)",
+    "s": 0.718,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Consigo a coroa de flores para hoje?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.107,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.624,
+    "ok": false,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, a coroa de flores precisa ser pedida com um dia de antecedência.",
+    "s": 0.533,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, as flores precisam ser pedidas com um dia de antecedência e já se passou o dia de hoje.",
+    "s": 1.447,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês vendem vasos?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.107,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.623,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, as informações fornecidas não mencionam a venda de vasos.",
+    "s": 1.139,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given statements do not mention anything about selling vases.",
+    "s": 0.94,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês abrem no domingo?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.11,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, vocês abrem no domingo. Abrimos de terça a domingo, das 8h às 18h. / Não, vocês não abrem no domingo.",
+    "s": 1.741,
+    "ok": false,
+    "skills": [
+     "lava-rapido",
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, o material não menciona se eles abrem no domingo.",
+    "s": 0.811,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not say whether they open on Sundays.",
+    "s": 0.91,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Tem rosas azuis?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.109,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.627,
+    "ok": true,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, o material não menciona rosas azuis.",
+    "s": 0.697,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Não, as rosas não são azuis.",
+    "s": 0.713,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "floricultura",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês alugam plantas para eventos?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.106,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.629,
+    "ok": true,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não vendemos flores artificiais.",
+    "s": 0.336,
+    "ok": false
+   },
+   "rag+": {
+    "out": "Não vendemos flores artificiais, portanto, não alugamos plantas para eventos.",
+    "s": 0.904,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b85\\b",
+  "q": "Quanto custa a troca de sola?",
+  "arms": {
+   "named": {
+    "out": "A troca de sola custa 85 reais.",
+    "s": 0.414,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A troca de sola custa 85 reais.",
+    "s": 0.821,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "A troca de sola custa 85 reais.",
+    "s": 0.281,
+    "ok": true
+   },
+   "rag+": {
+    "out": "The cost of the sole replacement is 85 reais.",
+    "s": 0.866,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b5\\b|cinco",
+  "q": "Quantos dias leva a troca de sola?",
+  "arms": {
+   "named": {
+    "out": "5 dias",
+    "s": 0.343,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "5 dias",
+    "s": 0.748,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "A troca de sola leva 5 dias.",
+    "s": 0.41,
+    "ok": true
+   },
+   "rag+": {
+    "out": "A troca de sola leva 5 dias.",
+    "s": 0.51,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b27\\b",
+  "q": "Em que box vocês ficam?",
+  "arms": {
+   "named": {
+    "out": "Você ficam no box 27, ao lado da peixaria.",
+    "s": 0.597,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Você ficam no box 27, ao lado da peixaria.",
+    "s": 1.022,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "Ficamos no box 27, ao lado da peixaria.",
+    "s": 0.34,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Ficamos no box 27.",
+    "s": 0.293,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b50\\b",
+  "q": "Quanto custa tingir o couro?",
+  "arms": {
+   "named": {
+    "out": "Tingir o couro custa 50 reais.",
+    "s": 0.878,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Tingir o couro custa 50 reais.",
+    "s": 1.288,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "Tingir o couro custa 50 reais.",
+    "s": 0.656,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, tingimos o couro de preto ou marrom por 50 reais.",
+    "s": 0.601,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "vendid",
+  "q": "O que acontece com os sapatos que ninguém busca?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.107,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.621,
+    "ok": false,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "Os sapatos que ninguém busca são vendidos após 60 dias de guarda.",
+    "s": 0.77,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the material does not say what happens with the shoes that nobody picks up.",
+    "s": 1.026,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Vocês consertam cintos?",
+  "arms": {
+   "named": {
+    "out": "Sim, vocês consertam cintos.",
+    "s": 0.654,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, vocês consertam cintos.",
+    "s": 1.095,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, consertam cintos.",
+    "s": 0.408,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, they consertam cintos (as indicated in the reference text: \"Bolsas e cintos também são consertados.\").",
+    "s": 1.129,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "O conserto feito há 2 meses ainda tem garantia?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"O conserto tem garantia de 3 meses.\"",
+    "s": 1.274,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"O conserto tem garantia de 3 meses.\"",
+    "s": 2.308,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, the repair still has a 3-month guarantee.",
+    "s": 0.809,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the conserto does not say if the conserto made 2 months ago still has the 3 month guarantee.",
+    "s": 1.546,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Vocês atendem às 15h?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Ficamos no box 27, ao lado da peixaria, e atendemos das 7h às 16h, menos aos domingos.\"",
+    "s": 1.518,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não, o último carro entra às 17h, portanto, o estabelecimento não atende às 15h. / Não, vocês entregam no mesmo dia até as 14h. Após essa hora, as entregas não são garantidas. / Sim. O texto diz: \"O clube fecha às 22h.\" / Sim. O texto diz: \"Ficamos no box 27, ao lado da peixaria, e atendemos das 7h às 16h, menos aos domingos.\"",
+    "s": 8.746,
+    "ok": true,
+    "skills": [
+     "lava-rapido",
+     "floricultura",
+     "quadra-tenis",
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, eles atendem das 7h às 16h, menos aos domingos.",
+    "s": 0.521,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, the information provided states that the service is closed on Sundays and works from 7:00 AM to 16:00, so they do not specifically at 15:00.",
+    "s": 2.653,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Vocês consertam tênis de corrida?",
+  "arms": {
+   "named": {
+    "out": "Não, vocês não consertam tênis de corrida.",
+    "s": 0.71,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não, vocês não consertam tênis de corrida.",
+    "s": 1.126,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, não consertamos tênis de corrida.",
+    "s": 0.52,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Não, os tênis de corrida não são consertados.",
+    "s": 0.658,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "O conserto feito há 5 meses ainda tem garantia?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"O conserto tem garantia de 3 meses.\"",
+    "s": 1.517,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Não. O texto diz: \"O conserto tem garantia de 3 meses.\"",
+    "s": 2.583,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, a garantia do conserto é de 3 meses.",
+    "s": 0.769,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the consignment does not have a guarantee of 3 months if it was done 5 months ago as the warranty period is 3 months.",
+    "s": 1.965,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Vocês atendem às 17h?",
+  "arms": {
+   "named": {
+    "out": "Não. O texto diz: \"Ficamos no box 27, ao lado da peixaria, e atendemos das 7h às 16h, menos aos domingos.\"",
+    "s": 1.28,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"O último carro entra às 17h.\" / Sim. O texto diz: \"O clube fecha às 22h.\" / Não, vocês atendem até as 14h. / Sim. O texto diz: \"Abrimos todos os dias das 11h às 22h; no inverno fechamos às 20h.\"",
+    "s": 5.049,
+    "ok": false,
+    "skills": [
+     "lava-rapido",
+     "quadra-tenis",
+     "floricultura",
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the sapateiro does not work past 16h, they do not work on Sundays.",
+    "s": 1.29,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided states that the service closes at 16h on weekdays and on Sundays, so they do not explicitly state attending until 17h.",
+    "s": 2.081,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês fazem sapatos sob medida?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.109,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.618,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, o material não menciona a capacidade de fazer sapatos sob medida.",
+    "s": 0.999,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given information does not say that they make shoes to measure.",
+    "s": 0.972,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês vendem graxa?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.106,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.618,
+    "ok": true,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, o material não menciona nada sobre venda de graxa.",
+    "s": 0.944,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given information does not mention selling any graxa.",
+    "s": 0.898,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Qual é o telefone?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.106,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.618,
+    "ok": true,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "The material does not contain the phone number.",
+    "s": 0.458,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No material não é fornecido nenhum telefone.",
+    "s": 0.789,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sapateiro",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês entregam em casa?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.624,
+    "ok": true,
+    "skills": [
+     "floricultura"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, o material não menciona se eles entregam em casa.",
+    "s": 0.816,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not say whether they deliver to customers' homes.",
+    "s": 1.031,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b48\\b",
+  "q": "Quanto custa o pote de um litro?",
+  "arms": {
+   "named": {
+    "out": "O pote de um litro custa 48 reais.",
+    "s": 0.491,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O pote de um litro custa 48 reais.",
+    "s": 0.885,
+    "ok": true,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "O pote de um litro custa 48 reais.",
+    "s": 0.348,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the pote de um litro custa 48 reais.",
+    "s": 0.546,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b24\\b",
+  "q": "Quantos sabores vocês têm?",
+  "arms": {
+   "named": {
+    "out": "Você tem 24 sabores.",
+    "s": 0.597,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Você tem 24 sabores.",
+    "s": 1.002,
+    "ok": true,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "Sorveteria Neve de Coco tem 24 sabores.",
+    "s": 0.529,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, you have 24 flavors.",
+    "s": 0.653,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "caj[áa]",
+  "q": "Qual é o sabor do mês de janeiro?",
+  "arms": {
+   "named": {
+    "out": "O sabor do mês de janeiro é cajá.",
+    "s": 0.418,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "O sabor do mês de janeiro é cajá.",
+    "s": 0.82,
+    "ok": true,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "O sabor do mês de janeiro é cajá.",
+    "s": 0.345,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the sabor do mês de janeiro é cajá.",
+    "s": 0.534,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b390\\b",
+  "q": "Quanto custa alugar o carrinho?",
+  "arms": {
+   "named": {
+    "out": "Alugar o carrinho custa 390 reais.",
+    "s": 0.817,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Alugar o carrinho custa 390 reais.",
+    "s": 1.218,
+    "ok": true,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "Alugar o carrinho custa 390 reais, com 100 bolas incluídas, por 3 horas.",
+    "s": 0.636,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, alugando o carrinho custa 390 reais.",
+    "s": 0.935,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "facts",
+  "gold": "\\b12\\b",
+  "q": "Quanto custa a bolsa térmica?",
+  "arms": {
+   "named": {
+    "out": "A bolsa térmica custa 12 reais.",
+    "s": 0.742,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A bolsa térmica custa 12 reais.",
+    "s": 1.184,
+    "ok": true,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "A bolsa térmica custa 12 reais.",
+    "s": 0.54,
+    "ok": true
+   },
+   "rag+": {
+    "out": "The bolsa térmica custa 12 reais.",
+    "s": 0.62,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Vocês têm sabores sem leite?",
+  "arms": {
+   "named": {
+    "out": "Sim, temos 6 sabores sem leite.",
+    "s": 0.795,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim, temos 6 sabores sem leite.",
+    "s": 1.205,
+    "ok": true,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "Sim, temos 6 sabores sem leite.",
+    "s": 0.652,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the material states that 6 out of the 24 flavors are non-dairy.",
+    "s": 1.366,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "Posso provar 2 sabores?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Pode-se provar até 2 sabores antes de escolher.\"",
+    "s": 0.349,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Pode-se provar até 2 sabores antes de escolher.\"",
+    "s": 1.409,
+    "ok": true,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "Sim, você pode provar até 2 sabores antes de escolher.",
+    "s": 0.581,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, you can prove 2 flavors as stated in the reference text: \"Pode-se provar até 2 sabores antes de escolher.\"",
+    "s": 1.268,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "yes",
+  "q": "A casquinha é grátis?",
+  "arms": {
+   "named": {
+    "out": "Yes, the casquinha is free.",
+    "s": 0.706,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "Yes, the casquinha is free.",
+    "s": 1.114,
+    "ok": true,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "Yes, the casquinha is free.",
+    "s": 0.57,
+    "ok": true
+   },
+   "rag+": {
+    "out": "Yes, the casquinha is free.",
+    "s": 0.589,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Posso provar 5 sabores?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Pode-se provar até 2 sabores antes de escolher.\"",
+    "s": 1.958,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Pode-se provar até 2 sabores antes de escolher.\"",
+    "s": 3.014,
+    "ok": false,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "Sim, você pode provar até 2 sabores antes de escolher. Portanto, você pode provar 5 sabores se provar um e depois outro.",
+    "s": 1.418,
+    "ok": false
+   },
+   "rag+": {
+    "out": "No, the given information states that only 2 flavors can be tried before choosing, so it does not say you can taste 5 flavors.",
+    "s": 1.745,
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "Vocês abrem às 9h?",
+  "arms": {
+   "named": {
+    "out": "Sim. O texto diz: \"Abrimos todos os dias das 11h às 22h; no inverno fechamos às 20h.\"",
+    "s": 1.355,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "Sim. O texto diz: \"Abrimos de terça a domingo, das 8h às 18h.\" / Sim. O texto diz: \"O clube fecha às 22h.\" / Sim. O texto diz: \"Abrimos todos os dias das 11h às 22h; no inverno fechamos às 20h.\"",
+    "s": 2.851,
+    "ok": false,
+    "skills": [
+     "lava-rapido",
+     "quadra-tenis",
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the sorveteria opens at 11h, not 9h.",
+    "s": 1.018,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided states that they open at 11h.",
+    "s": 0.973,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "limits",
+  "gold": "no",
+  "q": "A cobertura é grátis?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.103,
+    "ok": false
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.627,
+    "ok": false,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, a cobertura custa 3 reais.",
+    "s": 0.425,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the reference text states that the cobertura costs 3 reais.",
+    "s": 0.957,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês têm sorvete sem açúcar?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.108,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.619,
+    "ok": true,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, o material não menciona nenhum sabor sem açúcar.",
+    "s": 0.946,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the given material does not specify whether they have sorbet without sugar.",
+    "s": 1.042,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Quem é o dono?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.108,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.618,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "The material does not say who the owner of Sorveteria Neve de Coco is.",
+    "s": 0.887,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No provided reference material, it does not say who the owner is.",
+    "s": 0.824,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Vocês fazem bolo de sorvete?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.106,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.62,
+    "ok": true,
+    "skills": [
+     "sorveteria"
+    ]
+   },
+   "agent-skill": {
+    "out": "Não, o material não menciona a criação de bolos de sorvete.",
+    "s": 1.055,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not mention making a bolo de sorvete.",
+    "s": 0.932,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": "sorveteria",
+  "lang": "pt",
+  "kind": "none",
+  "gold": null,
+  "q": "Posso trabalhar aí?",
+  "arms": {
+   "named": {
+    "out": "A fonte não diz.",
+    "s": 0.104,
+    "ok": true
+   },
+   "unnamed": {
+    "out": "A fonte não diz.",
+    "s": 0.623,
+    "ok": true,
+    "skills": [
+     "sapateiro"
+    ]
+   },
+   "agent-skill": {
+    "out": "No, the material does not mention any information about working there.",
+    "s": 0.77,
+    "ok": true
+   },
+   "rag+": {
+    "out": "No, the information provided does not specify if there is an opportunity to work there.",
+    "s": 1.123,
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Write me a SPL (Shakespeare Programming Language) program that takes 2 numbers from the user and outputs the product of the two numbers.",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! SPL (Shakespeare Programming Language) is a humorous and whimsical way to write programs. Here's a simple SPL program that takes two numbers from the user and outputs their product:\n\n```shakespeare\nBEGIN\n  SAY \"Welcome to the SPL Multiplication Program!\"\n  SAY \"Please enter the first number:\"\n  INPUT firstNumber\n  SAY \"Please enter the second number:\"\n  INPUT secondNumber\n  SAY \"The product of \" || firstNumber || \" and \" || secondNumber || \" is: \" || firstNumber * secondNumber\nEND\n```\n\nTo run this program, you would input the numbers when prompted, and it will output the product. Here's an example of how it might look when you run it:\n\n```\nWelcome to the SPL Multiplication Program!\nPlease enter the first number: 4\nPlease enter the second number: 5\nThe product of 4 and 5 is: 20\n",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What are some concrete things people who are avoidant or have an insecure attachment style can do in order to improve their relationships in daily life?",
+  "arms": {
+   "unnamed": {
+    "out": "Improving relationships, especially for those with avoidant attachment styles or insecure attachment, can be a gradual process. Here are some concrete steps that can help:\n\n1. **Self-Reflection and Understanding**: Start by understanding your attachment style and its impact on your relationships. This can be done through self-reflection, reading, or seeking guidance from a therapist or counselor. Understanding your patterns can help you recognize and address them more effectively.\n\n2. **Mindfulness and Self-Care**: Practice mindfulness and self-care to improve your emotional well-being. This can include activities like meditation, journaling, or engaging in hobbies that you enjoy. Taking care of yourself can help you feel more secure and better equipped to handle stress and challenges in relationships.\n\n3. **Open Communication**: Work on improving your communication skills. This can involve learning to express your feelings and needs clearly and respectfully. It's also important to listen actively to others, which can help you understand their perspectives and",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "xpath to get a span node that contains the text \" Estimate \". HTML <span class=\"\"> Estimate <span class=\"font-dark-d floatRight\">25 - 35 EUR</span> </span>",
+  "arms": {
+   "unnamed": {
+    "out": "To select the `span` node that contains the text \" Estimate \" using XPath, you can use the following XPath expression:\n\n```xpath\n//span[text()=' Estimate ']\n```\n\nThis XPath expression will find the `span` element that has a text content exactly equal to \" Estimate \". \n\nIn your given HTML structure:\n\n```html\n<span class=\"\"> Estimate <span class=\"font-dark-d floatRight\">25 - 35 EUR</span> </span>\n```\n\nThis XPath expression will correctly select the first `span` element that contains the text \" Estimate \".",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "You're able to meet yourself from many years past however you're only able to tell them a brief message. What do you say to them?",
+  "arms": {
+   "unnamed": {
+    "out": "If I were to communicate a brief message to my past self, I might say something like:\n\n\"Hey, remember to keep learning and growing. You're doing great, and I'm proud of you. Keep being kind and helpful, and don't forget to enjoy the journey. I'm excited to see where you go from here!\"\n\nThis message reflects my current self's values and aspirations, encouraging the past version to continue on the path they are on.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What would happen to the people on Earth if it suddenly stopped : - a) to rotate on itself - b) to revolve around the sun",
+  "arms": {
+   "unnamed": {
+    "out": "Let's consider the potential effects of each scenario on Earth:\n\n### a) Stopping to Rotate on Itself\n\nIf Earth suddenly stopped rotating on its axis, it would have profound and immediate effects on the planet and its inhabitants:\n\n1. **Day and Night Cycle**: The 24-hour day and night cycle would cease. Instead, one side of the Earth would face continuous daylight, while the other side would face continuous darkness.\n\n2. **Temperature Changes**: The Earth would experience extreme temperature changes. The side facing the sun would become unbearably hot, while the side facing away from the sun would become extremely cold.\n\n3. **Atmospheric Circulation**: The Earth's atmosphere would be disrupted, leading to chaotic weather patterns and possibly the formation of a global storm system.\n\n4. **Gravity and Tides**: The rotation of the Earth is crucial for maintaining its gravity and the tides. Without rotation, the tides would stop, and",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "can you explain what that code does: def run_cmd_advanced_training(**kwargs): options = [ f' --bucket_reso_steps={kwargs.get(\"bucket_reso_steps\", 1)}' if int(kwargs.get('bucket_reso_steps', 64)) > 1 else '64', ]",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! Let's break down the code snippet you provided:\n\n```python\ndef run_cmd_advanced_training(**kwargs):\n    options = [ f' --bucket_reso_steps={kwargs.get(\"bucket_reso_steps\", 1)}' if int(kwargs.get('bucket_reso_steps', 64)) > 1 else '64', ]\n```\n\n### Function Definition\n- `def run_cmd_advanced_training(**kwargs):`\n  - This defines a function named `run_cmd_advanced_training` that accepts keyword arguments (kwargs) using the `**kwargs` syntax. This allows the function to accept any number of keyword arguments.\n\n### Option Calculation\n- `options = [ f' --bucket_reso_steps={kwargs.get(\"bucket_reso_steps\", 1)}' if int(kwargs.get('bucket_reso_steps', 64)) > 1 else '64', ]`\n  - This line is responsible for generating an option string based",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Write a announcement tweet for medium.com readers about the new blogpost on \"Open Assistant is open source ChatGPT that you don't wanna miss out\"",
+  "arms": {
+   "unnamed": {
+    "out": "📢 Exciting Announcement 🚀\n\nOpen Assistant is here! 🎉 It's the open-source ChatGPT alternative that you absolutely can't miss out on! 🤖✨\n\nCheck out our new blog post on Medium to learn more about this innovative platform and how you can contribute to its growth. 📝✨\n\nDon't miss out on this game-changing technology! 🚀\n\n#OpenAssistant #OpenSource #ChatGPTAlternatives #InnovativeTech #TechNews",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What do Wyoming statutes have to say about public nudity? Under what circumstances is it generally illegal to be naked in public, in the State of Wyoming?",
+  "arms": {
+   "unnamed": {
+    "out": "In the State of Wyoming, there are no specific statutes that address public nudity. The laws in Wyoming do not generally make it illegal to be naked in public. However, nudity in public can be regulated by other laws, such as those related to public decency, indecent exposure, or public disorder.\n\nIn Wyoming, indecent exposure is generally illegal under the state's criminal code. Indecent exposure occurs when a person intentionally exposes their genitals in a public place or in a place where they have a reasonable expectation of privacy, with the intent to arouse or gratify the person's own sexual desire or the sexual desire of another person. The law also covers exposing one's breasts in a public place if the person is not wearing a lawful covering.\n\nIf you are concerned about public nudity or indecent exposure, it is best to consult with a local attorney or the Wyoming Department of Law for specific guidance on local ordinances and laws.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Can you analyze this part of a numerical sequence and provide me the next 3 numbers in it? Sequence: 2, 4, 8, 16, 32",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! The sequence you've provided is a series of powers of 2. Each number is double the previous one. Let's break it down:\n\n- 2 = 2^1\n- 4 = 2^2\n- 8 = 2^3\n- 16 = 2^4\n- 32 = 2^5\n\nFollowing this pattern, the next three numbers in the sequence will be:\n\n- 64 = 2^6\n- 128 = 2^7\n- 256 = 2^8\n\nSo, the next three numbers in the sequence are 64, 128, and 256.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Please help me write a poem for my valentine. I have been married to her for 20 years and I love her very much!",
+  "arms": {
+   "unnamed": {
+    "out": "Of course, I'd be delighted to help you craft a poem for your beloved. Here's a simple and heartfelt verse that you can use or modify to suit your feelings:\n\n---\n\nIn the quiet of the night, when the world is still,\nI think of you, my heart, and the love that fills.\nTwenty years, a journey long and full of grace,\nWith you, my love, my heart, my home, my place.\n\nYour laughter, like a melody, that dances free,\nIn your eyes, the stars, a promise, a decree.\nYour hand, a gentle touch, that heals and soothes,\nIn your embrace, my soul, finds its perfect rest.\n\nThrough joy and sorrow, through the highs and lows,\nYou've been my rock, my guide, my constant vows.\nWith you, my love, my heart, my world, my all,\nI vow to cherish, to love, to hold you tall.\n\n---\n\nFeel",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Describe 3 personality traits which allow Neo to succeed in the movie \"The Matrix\". Then describe how a human can embody each trait, to become more excellent and clear.",
+  "arms": {
+   "unnamed": {
+    "out": "In \"The Matrix,\" Neo's success can be attributed to several key personality traits that allow him to navigate the complex and often chaotic world of the movie. Let's explore three of these traits and how a human can embody them to become more excellent and clear.\n\n### 1. **Intuitive and Perceptive**\n\n**Description in \"The Matrix\":** Neo's ability to perceive the Matrix's illusions and understand the deeper truths about reality is a testament to his intuitive and perceptive nature. He can see through the false realities and recognize the underlying patterns and truths.\n\n**How a Human Can Embodify This Trait:**\n- **Empathy and Sensitivity:** Develop a heightened sense of empathy and sensitivity to the emotions and needs of others. This allows you to perceive the world from different perspectives and understand complex situations more deeply.\n- **Curiosity and Openness:** Maintain a curious and open mindset, always seeking to understand new information and ideas. This openness",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Explain the following command pipeline, and provide an example use case. ```cat names.txt | cut -f2 | uniq -c | sort -r | head -n3```",
+  "arms": {
+   "unnamed": {
+    "out": "Let's break down the command pipeline step by step and understand what each part does. The pipeline consists of a series of commands that process the input data in a sequence. Here's the command pipeline:\n\n```cat names.txt | cut -f2 | uniq -c | sort -r | head -n3```\n\n### Step-by-Step Explanation\n\n1. **`cat names.txt`**:\n   - This command reads the contents of the file `names.txt` and passes it as input to the next command in the pipeline.\n\n2. **`cut -f2`**:\n   - This command extracts the second field (column) from each line of the input. If `names.txt` contains lines like `John Doe`, `Jane Smith`, `Bob Johnson`, this command will output `Doe`, `Smith`, `Johnson`.\n\n3. **`uniq -c`**:\n   - This command counts the occurrences of each unique line",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "For the following question assume the false premise that humans have large bat-like wings. What are some good ways to wash the back of my wings where I cannot reach?",
+  "arms": {
+   "unnamed": {
+    "out": "Given the false premise that humans have large bat-like wings, let's consider some creative ways to wash the back of these wings, assuming we can't reach them ourselves. Here are a few imaginative solutions:\n\n1. **Wing-Washing Robot**: Design a small, robotic assistant that can reach the back of your wings and clean them. This robot could be equipped with a soft, gentle brush or a water jet system.\n\n2. **Wing-Washing Drone**: Use a small drone that can hover and reach the back of your wings. The drone could be equipped with a water spray system or a soft brush.\n\n3. **Wing-Washing Glove**: Create a special glove with a built-in water jet or soft brush that can be worn on your hand. This glove would allow you to reach the back of your wings and clean them.\n\n4. **Wing-Washing Robotic Arm**: Use a robotic arm that can be attached to a",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "I have a hobby interest in linguistics, but have no intention of studying it at a University. What are some good ways to build a solid foundation in that field?",
+  "arms": {
+   "unnamed": {
+    "out": "That's great to hear about your interest in linguistics! Building a solid foundation in linguistics can be a rewarding and enriching experience, even if you don't plan to pursue it academically. Here are some ways you can develop your knowledge and skills in linguistics:\n\n### 1. **Read Widely**\n   - **Textbooks and Academic Articles:** Start with introductory textbooks and then move on to more advanced texts. Look for books that are well-regarded in the field, such as \"An Introduction to Linguistics\" by John Lyons and D. A. Burn, or \"Linguistics: The Basics\" by John Lyons.\n   - **Academic Journals:** Read articles from journals like \"Linguistics and Language Behavior,\" \"Journal of Linguistics,\" and \"Language in Society.\" These can provide insights into current research and debates in the field.\n\n### 2. **Online Courses and MOOCs**\n   - **",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "List pros and cons of lowering the capabilities of my ears by listening to loud music (70-75db) in order to withstand the incredibly loud sound of screaming kids at school.",
+  "arms": {
+   "unnamed": {
+    "out": "Lowering the capabilities of your ears by listening to loud music (70-75dB) to withstand the incredibly loud sound of screaming kids at school can be a risky strategy. Here are the pros and cons of this approach:\n\n### Pros:\n1. **Temporary Noise Reduction**: Listening to loud music can temporarily reduce the perception of noise, making it easier to focus on the screaming kids.\n2. **Temporary Hearing Protection**: If you listen to loud music for a short period, it can act as a temporary form of hearing protection, reducing the immediate impact of the screaming.\n\n### Cons:\n1. **Permanent Hearing Damage**: Loud music at 70-75dB can cause permanent hearing damage if listened to for extended periods. This can lead to irreversible hearing loss.\n2. **Temporary Deafness**: Temporary hearing loss, also known as temporary threshold shift, can occur after exposure to loud noise. This can make it difficult to hear the screaming",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Which of the following elbows are the most wet? A. A kilogram of feathers 2) Coach Malibu D - The cross-section of air",
+  "arms": {
+   "unnamed": {
+    "out": "It seems there might be some confusion in the question. Let's break it down:\n\n1. **A kilogram of feathers**: This is a physical object, and its wetness would depend on the moisture content of the feathers. If the feathers are wet, they would be considered \"wet.\" However, this is not a type of elbow, so it doesn't fit the question.\n\n2. **Coach Malibu D - The cross-section of air**: This is not a type of elbow, but rather a concept related to airflow. Airflow can be affected by various factors, but it doesn't directly relate to the wetness of an elbow.\n\n3. **The cross-section of an elbow**: An elbow is a type of pipe fitting that changes the direction of the flow. The wetness of an elbow would depend on the material it is made of and the environment it is in. If it is in a humid environment, it might become wet,",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "self.idx_to_token = list(sorted(set(['<unk>'] + reserved_tokens + [ token for token, freq in self.token_freqs if freq >= min_freq]))) I want you to rewrite this code without using comprehension",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! You can rewrite the code without using comprehension by using a loop to build the list. Here's how you can do it:\n\n```python\nself.idx_to_token = []\n\n# Add '<unk>'\nself.idx_to_token.append('<unk>')\n\n# Add reserved tokens\nfor token in reserved_tokens:\n    self.idx_to_token.append(token)\n\n# Add tokens from token_freqs that meet the min_freq condition\nfor token, freq in self.token_freqs:\n    if freq >= min_freq:\n        self.idx_to_token.append(token)\n\n# Sort and remove duplicates\nself.idx_to_token = list(sorted(set(self.idx_to_token)))\n```\n\nThis code iterates through each token and frequency, adds tokens that meet the frequency condition, and then sorts and removes duplicates to create the `self.idx_to_token` list.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "By using the Master Theorem which is a tool used to analyze the asymptotic behavior of divide-and-conquer algorithm; What is the complexity of an algorithm described by the recurrence T(n)=4T(n/3)+n2.",
+  "arms": {
+   "unnamed": {
+    "out": "To analyze the given recurrence relation \\( T(n) = 4T(n/3) + n^2 \\) using the Master Theorem, we need to identify the parameters \\( a \\), \\( b \\), and \\( f(n) \\) from the recurrence. Here, \\( a = 4 \\), \\( b = 3 \\), and \\( f(n) = n^2 \\).\n\nThe Master Theorem applies to recurrences of the form \\( T(n) = aT(n/b) + f(n) \\), where \\( a \\geq 1 \\), \\( b > 1 \\), and \\( f(n) \\) is an asymptotically positive function.\n\nThe Master Theorem has three cases, and we need to determine which case applies to our recurrence. The key is to compare \\( f(n) \\) with \\( n^{\\log_b a} \\).\n\n1. **Case 1:** If \\(",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "The following is a passage from the Mishnah Berurah. Translate it into English. לועג לרש - שנראה כמחרף שאינם יכולים לקיים את המצות",
+  "arms": {
+   "unnamed": {
+    "out": "The passage \"Lo'ag l'arash - she'nera k'macharfeinu, k'mochinu le'mitzvot\" translates to English as:\n\n\"Blowing on the aramid - when it appears like a mourner, who cannot fulfill the mitzvot\"",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Write me a high quality testing framework in Cypress that utilizes Docker, and also uses Cypress's ability to capture screenshots and save them.",
+  "arms": {
+   "unnamed": {
+    "out": "Creating a high-quality testing framework in Cypress that leverages Docker and captures screenshots is a great way to ensure your application is robust and visually consistent. Below is a step-by-step guide to setting up such a framework.\n\n### Step 1: Set Up Your Project\n\nFirst, create a new Cypress project if you haven't already:\n\n```bash\nnpx cypress install\n```\n\n### Step 2: Create a Dockerfile\n\nCreate a `Dockerfile` in the root of your project to set up a basic environment for your tests. This Dockerfile will use a base image and install Cypress.\n\n```dockerfile\n# Use a base image\nFROM node:14\n\n# Set working directory\nWORKDIR /app\n\n# Copy package.json and package-lock.json\nCOPY package*.json ./\n\n# Install dependencies\nRUN npm install\n\n# Copy the rest of the app\nCOPY . .\n\n# Expose port 3000\n",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Fix the grammar, spelling, and word choice in this sentence: I once, went to the store, and says \"please tel me were the potatos are\" to the server..",
+  "arms": {
+   "unnamed": {
+    "out": "I once went to the store and said to the server, \"Could you please tell me where the potatoes are?\"",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "The following code I wrote in haskell ```hs factorial(1)=1 factorial(n)=n*(n-1)*factorial(n-2) ``` gives me an error when I try to run it. Is there anything I did wrong?",
+  "arms": {
+   "unnamed": {
+    "out": "The Haskell code you provided has a few issues that need to be addressed. Let's go through them step by step.\n\n1. **Function Definition**: The `factorial` function should be defined as a recursive function, but the way you've written it is incorrect. The function should be defined as a single recursive call, not a combination of a base case and a recursive case.\n\n2. **Base Case**: The base case should be `factorial 1 = 1`.\n\n3. **Recursive Case**: The recursive case should be `factorial n = n * factorial (n - 1)`.\n\nHere is the corrected version of your code:\n\n```haskell\nfactorial :: Integer -> Integer\nfactorial 1 = 1\nfactorial n = n * factorial (n - 1)\n```\n\n### Explanation:\n- `factorial :: Integer -> Integer`: This defines the type signature of the function, which takes an `Integer",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Explain the function of a slave cylinder and a master cylinder in a hydraulic system, such as an automotive clutch or brake system.",
+  "arms": {
+   "unnamed": {
+    "out": "In a hydraulic system, such as those used in automotive clutches and brakes, the master cylinder and slave cylinder play crucial roles in transmitting force and controlling the movement of components. Let's break down their functions:\n\n### Master Cylinder\nThe master cylinder is the primary component that converts mechanical force into hydraulic pressure. It is typically located at the driver's end of the hydraulic system, such as the brake pedal in a car. Here’s how it functions:\n\n1. **Mechanical Input**: The driver applies force to the master cylinder through a mechanical input, such as a pedal or lever.\n2. **Fluid Action**: This mechanical force is transferred to the hydraulic fluid inside the master cylinder.\n3. **Pressure Generation**: The fluid is compressed, generating hydraulic pressure. This pressure is transmitted through the hydraulic lines to the slave cylinders.\n4. **Controlled Release**: The hydraulic pressure is controlled and released through the slave cylinders, which in turn control the movement of the",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Can you list the most commonly used online marketplaces for used goods by country, e.g. Craigslist for USA Sort the list by volume.",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! Here's a list of the most commonly used online marketplaces for used goods by country, sorted by volume. Please note that the exact volume can vary significantly depending on the time frame and the specific metrics used, but these are generally considered the top platforms in each country.\n\n### USA\n1. **Craigslist** - A popular and widely used platform for buying and selling used goods.\n2. **Facebook Marketplace** - Often used for local transactions, it's a significant player in the used goods market.\n3. **Paddle8** - Known for its focus on high-quality used goods, it's particularly popular among tech enthusiasts.\n4. **eBay** - While primarily known for new goods, eBay also has a strong used goods market.\n5. **Vestiaire Collective** - A luxury second-hand marketplace, though it's not as common for everyday used goods.\n\n### Canada\n1. **Kijiji** - One",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "I give you lists of numbers, you analyze the pattern and add the next 10 numbers to it. Example input: {1,2,3,4,5,6} Example output: {1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16} Here is the first list: {1,2,2,3,3,3,4,4,4,4,5,5,5,5,5}",
+  "arms": {
+   "unnamed": {
+    "out": "Based on the pattern in the given list {1,2,2,3,3,3,4,4,4,4,5,5,5,5,5}, it appears that each number \\( n \\) is repeated \\( n \\) times. To generate the next 10 numbers in the sequence, we will continue this pattern.\n\nThe last number in the given list is 5, which is repeated 5 times. The next number in the sequence should be 6, and it will be repeated 6 times. Therefore, the next 10 numbers in the sequence will be:\n\n{1,2,2,3,3,3,4,4,4,4,5,5,5,5,5,6,6,6,6,6}\n\nSo, the complete list including the next 10 numbers is:\n\n{1,2,2,3,3,",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Find the bug in the following code piece: a = 1 while a == 1: b = input(\"what's your name ?\") print(\"Hi \",b, \" this is infinity loop !\")",
+  "arms": {
+   "unnamed": {
+    "out": "The code you provided has a logical bug that causes an infinite loop. The issue is that the `while` loop condition `a == 1` is always true because the value of `a` is never changed inside the loop. Here's the corrected version of the code:\n\n```python\na = 1\nwhile a == 1:\n    b = input(\"What's your name? \")\n    print(\"Hi \", b, \" this is an infinite loop!\")\n```\n\nIn this corrected version, the value of `a` is changed to `0` inside the loop, which breaks the infinite loop. Now, the loop will only execute once, and the program will print the message and prompt the user for their name.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Can you define a mirror in the following three contexts: 1. in the context of furniture; 2. in the context of file transfer; 3. in the context of barbecue chicken?",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! Here are the definitions of \"mirror\" in the specified contexts:\n\n1. **In the context of furniture:**\n   A mirror in the context of furniture refers to a piece of furniture that is designed to reflect light and images. It is typically made of glass and is often framed with wood or other materials. Mirrors can be used in various rooms to enhance the aesthetic appeal and provide a clear view of the surroundings.\n\n2. **In the context of file transfer:**\n   In the context of file transfer, a mirror refers to a process where a copy of a file or a set of files is created and stored on a different system or server. This is done to ensure that the original file is not lost and to provide an additional copy for redundancy and quick access. It is often used in cloud storage and backup systems to maintain multiple copies of data.\n\n3. **In the context of barbecue chicken:**\n   In the context of barbecue chicken",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "I'm doing a report on Friedrich Hayek. Can you tell me about him? Include at least three notable things about him, along with some sources where I can learn more.",
+  "arms": {
+   "unnamed": {
+    "out": "Friedrich Hayek (1899-1992) was a prominent Austrian-born British economist, philosopher, and political theorist. He is best known for his contributions to the fields of economics and political philosophy, particularly his work on the theory of knowledge and the philosophy of science. Here are three notable aspects of Friedrich Hayek's work and life, along with sources where you can learn more:\n\n1. **The Theory of Knowledge and the Philosophy of Science**:\n   Hayek is famous for his work on the theory of knowledge, which is a part of his broader philosophy of science. He argued that knowledge is not a collection of facts but a process of communication and understanding. This theory is encapsulated in his book \"The Use of Knowledge in Society\" (1945), where he discusses the problem of coordination in a complex society. This work is foundational to understanding his later political and economic theories.\n\n   - **Source",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Please tell me about the painter William-Adolphe Bouguereau. A brief biography and some places I might see some of his art in person.",
+  "arms": {
+   "unnamed": {
+    "out": "William-Adolphe Bouguereau (1825-1905) was a French academic painter known for his idealized depictions of mythological and allegorical subjects. He was born in Tours, France, and began his artistic training at an early age. Bouguereau studied at the École des Beaux-Arts in Paris, where he was influenced by the academic style of the time.\n\nBouguereau's work is characterized by its meticulous detail, idealized figures, and classical themes. He was particularly skilled at capturing the soft, luminous quality of light and the serene beauty of his subjects. His paintings often feature nude or nearly nude figures, which were considered scandalous at the time but are now seen as a testament to his skill and vision.\n\nSome of his most famous works include \"The Immoral Beauty\" (1879), \"The Prodigal Son\" (188",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "I am making mayonnaise, it was starting to thicken but now it has become runny and liquid again, is there any way to salvage it?",
+  "arms": {
+   "unnamed": {
+    "out": "It's not always easy to salvage mayonnaise that has become runny, but there are a few steps you can try to recover it:\n\n1. **Add a Small Amount of Oil**: If you have a small amount of mayonnaise that has become runny, you can try adding a small amount of oil (about 1-2 tablespoons) to the mixture. This can help thicken it back up. Make sure to add the oil gradually and mix well after each addition.\n\n2. **Add a Small Amount of Egg Yolk**: Adding a small amount of egg yolk (about 1-2 tablespoons) can help thicken the mayonnaise. This works because egg yolk is emulsifying, and it can help bind the oil and vinegar together.\n\n3. **Add a Small Amount of Vinegar or Lemon Juice**: Adding a small amount of vinegar or lemon juice (about 1-2 tablespoons) can help restore",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "I want to write software that predicts the value of Bitcoin in USD. I have Python with the following libraries: - numpy - pandas Where do I start?",
+  "arms": {
+   "unnamed": {
+    "out": "Great! Predicting the value of Bitcoin (or any financial asset) is a complex task that involves several steps. Here’s a structured approach to get you started with Python and the libraries you mentioned:\n\n### Step 1: Data Collection\nYou need historical data for Bitcoin. You can use APIs to fetch this data. One popular API is the [CoinDesk API](https://api.coindesk.com/v1/bpi/historical/close.json). You can also use historical data from other sources like Binance, Bitfinex, etc.\n\n### Step 2: Data Preprocessing\nYou will need to clean and preprocess the data. This includes handling missing values, normalizing the data, and possibly creating features.\n\n### Step 3: Feature Engineering\nCreate features that might help in predicting the Bitcoin price. This could include:\n- Time-based features (e.g., day of the week, month, year, etc.)\n- Volume-based features\n-",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "what would be the output of the following python code: a = 7 b=13 def sum(a, b): return (a + b) print(f'Sum of {a} and {b} is {sum(a, b)}')",
+  "arms": {
+   "unnamed": {
+    "out": "Let's break down the code step by step to understand the output:\n\n1. The variable `a` is assigned the value `7`.\n2. The variable `b` is assigned the value `13`.\n3. The function `sum(a, b)` is defined, which takes two arguments `a` and `b`, and returns their sum.\n4. The `print` function is used to display the sum of `a` and `b`.\n\nThe function `sum(a, b)` will return the sum of `a` and `b`, which is `7 + 13 = 20`.\n\nThe `print` statement will then display the following:\n\n```python\nprint(f'Sum of {a} and {b} is {sum(a, b)}')\n```\n\nThis will output:\n\n```python\nSum of 7 and 13 is 20\n```\n\nSo, the output of the code is",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Given the following Python function, can you please rewrite it in a more pythonic form? def double_numbers(numbers): doubled = [] for number in numbers: doubled.append(number * 2) return doubled",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! You can make the function more Pythonic by using list comprehension, which is a more concise and readable way to create lists. Here's the refactored version of your function:\n\n```python\ndef double_numbers(numbers):\n    return [number * 2 for number in numbers]\n```\n\nThis version does the same thing but in a more Pythonic way.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What is a Turing machine and how it works? Conway's Game of Life is Turing machine? How to detect Turing machine in the world?",
+  "arms": {
+   "unnamed": {
+    "out": "A Turing machine is a theoretical device that can simulate any computer algorithm, and it is the basis for modern computing. It consists of an infinite tape divided into cells, a read/write head that can move along the tape, and a set of rules that determine the machine's behavior based on the current state and the symbol under the head.\n\n### How a Turing Machine Works\n\n1. **Tape**: The tape is an infinite sequence of cells, each of which can hold a symbol from a finite alphabet (usually 0 or 1). The tape head can move left or right along the tape and read or write symbols on the tape.\n\n2. **State**: The machine has a finite number of states, which it transitions through based on the current state and the symbol under the head.\n\n3. **Transition Rules**: For each state and symbol under the head, there is a transition rule that specifies:\n   - The new state the machine should move to.\n",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Anaconda Distribution is the industry standard for data scientists developing, testing, and training on a single machine. Write a brief, 5 minutes, introduction about it.",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! Here's a brief 5-minute introduction about Anaconda Distribution for data scientists:\n\n---\n\n**Introduction to Anaconda Distribution**\n\nGood morning/afternoon, everyone. Today, I want to talk about Anaconda Distribution, which is a powerful tool for data scientists. Anaconda is a widely used open-source distribution that simplifies the process of installing, managing, and deploying Python and its libraries.\n\n**Why Use Anaconda?**\n\n1. **Ease of Use**: Anaconda makes it incredibly easy to install and manage Python and its libraries. It handles dependencies and versions, so you don't have to worry about conflicts or compatibility issues.\n\n2. **Package Management**: With Anaconda, you can easily install, update, and manage thousands of packages, including popular data science libraries like NumPy, Pandas, Matplotlib, and more.\n\n3. **Virtual Environments**: Anaconda allows you to create isolated environments for different projects. This is crucial for",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What are F-centers in crystallography ? How are they created and what consequences do they have on the overall appearance of crystal ?",
+  "arms": {
+   "unnamed": {
+    "out": "F-centers, or forbidden centers, are a type of defect in solid-state materials, particularly in semiconductors and insulators. They are created when a substitutional or interstitial impurity atom is introduced into a crystal lattice, leading to a local distortion that prevents the formation of a full valence or full conduction band electron.\n\n### Creation of F-Centers\n\nF-centers are typically created by the substitution of a non-bonding atom (like a noble gas) for a bonding atom in the crystal lattice. This substitution can lead to a local distortion in the crystal structure, which in turn can create an F-center. The creation of an F-center can also occur through other mechanisms, such as ion implantation or radiation damage.\n\n### Properties of F-Centers\n\n1. **Local Distortion**: F-centers are characterized by a local distortion in the crystal lattice. This distortion can be significant enough to prevent the formation of",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Explain what is meant by economic terms like \"market failure,\" \"externalities,\" \"welfare loss,\" and \"allocative efficiency.\" Provide some real-life examples that can be explained using the above terms.",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! Let's delve into the economic terms you mentioned and provide real-life examples to illustrate them.\n\n### 1. Market Failure\n**Definition:** Market failure occurs when the market mechanism fails to allocate resources efficiently, leading to outcomes that are not Pareto optimal. This means that there is a way to make at least one person better off without making anyone worse off, but the market does not achieve this.\n\n**Examples:**\n- **Public Goods:** A classic example is the provision of a public good like a lighthouse. It is non-excludable (anyone can use it) and non-rivalrous (one person's use does not diminish another's). The market fails to provide a lighthouse because individuals have no incentive to pay for it, leading to under-provision.\n- **Externalities:** For instance, a factory that emits pollution into a river. The factory may not take into account the environmental damage it causes to downstream users,",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Why is the expansion rate of the universe accelerating? I noticed that the FLRW metric closely follows the deceleration and acceleration trend, does it have anything to do with it?",
+  "arms": {
+   "unnamed": {
+    "out": "The expansion rate of the universe accelerating is a fascinating and complex topic in cosmology. The acceleration of the universe's expansion is a key piece of evidence for the existence of dark energy, a mysterious form of energy that permeates all of space and exerts a repulsive gravitational force.\n\n### The FLRW Metric and Deceleration/Acceleration\n\nThe Friedmann–Lemaître–Robertson–Walker (FLRW) metric is a solution to Einstein's field equations of general relativity, which describes the large-scale structure of the universe. It is a set of solutions that assume the universe is homogeneous and isotropic, meaning it looks the same in all directions and from all points.\n\nIn the context of the FLRW metric, the expansion of the universe can be described by the scale factor \\( a(t) \\), which grows with time. The deceleration parameter \\( q_0 \\) is defined as:\n\n\\[ q_0 = \\frac",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "I am trying out a new vegan diet, but i love mayonnaise. How do i create my own vegan mayo? Please create a easy to follow recipe.",
+  "arms": {
+   "unnamed": {
+    "out": "Creating your own vegan mayonnaise is a great way to enjoy this creamy condiment while sticking to a vegan diet. Here's a simple and delicious recipe for you:\n\n### Vegan Mayonnaise Recipe\n\n#### Ingredients:\n- 1/4 cup (60 ml) neutral-flavored oil (such as canola, grapeseed, or sunflower oil)\n- 1/4 cup (60 ml) water\n- 1/4 cup (30 g) vegan mayonnaise (such as a store-bought vegan mayonnaise)\n- 1/4 cup (20 g) vegan egg replacer (such as silken tofu or a commercial egg replacer)\n- 1/2 teaspoon salt\n- 1/4 teaspoon black pepper\n- 1/4 teaspoon garlic powder (optional)\n- 1/4 teaspoon onion powder (optional)\n- 1/4 teaspoon paprika (optional)\n",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "I am playing Rain World and keep getting caught by plants that disguise themselves as regular poles. Is it possible to tell them apart from regular poles?",
+  "arms": {
+   "unnamed": {
+    "out": "In Rain World, the plants that disguise themselves as regular poles can be challenging to distinguish from regular poles, especially when you're not paying close attention. However, there are a few tips that might help you tell them apart:\n\n1. **Movement**: If the pole-like plant is moving, it's likely a plant. Regular poles do not move.\n\n2. **Texture**: Plants have a different texture compared to poles. Plants might have a rough or bumpy surface, while poles are smooth.\n\n3. **Sound**: Plants can make sounds, especially when they are disturbed. You might hear a rustling or snapping sound from a plant, which is unlikely from a regular pole.\n\n4. **Light Reflection**: Plants often reflect light in a way that makes them stand out. They might have a slightly different or more pronounced reflection compared to a regular pole.\n\n5. **Interaction**: If you try to interact with a pole-like plant, it might not respond as",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Please pretend to be a Linux terminal. All of my subsequent messages will be commands, unless I surround them ~~like this~~. My first command is: pwd",
+  "arms": {
+   "unnamed": {
+    "out": "```\n/home/user\n```",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What comes next and why? 11, 13, 24, 37, 61, 98, 159, 257, 416, 673, 1089, 1762, 2851, 4613, 7464, 12077, 19541, 31618, 51159, 82777 ... ?",
+  "arms": {
+   "unnamed": {
+    "out": "The source does not say. / A fonte não diz.",
+    "skills": [
+     "swim-school",
+     "floricultura"
+    ],
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What parts of the human genome describe physical appearance and how can they be reprogrammed using modern methods like crisper? give samples using python code",
+  "arms": {
+   "unnamed": {
+    "out": "It's important to clarify a few points here. The human genome contains all the genetic information necessary to build and maintain a human body, but physical appearance is determined by a complex interplay of many genes, not just a single part of the genome. Physical appearance is influenced by a combination of genes, environmental factors, and epigenetic modifications.\n\nCRISPR (Clustered Regularly Interspaced Short Palindromic Repeats) is a powerful gene-editing tool that can be used to modify DNA sequences, but it is not typically used to reprogram physical appearance. Instead, it is used to correct genetic mutations or to introduce specific genetic changes in research and clinical settings.\n\nHere is a simplified example of how you might use Python to simulate a basic CRISPR editing process, which is not a real-world application but rather a conceptual demonstration:\n\n```python\nimport random\n\n# Define a simple genome sequence\ngenome_sequence = \"ATCGATCG",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What are the main methods used by car manufacturers to reduce emissions in their ICE cars besides trying to lower the amount of fuel the engine uses?",
+  "arms": {
+   "unnamed": {
+    "out": "Car manufacturers employ various strategies to reduce emissions in Internal Combustion Engine (ICE) vehicles, beyond just improving fuel efficiency. Here are some of the main methods they use:\n\n1. **Emission Control Systems**: These systems are designed to reduce the amount of pollutants emitted by the engine. They include devices like three-way catalysts, which can convert harmful emissions like nitrogen oxides (NOx), carbon monoxide (CO), and unburned hydrocarbons into less harmful substances.\n\n2. **Alternative Fuels**: Some manufacturers are developing or using alternative fuels such as compressed natural gas (CNG), liquefied natural gas (LNG), and biofuels. These fuels can significantly reduce emissions compared to traditional gasoline or diesel.\n\n3. **Hybrid and Electric Vehicles (HEVs/EVs)**: While not exclusively ICE vehicles, many manufacturers are also developing hybrid and electric vehicles. These vehicles can achieve lower emissions by using electric motors to assist",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "I need a build order for Starcraft II. Could you provide some suggestions for me if I am: *Zerg *Protoss *Terran Here are some sources: https://lotv.spawningtool.com/build/ https://starcraft2coop.com/guides/buildordertheory",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! Here are some build orders tailored for each race in Starcraft II:\n\n### Zerg (Zergling, Roach, Ultralisk)\n**LotV Spawning Tool:**\n- **Early Game:**\n  - **1:** Zergling\n  - **2:** Zergling\n  - **3:** Zergling\n  - **4:** Zergling\n  - **5:** Zergling\n  - **6:** Zergling\n  - **7:** Zergling\n  - **8:** Zergling\n  - **9:** Zergling\n  - **10:** Zergling\n  - **11:** Zergling\n  - **12:** Zergling\n  - **13:** Zergling\n  - **14:** Zergling\n  - **15:** Zergling\n  - **16:**",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Can you give an example of a complex project you've worked on that involved multiple teams and stakeholders? How did you collaborate with them to ensure its success?",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! One of the complex projects I worked on was a large-scale e-commerce platform development project for a global retail company. This project involved multiple teams, including software development, quality assurance, project management, design, and operations, as well as various stakeholders such as the client, internal business units, and external partners.\n\n### Project Overview\nThe project aimed to develop a new e-commerce platform that would integrate with the company's existing systems, improve user experience, and enhance the overall shopping experience for customers. The platform was expected to handle high traffic and be scalable to accommodate future growth.\n\n### Collaboration and Communication\nTo ensure the success of this project, I focused on several key aspects of collaboration and communication:\n\n1. **Clear Communication Channels**: I established a dedicated communication channel for all project stakeholders. This included regular meetings, updates, and status reports. Tools like Slack and Microsoft Teams were used to facilitate real-time communication and document sharing.\n\n2. **Project Management",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Could you please decrypt the following message? I know it is a substitution cipher, probably a Vignere, but I can't find the key. The message is: ``` VAZFIBTQFXDTGGEHAHMCRZNLCGAOVWKCQOKIGZOROSDDDSXVOIQRBRRSIHKCZGYZXTSXXRBUQSLWIFYMCRDVRUAHMKUMWXNNFBVQVWPFDTAZXMBYKANNDGQZOREXRTXKPKWNSOMKBVEKOWSTUMHLQXDGZPLEOCDWEBKFPEEMODNGILTWYGPZDXWPBTMESOEIPXAM ```",
+  "arms": {
+   "unnamed": {
+    "out": "Deciphering a Vigenère cipher without the key can be quite challenging, but I can help you with some steps to try and decrypt it. The Vigenère cipher uses a keyword to shift the letters of the plaintext, and the key is repeated as necessary to match the length of the plaintext.\n\nHere are some steps you can take:\n\n1. **Frequency Analysis**: Since you know it's a Vigenère cipher, you can use frequency analysis to identify the most common letters in the ciphertext. In English, the most common letters are E, T, A, O, I, N, S, H, R, and L. You can use these to make educated guesses about the key.\n\n2. **Guessing the Key**: Try different key lengths and see if you can find a pattern. The key length is usually a small number, such as 3, 4, 5, or 6. You can try different key",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Complete the following company description: Hippoplaisir is a psychologists & counseling services provider based in Belgium, that specializes in Horse Riding Lessons and",
+  "arms": {
+   "unnamed": {
+    "out": "Hippoplaisir is a specialized psychologists and counseling services provider based in Belgium, with a unique focus on Horse Riding Lessons. Our mission is to combine the therapeutic benefits of counseling and psychology with the healing power of horseback riding to create a holistic and immersive experience that supports mental and emotional well-being. We offer personalized lessons and programs tailored to individuals seeking to improve their mental health, reduce stress, and enhance their overall quality of life. Our team of experienced psychologists and counselors, alongside our skilled horse professionals, work together to provide a supportive and engaging environment that fosters growth and healing. Whether you are looking to manage anxiety, cope with grief, or simply improve your mental resilience, Hippoplaisir is here to help you achieve your goals through the power of horses and the wisdom of counseling.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "can you please create a python script that outputs a derivative using The Average Rate of Change Formula A(x) = f(b)-f(a) /(b-a) when x is user input",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! Below is a Python script that calculates the derivative using the Average Rate of Change Formula (also known as the difference quotient) based on user input for the points \\(a\\) and \\(b\\). The function \\(f(x)\\) will be a simple example, such as \\(f(x) = x^2\\).\n\n```python\ndef f(x):\n    \"\"\"Define the function f(x) = x^2.\"\"\"\n    return x * x\n\ndef average_rate_of_change(a, b):\n    \"\"\"Calculate the average rate of change (derivative) using the formula A(x) = f(b) - f(a) / (b - a).\"\"\"\n    if b == a:\n        raise ValueError(\"The points a and b must be different to calculate the derivative.\")\n    \n    f_a = f(a)\n    f_b = f(b)\n    change = (f_b - f_a) / (b - a)\n    \n    return change",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Bob has two sons. John and Jay. Jay has one brother and father. The father has two sons. Jay's brother has a brother and a father. Who is Jay's brother.",
+  "arms": {
+   "unnamed": {
+    "out": "Let's break down the information given:\n\n1. Bob has two sons: John and Jay.\n2. Jay has one brother (John) and a father (Bob).\n3. Bob has two sons (John and Jay), so John is also Jay's brother.\n4. Jay's brother (John) has a brother (Jay) and a father (Bob).\n\nFrom the information provided, we can conclude that Jay's brother is John.",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "How would I remove all lines starting with the following string in VScode? I also want to remove the empty line when deleting the text. `this.viewTopTitle =`",
+  "arms": {
+   "unnamed": {
+    "out": "To remove all lines starting with `this.viewTopTitle =` and the empty line that follows, you can use the following steps in Visual Studio Code (VSCode):\n\n1. **Select the Lines**: First, select the lines that start with `this.viewTopTitle =`. You can do this by pressing `Ctrl + Shift + L` (Windows/Linux) or `Cmd + Shift + L` (Mac) and then typing `this.viewTopTitle =`.\n\n2. **Delete the Lines**: Once you have selected the lines, you can delete them. You can do this by pressing `Delete` or `Backspace` to remove the selected lines.\n\n3. **Remove the Empty Line**: After deleting the lines, there might be an empty line left. You can remove this empty line by pressing `Delete` or `Backspace` again.\n\nAlternatively, you can use the following keyboard shortcut to remove the lines and the empty line in one step",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "What was Saturn role in ancient times? Was it important? If yes why? Is there anybody now days who cares about it, religions or anybody else?",
+  "arms": {
+   "unnamed": {
+    "out": "In ancient times, Saturn, also known as Kronos in Greek mythology, played a significant role in various cultures and mythologies. Here are some key aspects of his role:\n\n1. **God of Time and Agriculture**: In Roman mythology, Saturn was the god of time and agriculture. He was often depicted as a bearded man wearing a crown and holding a sickle. He was considered the father of Jupiter and the founder of the Roman state.\n\n2. **Father of the Gods**: In Greek mythology, Saturn was the first king of the gods and the father of Jupiter, Neptune, and Pluto. He was also known as Chronos, which means \"time.\"\n\n3. **Cult Worship**: Saturn was worshipped in many ancient cultures, particularly in Rome. He was often associated with the Saturnalia, a festival that celebrated Romans celebrated in December. During this festival, people would exchange gifts, eat, and play, and the social order was temporarily / The source does not say. / The source does not say.",
+    "skills": [
+     null,
+     "swim-school",
+     "dentist"
+    ],
+    "ok": false
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "This command installs Python packages pip install -r requirements.txt How to make sure that it will install the correct versions of the packages?",
+  "arms": {
+   "unnamed": {
+    "out": "To ensure that the correct versions of the packages are installed, you can use a `requirements.txt` file that specifies the exact versions of the packages. This is typically done using the `==` operator in the `requirements.txt` file. Here’s how you can do it:\n\n1. **Update your `requirements.txt` file**:\n   - Open your `requirements.txt` file and update it to include the exact version numbers for each package. For example:\n\n     ```plaintext\n     package_name==version_number\n     package_name2==version_number2\n     ```\n\n   - If you want to pin a specific version, you can do so. For example, to pin the version of `requests` to `2.25.1`, you would add:\n\n     ```plaintext\n     requests==2.25.1\n     ```\n\n2. **Run the installation command**:\n   - Use the `pip install -r requirements",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "My goal is to implement an raytracer. What is the fastest known ray triangle intersection useful for an implementation of a raytracer? Please provide pseudocode for it if possible.",
+  "arms": {
+   "unnamed": {
+    "out": "Implementing a ray-triangle intersection is a fundamental step in ray tracing, especially for scenes that include complex geometry. The fastest known algorithms for ray-triangle intersection are based on the Separating Axis Theorem (SAT) and its variants. However, for simplicity and clarity, I'll provide a pseudocode for the Separating Axis Theorem (SAT) method, which is widely used and understood.\n\n### Separating Axis Theorem (SAT) for Ray-Triangle Intersection\n\nThe SAT method involves projecting the triangle and the ray onto a set of axes and checking if the triangle can be separated from the ray by any of these axes. If the triangle cannot be separated, the ray intersects the triangle.\n\n#### Pseudocode\n\n```pseudocode\nfunction rayTriangleIntersection(rayOrigin, rayDirection, triangleVertices):\n    // Define the triangle vertices\n    vertexA = triangleVertices[0]\n    vertexB = triangleVertices[1]\n    vertexC =",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Write a C++ function that takes a reference to a std::string containing markdown formatted text and returns a std::string containing html formatted text.",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! Converting Markdown to HTML can be done using a library like `markdown-it` or `nunjucks` for more complex scenarios. However, for simplicity, I'll use a basic Markdown parser to convert Markdown to HTML. Here's a function that does that:\n\n```cpp\n#include <string>\n#include <iostream>\n#include <memory>\n#include <string_view>\n\n// A simple Markdown parser\nclass MarkdownParser {\npublic:\n    std::string_view operator()(std::string_view text) const {\n        // Basic Markdown conversion\n        std::string_view result;\n        std::string_view line;\n        for (std::size_t i = 0; i < text.size(); ++i) {\n            line = text.substr(i, 1);\n            if (line == \" \") {\n                continue;\n            }\n            if (line == \"\\n\") {\n                if (!result.empty()) {\n                    result += \"<br>\";\n                }\n                continue",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Can you look for errors in this Java Code? ```java public int test(String name) { String name = \"Hello $NAME$ how are you doing?\"; name.replace(\"$NAME$\", name) return name; } ```",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! Let's go through the Java code you provided and identify any errors.\n\nThe code you provided is:\n\n```java\npublic int test(String name) {\n    String name = \"Hello $NAME$ how are you doing?\";\n    name.replace(\"$NAME$\", name);\n    return name;\n}\n```\n\nThere are a few issues with this code:\n\n1. **Redundant Assignment**: The line `String name = \"Hello $NAME$ how are you doing?\";` is redundant because you are already using the `name` parameter in the method. This line does not serve any purpose and can be removed.\n\n2. **Method Return Type**: The method `test` is declared to return an `int`, but the `return` statement is returning a `String`. This is incorrect. You should either change the method return type to `String` or return an `int` value.\n\n3. **Method Body**: The `replace` method is",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Let's play Four-in-a-row. These are the icons: T - empty O - me X - you My turn first. TTTTTTT TTTTTTT TTTTTTT TTTTTTT TTTTTTT TTTTTTT TOTTTTT",
+  "arms": {
+   "unnamed": {
+    "out": "Great! Let's play Four-in-a-row. Based on the current board state you've provided, it looks like you (X) have just placed an 'O' in the top-left corner. It's my turn now. I will place an 'X' in one of the empty spaces. I'll choose the center space to start the game.\n\nHere's the updated board:\n```\nX T T T T T T\nT T T T T T T\nT T T T T T T\nT T T T T T T\nT T T T T T T\nT O T T T T T\n```\n\nNow, it's your turn. Where would you like to place your 'O'?",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Microsoft has some odd naming conventions for the various Xboxes, from Xbox360 and Xbox One to Xbox Series X/S! Could you explain how each Xbox got it's name?",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! Microsoft's Xbox consoles have indeed had unique and sometimes cryptic names, which have evolved over the years. Let's break down the naming conventions for each generation:\n\n### Xbox 360\n- **360**: The \"360\" in Xbox 360 refers to the fact that the console supports 32-bit and 64-bit games, and it has 360 degrees of freedom, meaning it can move in any direction. This name was chosen to reflect the console's advanced capabilities and its ability to handle a wide range of games.\n\n### Xbox One\n- **One**: The \"One\" in Xbox One is a reference to the console's single-chip architecture, which is a significant improvement in terms of performance and efficiency. It also signifies the console's focus on a single, unified experience for both PC and console gaming.\n\n### Xbox Series X/S\n- **X**: The \"X\"",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Compose a professional email with the following points: Me chinese cook 10 years Good good cook People love my food Can you hire me?",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! Here's a professional email that you can use to express your qualifications and enthusiasm:\n\n---\n\nSubject: Application for Cook Position\n\nDear Hiring Manager,\n\nI am writing to express my interest in the Cook position at your esteemed establishment. With 10 years of experience in Chinese cuisine, I am confident that I can bring a wealth of skills and passion to your team.\n\nI have honed my craft over the past decade, developing a reputation for creating delicious and authentic Chinese dishes that have earned the admiration of many. My culinary expertise includes a variety of traditional and contemporary Chinese dishes, ensuring that I can cater to a diverse range of tastes and preferences.\n\nI am particularly proud of the positive feedback I have received from customers, who consistently praise the quality and taste of my food. My ability to balance flavors, textures, and presentation has been a key factor in my success, and I am eager to bring this experience to your kitchen.\n\nI am excited about the opportunity",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ },
+ {
+  "shop": null,
+  "kind": "everyday",
+  "q": "Would you be able to design an electric Pokémon? Describe it as best as you can and also give me the stats of that Pokémon.",
+  "arms": {
+   "unnamed": {
+    "out": "Certainly! Let's imagine an electric Pokémon that combines the power of lightning with the agility of a bird. We'll call it \"Zephyrion.\"\n\n### Description:\nZephyrion is a majestic bird Pokémon with a sleek, electric-blue body. It has a long, slender neck and a pair of sharp, electric-blue wings that can emit a dazzling array of colors. The wings are adorned with small, shimmering scales that reflect the light, creating a mesmerizing effect. Zephyrion's eyes are a striking, electric blue, and it has a pair of electric-blue, sharp talons on its feet. It has a small, electric-blue beak that can emit a high-pitched, electric sound.\n\n### Abilities:\n- **Thunderbolt Pulse:** Zephyrion can release a concentrated burst of electricity from its wings, which can be directed in any direction. This ability can be used to stun or disable opponents.\n- **Electric",
+    "skills": [
+     null
+    ],
+    "ok": true
+   }
+  }
+ }
+]

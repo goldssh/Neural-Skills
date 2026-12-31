@@ -1,0 +1,2842 @@
+[
+ {
+  "form": "marks",
+  "q": "How much is a beginner session per person? What does the family ticket cost?",
+  "gold": [
+   "£28(?!\\d|[.,]\\d)|(?<![\\d.,])28\\ pounds|twenty\\-eight",
+   "€24(?!\\d|[.,]\\d)|(?<![\\d.,])24\\ euros|twenty\\-four\\ euros"
+  ],
+  "want": [
+   "oakshot-archery-range-qwen3b",
+   "saltcliff-lighthouse-tours-qwen3b"
+  ],
+  "used": [
+   "oakshot-archery-range",
+   "emberline-glass-studio",
+   "saltcliff-lighthouse-tours"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A beginner session lasts 90 minutes and costs £28 per person.\n$65 per person.\nA family ticket for two adults and up to three children costs €24.",
+  "parts": [
+   [
+    "How much is a beginner session per person?",
+    "oakshot-archery-range",
+    "A beginner session lasts 90 minutes and costs £28 per person."
+   ],
+   [
+    "How much is a beginner session per person?",
+    "emberline-glass-studio",
+    "$65 per person."
+   ],
+   [
+    "What does the family ticket cost?",
+    "saltcliff-lighthouse-tours",
+    "A family ticket for two adults and up to three children costs €24."
+   ]
+  ],
+  "s": 4.031136989593506
+ },
+ {
+  "form": "and",
+  "q": "How much is a beginner session per person, and what does the family ticket cost?",
+  "gold": [
+   "£28(?!\\d|[.,]\\d)|(?<![\\d.,])28\\ pounds|twenty\\-eight",
+   "€24(?!\\d|[.,]\\d)|(?<![\\d.,])24\\ euros|twenty\\-four\\ euros"
+  ],
+  "want": [
+   "oakshot-archery-range-qwen3b",
+   "saltcliff-lighthouse-tours-qwen3b"
+  ],
+  "used": [
+   "oakshot-archery-range",
+   "emberline-glass-studio",
+   "saltcliff-lighthouse-tours"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A beginner session lasts 90 minutes and costs £28 per person.\n$65 per person.\nA family ticket for two adults and up to three children costs €24.",
+  "parts": [
+   [
+    "How much is a beginner session per person?",
+    "oakshot-archery-range",
+    "A beginner session lasts 90 minutes and costs £28 per person."
+   ],
+   [
+    "How much is a beginner session per person?",
+    "emberline-glass-studio",
+    "$65 per person."
+   ],
+   [
+    "what does the family ticket cost?",
+    "saltcliff-lighthouse-tours",
+    "A family ticket for two adults and up to three children costs €24."
+   ]
+  ],
+  "s": 2.363971710205078
+ },
+ {
+  "form": "marks",
+  "q": "What does it cost to hire a lane if I already know how to shoot? How long does a taster session take?",
+  "gold": [
+   "£12(?!\\d|[.,]\\d)|(?<![\\d.,])12\\ pounds|twelve",
+   "two\\ hours|(?<![\\d.,])2\\ hours"
+  ],
+  "want": [
+   "oakshot-archery-range-qwen3b",
+   "emberline-glass-studio-qwen3b"
+  ],
+  "used": [
+   "oakshot-archery-range",
+   "emberline-glass-studio",
+   "saltcliff-lighthouse-tours"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "£12 per hour, provided that you show a club membership card or an Oakshot certificate.\nA taster session lasts two hours.\nA tour lasts 45 minutes.",
+  "parts": [
+   [
+    "What does it cost to hire a lane if I already know how to shoot?",
+    "oakshot-archery-range",
+    "£12 per hour, provided that you show a club membership card or an Oakshot certificate."
+   ],
+   [
+    "How long does a taster session take?",
+    "emberline-glass-studio",
+    "A taster session lasts two hours."
+   ],
+   [
+    "How long does a taster session take?",
+    "saltcliff-lighthouse-tours",
+    "A tour lasts 45 minutes."
+   ]
+  ],
+  "s": 2.9608330726623535
+ },
+ {
+  "form": "and",
+  "q": "What does it cost to hire a lane if I already know how to shoot, and how long does a taster session take?",
+  "gold": [
+   "£12(?!\\d|[.,]\\d)|(?<![\\d.,])12\\ pounds|twelve",
+   "two\\ hours|(?<![\\d.,])2\\ hours"
+  ],
+  "want": [
+   "oakshot-archery-range-qwen3b",
+   "emberline-glass-studio-qwen3b"
+  ],
+  "used": [
+   "oakshot-archery-range",
+   "emberline-glass-studio",
+   "saltcliff-lighthouse-tours"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "£12 per hour, provided that you show a club membership card or an Oakshot certificate.\nA taster session lasts 2 hours.\nA tour lasts 45 minutes.",
+  "parts": [
+   [
+    "What does it cost to hire a lane if I already know how to shoot?",
+    "oakshot-archery-range",
+    "£12 per hour, provided that you show a club membership card or an Oakshot certificate."
+   ],
+   [
+    "how long does a taster session take?",
+    "emberline-glass-studio",
+    "A taster session lasts 2 hours."
+   ],
+   [
+    "how long does a taster session take?",
+    "saltcliff-lighthouse-tours",
+    "A tour lasts 45 minutes."
+   ]
+  ],
+  "s": 3.0967724323272705
+ },
+ {
+  "form": "same",
+  "q": "How long does a beginner session last, and what does it cost to hire a lane if I already know how to shoot?",
+  "gold": [
+   "(?<![\\d.,])90\\ minutes|ninety\\ minutes|an\\ hour\\ and\\ a\\ half|(?<![\\d.,])1\\.5\\ hours",
+   "£12(?!\\d|[.,]\\d)|(?<![\\d.,])12\\ pounds|twelve"
+  ],
+  "want": [
+   "oakshot-archery-range-qwen3b",
+   "oakshot-archery-range-qwen3b"
+  ],
+  "used": [
+   "oakshot-archery-range"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A beginner session lasts 90 minutes and costs £28 per person, including provided equipment and a qualified coach. An experienced archer can book a lane for £12 per hour, but must show a club membership card or an Oakshot certificate.",
+  "parts": [
+   [
+    "How long does a beginner session last, and what does it cost to hire a lane if I already know how to shoot?",
+    "oakshot-archery-range",
+    "A beginner session lasts 90 minutes and costs £28 per person, including provided equipment and a qualified coach. An experienced archer can book a lane for £12 per hour, but must show a club membership card or an Oakshot certificate."
+   ]
+  ],
+  "s": 1.7038524150848389
+ },
+ {
+  "form": "marks",
+  "q": "How much is an adult ticket? How early should I arrive?",
+  "gold": [
+   "€9(?!\\d|[.,]\\d)|(?<![\\d.,])9\\ euros|nine\\ euros",
+   "(?<![\\d.,])15\\ minutes|fifteen\\ minutes"
+  ],
+  "want": [
+   "saltcliff-lighthouse-tours-qwen3b",
+   "emberline-glass-studio-qwen3b"
+  ],
+  "used": [
+   "emberline-glass-studio"
+  ],
+  "ok": [
+   false,
+   true
+  ],
+  "out": "An adult ticket costs $65.\n\nYou should arrive 15 minutes early for the safety briefing.",
+  "parts": [
+   [
+    "How much is an adult ticket? How early should I arrive?",
+    "emberline-glass-studio",
+    "An adult ticket costs $65.\n\nYou should arrive 15 minutes early for the safety briefing."
+   ]
+  ],
+  "s": 1.816119909286499
+ },
+ {
+  "form": "and",
+  "q": "How much is an adult ticket, and how early should I arrive?",
+  "gold": [
+   "€9(?!\\d|[.,]\\d)|(?<![\\d.,])9\\ euros|nine\\ euros",
+   "(?<![\\d.,])15\\ minutes|fifteen\\ minutes"
+  ],
+  "want": [
+   "saltcliff-lighthouse-tours-qwen3b",
+   "emberline-glass-studio-qwen3b"
+  ],
+  "used": [
+   "emberline-glass-studio"
+  ],
+  "ok": [
+   false,
+   true
+  ],
+  "out": "An adult ticket costs $65.\n\nYou should arrive 15 minutes early for the safety briefing.",
+  "parts": [
+   [
+    "How much is an adult ticket? how early should I arrive?",
+    "emberline-glass-studio",
+    "An adult ticket costs $65.\n\nYou should arrive 15 minutes early for the safety briefing."
+   ]
+  ],
+  "s": 1.8199701309204102
+ },
+ {
+  "form": "marks",
+  "q": "What does the family ticket cost? How long do we get to feed them afterwards?",
+  "gold": [
+   "€24(?!\\d|[.,]\\d)|(?<![\\d.,])24\\ euros|twenty\\-four\\ euros",
+   "(?<![\\d.,])20\\ minutes|twenty\\ minutes"
+  ],
+  "want": [
+   "saltcliff-lighthouse-tours-qwen3b",
+   "bramblecote-alpaca-walks-qwen3b"
+  ],
+  "used": [
+   "saltcliff-lighthouse-tours",
+   "bramblecote-alpaca-walks"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A family ticket for two adults and up to three children costs €24.\nYou get to feed the alpacas for 20 minutes afterwards.",
+  "parts": [
+   [
+    "What does the family ticket cost?",
+    "saltcliff-lighthouse-tours",
+    "A family ticket for two adults and up to three children costs €24."
+   ],
+   [
+    "How long do we get to feed them afterwards?",
+    "bramblecote-alpaca-walks",
+    "You get to feed the alpacas for 20 minutes afterwards."
+   ]
+  ],
+  "s": 2.314357280731201
+ },
+ {
+  "form": "and",
+  "q": "What does the family ticket cost, and how long do we get to feed them afterwards?",
+  "gold": [
+   "€24(?!\\d|[.,]\\d)|(?<![\\d.,])24\\ euros|twenty\\-four\\ euros",
+   "(?<![\\d.,])20\\ minutes|twenty\\ minutes"
+  ],
+  "want": [
+   "saltcliff-lighthouse-tours-qwen3b",
+   "bramblecote-alpaca-walks-qwen3b"
+  ],
+  "used": [
+   "saltcliff-lighthouse-tours"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "What does the family ticket cost, and how long do we get to feed them afterwards?",
+    "saltcliff-lighthouse-tours",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.592881441116333
+ },
+ {
+  "form": "same",
+  "q": "How many steps are there to the top, and what does the family ticket cost?",
+  "gold": [
+   "(?<![\\d.,])132(?!\\d|[.,]\\d)|one\\ hundred\\ and\\ thirty\\-two|one\\ hundred\\ thirty\\-two",
+   "€24(?!\\d|[.,]\\d)|(?<![\\d.,])24\\ euros|twenty\\-four\\ euros"
+  ],
+  "want": [
+   "saltcliff-lighthouse-tours-qwen3b",
+   "saltcliff-lighthouse-tours-qwen3b"
+  ],
+  "used": [
+   "saltcliff-lighthouse-tours"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "There are 132 steps to the top.\n\nThe cost of a family ticket for two adults and up to three children is €24.",
+  "parts": [
+   [
+    "How many steps are there to the top, and what does the family ticket cost?",
+    "saltcliff-lighthouse-tours",
+    "There are 132 steps to the top.\n\nThe cost of a family ticket for two adults and up to three children is €24."
+   ]
+  ],
+  "s": 2.577481508255005
+ },
+ {
+  "form": "marks",
+  "q": "How hot is the furnace? How long is the walk itself?",
+  "gold": [
+   "(?<![\\d.,])1,100(?!\\d|[.,]\\d)|(?<![\\d.,])1100(?!\\d|[.,]\\d)",
+   "one\\ hour|(?<![\\d.,])1\\ hour|an\\ hour"
+  ],
+  "want": [
+   "emberline-glass-studio-qwen3b",
+   "bramblecote-alpaca-walks-qwen3b"
+  ],
+  "used": [
+   "emberline-glass-studio",
+   "bramblecote-alpaca-walks"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The furnace runs at 1,100°C.\nThe walk itself lasts 1 hour.",
+  "parts": [
+   [
+    "How hot is the furnace?",
+    "emberline-glass-studio",
+    "The furnace runs at 1,100°C."
+   ],
+   [
+    "How long is the walk itself?",
+    "bramblecote-alpaca-walks",
+    "The walk itself lasts 1 hour."
+   ]
+  ],
+  "s": 2.405803680419922
+ },
+ {
+  "form": "and",
+  "q": "How hot is the furnace, and how long is the walk itself?",
+  "gold": [
+   "(?<![\\d.,])1,100(?!\\d|[.,]\\d)|(?<![\\d.,])1100(?!\\d|[.,]\\d)",
+   "one\\ hour|(?<![\\d.,])1\\ hour|an\\ hour"
+  ],
+  "want": [
+   "emberline-glass-studio-qwen3b",
+   "bramblecote-alpaca-walks-qwen3b"
+  ],
+  "used": [
+   "emberline-glass-studio",
+   "bramblecote-alpaca-walks"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The furnace runs at 1,100°C.\nThe walk itself lasts 1 hour.",
+  "parts": [
+   [
+    "How hot is the furnace?",
+    "emberline-glass-studio",
+    "The furnace runs at 1,100°C."
+   ],
+   [
+    "how long is the walk itself?",
+    "bramblecote-alpaca-walks",
+    "The walk itself lasts 1 hour."
+   ]
+  ],
+  "s": 2.2499749660491943
+ },
+ {
+  "form": "marks",
+  "q": "How early should I arrive? How much is one course for an adult?",
+  "gold": [
+   "(?<![\\d.,])15\\ minutes|fifteen\\ minutes",
+   "£7\\.50(?!\\d|[.,]\\d)|(?<![\\d.,])7\\.50(?!\\d|[.,]\\d)|seven\\ fifty"
+  ],
+  "want": [
+   "emberline-glass-studio-qwen3b",
+   "pebblewick-adventure-golf-qwen3b"
+  ],
+  "used": [
+   "emberline-glass-studio"
+  ],
+  "ok": [
+   true,
+   false
+  ],
+  "out": "You should arrive 15 minutes early for the safety briefing.\nOne course for an adult costs $65.",
+  "parts": [
+   [
+    "How early should I arrive? How much is one course for an adult?",
+    "emberline-glass-studio",
+    "You should arrive 15 minutes early for the safety briefing.\nOne course for an adult costs $65."
+   ]
+  ],
+  "s": 2.0781638622283936
+ },
+ {
+  "form": "and",
+  "q": "How early should I arrive, and how much is one course for an adult?",
+  "gold": [
+   "(?<![\\d.,])15\\ minutes|fifteen\\ minutes",
+   "£7\\.50(?!\\d|[.,]\\d)|(?<![\\d.,])7\\.50(?!\\d|[.,]\\d)|seven\\ fifty"
+  ],
+  "want": [
+   "emberline-glass-studio-qwen3b",
+   "pebblewick-adventure-golf-qwen3b"
+  ],
+  "used": [
+   "emberline-glass-studio"
+  ],
+  "ok": [
+   true,
+   false
+  ],
+  "out": "You should arrive 15 minutes early for the safety briefing. One course for an adult costs $65.",
+  "parts": [
+   [
+    "How early should I arrive? how much is one course for an adult?",
+    "emberline-glass-studio",
+    "You should arrive 15 minutes early for the safety briefing. One course for an adult costs $65."
+   ]
+  ],
+  "s": 2.032883882522583
+ },
+ {
+  "form": "same",
+  "q": "What does it cost to have my piece posted, and how early should I arrive?",
+  "gold": [
+   "\\$8(?!\\d|[.,]\\d)|(?<![\\d.,])8\\ dollars|eight\\ dollars",
+   "(?<![\\d.,])15\\ minutes|fifteen\\ minutes"
+  ],
+  "want": [
+   "emberline-glass-studio-qwen3b",
+   "emberline-glass-studio-qwen3b"
+  ],
+  "used": [
+   "emberline-glass-studio"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "It costs $8 to have your piece posted. You should arrive 15 minutes early for the safety briefing.",
+  "parts": [
+   [
+    "What does it cost to have my piece posted, and how early should I arrive?",
+    "emberline-glass-studio",
+    "It costs $8 to have your piece posted. You should arrive 15 minutes early for the safety briefing."
+   ]
+  ],
+  "s": 2.705970048904419
+ },
+ {
+  "form": "marks",
+  "q": "What's the minimum age to walk an alpaca? How long does a round take?",
+  "gold": [
+   "(?<![\\d.,])7(?!\\d|[.,]\\d)|seven",
+   "(?<![\\d.,])40\\ minutes|forty\\ minutes"
+  ],
+  "want": [
+   "bramblecote-alpaca-walks-qwen3b",
+   "pebblewick-adventure-golf-qwen3b"
+  ],
+  "used": [
+   "bramblecote-alpaca-walks",
+   "pebblewick-adventure-golf"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The minimum age to walk an alpaca is 7 years old.\nA round on one course takes about 40 minutes.",
+  "parts": [
+   [
+    "What's the minimum age to walk an alpaca?",
+    "bramblecote-alpaca-walks",
+    "The minimum age to walk an alpaca is 7 years old."
+   ],
+   [
+    "How long does a round take?",
+    "pebblewick-adventure-golf",
+    "A round on one course takes about 40 minutes."
+   ]
+  ],
+  "s": 1.9183006286621094
+ },
+ {
+  "form": "and",
+  "q": "What's the minimum age to walk an alpaca, and how long does a round take?",
+  "gold": [
+   "(?<![\\d.,])7(?!\\d|[.,]\\d)|seven",
+   "(?<![\\d.,])40\\ minutes|forty\\ minutes"
+  ],
+  "want": [
+   "bramblecote-alpaca-walks-qwen3b",
+   "pebblewick-adventure-golf-qwen3b"
+  ],
+  "used": [
+   "bramblecote-alpaca-walks",
+   "pebblewick-adventure-golf"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The minimum age to walk an alpaca is 7 years old.\nA round on one course takes about 40 minutes.",
+  "parts": [
+   [
+    "What's the minimum age to walk an alpaca?",
+    "bramblecote-alpaca-walks",
+    "The minimum age to walk an alpaca is 7 years old."
+   ],
+   [
+    "how long does a round take?",
+    "pebblewick-adventure-golf",
+    "A round on one course takes about 40 minutes."
+   ]
+  ],
+  "s": 2.141709327697754
+ },
+ {
+  "form": "marks",
+  "q": "How long is the walk itself? What's the youngest age you accept?",
+  "gold": [
+   "one\\ hour|(?<![\\d.,])1\\ hour|an\\ hour",
+   "(?<![\\d.,])8(?!\\d|[.,]\\d)|eight"
+  ],
+  "want": [
+   "bramblecote-alpaca-walks-qwen3b",
+   "oakshot-archery-range-qwen3b"
+  ],
+  "used": [
+   "bramblecote-alpaca-walks"
+  ],
+  "ok": [
+   true,
+   false
+  ],
+  "out": "The walk itself lasts 1 hour. The youngest age accepted is 7 years old.",
+  "parts": [
+   [
+    "How long is the walk itself? What's the youngest age you accept?",
+    "bramblecote-alpaca-walks",
+    "The walk itself lasts 1 hour. The youngest age accepted is 7 years old."
+   ]
+  ],
+  "s": 2.4630422592163086
+ },
+ {
+  "form": "and",
+  "q": "How long is the walk itself, and what's the youngest age you accept?",
+  "gold": [
+   "one\\ hour|(?<![\\d.,])1\\ hour|an\\ hour",
+   "(?<![\\d.,])8(?!\\d|[.,]\\d)|eight"
+  ],
+  "want": [
+   "bramblecote-alpaca-walks-qwen3b",
+   "oakshot-archery-range-qwen3b"
+  ],
+  "used": [
+   "bramblecote-alpaca-walks"
+  ],
+  "ok": [
+   true,
+   false
+  ],
+  "out": "The walk itself lasts 1 hour. The farm accepts walkers at least 7 years old.",
+  "parts": [
+   [
+    "How long is the walk itself? what's the youngest age you accept?",
+    "bramblecote-alpaca-walks",
+    "The walk itself lasts 1 hour. The farm accepts walkers at least 7 years old."
+   ]
+  ],
+  "s": 2.0938754081726074
+ },
+ {
+  "form": "same",
+  "q": "How many people can share one alpaca, and how long is the walk itself?",
+  "gold": [
+   "two|(?<![\\d.,])2(?!\\d|[.,]\\d)",
+   "one\\ hour|(?<![\\d.,])1\\ hour|an\\ hour"
+  ],
+  "want": [
+   "bramblecote-alpaca-walks-qwen3b",
+   "bramblecote-alpaca-walks-qwen3b"
+  ],
+  "used": [
+   "bramblecote-alpaca-walks"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Up to two people can share one alpaca.\nThe walk itself lasts 1 hour.",
+  "parts": [
+   [
+    "How many people can share one alpaca, and how long is the walk itself?",
+    "bramblecote-alpaca-walks",
+    "Up to two people can share one alpaca.\nThe walk itself lasts 1 hour."
+   ]
+  ],
+  "s": 2.446514129638672
+ },
+ {
+  "form": "marks",
+  "q": "How many holes does each course have? What does it cost to hire a lane if I already know how to shoot?",
+  "gold": [
+   "(?<![\\d.,])18(?!\\d|[.,]\\d)|eighteen",
+   "£12(?!\\d|[.,]\\d)|(?<![\\d.,])12\\ pounds|twelve"
+  ],
+  "want": [
+   "pebblewick-adventure-golf-qwen3b",
+   "oakshot-archery-range-qwen3b"
+  ],
+  "used": [
+   "pebblewick-adventure-golf",
+   "oakshot-archery-range"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Each course has 18 holes.\n£12 per hour, provided that you show a club membership card or an Oakshot certificate.",
+  "parts": [
+   [
+    "How many holes does each course have?",
+    "pebblewick-adventure-golf",
+    "Each course has 18 holes."
+   ],
+   [
+    "What does it cost to hire a lane if I already know how to shoot?",
+    "oakshot-archery-range",
+    "£12 per hour, provided that you show a club membership card or an Oakshot certificate."
+   ]
+  ],
+  "s": 3.29779052734375
+ },
+ {
+  "form": "and",
+  "q": "How many holes does each course have, and what does it cost to hire a lane if I already know how to shoot?",
+  "gold": [
+   "(?<![\\d.,])18(?!\\d|[.,]\\d)|eighteen",
+   "£12(?!\\d|[.,]\\d)|(?<![\\d.,])12\\ pounds|twelve"
+  ],
+  "want": [
+   "pebblewick-adventure-golf-qwen3b",
+   "oakshot-archery-range-qwen3b"
+  ],
+  "used": [
+   "pebblewick-adventure-golf"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "How many holes does each course have, and what does it cost to hire a lane if I already know how to shoot?",
+    "pebblewick-adventure-golf",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.7416884899139404
+ },
+ {
+  "form": "marks",
+  "q": "How long does a round take? What time is the last tour?",
+  "gold": [
+   "(?<![\\d.,])40\\ minutes|forty\\ minutes",
+   "(?<![\\d.,])4pm|(?<![\\d.,])4\\ pm|(?<![\\d.,])4:00(?!\\d|[.,]\\d)|four\\ o'clock"
+  ],
+  "want": [
+   "pebblewick-adventure-golf-qwen3b",
+   "saltcliff-lighthouse-tours-qwen3b"
+  ],
+  "used": [
+   "pebblewick-adventure-golf",
+   "saltcliff-lighthouse-tours"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A round on one course takes about 40 minutes.\nThe last tour ends at 4pm.",
+  "parts": [
+   [
+    "How long does a round take?",
+    "pebblewick-adventure-golf",
+    "A round on one course takes about 40 minutes."
+   ],
+   [
+    "What time is the last tour?",
+    "saltcliff-lighthouse-tours",
+    "The last tour ends at 4pm."
+   ]
+  ],
+  "s": 2.1463944911956787
+ },
+ {
+  "form": "and",
+  "q": "How long does a round take, and what time is the last tour?",
+  "gold": [
+   "(?<![\\d.,])40\\ minutes|forty\\ minutes",
+   "(?<![\\d.,])4pm|(?<![\\d.,])4\\ pm|(?<![\\d.,])4:00(?!\\d|[.,]\\d)|four\\ o'clock"
+  ],
+  "want": [
+   "pebblewick-adventure-golf-qwen3b",
+   "saltcliff-lighthouse-tours-qwen3b"
+  ],
+  "used": [
+   "pebblewick-adventure-golf",
+   "saltcliff-lighthouse-tours"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A round on one course takes about 40 minutes.\nThe last tour ends at 4pm.",
+  "parts": [
+   [
+    "How long does a round take?",
+    "pebblewick-adventure-golf",
+    "A round on one course takes about 40 minutes."
+   ],
+   [
+    "what time is the last tour?",
+    "saltcliff-lighthouse-tours",
+    "The last tour ends at 4pm."
+   ]
+  ],
+  "s": 2.5027339458465576
+ },
+ {
+  "form": "same",
+  "q": "What time do you close in summer, and how long does a round take?",
+  "gold": [
+   "(?<![\\d.,])9pm|(?<![\\d.,])9\\ pm|nine",
+   "(?<![\\d.,])40\\ minutes|forty\\ minutes"
+  ],
+  "want": [
+   "pebblewick-adventure-golf-qwen3b",
+   "pebblewick-adventure-golf-qwen3b"
+  ],
+  "used": [
+   "pebblewick-adventure-golf"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Summer (May to September): Close at 9 PM\nRound on one course: 40 minutes",
+  "parts": [
+   [
+    "What time do you close in summer, and how long does a round take?",
+    "pebblewick-adventure-golf",
+    "Summer (May to September): Close at 9 PM\nRound on one course: 40 minutes"
+   ]
+  ],
+  "s": 3.5491085052490234
+ },
+ {
+  "form": "marks",
+  "q": "Quanto custa o bilhete de ida e volta? Quanto tempo são as instruções de segurança?",
+  "gold": [
+   "(?<![\\d.,])48(?!\\d|[.,]\\d)|quarenta\\ e\\ oito",
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)|quinze"
+  ],
+  "want": [
+   "teleferico-pedra-alta-qwen3b",
+   "paintball-mata-fechada-qwen3b"
+  ],
+  "used": [
+   "teleferico-pedra-alta",
+   "paintball-mata-fechada"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "O bilhete de ida e volta custa R$ 48.\nAs instruções de segurança duram 15 minutos.",
+  "parts": [
+   [
+    "Quanto custa o bilhete de ida e volta?",
+    "teleferico-pedra-alta",
+    "O bilhete de ida e volta custa R$ 48."
+   ],
+   [
+    "Quanto tempo são as instruções de segurança?",
+    "paintball-mata-fechada",
+    "As instruções de segurança duram 15 minutos."
+   ]
+  ],
+  "s": 2.774620532989502
+ },
+ {
+  "form": "and",
+  "q": "Quanto custa o bilhete de ida e volta e quanto tempo são as instruções de segurança?",
+  "gold": [
+   "(?<![\\d.,])48(?!\\d|[.,]\\d)|quarenta\\ e\\ oito",
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)|quinze"
+  ],
+  "want": [
+   "teleferico-pedra-alta-qwen3b",
+   "paintball-mata-fechada-qwen3b"
+  ],
+  "used": [
+   "teleferico-pedra-alta",
+   "paintball-mata-fechada"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "O bilhete de ida e volta custa R$ 48.\nAs instruções de segurança duram 15 minutos.",
+  "parts": [
+   [
+    "Quanto custa o bilhete de ida e volta?",
+    "teleferico-pedra-alta",
+    "O bilhete de ida e volta custa R$ 48."
+   ],
+   [
+    "quanto tempo são as instruções de segurança?",
+    "paintball-mata-fechada",
+    "As instruções de segurança duram 15 minutos."
+   ]
+  ],
+  "s": 2.1967482566833496
+ },
+ {
+  "form": "marks",
+  "q": "E se eu quiser só subir, quanto pago? Quanto custa trocar a bateria?",
+  "gold": [
+   "(?<![\\d.,])30(?!\\d|[.,]\\d)|trinta",
+   "(?<![\\d.,])140(?!\\d|[.,]\\d)|cento\\ e\\ quarenta"
+  ],
+  "want": [
+   "teleferico-pedra-alta-qwen3b",
+   "conserta-ja-celulares-qwen3b"
+  ],
+  "used": [
+   "teleferico-pedra-alta",
+   "conserta-ja-celulares"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "R$ 30\nA troca de bateria custa R$ 140 e fica pronta em 40 minutos.",
+  "parts": [
+   [
+    "se eu quiser só subir, quanto pago?",
+    "teleferico-pedra-alta",
+    "R$ 30"
+   ],
+   [
+    "Quanto custa trocar a bateria?",
+    "conserta-ja-celulares",
+    "A troca de bateria custa R$ 140 e fica pronta em 40 minutos."
+   ]
+  ],
+  "s": 2.5032155513763428
+ },
+ {
+  "form": "and",
+  "q": "E se eu quiser só subir, quanto pago e quanto custa trocar a bateria?",
+  "gold": [
+   "(?<![\\d.,])30(?!\\d|[.,]\\d)|trinta",
+   "(?<![\\d.,])140(?!\\d|[.,]\\d)|cento\\ e\\ quarenta"
+  ],
+  "want": [
+   "teleferico-pedra-alta-qwen3b",
+   "conserta-ja-celulares-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "E se eu quiser só subir, quanto pago e quanto custa trocar a bateria?",
+    "conserta-ja-celulares",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.6606941223144531
+ },
+ {
+  "form": "same",
+  "q": "Quanto tempo leva a subida até o mirante e e se eu quiser só subir, quanto pago?",
+  "gold": [
+   "(?<![\\d.,])7(?!\\d|[.,]\\d)|sete",
+   "(?<![\\d.,])30(?!\\d|[.,]\\d)|trinta"
+  ],
+  "want": [
+   "teleferico-pedra-alta-qwen3b",
+   "teleferico-pedra-alta-qwen3b"
+  ],
+  "used": [
+   "teleferico-pedra-alta"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A subida leva 7 minutos.\n\nSe você quiser apenas subir, paga R$ 30.",
+  "parts": [
+   [
+    "Quanto tempo leva a subida até o mirante e e se eu quiser só subir, quanto pago?",
+    "teleferico-pedra-alta",
+    "A subida leva 7 minutos.\n\nSe você quiser apenas subir, paga R$ 30."
+   ]
+  ],
+  "s": 2.1335268020629883
+ },
+ {
+  "form": "marks",
+  "q": "Quanto tempo dura uma sessão? Qual a taxa da análise de aparelho molhado?",
+  "gold": [
+   "(?<![\\d.,])2\\ horas|duas\\ horas|(?<![\\d.,])2h",
+   "(?<![\\d.,])60(?!\\d|[.,]\\d)|sessenta"
+  ],
+  "want": [
+   "paintball-mata-fechada-qwen3b",
+   "conserta-ja-celulares-qwen3b"
+  ],
+  "used": [
+   "paintball-mata-fechada",
+   "brecho-segunda-chance",
+   "autoescola-rota-segura",
+   "conserta-ja-celulares"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Uma sessão dura 2 horas.\nUma sessão dura até 10 minutos.\nUma sessão de aula prática dura 50 minutos.\nA taxa da análise de aparelho molhado é R$ 60, mas descontada se o conserto for aprovado.",
+  "parts": [
+   [
+    "Quanto tempo dura uma sessão?",
+    "paintball-mata-fechada",
+    "Uma sessão dura 2 horas."
+   ],
+   [
+    "Quanto tempo dura uma sessão?",
+    "brecho-segunda-chance",
+    "Uma sessão dura até 10 minutos."
+   ],
+   [
+    "Quanto tempo dura uma sessão?",
+    "autoescola-rota-segura",
+    "Uma sessão de aula prática dura 50 minutos."
+   ],
+   [
+    "Qual a taxa da análise de aparelho molhado?",
+    "conserta-ja-celulares",
+    "A taxa da análise de aparelho molhado é R$ 60, mas descontada se o conserto for aprovado."
+   ]
+  ],
+  "s": 4.158154487609863
+ },
+ {
+  "form": "and",
+  "q": "Quanto tempo dura uma sessão e qual a taxa da análise de aparelho molhado?",
+  "gold": [
+   "(?<![\\d.,])2\\ horas|duas\\ horas|(?<![\\d.,])2h",
+   "(?<![\\d.,])60(?!\\d|[.,]\\d)|sessenta"
+  ],
+  "want": [
+   "paintball-mata-fechada-qwen3b",
+   "conserta-ja-celulares-qwen3b"
+  ],
+  "used": [
+   "paintball-mata-fechada",
+   "brecho-segunda-chance",
+   "autoescola-rota-segura",
+   "conserta-ja-celulares"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Uma sessão dura 2 horas.\nUma sessão dura até 10 minutos.\nUma sessão de aula prática dura 50 minutos.\nA taxa da análise de aparelho com contato com água é R$ 60, mas descontada se o conserto for aprovado.",
+  "parts": [
+   [
+    "Quanto tempo dura uma sessão?",
+    "paintball-mata-fechada",
+    "Uma sessão dura 2 horas."
+   ],
+   [
+    "Quanto tempo dura uma sessão?",
+    "brecho-segunda-chance",
+    "Uma sessão dura até 10 minutos."
+   ],
+   [
+    "Quanto tempo dura uma sessão?",
+    "autoescola-rota-segura",
+    "Uma sessão de aula prática dura 50 minutos."
+   ],
+   [
+    "qual a taxa da análise de aparelho molhado?",
+    "conserta-ja-celulares",
+    "A taxa da análise de aparelho com contato com água é R$ 60, mas descontada se o conserto for aprovado."
+   ]
+  ],
+  "s": 4.604759931564331
+ },
+ {
+  "form": "marks",
+  "q": "Quanto tempo são as instruções de segurança? Quantas aulas práticas vêm no pacote?",
+  "gold": [
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)|quinze",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte"
+  ],
+  "want": [
+   "paintball-mata-fechada-qwen3b",
+   "autoescola-rota-segura-qwen3b"
+  ],
+  "used": [
+   "paintball-mata-fechada",
+   "autoescola-rota-segura"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "As instruções de segurança duram 15 minutos.\nO pacote da categoria B inclui 20 aulas práticas de 50 minutos.",
+  "parts": [
+   [
+    "Quanto tempo são as instruções de segurança?",
+    "paintball-mata-fechada",
+    "As instruções de segurança duram 15 minutos."
+   ],
+   [
+    "Quantas aulas práticas vêm no pacote?",
+    "autoescola-rota-segura",
+    "O pacote da categoria B inclui 20 aulas práticas de 50 minutos."
+   ]
+  ],
+  "s": 2.4654011726379395
+ },
+ {
+  "form": "and",
+  "q": "Quanto tempo são as instruções de segurança e quantas aulas práticas vêm no pacote?",
+  "gold": [
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)|quinze",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte"
+  ],
+  "want": [
+   "paintball-mata-fechada-qwen3b",
+   "autoescola-rota-segura-qwen3b"
+  ],
+  "used": [
+   "paintball-mata-fechada",
+   "autoescola-rota-segura"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "As instruções de segurança duram 15 minutos.\nNo pacote da categoria B, vêm 20 aulas práticas de 50 minutos.",
+  "parts": [
+   [
+    "Quanto tempo são as instruções de segurança?",
+    "paintball-mata-fechada",
+    "As instruções de segurança duram 15 minutos."
+   ],
+   [
+    "quantas aulas práticas vêm no pacote?",
+    "autoescola-rota-segura",
+    "No pacote da categoria B, vêm 20 aulas práticas de 50 minutos."
+   ]
+  ],
+  "s": 2.682124614715576
+ },
+ {
+  "form": "same",
+  "q": "Quantas bolinhas vêm no pacote e quanto tempo são as instruções de segurança?",
+  "gold": [
+   "(?<![\\d.,])100(?!\\d|[.,]\\d)|cem",
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)|quinze"
+  ],
+  "want": [
+   "paintball-mata-fechada-qwen3b",
+   "paintball-mata-fechada-qwen3b"
+  ],
+  "used": [
+   "paintball-mata-fechada"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "No pacote básico, vêm 100 bolinhas. As instruções de segurança duram 15 minutos.",
+  "parts": [
+   [
+    "Quantas bolinhas vêm no pacote e quanto tempo são as instruções de segurança?",
+    "paintball-mata-fechada",
+    "No pacote básico, vêm 100 bolinhas. As instruções de segurança duram 15 minutos."
+   ]
+  ],
+  "s": 3.1293299198150635
+ },
+ {
+  "form": "marks",
+  "q": "Quantos dias o celular molhado fica em análise? Quanto custa o pacote da categoria B?",
+  "gold": [
+   "(?<![\\d.,])3(?!\\d|[.,]\\d)|três",
+   "(?<![\\d.,])2\\.350(?!\\d|[.,]\\d)|(?<![\\d.,])2350(?!\\d|[.,]\\d)|(?<![\\d.,])2\\ 350(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "conserta-ja-celulares-qwen3b",
+   "autoescola-rota-segura-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares",
+   "autoescola-rota-segura"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "3 dias\nO pacote da categoria B custa R$ 2.350.",
+  "parts": [
+   [
+    "Quantos dias o celular molhado fica em análise?",
+    "conserta-ja-celulares",
+    "3 dias"
+   ],
+   [
+    "Quanto custa o pacote da categoria B?",
+    "autoescola-rota-segura",
+    "O pacote da categoria B custa R$ 2.350."
+   ]
+  ],
+  "s": 1.611677885055542
+ },
+ {
+  "form": "and",
+  "q": "Quantos dias o celular molhado fica em análise e quanto custa o pacote da categoria B?",
+  "gold": [
+   "(?<![\\d.,])3(?!\\d|[.,]\\d)|três",
+   "(?<![\\d.,])2\\.350(?!\\d|[.,]\\d)|(?<![\\d.,])2350(?!\\d|[.,]\\d)|(?<![\\d.,])2\\ 350(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "conserta-ja-celulares-qwen3b",
+   "autoescola-rota-segura-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares",
+   "autoescola-rota-segura"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "3 dias\nO pacote da categoria B custa R$ 2.350.",
+  "parts": [
+   [
+    "Quantos dias o celular molhado fica em análise?",
+    "conserta-ja-celulares",
+    "3 dias"
+   ],
+   [
+    "quanto custa o pacote da categoria B?",
+    "autoescola-rota-segura",
+    "O pacote da categoria B custa R$ 2.350."
+   ]
+  ],
+  "s": 1.5742671489715576
+ },
+ {
+  "form": "marks",
+  "q": "Qual a taxa da análise de aparelho molhado? Qual é a peça mais barata, quanto custa?",
+  "gold": [
+   "(?<![\\d.,])60(?!\\d|[.,]\\d)|sessenta",
+   "(?<![\\d.,])5(?!\\d|[.,]\\d)|cinco"
+  ],
+  "want": [
+   "conserta-ja-celulares-qwen3b",
+   "brecho-segunda-chance-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares"
+  ],
+  "ok": [
+   true,
+   false
+  ],
+  "out": "A taxa da análise de aparelho molhado é R$ 60, que é descontada se o conserto for aprovado.\n\nA peça mais barata é a troca de bateria, custando R$ 140.",
+  "parts": [
+   [
+    "Qual a taxa da análise de aparelho molhado? Qual é a peça mais barata, quanto custa?",
+    "conserta-ja-celulares",
+    "A taxa da análise de aparelho molhado é R$ 60, que é descontada se o conserto for aprovado.\n\nA peça mais barata é a troca de bateria, custando R$ 140."
+   ]
+  ],
+  "s": 2.941143751144409
+ },
+ {
+  "form": "and",
+  "q": "Qual a taxa da análise de aparelho molhado e qual é a peça mais barata, quanto custa?",
+  "gold": [
+   "(?<![\\d.,])60(?!\\d|[.,]\\d)|sessenta",
+   "(?<![\\d.,])5(?!\\d|[.,]\\d)|cinco"
+  ],
+  "want": [
+   "conserta-ja-celulares-qwen3b",
+   "brecho-segunda-chance-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares"
+  ],
+  "ok": [
+   true,
+   false
+  ],
+  "out": "A taxa da análise de aparelho molhado é R$ 60, que é descontada se o conserto for aprovado.\n\nA peça mais barata é a troca de bateria, custando R$ 140.",
+  "parts": [
+   [
+    "Qual a taxa da análise de aparelho molhado? qual é a peça mais barata, quanto custa?",
+    "conserta-ja-celulares",
+    "A taxa da análise de aparelho molhado é R$ 60, que é descontada se o conserto for aprovado.\n\nA peça mais barata é a troca de bateria, custando R$ 140."
+   ]
+  ],
+  "s": 2.9090170860290527
+ },
+ {
+  "form": "same",
+  "q": "Qual é o prazo da garantia do conserto e qual a taxa da análise de aparelho molhado?",
+  "gold": [
+   "(?<![\\d.,])120(?!\\d|[.,]\\d)|cento\\ e\\ vinte",
+   "(?<![\\d.,])60(?!\\d|[.,]\\d)|sessenta"
+  ],
+  "want": [
+   "conserta-ja-celulares-qwen3b",
+   "conserta-ja-celulares-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The warranty period for the repair is 120 days. The analysis of a wet device incurs a tax of R$ 60, which is refunded if the repair is approved.",
+  "parts": [
+   [
+    "Qual é o prazo da garantia do conserto e qual a taxa da análise de aparelho molhado?",
+    "conserta-ja-celulares",
+    "The warranty period for the repair is 120 days. The analysis of a wet device incurs a tax of R$ 60, which is refunded if the repair is approved."
+   ]
+  ],
+  "s": 4.433173894882202
+ },
+ {
+  "form": "marks",
+  "q": "Quanto custa uma aula prática a mais? Qual é o preço mais alto de uma peça?",
+  "gold": [
+   "(?<![\\d.,])95(?!\\d|[.,]\\d)|noventa\\ e\\ cinco",
+   "(?<![\\d.,])40(?!\\d|[.,]\\d)|quarenta"
+  ],
+  "want": [
+   "autoescola-rota-segura-qwen3b",
+   "brecho-segunda-chance-qwen3b"
+  ],
+  "used": [
+   "autoescola-rota-segura",
+   "brecho-segunda-chance",
+   "teleferico-pedra-alta",
+   "conserta-ja-celulares"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "R$ 95\n40\nO preço mais alto de uma peça é o bilhete de ida e volta, que custa R$ 48.\nO preço mais alto de uma peça mencionado é R$ 220, para a troca de tela.",
+  "parts": [
+   [
+    "Quanto custa uma aula prática a mais?",
+    "autoescola-rota-segura",
+    "R$ 95"
+   ],
+   [
+    "Qual é o preço mais alto de uma peça?",
+    "brecho-segunda-chance",
+    "40"
+   ],
+   [
+    "Qual é o preço mais alto de uma peça?",
+    "teleferico-pedra-alta",
+    "O preço mais alto de uma peça é o bilhete de ida e volta, que custa R$ 48."
+   ],
+   [
+    "Qual é o preço mais alto de uma peça?",
+    "conserta-ja-celulares",
+    "O preço mais alto de uma peça mencionado é R$ 220, para a troca de tela."
+   ]
+  ],
+  "s": 3.9305367469787598
+ },
+ {
+  "form": "and",
+  "q": "Quanto custa uma aula prática a mais e qual é o preço mais alto de uma peça?",
+  "gold": [
+   "(?<![\\d.,])95(?!\\d|[.,]\\d)|noventa\\ e\\ cinco",
+   "(?<![\\d.,])40(?!\\d|[.,]\\d)|quarenta"
+  ],
+  "want": [
+   "autoescola-rota-segura-qwen3b",
+   "brecho-segunda-chance-qwen3b"
+  ],
+  "used": [
+   "autoescola-rota-segura",
+   "brecho-segunda-chance",
+   "teleferico-pedra-alta"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "R$ 95\nO preço mais alto de uma peça é R$ 40.\nO preço mais alto de uma peça mencionado no texto é R$ 48, que é o preço do bilhete de ida e volta.",
+  "parts": [
+   [
+    "Quanto custa uma aula prática a mais?",
+    "autoescola-rota-segura",
+    "R$ 95"
+   ],
+   [
+    "qual é o preço mais alto de uma peça?",
+    "brecho-segunda-chance",
+    "O preço mais alto de uma peça é R$ 40."
+   ],
+   [
+    "qual é o preço mais alto de uma peça?",
+    "teleferico-pedra-alta",
+    "O preço mais alto de uma peça mencionado no texto é R$ 48, que é o preço do bilhete de ida e volta."
+   ]
+  ],
+  "s": 3.329894781112671
+ },
+ {
+  "form": "marks",
+  "q": "Quanto custa o pacote da categoria B? Quantas pessoas cabem em cada cabine?",
+  "gold": [
+   "(?<![\\d.,])2\\.350(?!\\d|[.,]\\d)|(?<![\\d.,])2350(?!\\d|[.,]\\d)|(?<![\\d.,])2\\ 350(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])6(?!\\d|[.,]\\d)|seis"
+  ],
+  "want": [
+   "autoescola-rota-segura-qwen3b",
+   "teleferico-pedra-alta-qwen3b"
+  ],
+  "used": [
+   "autoescola-rota-segura",
+   "teleferico-pedra-alta"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "O pacote da categoria B custa R$ 2.350.\nEach cabin can hold no more than 6 people.",
+  "parts": [
+   [
+    "Quanto custa o pacote da categoria B?",
+    "autoescola-rota-segura",
+    "O pacote da categoria B custa R$ 2.350."
+   ],
+   [
+    "Quantas pessoas cabem em cada cabine?",
+    "teleferico-pedra-alta",
+    "Each cabin can hold no more than 6 people."
+   ]
+  ],
+  "s": 2.036402702331543
+ },
+ {
+  "form": "and",
+  "q": "Quanto custa o pacote da categoria B e quantas pessoas cabem em cada cabine?",
+  "gold": [
+   "(?<![\\d.,])2\\.350(?!\\d|[.,]\\d)|(?<![\\d.,])2350(?!\\d|[.,]\\d)|(?<![\\d.,])2\\ 350(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])6(?!\\d|[.,]\\d)|seis"
+  ],
+  "want": [
+   "autoescola-rota-segura-qwen3b",
+   "teleferico-pedra-alta-qwen3b"
+  ],
+  "used": [
+   "autoescola-rota-segura",
+   "teleferico-pedra-alta"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "O pacote da categoria B custa R$ 2.350.\nEach cabine can hold no more than 6 people.",
+  "parts": [
+   [
+    "Quanto custa o pacote da categoria B?",
+    "autoescola-rota-segura",
+    "O pacote da categoria B custa R$ 2.350."
+   ],
+   [
+    "quantas pessoas cabem em cada cabine?",
+    "teleferico-pedra-alta",
+    "Each cabine can hold no more than 6 people."
+   ]
+  ],
+  "s": 2.117866277694702
+ },
+ {
+  "form": "same",
+  "q": "Quantas horas de aula teórica são e quanto custa o pacote da categoria B?",
+  "gold": [
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)|quarenta\\ e\\ cinco",
+   "(?<![\\d.,])2\\.350(?!\\d|[.,]\\d)|(?<![\\d.,])2350(?!\\d|[.,]\\d)|(?<![\\d.,])2\\ 350(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "autoescola-rota-segura-qwen3b",
+   "autoescola-rota-segura-qwen3b"
+  ],
+  "used": [
+   "autoescola-rota-segura"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "45 horas de aula teórica. O pacote da categoria B custa R$ 2.350.",
+  "parts": [
+   [
+    "Quantas horas de aula teórica são e quanto custa o pacote da categoria B?",
+    "autoescola-rota-segura",
+    "45 horas de aula teórica. O pacote da categoria B custa R$ 2.350."
+   ]
+  ],
+  "s": 2.1106503009796143
+ },
+ {
+  "form": "marks",
+  "q": "Para onde vai o dinheiro das vendas? E se eu quiser só subir, quanto pago?",
+  "gold": [
+   "creche",
+   "(?<![\\d.,])30(?!\\d|[.,]\\d)|trinta"
+  ],
+  "want": [
+   "brecho-segunda-chance-qwen3b",
+   "teleferico-pedra-alta-qwen3b"
+  ],
+  "used": [
+   "brecho-segunda-chance",
+   "teleferico-pedra-alta"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "O dinheiro das vendas vai para a creche do bairro.\nR$ 30",
+  "parts": [
+   [
+    "Para onde vai o dinheiro das vendas?",
+    "brecho-segunda-chance",
+    "O dinheiro das vendas vai para a creche do bairro."
+   ],
+   [
+    "se eu quiser só subir, quanto pago?",
+    "teleferico-pedra-alta",
+    "R$ 30"
+   ]
+  ],
+  "s": 1.886622667312622
+ },
+ {
+  "form": "and",
+  "q": "Para onde vai o dinheiro das vendas e e se eu quiser só subir, quanto pago?",
+  "gold": [
+   "creche",
+   "(?<![\\d.,])30(?!\\d|[.,]\\d)|trinta"
+  ],
+  "want": [
+   "brecho-segunda-chance-qwen3b",
+   "teleferico-pedra-alta-qwen3b"
+  ],
+  "used": [
+   "brecho-segunda-chance"
+  ],
+  "ok": [
+   true,
+   false
+  ],
+  "out": "O dinheiro das vendas vai para a creche do bairro.\n\nSe você quiser apenas subir, você paga em dinheiro ou Pix.",
+  "parts": [
+   [
+    "Para onde vai o dinheiro das vendas e e se eu quiser só subir, quanto pago?",
+    "brecho-segunda-chance",
+    "O dinheiro das vendas vai para a creche do bairro.\n\nSe você quiser apenas subir, você paga em dinheiro ou Pix."
+   ]
+  ],
+  "s": 1.829979419708252
+ },
+ {
+  "form": "marks",
+  "q": "Qual é o preço mais alto de uma peça? Quanto custa uma recarga extra de bolinhas?",
+  "gold": [
+   "(?<![\\d.,])40(?!\\d|[.,]\\d)|quarenta",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte"
+  ],
+  "want": [
+   "brecho-segunda-chance-qwen3b",
+   "paintball-mata-fechada-qwen3b"
+  ],
+  "used": [
+   "brecho-segunda-chance",
+   "teleferico-pedra-alta",
+   "conserta-ja-celulares",
+   "paintball-mata-fechada"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "40\nO preço mais alto de uma peça é o bilhete de ida e volta, que custa R$ 48.\nO preço mais alto de uma peça mencionado é R$ 220, para a troca de tela.\nCada recarga extra de 50 bolinhas custa R$ 20.",
+  "parts": [
+   [
+    "Qual é o preço mais alto de uma peça?",
+    "brecho-segunda-chance",
+    "40"
+   ],
+   [
+    "Qual é o preço mais alto de uma peça?",
+    "teleferico-pedra-alta",
+    "O preço mais alto de uma peça é o bilhete de ida e volta, que custa R$ 48."
+   ],
+   [
+    "Qual é o preço mais alto de uma peça?",
+    "conserta-ja-celulares",
+    "O preço mais alto de uma peça mencionado é R$ 220, para a troca de tela."
+   ],
+   [
+    "Quanto custa uma recarga extra de bolinhas?",
+    "paintball-mata-fechada",
+    "Cada recarga extra de 50 bolinhas custa R$ 20."
+   ]
+  ],
+  "s": 4.157459259033203
+ },
+ {
+  "form": "and",
+  "q": "Qual é o preço mais alto de uma peça e quanto custa uma recarga extra de bolinhas?",
+  "gold": [
+   "(?<![\\d.,])40(?!\\d|[.,]\\d)|quarenta",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte"
+  ],
+  "want": [
+   "brecho-segunda-chance-qwen3b",
+   "paintball-mata-fechada-qwen3b"
+  ],
+  "used": [
+   "brecho-segunda-chance",
+   "teleferico-pedra-alta",
+   "conserta-ja-celulares",
+   "paintball-mata-fechada"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "40\nO preço mais alto de uma peça é o bilhete de ida e volta, que custa R$ 48.\nO preço mais alto de uma peça mencionado é R$ 220, para a troca de tela.\nCada recarga extra de 50 bolinhas custa R$ 20.",
+  "parts": [
+   [
+    "Qual é o preço mais alto de uma peça?",
+    "brecho-segunda-chance",
+    "40"
+   ],
+   [
+    "Qual é o preço mais alto de uma peça?",
+    "teleferico-pedra-alta",
+    "O preço mais alto de uma peça é o bilhete de ida e volta, que custa R$ 48."
+   ],
+   [
+    "Qual é o preço mais alto de uma peça?",
+    "conserta-ja-celulares",
+    "O preço mais alto de uma peça mencionado é R$ 220, para a troca de tela."
+   ],
+   [
+    "quanto custa uma recarga extra de bolinhas?",
+    "paintball-mata-fechada",
+    "Cada recarga extra de 50 bolinhas custa R$ 20."
+   ]
+  ],
+  "s": 4.570405721664429
+ },
+ {
+  "form": "same",
+  "q": "Quanto tempo posso ficar no provador e qual é o preço mais alto de uma peça?",
+  "gold": [
+   "(?<![\\d.,])10(?!\\d|[.,]\\d)|dez",
+   "(?<![\\d.,])40(?!\\d|[.,]\\d)|quarenta"
+  ],
+  "want": [
+   "brecho-segunda-chance-qwen3b",
+   "brecho-segunda-chance-qwen3b"
+  ],
+  "used": [
+   "brecho-segunda-chance"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Você pode usar o provador por até 10 minutos por pessoa. O preço mais alto de uma peça é R$ 40.",
+  "parts": [
+   [
+    "Quanto tempo posso ficar no provador e qual é o preço mais alto de uma peça?",
+    "brecho-segunda-chance",
+    "Você pode usar o provador por até 10 minutos por pessoa. O preço mais alto de uma peça é R$ 40."
+   ]
+  ],
+  "s": 2.841766595840454
+ },
+ {
+  "form": "across",
+  "q": "Which lasts longer, the beginner archery session or the lighthouse guided tour?",
+  "gold": [
+   "(?<![\\d.,])90(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "oakshot-archery-range-qwen3b",
+   "saltcliff-lighthouse-tours-qwen3b"
+  ],
+  "used": [
+   "oakshot-archery-range",
+   "saltcliff-lighthouse-tours"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "oakshot-archery-range: The beginner archery session takes 90 minutes.\nsaltcliff-lighthouse-tours: The lighthouse guided tour takes 45 minutes.",
+  "parts": [
+   [
+    "How long does the beginner archery session take?",
+    "oakshot-archery-range",
+    "The beginner archery session takes 90 minutes."
+   ],
+   [
+    "How long does the lighthouse guided tour take?",
+    "saltcliff-lighthouse-tours",
+    "The lighthouse guided tour takes 45 minutes."
+   ]
+  ],
+  "s": 2.6969382762908936
+ },
+ {
+  "form": "across",
+  "q": "How old do you have to be for the archery compared to the glassblowing?",
+  "gold": [
+   "(?<![\\d.,])8(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])16(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "oakshot-archery-range-qwen3b",
+   "emberline-glass-studio-qwen3b"
+  ],
+  "used": [
+   "oakshot-archery-range"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "How old do you have to be for the archery compared to the glassblowing?",
+    "oakshot-archery-range",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.5711383819580078
+ },
+ {
+  "form": "across",
+  "q": "Is the beginner archery session pricier than walking an alpaca?",
+  "gold": [
+   "(?<![\\d.,])28(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])22(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "oakshot-archery-range-qwen3b",
+   "bramblecote-alpaca-walks-qwen3b"
+  ],
+  "used": [
+   "oakshot-archery-range",
+   "bramblecote-alpaca-walks"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "oakshot-archery-range: The beginner archery session costs £28 per person.\nbramblecote-alpaca-walks: The cost of walking an alpaca is £22 per alpaca.",
+  "parts": [
+   [
+    "How much does the beginner archery session cost?",
+    "oakshot-archery-range",
+    "The beginner archery session costs £28 per person."
+   ],
+   [
+    "How much does walking an alpaca cost?",
+    "bramblecote-alpaca-walks",
+    "The cost of walking an alpaca is £22 per alpaca."
+   ]
+  ],
+  "s": 2.7317886352539062
+ },
+ {
+  "form": "across",
+  "q": "Which takes bigger groups, the archery range or the glass studio?",
+  "gold": [
+   "(?<![\\d.,])10(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])6(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "oakshot-archery-range-qwen3b",
+   "emberline-glass-studio-qwen3b"
+  ],
+  "used": [
+   "oakshot-archery-range",
+   "emberline-glass-studio"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "oakshot-archery-range: Oakshot Archery Range\nemberline-glass-studio: Emberline Glass Studio",
+  "parts": [
+   [
+    "What is the archery range?",
+    "oakshot-archery-range",
+    "Oakshot Archery Range"
+   ],
+   [
+    "What is the glass studio?",
+    "emberline-glass-studio",
+    "Emberline Glass Studio"
+   ]
+  ],
+  "s": 1.9966614246368408
+ },
+ {
+  "form": "across",
+  "q": "How many visitors fit on one lighthouse tour versus how many alpacas go out on a single walk?",
+  "gold": [
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])8(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "saltcliff-lighthouse-tours-qwen3b",
+   "bramblecote-alpaca-walks-qwen3b"
+  ],
+  "used": [
+   "bramblecote-alpaca-walks"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "How many visitors fit on one lighthouse tour versus how many alpacas go out on a single walk?",
+    "bramblecote-alpaca-walks",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6200041770935059
+ },
+ {
+  "form": "across",
+  "q": "How much notice do I need to give to cancel archery versus moving a glassblowing booking?",
+  "gold": [
+   "(?<![\\d.,])48(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])72(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "oakshot-archery-range-qwen3b",
+   "emberline-glass-studio-qwen3b"
+  ],
+  "used": [
+   "oakshot-archery-range"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "How much notice do I need to give to cancel archery versus moving a glassblowing booking?",
+    "oakshot-archery-range",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.5906064510345459
+ },
+ {
+  "form": "across",
+  "q": "Where do I need to give more notice to change plans, the alpaca walk or the archery place?",
+  "gold": [
+   "(?<![\\d.,])24(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])48(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "bramblecote-alpaca-walks-qwen3b",
+   "oakshot-archery-range-qwen3b"
+  ],
+  "used": [
+   "bramblecote-alpaca-walks"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Where do I need to give more notice to change plans, the alpaca walk or the archery place?",
+    "bramblecote-alpaca-walks",
+    "The source does not say."
+   ]
+  ],
+  "s": 2.34771466255188
+ },
+ {
+  "form": "across",
+  "q": "Is the glassblowing taster longer than a round of mini golf on one course?",
+  "gold": [
+   "two\\ hours|(?<![\\d.,])2\\ hours",
+   "(?<![\\d.,])40(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "emberline-glass-studio-qwen3b",
+   "pebblewick-adventure-golf-qwen3b"
+  ],
+  "used": [
+   "emberline-glass-studio"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Is the glassblowing taster longer than a round of mini golf on one course?",
+    "emberline-glass-studio",
+    "The source does not say."
+   ]
+  ],
+  "s": 2.1671626567840576
+ },
+ {
+  "form": "across",
+  "q": "What's the adult price for the lighthouse compared to one round of adventure golf?",
+  "gold": [
+   "(?<![\\d.,])9(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])7\\.50(?!\\d|[.,]\\d)|(?<![\\d.,])7\\.5(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "saltcliff-lighthouse-tours-qwen3b",
+   "pebblewick-adventure-golf-qwen3b"
+  ],
+  "used": [
+   "pebblewick-adventure-golf"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "What's the adult price for the lighthouse compared to one round of adventure golf?",
+    "pebblewick-adventure-golf",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.598055362701416
+ },
+ {
+  "form": "across",
+  "q": "In summer, which closes later, the archery range or the mini golf?",
+  "gold": [
+   "(?<![\\d.,])6pm|(?<![\\d.,])6\\ pm|(?<![\\d.,])18:00(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])9pm|(?<![\\d.,])9\\ pm|(?<![\\d.,])21:00(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "oakshot-archery-range-qwen3b",
+   "pebblewick-adventure-golf-qwen3b"
+  ],
+  "used": [
+   "oakshot-archery-range"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "In summer, which closes later, the archery range or the mini golf?",
+    "oakshot-archery-range",
+    "The source does not say."
+   ]
+  ],
+  "s": 1.0564045906066895
+ },
+ {
+  "form": "across",
+  "q": "Which shop shuts first, the one at the glass studio or the alpaca farm shop?",
+  "gold": [
+   "(?<![\\d.,])5:30(?!\\d|[.,]\\d)|(?<![\\d.,])17:30(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])5pm|(?<![\\d.,])5\\ pm|(?<![\\d.,])17:00(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "emberline-glass-studio-qwen3b",
+   "bramblecote-alpaca-walks-qwen3b"
+  ],
+  "used": [
+   "emberline-glass-studio"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Which shop shuts first, the one at the glass studio or the alpaca farm shop?",
+    "emberline-glass-studio",
+    "The source does not say."
+   ]
+  ],
+  "s": 1.0800411701202393
+ },
+ {
+  "form": "across",
+  "q": "Up to what age do kids need an adult with them at the alpaca walks compared with the archery?",
+  "gold": [
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])14(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "bramblecote-alpaca-walks-qwen3b",
+   "oakshot-archery-range-qwen3b"
+  ],
+  "used": [
+   "bramblecote-alpaca-walks"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "Up to what age do kids need an adult with them at the alpaca walks compared with the archery?",
+    "bramblecote-alpaca-walks",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.601346492767334
+ },
+ {
+  "form": "across",
+  "q": "What time does the first lighthouse tour start compared to the first alpaca walk of the day?",
+  "gold": [
+   "(?<![\\d.,])10:30(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])9:30(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "saltcliff-lighthouse-tours-qwen3b",
+   "bramblecote-alpaca-walks-qwen3b"
+  ],
+  "used": [
+   "saltcliff-lighthouse-tours"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "What time does the first lighthouse tour start compared to the first alpaca walk of the day?",
+    "saltcliff-lighthouse-tours",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.627335786819458
+ },
+ {
+  "form": "across",
+  "q": "What would hurt more, paying postage for my glass piece or replacing a lost putter at mini golf?",
+  "gold": [
+   "(?<![\\d.,])8(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "emberline-glass-studio-qwen3b",
+   "pebblewick-adventure-golf-qwen3b"
+  ],
+  "used": [
+   "pebblewick-adventure-golf"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "What would hurt more, paying postage for my glass piece or replacing a lost putter at mini golf?",
+    "pebblewick-adventure-golf",
+    "The source does not say."
+   ]
+  ],
+  "s": 0.6276035308837891
+ },
+ {
+  "form": "inside",
+  "q": "How much more is an adult lighthouse ticket than a child's one?",
+  "gold": [
+   "(?<![\\d.,])9(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])5(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "saltcliff-lighthouse-tours-qwen3b",
+   "saltcliff-lighthouse-tours-qwen3b"
+  ],
+  "used": [
+   "saltcliff-lighthouse-tours"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "An adult lighthouse ticket costs €9, while a child's ticket costs €5. Therefore, an adult ticket is €4 more than a child's ticket.",
+  "parts": [
+   [
+    "How much more is an adult lighthouse ticket than a child's one?",
+    "saltcliff-lighthouse-tours",
+    "An adult lighthouse ticket costs €9, while a child's ticket costs €5. Therefore, an adult ticket is €4 more than a child's ticket."
+   ]
+  ],
+  "s": 2.767749547958374
+ },
+ {
+  "form": "inside",
+  "q": "For an adult, how does playing one mini golf course compare in price to playing both?",
+  "gold": [
+   "(?<![\\d.,])7\\.50(?!\\d|[.,]\\d)|(?<![\\d.,])7\\.5(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])11(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "pebblewick-adventure-golf-qwen3b",
+   "pebblewick-adventure-golf-qwen3b"
+  ],
+  "used": [
+   "pebblewick-adventure-golf"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "For an adult, playing one mini golf course costs £7.50, while playing both courses costs £11.",
+  "parts": [
+   [
+    "For an adult, how does playing one mini golf course compare in price to playing both?",
+    "pebblewick-adventure-golf",
+    "For an adult, playing one mini golf course costs £7.50, while playing both courses costs £11."
+   ]
+  ],
+  "s": 1.6931967735290527
+ },
+ {
+  "form": "inside",
+  "q": "On the alpaca outing, is the walk itself longer than the feeding time afterwards?",
+  "gold": [
+   "one\\ hour|(?<![\\d.,])1\\ hour|(?<![\\d.,])60(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "bramblecote-alpaca-walks-qwen3b",
+   "bramblecote-alpaca-walks-qwen3b"
+  ],
+  "used": [
+   "bramblecote-alpaca-walks"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Yes, the walk itself is 1 hour long, and the feeding time afterwards is 20 minutes. Therefore, the walk is longer than the feeding time.",
+  "parts": [
+   [
+    "On the alpaca outing, is the walk itself longer than the feeding time afterwards?",
+    "bramblecote-alpaca-walks",
+    "Yes, the walk itself is 1 hour long, and the feeding time afterwards is 20 minutes. Therefore, the walk is longer than the feeding time."
+   ]
+  ],
+  "s": 2.4329946041107178
+ },
+ {
+  "form": "inside",
+  "q": "At the archery place, is the beginner session more expensive than an hour of lane hire?",
+  "gold": [
+   "(?<![\\d.,])28(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "oakshot-archery-range-qwen3b",
+   "oakshot-archery-range-qwen3b"
+  ],
+  "used": [
+   "oakshot-archery-range"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "The source does not say.",
+  "parts": [
+   [
+    "At the archery place, is the beginner session more expensive than an hour of lane hire?",
+    "oakshot-archery-range",
+    "The source does not say."
+   ]
+  ],
+  "s": 2.375075101852417
+ },
+ {
+  "form": "inside",
+  "q": "How long is the glassblowing taster compared to how early I should arrive for the briefing?",
+  "gold": [
+   "two\\ hours|(?<![\\d.,])2\\ hours",
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "emberline-glass-studio-qwen3b",
+   "emberline-glass-studio-qwen3b"
+  ],
+  "used": [
+   "emberline-glass-studio"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "The glassblowing taster lasts 2 hours. You should arrive 15 minutes early for the safety briefing.",
+  "parts": [
+   [
+    "How long is the glassblowing taster compared to how early I should arrive for the briefing?",
+    "emberline-glass-studio",
+    "The glassblowing taster lasts 2 hours. You should arrive 15 minutes early for the safety briefing."
+   ]
+  ],
+  "s": 1.5023894309997559
+ },
+ {
+  "form": "across",
+  "q": "Pra jogar paintball e pra entrar na autoescola, qual das duas exige mais idade?",
+  "gold": [
+   "(?<![\\d.,])14(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])18(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "paintball-mata-fechada-qwen3b",
+   "autoescola-rota-segura-qwen3b"
+  ],
+  "used": [
+   "paintball-mata-fechada"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "Pra jogar paintball e pra entrar na autoescola, qual das duas exige mais idade?",
+    "paintball-mata-fechada",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 1.8158423900604248
+ },
+ {
+  "form": "across",
+  "q": "O que sai mais caro: subir e descer de teleférico ou o pacote básico do paintball?",
+  "gold": [
+   "(?<![\\d.,])48(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])75(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "teleferico-pedra-alta-qwen3b",
+   "paintball-mata-fechada-qwen3b"
+  ],
+  "used": [
+   "teleferico-pedra-alta",
+   "paintball-mata-fechada"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "teleferico-pedra-alta: O custo de subir e descer de teleférico custa R$ 48.\npaintball-mata-fechada: O pacote básico custa R$ 75 por pessoa.",
+  "parts": [
+   [
+    "Quanto custa subir e descer de teleférico?",
+    "teleferico-pedra-alta",
+    "O custo de subir e descer de teleférico custa R$ 48."
+   ],
+   [
+    "Quanto custa o pacote básico do paintball?",
+    "paintball-mata-fechada",
+    "O pacote básico custa R$ 75 por pessoa."
+   ]
+  ],
+  "s": 2.6887428760528564
+ },
+ {
+  "form": "across",
+  "q": "Trocar a bateria do celular custa mais que uma aula prática extra de direção?",
+  "gold": [
+   "(?<![\\d.,])140(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])95(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "conserta-ja-celulares-qwen3b",
+   "autoescola-rota-segura-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares",
+   "autoescola-rota-segura"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "conserta-ja-celulares: A troca de bateria custa R$ 140 e fica pronta em 40 minutos.\nautoescola-rota-segura: R$ 95",
+  "parts": [
+   [
+    "Quanto custa Trocar a bateria do celular?",
+    "conserta-ja-celulares",
+    "A troca de bateria custa R$ 140 e fica pronta em 40 minutos."
+   ],
+   [
+    "Quanto custa uma aula prática extra de direção?",
+    "autoescola-rota-segura",
+    "R$ 95"
+   ]
+  ],
+  "s": 2.7782769203186035
+ },
+ {
+  "form": "across",
+  "q": "Tenho mais tempo de garantia no conserto do celular ou de prazo pra trocar uma roupa no brechó?",
+  "gold": [
+   "(?<![\\d.,])120(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])7\\ dias|sete\\ dias"
+  ],
+  "want": [
+   "conserta-ja-celulares-qwen3b",
+   "brecho-segunda-chance-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares",
+   "brecho-segunda-chance"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "conserta-ja-celulares: 120 dias\nbrecho-segunda-chance: De acordo com o texto, as trocas são aceitas em até 7 dias, com etiqueta e recibo, mas não há devolução de dinheiro.",
+  "parts": [
+   [
+    "Quanto tempo leva de garantia no conserto do celular?",
+    "conserta-ja-celulares",
+    "120 dias"
+   ],
+   [
+    "Quanto tempo leva de prazo pra trocar uma roupa no brechó?",
+    "brecho-segunda-chance",
+    "De acordo com o texto, as trocas são aceitas em até 7 dias, com etiqueta e recibo, mas não há devolução de dinheiro."
+   ]
+  ],
+  "s": 2.6703317165374756
+ },
+ {
+  "form": "across",
+  "q": "Durante a semana, quem fecha mais tarde: a loja de conserto de celular ou a secretaria da autoescola?",
+  "gold": [
+   "(?<![\\d.,])19h|(?<![\\d.,])19:00(?!\\d|[.,]\\d)|(?<![\\d.,])19\\ h|(?<![\\d.,])7\\ da\\ noite",
+   "(?<![\\d.,])18h|(?<![\\d.,])18:00(?!\\d|[.,]\\d)|(?<![\\d.,])18\\ h|(?<![\\d.,])6\\ da\\ tarde"
+  ],
+  "want": [
+   "conserta-ja-celulares-qwen3b",
+   "autoescola-rota-segura-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares",
+   "autoescola-rota-segura"
+  ],
+  "ok": [
+   false,
+   true
+  ],
+  "out": "conserta-ja-celulares: A loja fecha às 14h aos sábados.\nautoescola-rota-segura: A secretaria fecha às 18:00 de segunda a sábado.",
+  "parts": [
+   [
+    "A que horas fecha a loja de conserto de celular?",
+    "conserta-ja-celulares",
+    "A loja fecha às 14h aos sábados."
+   ],
+   [
+    "A que horas fecha a secretaria da autoescola?",
+    "autoescola-rota-segura",
+    "A secretaria fecha às 18:00 de segunda a sábado."
+   ]
+  ],
+  "s": 3.396827459335327
+ },
+ {
+  "form": "across",
+  "q": "Uma partida de paintball demora muito mais que a subida do teleférico?",
+  "gold": [
+   "(?<![\\d.,])2\\ horas|duas\\ horas|(?<![\\d.,])120\\ minutos",
+   "(?<![\\d.,])7\\ minutos|sete\\ minutos"
+  ],
+  "want": [
+   "paintball-mata-fechada-qwen3b",
+   "teleferico-pedra-alta-qwen3b"
+  ],
+  "used": [
+   "paintball-mata-fechada"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "Uma partida de paintball demora muito mais que a subida do teleférico?",
+    "paintball-mata-fechada",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.6590316295623779
+ },
+ {
+  "form": "across",
+  "q": "O que leva mais tempo, trocar a tela do celular ou fazer uma aula prática na autoescola?",
+  "gold": [
+   "(?<![\\d.,])90\\ minutos|(?<![\\d.,])1h30(?!\\d|[.,]\\d)|uma\\ hora\\ e\\ meia|(?<![\\d.,])1\\ hora\\ e\\ meia",
+   "(?<![\\d.,])50\\ minutos|cinquenta\\ minutos"
+  ],
+  "want": [
+   "conserta-ja-celulares-qwen3b",
+   "autoescola-rota-segura-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares",
+   "autoescola-rota-segura"
+  ],
+  "ok": [
+   true,
+   false
+  ],
+  "out": "conserta-ja-celulares: A troca de tela leva cerca de 90 minutos.\nautoescola-rota-segura: As aulas práticas acontecem de segunda a sábado, das 6h às 21h. Portanto, o tempo de uma aula prática é 15 horas (de 6h às 21h).",
+  "parts": [
+   [
+    "Quanto tempo leva trocar a tela do celular?",
+    "conserta-ja-celulares",
+    "A troca de tela leva cerca de 90 minutos."
+   ],
+   [
+    "Quanto tempo leva fazer uma aula prática na autoescola?",
+    "autoescola-rota-segura",
+    "As aulas práticas acontecem de segunda a sábado, das 6h às 21h. Portanto, o tempo de uma aula prática é 15 horas (de 6h às 21h)."
+   ]
+  ],
+  "s": 3.7268731594085693
+ },
+ {
+  "form": "across",
+  "q": "No máximo, cabe mais gente numa cabine do teleférico ou num grupo de paintball?",
+  "gold": [
+   "(?<![\\d.,])6(?!\\d|[.,]\\d)|seis",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte"
+  ],
+  "want": [
+   "teleferico-pedra-alta-qwen3b",
+   "paintball-mata-fechada-qwen3b"
+  ],
+  "used": [
+   "teleferico-pedra-alta",
+   "paintball-mata-fechada"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "teleferico-pedra-alta: Máximo de 6 pessoas para numa cabine do teleférico.\npaintball-mata-fechada: No grupo de paintball no máximo tem 20 pessoas.",
+  "parts": [
+   [
+    "Quantos gente para numa cabine do teleférico no máximo?",
+    "teleferico-pedra-alta",
+    "Máximo de 6 pessoas para numa cabine do teleférico."
+   ],
+   [
+    "Quantos gente para num grupo de paintball no máximo?",
+    "paintball-mata-fechada",
+    "No grupo de paintball no máximo tem 20 pessoas."
+   ]
+  ],
+  "s": 3.10740327835083
+ },
+ {
+  "form": "across",
+  "q": "Preciso avisar com mais antecedência pra reservar o paintball ou pra desmarcar uma aula de direção sem pagar?",
+  "gold": [
+   "(?<![\\d.,])48\\ horas|(?<![\\d.,])48h|quarenta\\ e\\ oito",
+   "(?<![\\d.,])12\\ horas|(?<![\\d.,])12h|doze\\ horas"
+  ],
+  "want": [
+   "paintball-mata-fechada-qwen3b",
+   "autoescola-rota-segura-qwen3b"
+  ],
+  "used": [
+   "paintball-mata-fechada",
+   "autoescola-rota-segura"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "paintball-mata-fechada: A reserva deve ser feita com antecedência de no mínimo 48 horas.\nautoescola-rota-segura: Faltas em aula prática sem aviso de pelo menos 12 horas de antecedência são cobradas como aula dada.",
+  "parts": [
+   [
+    "Quantos antecedência para pra reservar o paintball?",
+    "paintball-mata-fechada",
+    "A reserva deve ser feita com antecedência de no mínimo 48 horas."
+   ],
+   [
+    "Quantos antecedência para pra desmarcar uma aula de direção sem pagar?",
+    "autoescola-rota-segura",
+    "Faltas em aula prática sem aviso de pelo menos 12 horas de antecedência são cobradas como aula dada."
+   ]
+  ],
+  "s": 2.9480538368225098
+ },
+ {
+  "form": "across",
+  "q": "A taxa de análise de celular molhado é mais cara que a peça mais cara do brechó?",
+  "gold": [
+   "(?<![\\d.,])60(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])40(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "conserta-ja-celulares-qwen3b",
+   "brecho-segunda-chance-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares",
+   "brecho-segunda-chance"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "conserta-ja-celulares: A taxa de análise de celular molhado custa R$ 60, mas é descontada se o conserto for aprovado.\nbrecho-segunda-chance: R$ 40",
+  "parts": [
+   [
+    "Quanto custa a taxa de análise de celular molhado?",
+    "conserta-ja-celulares",
+    "A taxa de análise de celular molhado custa R$ 60, mas é descontada se o conserto for aprovado."
+   ],
+   [
+    "Quanto custa a peça mais cara do brechó?",
+    "brecho-segunda-chance",
+    "R$ 40"
+   ]
+  ],
+  "s": 2.9011173248291016
+ },
+ {
+  "form": "across",
+  "q": "Uma recarga extra de bolinhas de paintball custa menos que só a ida do teleférico?",
+  "gold": [
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])30(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "paintball-mata-fechada-qwen3b",
+   "teleferico-pedra-alta-qwen3b"
+  ],
+  "used": [
+   "paintball-mata-fechada",
+   "teleferico-pedra-alta"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "paintball-mata-fechada: Cada recarga extra de 50 bolinhas custa R$ 20.\nteleferico-pedra-alta: O custo só da ida do teleférico é R$ 30.",
+  "parts": [
+   [
+    "Quanto custa uma recarga extra de bolinhas de paintball?",
+    "paintball-mata-fechada",
+    "Cada recarga extra de 50 bolinhas custa R$ 20."
+   ],
+   [
+    "Quanto custa só a ida do teleférico?",
+    "teleferico-pedra-alta",
+    "O custo só da ida do teleférico é R$ 30."
+   ]
+  ],
+  "s": 3.2859914302825928
+ },
+ {
+  "form": "across",
+  "q": "Quanto tempo eu tenho pra usar o bilhete do teleférico se ventar demais, comparado com o prazo pra buscar o celular consertado antes de ir pra reciclagem?",
+  "gold": [
+   "(?<![\\d.,])30\\ dias|trinta\\ dias",
+   "(?<![\\d.,])90\\ dias|noventa\\ dias"
+  ],
+  "want": [
+   "teleferico-pedra-alta-qwen3b",
+   "conserta-ja-celulares-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "Quanto tempo eu tenho pra usar o bilhete do teleférico se ventar demais, comparado com o prazo pra buscar o celular consertado antes de ir pra reciclagem?",
+    "conserta-ja-celulares",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.7024750709533691
+ },
+ {
+  "form": "across",
+  "q": "O desconto de morador no teleférico é maior que o desconto da primeira quarta do mês no brechó?",
+  "gold": [
+   "(?<![\\d.,])20%|(?<![\\d.,])20\\ por\\ cento|vinte\\ por\\ cento",
+   "metade|(?<![\\d.,])50%|(?<![\\d.,])50\\ por\\ cento"
+  ],
+  "want": [
+   "teleferico-pedra-alta-qwen3b",
+   "brecho-segunda-chance-qwen3b"
+  ],
+  "used": [
+   "teleferico-pedra-alta",
+   "brecho-segunda-chance"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "teleferico-pedra-alta: Moradores da cidade com comprovante têm 20% de desconto.\nbrecho-segunda-chance: Na primeira quarta-feira de cada mês, tudo sai pela metade do preço.",
+  "parts": [
+   [
+    "Qual é o desconto de morador no teleférico?",
+    "teleferico-pedra-alta",
+    "Moradores da cidade com comprovante têm 20% de desconto."
+   ],
+   [
+    "Qual é o desconto da primeira quarta do mês no brechó?",
+    "brecho-segunda-chance",
+    "Na primeira quarta-feira de cada mês, tudo sai pela metade do preço."
+   ]
+  ],
+  "s": 2.421623945236206
+ },
+ {
+  "form": "across",
+  "q": "Até que horas dá pra descer do teleférico e até que horas tem aula prática de direção? Qual vai mais longe?",
+  "gold": [
+   "(?<![\\d.,])18h|(?<![\\d.,])18:00(?!\\d|[.,]\\d)|(?<![\\d.,])6\\ da\\ tarde",
+   "(?<![\\d.,])21h|(?<![\\d.,])21:00(?!\\d|[.,]\\d)|(?<![\\d.,])9\\ da\\ noite"
+  ],
+  "want": [
+   "teleferico-pedra-alta-qwen3b",
+   "autoescola-rota-segura-qwen3b"
+  ],
+  "used": [
+   "teleferico-pedra-alta",
+   "autoescola-rota-segura",
+   "teleferico-pedra-alta"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "A última descida do teleférico sai do mirante às 18h.\nAs aulas práticas de direção acontecem de segunda a sábado, das 6h às 21h.\nA fonte não diz.",
+  "parts": [
+   [
+    "Até que horas dá pra descer do teleférico?",
+    "teleferico-pedra-alta",
+    "A última descida do teleférico sai do mirante às 18h."
+   ],
+   [
+    "até que horas tem aula prática de direção?",
+    "autoescola-rota-segura",
+    "As aulas práticas de direção acontecem de segunda a sábado, das 6h às 21h."
+   ],
+   [
+    "Qual vai mais longe?",
+    "teleferico-pedra-alta",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 3.072878122329712
+ },
+ {
+  "form": "across",
+  "q": "No sábado, o conserto de celular fecha antes do brechó?",
+  "gold": [
+   "(?<![\\d.,])14h|(?<![\\d.,])14:00(?!\\d|[.,]\\d)|(?<![\\d.,])14\\ h|duas\\ da\\ tarde",
+   "(?<![\\d.,])16h|(?<![\\d.,])16:00(?!\\d|[.,]\\d)|(?<![\\d.,])16\\ h|quatro\\ da\\ tarde"
+  ],
+  "want": [
+   "conserta-ja-celulares-qwen3b",
+   "brecho-segunda-chance-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "No sábado, o conserto de celular fecha antes do brechó?",
+    "conserta-ja-celulares",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.6227128505706787
+ },
+ {
+  "form": "inside",
+  "q": "Quanto a mais eu pago no teleférico se quiser ida e volta em vez de só a ida?",
+  "gold": [
+   "(?<![\\d.,])48(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])30(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "teleferico-pedra-alta-qwen3b",
+   "teleferico-pedra-alta-qwen3b"
+  ],
+  "used": [
+   "teleferico-pedra-alta"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Você paga R$ 18 a mais se quiser o bilhete de ida e volta (R$ 48) em vez de só a ida (R$ 30).",
+  "parts": [
+   [
+    "Quanto a mais eu pago no teleférico se quiser ida e volta em vez de só a ida?",
+    "teleferico-pedra-alta",
+    "Você paga R$ 18 a mais se quiser o bilhete de ida e volta (R$ 48) em vez de só a ida (R$ 30)."
+   ]
+  ],
+  "s": 2.4107959270477295
+ },
+ {
+  "form": "inside",
+  "q": "Demora mais trocar a tela ou a bateria do celular?",
+  "gold": [
+   "(?<![\\d.,])90\\ minutos|(?<![\\d.,])1h30(?!\\d|[.,]\\d)|uma\\ hora\\ e\\ meia",
+   "(?<![\\d.,])40\\ minutos|quarenta\\ minutos"
+  ],
+  "want": [
+   "conserta-ja-celulares-qwen3b",
+   "conserta-ja-celulares-qwen3b"
+  ],
+  "used": [
+   "conserta-ja-celulares"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "Trocar a tela do celular leva cerca de 90 minutos, enquanto a troca da bateria fica pronta em 40 minutos. Portanto, trocar a tela demora mais do que a troca da bateria.",
+  "parts": [
+   [
+    "Demora mais trocar a tela ou a bateria do celular?",
+    "conserta-ja-celulares",
+    "Trocar a tela do celular leva cerca de 90 minutos, enquanto a troca da bateria fica pronta em 40 minutos. Portanto, trocar a tela demora mais do que a troca da bateria."
+   ]
+  ],
+  "s": 2.868363380432129
+ },
+ {
+  "form": "inside",
+  "q": "No pacote do carro, tem mais tempo de aula teórica ou de aula prática?",
+  "gold": [
+   "(?<![\\d.,])45\\ horas|(?<![\\d.,])45h",
+   "(?<![\\d.,])1000\\ minutos|(?<![\\d.,])16\\ horas\\ e\\ 40(?!\\d|[.,]\\d)|(?<![\\d.,])16h40(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "autoescola-rota-segura-qwen3b",
+   "autoescola-rota-segura-qwen3b"
+  ],
+  "used": [
+   "autoescola-rota-segura"
+  ],
+  "ok": [
+   true,
+   false
+  ],
+  "out": "No pacote da categoria B (carro), tem mais tempo de aula prática do que de aula teórica. O pacote inclui 45 horas de aula teórica e 20 aulas práticas de 50 minutos.",
+  "parts": [
+   [
+    "No pacote do carro, tem mais tempo de aula teórica ou de aula prática?",
+    "autoescola-rota-segura",
+    "No pacote da categoria B (carro), tem mais tempo de aula prática do que de aula teórica. O pacote inclui 45 horas de aula teórica e 20 aulas práticas de 50 minutos."
+   ]
+  ],
+  "s": 2.2340800762176514
+ },
+ {
+  "form": "inside",
+  "q": "O paintball fica aberto até mais tarde na sexta ou no sábado?",
+  "gold": [
+   "(?<![\\d.,])22h|(?<![\\d.,])22:00(?!\\d|[.,]\\d)|(?<![\\d.,])10\\ da\\ noite",
+   "(?<![\\d.,])20h|(?<![\\d.,])20:00(?!\\d|[.,]\\d)|(?<![\\d.,])8\\ da\\ noite"
+  ],
+  "want": [
+   "paintball-mata-fechada-qwen3b",
+   "paintball-mata-fechada-qwen3b"
+  ],
+  "used": [
+   "paintball-mata-fechada"
+  ],
+  "ok": [
+   true,
+   true
+  ],
+  "out": "O paintball fica aberto até mais tarde na sexta-feira, das 14h às 22h, enquanto no sábado e domingo é das 9h às 20h.",
+  "parts": [
+   [
+    "O paintball fica aberto até mais tarde na sexta ou no sábado?",
+    "paintball-mata-fechada",
+    "O paintball fica aberto até mais tarde na sexta-feira, das 14h às 22h, enquanto no sábado e domingo é das 9h às 20h."
+   ]
+  ],
+  "s": 1.8050775527954102
+ },
+ {
+  "form": "inside",
+  "q": "No brechó, dá pra deixar doação no mesmo horário em que eles fecham a loja?",
+  "gold": [
+   "(?<![\\d.,])16h|(?<![\\d.,])16:00(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])15h|(?<![\\d.,])15:00(?!\\d|[.,]\\d)"
+  ],
+  "want": [
+   "brecho-segunda-chance-qwen3b",
+   "brecho-segunda-chance-qwen3b"
+  ],
+  "used": [
+   "brecho-segunda-chance"
+  ],
+  "ok": [
+   false,
+   false
+  ],
+  "out": "A fonte não diz.",
+  "parts": [
+   [
+    "No brechó, dá pra deixar doação no mesmo horário em que eles fecham a loja?",
+    "brecho-segunda-chance",
+    "A fonte não diz."
+   ]
+  ],
+  "s": 0.6763150691986084
+ }
+]

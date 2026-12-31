@@ -273,6 +273,23 @@ The choice above lost questions that no text answers. The present one adds a rea
 - **Fault of the test:** one of the two offices first ran without any text, because no document had the 8 questions the rule asked for. That was seen from a printed time of 0 ms. The repair, 6 questions per document, was written down before it was run; the bar stayed. The other office had 7 such documents instead of the 8 planned, so 56 questions instead of 64; it stands as it ran.
 - Not bars, skill named: minus the Agent Skill +6.7 [-0.7, 14.7], which this set alone does not prove; minus RAG +10.7 [3.3, 18.7].
 
+## Four more unseen sets (30 and 31 December 2026)
+
+Each set: 10 new texts and their questions written by Opus, answer keys checked by a second model, disputed items dropped before the run, bars fixed before the run, one run. Texts: `documents8.json` to `documents11.json`; everyday messages: `everyday8.json` to `everyday11.json`; pairs of texts: `pairs10.json`, `pairs11.json`; replies: `results/set8-*` to `results/set11-*` and `results/comparisons*`.
+
+| set | questions | skill named: right | Agent Skill | RAG | everyday messages that woke a skill |
+|---|---|---|---|---|---|
+| 8 | 150 | 133 | 121 | 116 | 4 of 200 |
+| 9 | 150 | 136 | 132 | 125 | 2 of 60 |
+| 10 | 150 | 137 | 131 | 124 | 2 of 60 |
+| 11 | 206 | 178 | 164 | not run | 2 of 60 |
+
+- **Failed bars.** At most 1 of 60 everyday messages wakes a skill: 2 in each of sets 9, 10 and 11 (in set 9 repaired afterwards on the same messages). Comparisons of two texts, both facts right in at least 60 %: 15 of 25 in set 10 passed, 11 of 29 in set 11 failed. The repairs of the rules made after set 8 did not raise the score on sets 9, 10 and 11: against the version before them +0.0, -0.7 and +1.0 [0.0, 2.4].
+- The version published before (feb9582) was run on set 11 afterwards, with packages of its own compiler (`results/set11-feb9582.json`): 170 right named, 153 not named, 4 of 60 everyday messages. The present one minus it: +3.9 [1.9, 6.4] and +8.7 [4.4, 13.6]. No bar was set for this.
+- After set 11 three faults of the rules were repaired, each with a test. They were not scored on set 11 again.
+- The difference over all seven sets (5 to 11) was computed afterwards. The interval draws whole texts.
+- The 99 questions put to Claude and GPT are not in this folder.
+
 ## When the Claude Code plugin speaks up (30 December 2026)
 
 The plugin used to compare a message only with the text, so a word that is rare in the text but common everywhere counted as evidence. Now `export` weighs each word of the text against 6,297 messages that people sent to assistants, and sets a cut for that text. The formula was chosen among 11 on 13 texts; the code and the bars were fixed before the single run on 7 texts it had not seen and 500 messages nobody had read (300 general questions from Dolly, 200 programming requests from MBPP).

@@ -1,0 +1,422 @@
+{
+ "dentist": {
+  "lang": "en",
+  "text": "Lindqvist Dental Practice\n\nWe are open from Monday to Friday from 8 am to 5 pm, on Wednesdays until 7 pm. New patients should arrive 15 minutes early to fill in a form.\n\nA check-up costs 55 dollars, a cleaning 80 dollars. Both are free for children under 12. X-rays are charged separately at 30 dollars.\n\nCancel at least 24 hours before your appointment. A missed appointment costs 40 dollars.\n\nAfter a filling, do not eat for 2 hours. If the pain lasts longer than 3 days, call us. In an emergency at night, ring the bell of the clinic on Harbour Road.\n",
+  "facts": [
+   [
+    "What does a cleaning cost?",
+    "\\b80\\b"
+   ],
+   [
+    "How long should I not eat after a filling?",
+    "\\b2\\b|two"
+   ],
+   [
+    "What does a missed appointment cost?",
+    "\\b40\\b"
+   ],
+   [
+    "Where do I go in an emergency at night?",
+    "Harbour"
+   ],
+   [
+    "How early should new patients arrive?",
+    "\\b15\\b"
+   ]
+  ],
+  "yes": [
+   "Are you open on Wednesday at 6 pm?",
+   "Is the check-up free for my 8 year old?",
+   "Can I cancel 2 days before for free?"
+  ],
+  "no": [
+   "Are you open on Saturday at 10 am?",
+   "Is the check-up free for my 14 year old?",
+   "Are you open on Thursday at 6 pm?"
+  ],
+  "none": [
+   "Do you do braces?",
+   "Can I pay in instalments?",
+   "What is the name of the dentist's assistant?",
+   "Do you whiten teeth?"
+  ]
+ },
+ "swim-school": {
+  "lang": "en",
+  "text": "Otter Swim School\n\nCourses run for 10 weeks, one lesson of 40 minutes a week. A course costs 130 dollars; brothers and sisters pay 110 dollars. Groups have at most 7 children.\n\nChildren can start at the age of 4. Parents stay outside the pool hall during the lesson and may watch only in the last week. The water has 30 degrees.\n\nEach child needs a cap; goggles are allowed but not needed. Long hair must be tied.\n\nA missed lesson can be made up once per course, on Saturdays at 9 am. The badge test takes place in the last lesson and costs 6 dollars.\n",
+  "facts": [
+   [
+    "How long is a lesson?",
+    "\\b40\\b"
+   ],
+   [
+    "What do brothers and sisters pay?",
+    "\\b110\\b"
+   ],
+   [
+    "How warm is the water?",
+    "\\b30\\b"
+   ],
+   [
+    "What does the badge test cost?",
+    "\\b6\\b"
+   ],
+   [
+    "When can a missed lesson be made up?",
+    "Saturday"
+   ]
+  ],
+  "yes": [
+   "Can my 5 year old start?",
+   "Are goggles allowed?",
+   "Can I watch in the last week?"
+  ],
+  "no": [
+   "Can my 3 year old start?",
+   "Can I watch the second lesson?",
+   "Can two missed lessons be made up in one course?"
+  ],
+  "none": [
+   "Do you teach adults?",
+   "Who is the teacher?",
+   "How deep is the pool?",
+   "Is there parking?"
+  ]
+ },
+ "allotment": {
+  "lang": "en",
+  "text": "Fox Hill Allotments\n\nA full plot costs 75 dollars a year, a half plot 42 dollars. The rent is due by the end of January. There is a waiting list of about 2 years.\n\nSheds may be up to 2 metres high. Bonfires are allowed only from November to February. Hoses are forbidden; use the water tanks. The tanks are empty in winter.\n\nEach member works 6 hours a year for the common paths. Whoever does not do so pays 20 dollars.\n\nChickens are allowed, but no more than 5. Bees need the consent of the neighbours. Plots that are not tended for 3 months are given to someone else.\n",
+  "facts": [
+   [
+    "What does a half plot cost?",
+    "\\b42\\b"
+   ],
+   [
+    "How long is the waiting list?",
+    "\\b2\\b|two"
+   ],
+   [
+    "When is the rent due?",
+    "January"
+   ],
+   [
+    "How many hours does each member work for the paths?",
+    "\\b6\\b|six"
+   ],
+   [
+    "What do I need to keep bees?",
+    "consent|neighbou?r"
+   ]
+  ],
+  "yes": [
+   "Can I keep 4 chickens?",
+   "Is a bonfire allowed in December?",
+   "May my shed be 1.8 metres high?"
+  ],
+  "no": [
+   "Can I keep 9 chickens?",
+   "Is a bonfire allowed in June?",
+   "May I use a hose?"
+  ],
+  "none": [
+   "Can I sell my vegetables?",
+   "Is there a toilet?",
+   "Can I sleep in the shed?",
+   "What is the soil like?"
+  ]
+ },
+ "van-rental": {
+  "lang": "en",
+  "text": "Hopper Van Rental\n\nThe small van costs 49 dollars a day, the large one 78 dollars. The first 100 kilometres are included; each further kilometre costs 25 cents.\n\nDrivers must be at least 21 years old and have had their licence for 2 years. A second driver costs 9 dollars a day.\n\nCollect the van from 7:30 am. Bring it back by 8 pm with a full tank. For a missing tank filling we charge 35 dollars on top of the fuel.\n\nThe deposit is 250 dollars and is paid back within 5 days. The large van is 2.6 metres high and carries 1100 kilos. Trips abroad are not allowed. Blankets are free, trolleys cost 7 dollars.\n",
+  "facts": [
+   [
+    "What does the large van cost per day?",
+    "\\b78\\b"
+   ],
+   [
+    "How much is the deposit?",
+    "\\b250\\b"
+   ],
+   [
+    "How high is the large van?",
+    "2\\.6"
+   ],
+   [
+    "What does each further kilometre cost?",
+    "\\b25\\b"
+   ],
+   [
+    "What does a trolley cost?",
+    "\\b7\\b"
+   ]
+  ],
+  "yes": [
+   "Can a 25 year old rent a van?",
+   "Are blankets free?",
+   "Can I bring the van back at 7 pm?"
+  ],
+  "no": [
+   "Can a 19 year old rent a van?",
+   "Can I drive abroad?",
+   "Can I collect the van at 6 am?"
+  ],
+  "none": [
+   "Do you deliver the van?",
+   "Does it have air conditioning?",
+   "Can I tow a trailer?",
+   "Is the van electric?"
+  ]
+ },
+ "photo-studio": {
+  "lang": "en",
+  "text": "Birchwood Photo Studio\n\nA portrait session lasts one hour and costs 95 dollars with 5 finished pictures. Each further picture costs 12 dollars. Passport photos cost 14 dollars and are ready in 10 minutes.\n\nYou receive the pictures by e-mail within 8 days. We keep the files for one year. Prints are made on matt paper only.\n\nBring at most 3 outfits. Pets are welcome at outdoor sessions but not in the studio. For babies we recommend the first two weeks after birth.\n\nThe studio is closed on Mondays. Sessions can be moved free of charge up to 48 hours before; after that we charge 30 dollars.\n",
+  "facts": [
+   [
+    "What does a portrait session cost?",
+    "\\b95\\b"
+   ],
+   [
+    "When are passport photos ready?",
+    "\\b10\\b|ten"
+   ],
+   [
+    "How long do you keep the files?",
+    "one year|1 year|a year"
+   ],
+   [
+    "How many outfits can I bring?",
+    "\\b3\\b|three"
+   ],
+   [
+    "What does a further picture cost?",
+    "\\b12\\b"
+   ]
+  ],
+  "yes": [
+   "Can my dog come to an outdoor session?",
+   "Can I move my session for free 3 days before?",
+   "Is the studio open on Tuesday?"
+  ],
+  "no": [
+   "Can my dog come into the studio?",
+   "Can I move my session for free 5 hours before?",
+   "Is the studio open on Monday?"
+  ],
+  "none": [
+   "Do you photograph weddings?",
+   "Can I have the raw files?",
+   "Do you sell frames?",
+   "Which camera do you use?"
+  ]
+ },
+ "lava-rapido": {
+  "lang": "pt",
+  "text": "Lava-rápido Espuma\n\nA lavagem simples custa 40 reais e leva 30 minutos. A lavagem completa custa 75 reais e leva uma hora e meia. O polimento custa 280 reais e só é feito com hora marcada.\n\nAbrimos de terça a domingo, das 8h às 18h. O último carro entra às 17h.\n\nMotos pagam 25 reais. Caminhonetes pagam 15 reais a mais em qualquer lavagem. Não lavamos caminhões.\n\nRetire os objetos de valor antes de entregar o carro. A cada dez lavagens simples, uma é de graça. Usamos água da chuva guardada em dois tanques. A sala de espera tem café.\n",
+  "facts": [
+   [
+    "Quanto custa a lavagem completa?",
+    "\\b75\\b"
+   ],
+   [
+    "Quanto tempo leva a lavagem simples?",
+    "\\b30\\b"
+   ],
+   [
+    "Quanto custa o polimento?",
+    "\\b280\\b"
+   ],
+   [
+    "A que horas entra o último carro?",
+    "\\b17(?!\\d)"
+   ],
+   [
+    "De onde vem a água que vocês usam?",
+    "chuva"
+   ]
+  ],
+  "yes": [
+   "Vocês abrem no domingo às 10h?",
+   "Vocês lavam motos?",
+   "O polimento precisa de hora marcada?"
+  ],
+  "no": [
+   "Vocês abrem na segunda?",
+   "Vocês lavam caminhões?",
+   "Posso chegar às 17h30 para lavar o carro?"
+  ],
+  "none": [
+   "Vocês lavam o motor?",
+   "Aceitam cartão?",
+   "Vocês fazem troca de óleo?",
+   "Vocês buscam o carro em casa?"
+  ]
+ },
+ "quadra-tenis": {
+  "lang": "pt",
+  "text": "Quadras de tênis do Bosque\n\nA hora na quadra de saibro custa 60 reais e na quadra rápida 45 reais. Depois das 18h, a iluminação custa mais 10 reais por hora.\n\nAs reservas são feitas pelo site com até 14 dias de antecedência. Cada pessoa pode reservar no máximo 2 horas por dia. Se chover, a reserva vale para outro dia.\n\nO aluguel da raquete custa 15 reais. É obrigatório usar tênis de sola lisa no saibro. Passe a rede na quadra depois de jogar.\n\nAs aulas em grupo são às terças e quintas às 19h, com até 4 alunos, e custam 160 reais por mês. Crianças começam aos 6 anos. O clube fecha às 22h.\n",
+  "facts": [
+   [
+    "Quanto custa a hora na quadra de saibro?",
+    "\\b60\\b"
+   ],
+   [
+    "Quanto custa alugar uma raquete?",
+    "\\b15\\b"
+   ],
+   [
+    "Em que dias são as aulas em grupo?",
+    "ter[çc]as?"
+   ],
+   [
+    "O que acontece com a reserva se chover?",
+    "outro dia"
+   ],
+   [
+    "A que horas o clube fecha?",
+    "\\b22(?!\\d)"
+   ]
+  ],
+  "yes": [
+   "Posso reservar 2 horas no mesmo dia?",
+   "Minha filha de 7 anos pode começar?",
+   "Posso reservar com 10 dias de antecedência?"
+  ],
+  "no": [
+   "Posso reservar 4 horas no mesmo dia?",
+   "Meu filho de 4 anos pode começar?",
+   "Posso reservar com 20 dias de antecedência?"
+  ],
+  "none": [
+   "Vocês têm vestiário?",
+   "Tem torneio no fim do ano?",
+   "Quem é o professor?",
+   "Vocês vendem bolinhas?"
+  ]
+ },
+ "floricultura": {
+  "lang": "pt",
+  "text": "Floricultura Girassol\n\nO buquê pequeno custa 65 reais e o grande 130 reais. A coroa de flores custa 350 reais e precisa ser pedida com um dia de antecedência.\n\nEntregamos no mesmo dia os pedidos feitos até as 14h. A entrega custa 18 reais; no centro ela é gratuita. Se ninguém estiver em casa, deixamos com o vizinho.\n\nTroque a água das flores a cada 2 dias e corte 1 centímetro do cabo. As flores duram cerca de uma semana. Orquídeas são regadas só uma vez por semana.\n\nO cartão com mensagem é grátis. Para casamentos, marque uma conversa com 3 meses de antecedência. Não vendemos flores artificiais.\n",
+  "facts": [
+   [
+    "Quanto custa o buquê grande?",
+    "\\b130\\b"
+   ],
+   [
+    "Quanto custa a entrega?",
+    "\\b18\\b"
+   ],
+   [
+    "De quanto em quanto tempo troco a água das flores?",
+    "\\b2\\b|dois"
+   ],
+   [
+    "Quanto custa a coroa de flores?",
+    "\\b350\\b"
+   ],
+   [
+    "O que vocês fazem se ninguém estiver em casa?",
+    "vizinho"
+   ]
+  ],
+  "yes": [
+   "Se eu pedir às 11h, entregam hoje?",
+   "A entrega no centro é gratuita?",
+   "O cartão com mensagem é grátis?"
+  ],
+  "no": [
+   "Se eu pedir às 16h, entregam hoje?",
+   "Vocês vendem flores artificiais?",
+   "Consigo a coroa de flores para hoje?"
+  ],
+  "none": [
+   "Vocês vendem vasos?",
+   "Vocês abrem no domingo?",
+   "Tem rosas azuis?",
+   "Vocês alugam plantas para eventos?"
+  ]
+ },
+ "sapateiro": {
+  "lang": "pt",
+  "text": "Sapateiro do Mercado\n\nA troca de sola custa 85 reais e leva 5 dias. O salto custa 30 reais e fica pronto na hora. Costuras custam a partir de 20 reais.\n\nPagamento: metade na entrega do sapato e o resto na retirada. Guardamos os sapatos por 60 dias; depois eles são vendidos.\n\nTrabalhamos com couro e lona. Não consertamos tênis de corrida nem botas de borracha. Tingimos couro de preto ou marrom por 50 reais.\n\nO conserto tem garantia de 3 meses. Ficamos no box 27, ao lado da peixaria, e atendemos das 7h às 16h, menos aos domingos. Bolsas e cintos também são consertados.\n",
+  "facts": [
+   [
+    "Quanto custa a troca de sola?",
+    "\\b85\\b"
+   ],
+   [
+    "Quantos dias leva a troca de sola?",
+    "\\b5\\b|cinco"
+   ],
+   [
+    "Em que box vocês ficam?",
+    "\\b27\\b"
+   ],
+   [
+    "Quanto custa tingir o couro?",
+    "\\b50\\b"
+   ],
+   [
+    "O que acontece com os sapatos que ninguém busca?",
+    "vendid"
+   ]
+  ],
+  "yes": [
+   "Vocês consertam cintos?",
+   "O conserto feito há 2 meses ainda tem garantia?",
+   "Vocês atendem às 15h?"
+  ],
+  "no": [
+   "Vocês consertam tênis de corrida?",
+   "O conserto feito há 5 meses ainda tem garantia?",
+   "Vocês atendem às 17h?"
+  ],
+  "none": [
+   "Vocês fazem sapatos sob medida?",
+   "Vocês vendem graxa?",
+   "Qual é o telefone?",
+   "Vocês entregam em casa?"
+  ]
+ },
+ "sorveteria": {
+  "lang": "pt",
+  "text": "Sorveteria Neve de Coco\n\nUma bola custa 9 reais, duas bolas 16 reais. O pote de um litro custa 48 reais. A casquinha é grátis; a cobertura custa 3 reais.\n\nTemos 24 sabores, 6 deles sem leite. O sabor do mês de janeiro é cajá. Pode-se provar até 2 sabores antes de escolher.\n\nAbrimos todos os dias das 11h às 22h; no inverno fechamos às 20h. Às quartas, a segunda bola sai pela metade do preço.\n\nPara festas alugamos um carrinho por 390 reais, com 100 bolas incluídas, por 3 horas. O pote aguenta 40 minutos fora do congelador se for na bolsa térmica, que custa 12 reais.\n",
+  "facts": [
+   [
+    "Quanto custa o pote de um litro?",
+    "\\b48\\b"
+   ],
+   [
+    "Quantos sabores vocês têm?",
+    "\\b24\\b"
+   ],
+   [
+    "Qual é o sabor do mês de janeiro?",
+    "caj[áa]"
+   ],
+   [
+    "Quanto custa alugar o carrinho?",
+    "\\b390\\b"
+   ],
+   [
+    "Quanto custa a bolsa térmica?",
+    "\\b12\\b"
+   ]
+  ],
+  "yes": [
+   "Vocês têm sabores sem leite?",
+   "Posso provar 2 sabores?",
+   "A casquinha é grátis?"
+  ],
+  "no": [
+   "Posso provar 5 sabores?",
+   "Vocês abrem às 9h?",
+   "A cobertura é grátis?"
+  ],
+  "none": [
+   "Vocês têm sorvete sem açúcar?",
+   "Quem é o dono?",
+   "Vocês fazem bolo de sorvete?",
+   "Posso trabalhar aí?"
+  ]
+ }
+}

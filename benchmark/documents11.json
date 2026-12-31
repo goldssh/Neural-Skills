@@ -1,0 +1,477 @@
+{
+ "oakshot-archery-range": {
+  "lang": "en",
+  "text": "Oakshot Archery Range is open Wednesday to Sunday, 10am to 6pm, and closed on Mondays and Tuesdays. A beginner session lasts 90 minutes and costs £28 per person, including bow, arrows, arm guard and a qualified coach. Experienced archers can book a lane for £12 an hour, but must show a club membership card or an Oakshot certificate. The minimum age is 8, and children under 14 must be accompanied by a paying adult on the same lane. Groups are limited to 10 people per session. Closed-toe shoes are required, and loose scarves must be removed before shooting. Nobody may cross the shooting line until the coach blows the whistle. Cancellations made at least 48 hours ahead get a full refund; later cancellations receive a voucher instead. Free parking is available behind the clubhouse.",
+  "facts": [
+   [
+    "How long does a beginner session last?",
+    "(?<![\\d.,])90\\ minutes|ninety\\ minutes|an\\ hour\\ and\\ a\\ half|(?<![\\d.,])1\\.5\\ hours"
+   ],
+   [
+    "How much is a beginner session per person?",
+    "£28(?!\\d|[.,]\\d)|(?<![\\d.,])28\\ pounds|twenty\\-eight"
+   ],
+   [
+    "What does it cost to hire a lane if I already know how to shoot?",
+    "£12(?!\\d|[.,]\\d)|(?<![\\d.,])12\\ pounds|twelve"
+   ],
+   [
+    "What's the youngest age you accept?",
+    "(?<![\\d.,])8(?!\\d|[.,]\\d)|eight"
+   ],
+   [
+    "What kind of shoes do I need to wear?",
+    "closed\\-toe|closed\\ toe"
+   ]
+  ],
+  "yes": [
+   "Can I come for a session on a Saturday at 3pm?",
+   "My daughter is 9 — can she shoot if I'm on the same lane with her?",
+   "We're a group of 7, can we all go in one session?",
+   "If I cancel 3 days before, do I get my money back in full?",
+   "My niece is 15, can she shoot without an adult on her lane?",
+   "Will you still be open if I turn up on Thursday at 5:30pm?"
+  ],
+  "no": [
+   "Can I book a session for a Tuesday?",
+   "My son is 6, is he old enough to try archery?",
+   "Can 12 of us book a single session together?",
+   "If I cancel 24 hours before, will I get a full refund?",
+   "Can I still come in on Sunday at 7pm?",
+   "Can my 12-year-old shoot on her own while I wait in the clubhouse?"
+  ],
+  "none": [
+   "Is there a café at the range?",
+   "Can I bring my own bow?",
+   "Is the range indoors or outdoors?",
+   "Is the clubhouse wheelchair accessible?"
+  ]
+ },
+ "saltcliff-lighthouse-tours": {
+  "lang": "en",
+  "text": "Saltcliff Lighthouse opens for guided tours from April to October, Thursday to Monday, with the first tour at 10:30am and the last at 4pm. Each tour lasts 45 minutes and climbs 132 steps to the lantern room. Tickets cost €9 for adults and €5 for children aged 6 to 15; children under 6 go free. A family ticket for two adults and up to three children is €24. Each tour takes a maximum of 15 visitors, so booking online is recommended in July and August. For safety, children under 10 must hold an adult's hand on the stairs, and all visitors must wear flat shoes. Dogs are not allowed inside the tower but may wait on the terrace. Tours are cancelled if the wind exceeds 60 km/h, and tickets are then refunded in full.",
+  "facts": [
+   [
+    "How long is the tour?",
+    "(?<![\\d.,])45\\ minutes|forty\\-five\\ minutes|forty\\ five\\ minutes"
+   ],
+   [
+    "How many steps are there to the top?",
+    "(?<![\\d.,])132(?!\\d|[.,]\\d)|one\\ hundred\\ and\\ thirty\\-two|one\\ hundred\\ thirty\\-two"
+   ],
+   [
+    "How much is an adult ticket?",
+    "€9(?!\\d|[.,]\\d)|(?<![\\d.,])9\\ euros|nine\\ euros"
+   ],
+   [
+    "What does the family ticket cost?",
+    "€24(?!\\d|[.,]\\d)|(?<![\\d.,])24\\ euros|twenty\\-four\\ euros"
+   ],
+   [
+    "What time is the last tour?",
+    "(?<![\\d.,])4pm|(?<![\\d.,])4\\ pm|(?<![\\d.,])4:00(?!\\d|[.,]\\d)|four\\ o'clock"
+   ]
+  ],
+  "yes": [
+   "Can we do a tour in May?",
+   "Does my 4-year-old get in for free?",
+   "Are there tours on a Friday?",
+   "We're two adults and three kids — can we use the family ticket?",
+   "Can a group of 12 of us go on the same tour?",
+   "If the wind is about 40 km/h, will the tour still run?"
+  ],
+  "no": [
+   "Can I visit the lighthouse in December?",
+   "Is there a tour on Tuesdays?",
+   "Is my 7-year-old free?",
+   "Can I join a tour that starts at 5pm?",
+   "Does the family ticket cover two adults and four children?",
+   "If the wind is 70 km/h, will the tour go ahead?"
+  ],
+  "none": [
+   "Is there parking near the lighthouse?",
+   "Can I take photos from the lantern room?",
+   "Is there a gift shop?",
+   "Are there toilets at the lighthouse?"
+  ]
+ },
+ "emberline-glass-studio": {
+  "lang": "en",
+  "text": "Emberline Glass Studio runs glassblowing taster sessions on Fridays and Saturdays at 11am, 2pm and 5pm. A taster lasts two hours and costs $65 per person. You shape your own paperweight or tumbler, which must cool overnight; it can be collected after 24 hours or posted to you for $8. Participants must be at least 16, and anyone under 18 needs a signed parental consent form. Classes hold up to 6 people. Wear cotton clothing and closed shoes, as synthetic fabrics and sandals are not permitted near the furnace, which runs at 1,100°C. Pregnant visitors may watch but not blow glass. Please arrive 15 minutes early for the safety briefing. Bookings can be moved free of charge up to 72 hours before; after that, the fee is non-refundable. The studio shop is open Tuesday to Saturday, 10am to 5:30pm.",
+  "facts": [
+   [
+    "How long does a taster session take?",
+    "two\\ hours|(?<![\\d.,])2\\ hours"
+   ],
+   [
+    "How much is the taster per person?",
+    "\\$65(?!\\d|[.,]\\d)|(?<![\\d.,])65\\ dollars|sixty\\-five"
+   ],
+   [
+    "What does it cost to have my piece posted?",
+    "\\$8(?!\\d|[.,]\\d)|(?<![\\d.,])8\\ dollars|eight\\ dollars"
+   ],
+   [
+    "How hot is the furnace?",
+    "(?<![\\d.,])1,100(?!\\d|[.,]\\d)|(?<![\\d.,])1100(?!\\d|[.,]\\d)"
+   ],
+   [
+    "How early should I arrive?",
+    "(?<![\\d.,])15\\ minutes|fifteen\\ minutes"
+   ]
+  ],
+  "yes": [
+   "Is there a session on Saturday at 2pm?",
+   "My son is 17 — can he take part if I sign the consent form?",
+   "Can 5 of us book the same class?",
+   "If I move my booking 4 days before, is that free?",
+   "Can I visit the shop on a Tuesday at 3pm?",
+   "Can I pick up my piece two days after the session?"
+  ],
+  "no": [
+   "Do you have a taster session on Thursday?",
+   "Can my 14-year-old daughter have a go at glassblowing?",
+   "Can a group of 8 fit into one class?",
+   "Can I change my booking for free one day before?",
+   "Is the shop open on Sundays?",
+   "Can I pop into the shop on Wednesday at 6pm?"
+  ],
+  "none": [
+   "Can I choose the colour of my glass?",
+   "Do you sell gift vouchers?",
+   "Is there parking at the studio?",
+   "Is the studio wheelchair accessible?"
+  ]
+ },
+ "bramblecote-alpaca-walks": {
+  "lang": "en",
+  "text": "At Bramblecote Farm you can lead a friendly alpaca along our woodland path. Walks run every day except Wednesday at 9:30am, 12pm and 3pm. Each walk lasts one hour and is followed by 20 minutes of feeding in the paddock. The price is £22 per alpaca, and up to two people can share one animal. Walkers must be at least 7 years old, and children under 12 must be with an adult. Each walk takes a maximum of 8 alpacas. Wellies or walking boots are essential, as the path is muddy from November to March. Please don't feed the alpacas anything except the pellets we provide, and dogs must stay in the car park. Walks go ahead in light rain but are cancelled in thunderstorms, with a full refund. Rebooking requires at least 24 hours' notice. The farm shop is open 9am to 5pm.",
+  "facts": [
+   [
+    "How long is the walk itself?",
+    "one\\ hour|(?<![\\d.,])1\\ hour|an\\ hour"
+   ],
+   [
+    "How long do we get to feed them afterwards?",
+    "(?<![\\d.,])20\\ minutes|twenty\\ minutes"
+   ],
+   [
+    "How much does it cost per alpaca?",
+    "£22(?!\\d|[.,]\\d)|(?<![\\d.,])22\\ pounds|twenty\\-two"
+   ],
+   [
+    "How many people can share one alpaca?",
+    "two|(?<![\\d.,])2(?!\\d|[.,]\\d)"
+   ],
+   [
+    "What's the minimum age to walk an alpaca?",
+    "(?<![\\d.,])7(?!\\d|[.,]\\d)|seven"
+   ]
+  ],
+  "yes": [
+   "Can we do a walk on Saturday at noon?",
+   "If two of us share one alpaca, do we only pay £22 between us?",
+   "Can my 10-year-old walk one if I'm with her?",
+   "We need 6 alpacas for our group — can we all go on the same walk?",
+   "Is there a walk on Thursday at 3pm?",
+   "Can I rebook if I tell you 2 days in advance?"
+  ],
+  "no": [
+   "Can we come for a walk on a Wednesday?",
+   "Is my 5-year-old allowed to lead an alpaca?",
+   "Can three of us share one alpaca?",
+   "Can we book 10 alpacas on a single walk?",
+   "Can I rebook with 12 hours' notice?",
+   "Will the farm shop still be open at 6pm?"
+  ],
+  "none": [
+   "Are there toilets at the farm?",
+   "Is the woodland path suitable for a wheelchair?",
+   "Can I buy alpaca wool in the shop?",
+   "Do you offer gift vouchers?"
+  ]
+ },
+ "pebblewick-adventure-golf": {
+  "lang": "en",
+  "text": "Pebblewick Adventure Golf has two 18-hole courses: Pirate Cove and Jungle Trail. From May to September we are open every day from 10am to 9pm; from October to April, Friday to Sunday only, 11am to 6pm. A round on one course takes about 40 minutes and costs £7.50 for adults and £5 for under-16s; playing both courses costs £11 for adults or £8 for under-16s. Under-3s play free. Last entry is one hour before closing. Groups of more than 6 players must split into separate teams. Children under 10 need an adult on the course with them. Food and drink from outside are not allowed, but our kiosk sells snacks. Lost putters cost £15 to replace. Birthday parties of 10 to 20 children can be booked with two weeks' notice.",
+  "facts": [
+   [
+    "How many holes does each course have?",
+    "(?<![\\d.,])18(?!\\d|[.,]\\d)|eighteen"
+   ],
+   [
+    "How long does a round take?",
+    "(?<![\\d.,])40\\ minutes|forty\\ minutes"
+   ],
+   [
+    "How much is one course for an adult?",
+    "£7\\.50(?!\\d|[.,]\\d)|(?<![\\d.,])7\\.50(?!\\d|[.,]\\d)|seven\\ fifty"
+   ],
+   [
+    "What do I pay if I lose a putter?",
+    "£15(?!\\d|[.,]\\d)|(?<![\\d.,])15\\ pounds|fifteen"
+   ],
+   [
+    "What time do you close in summer?",
+    "(?<![\\d.,])9pm|(?<![\\d.,])9\\ pm|nine"
+   ]
+  ],
+  "yes": [
+   "Are you open on a Saturday in November?",
+   "Does my 2-year-old play for free?",
+   "Can we still get in if we arrive at 7:30pm in July?",
+   "Can I book a birthday party for 15 children?",
+   "If I book a party 3 weeks ahead, is that enough notice?",
+   "Does my 15-year-old pay the £5 price?"
+  ],
+  "no": [
+   "Can we play on a Wednesday in January?",
+   "Will we get in if we arrive at 8:30pm in June?",
+   "Can we book a birthday party for 25 children?",
+   "Is one week's notice enough to book a party?",
+   "Can 8 of us play together as one team?",
+   "Can my 8-year-old play on the course alone while I wait at the kiosk?"
+  ],
+  "none": [
+   "Is there a car park?",
+   "Do you take card payments?",
+   "Are the courses covered if it rains?",
+   "Are the courses wheelchair accessible?"
+  ]
+ },
+ "teleferico-pedra-alta": {
+  "lang": "pt",
+  "text": "O Teleférico Pedra Alta liga a estação da Praça Velha ao mirante do Morro do Gavião em 7 minutos de subida. Funciona de terça a domingo, das 9h às 17h30; às segundas fica fechado para manutenção. O bilhete de ida e volta custa R$ 48, e só a ida sai por R$ 30. Crianças de até 5 anos não pagam, e de 6 a 12 anos pagam meia. Moradores da cidade com comprovante têm 20% de desconto. Cada cabine leva no máximo 6 pessoas. Com ventos acima de 60 km/h, a operação é suspensa e o bilhete pode ser usado em outro dia, em até 30 dias. Animais só são aceitos em caixa de transporte. Não é permitido levar bicicletas nem patinetes. A última descida sai do mirante às 18h.",
+  "facts": [
+   [
+    "Quanto tempo leva a subida até o mirante?",
+    "(?<![\\d.,])7(?!\\d|[.,]\\d)|sete"
+   ],
+   [
+    "Quanto custa o bilhete de ida e volta?",
+    "(?<![\\d.,])48(?!\\d|[.,]\\d)|quarenta\\ e\\ oito"
+   ],
+   [
+    "E se eu quiser só subir, quanto pago?",
+    "(?<![\\d.,])30(?!\\d|[.,]\\d)|trinta"
+   ],
+   [
+    "Quantas pessoas cabem em cada cabine?",
+    "(?<![\\d.,])6(?!\\d|[.,]\\d)|seis"
+   ],
+   [
+    "Que horas sai a última descida do mirante?",
+    "(?<![\\d.,])18(?!\\d|[.,]\\d)"
+   ]
+  ],
+  "yes": [
+   "Meu filho tem 4 anos, ele entra de graça?",
+   "Posso subir numa quinta-feira às 10h?",
+   "Somos 6 amigos, cabemos todos numa cabine só?",
+   "Minha filha tem 9 anos, ela paga meia?",
+   "Se fecharem por causa de vento de 70 km/h, consigo usar o bilhete daqui a 20 dias?",
+   "Moro na cidade e tenho comprovante; pago menos de R$ 48 na ida e volta?"
+  ],
+  "no": [
+   "Dá para subir na segunda-feira de manhã?",
+   "Posso pegar o teleférico para subir às 18h30 de sábado?",
+   "Somos uma família de 7, cabemos todos numa cabine?",
+   "Meu filho tem 13 anos, ele paga meia?",
+   "Se cancelarem por vento, posso usar o bilhete 45 dias depois?",
+   "Ida e volta para 2 adultos sai por menos de R$ 90?"
+  ],
+  "none": []
+ },
+ "paintball-mata-fechada": {
+  "lang": "pt",
+  "text": "No Paintball Mata Fechada, as partidas acontecem em grupos de 8 a 20 jogadores, com reserva antecipada de no mínimo 48 horas. Abrimos sexta das 14h às 22h, e sábado e domingo das 9h às 20h. O pacote básico custa R$ 75 por pessoa e inclui marcador, máscara, colete e 100 bolinhas; cada recarga extra de 50 bolinhas sai por R$ 20. Uma sessão dura 2 horas, incluindo 15 minutos de instruções de segurança. A idade mínima é 14 anos, e menores de 18 precisam de autorização assinada pelo responsável. É proibido tirar a máscara dentro do campo. Recomendamos calça comprida e tênis fechado. Cancelamentos com até 24 horas de antecedência têm reembolso integral; depois disso, devolvemos 50%.",
+  "facts": [
+   [
+    "Quanto custa o pacote básico por pessoa?",
+    "(?<![\\d.,])75(?!\\d|[.,]\\d)|setenta\\ e\\ cinco"
+   ],
+   [
+    "Quantas bolinhas vêm no pacote?",
+    "(?<![\\d.,])100(?!\\d|[.,]\\d)|cem"
+   ],
+   [
+    "Quanto tempo dura uma sessão?",
+    "(?<![\\d.,])2\\ horas|duas\\ horas|(?<![\\d.,])2h"
+   ],
+   [
+    "Quanto tempo são as instruções de segurança?",
+    "(?<![\\d.,])15(?!\\d|[.,]\\d)|quinze"
+   ],
+   [
+    "Quanto custa uma recarga extra de bolinhas?",
+    "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte"
+   ]
+  ],
+  "yes": [
+   "Somos um grupo de 12 pessoas, dá para jogar?",
+   "Quero reservar para sábado às 10h, vocês estão abertos?",
+   "Tenho 16 anos; posso jogar com a autorização assinada da minha mãe?",
+   "Se eu cancelar 30 horas antes, recebo o dinheiro todo de volta?",
+   "Reservando com 3 dias de antecedência, está dentro do prazo?",
+   "Na sexta às 21h ainda está aberto?"
+  ],
+  "no": [
+   "Meu sobrinho tem 12 anos, ele pode jogar?",
+   "Somos só 5 amigos, conseguimos marcar uma partida?",
+   "Posso reservar para daqui a 20 horas?",
+   "Vocês abrem na quarta-feira?",
+   "Se eu cancelar 10 horas antes, recebo tudo de volta?",
+   "Somos 25 pessoas, dá para jogarmos todos juntos numa partida?"
+  ],
+  "none": [
+   "Tem vestiário com chuveiro?",
+   "Dá para pagar com Pix?",
+   "Vocês fazem pacote especial para festa de aniversário?",
+   "Tem lanchonete no local?"
+  ]
+ },
+ "conserta-ja-celulares": {
+  "lang": "pt",
+  "text": "A Conserta Já Celulares faz reparos em smartphones e tablets. Atendemos de segunda a sexta, das 10h às 19h, e aos sábados das 10h às 14h. O orçamento é gratuito e fica pronto em até 1 hora. A troca de tela custa a partir de R$ 220 e leva cerca de 90 minutos; a troca de bateria sai por R$ 140 e fica pronta em 40 minutos. Aparelhos que tiveram contato com água precisam ficar 3 dias em análise, com taxa de R$ 60, descontada se o conserto for aprovado. Todo serviço tem garantia de 120 dias, que não cobre quedas novas nem contato com líquidos. Aparelhos não retirados em até 90 dias após o aviso de conclusão são encaminhados para reciclagem.",
+  "facts": [
+   [
+    "Quanto custa trocar a bateria?",
+    "(?<![\\d.,])140(?!\\d|[.,]\\d)|cento\\ e\\ quarenta"
+   ],
+   [
+    "Quanto tempo demora a troca de bateria?",
+    "(?<![\\d.,])40(?!\\d|[.,]\\d)|quarenta"
+   ],
+   [
+    "Qual é o prazo da garantia do conserto?",
+    "(?<![\\d.,])120(?!\\d|[.,]\\d)|cento\\ e\\ vinte"
+   ],
+   [
+    "Quantos dias o celular molhado fica em análise?",
+    "(?<![\\d.,])3(?!\\d|[.,]\\d)|três"
+   ],
+   [
+    "Qual a taxa da análise de aparelho molhado?",
+    "(?<![\\d.,])60(?!\\d|[.,]\\d)|sessenta"
+   ]
+  ],
+  "yes": [
+   "Posso levar o celular no sábado às 11h?",
+   "Se o conserto der defeito depois de 2 meses, sem queda nem líquido, a garantia cobre?",
+   "Se eu pagar os R$ 60 da análise e aprovar o conserto, esse valor é descontado?",
+   "Meu celular está pronto há 60 dias desde o aviso, ainda dá para buscar?",
+   "Se eu chegar às 17h de quarta para trocar a bateria, fica pronto no mesmo dia?",
+   "Posso pedir um orçamento na terça sem pagar nada?"
+  ],
+  "no": [
+   "Vocês abrem no domingo?",
+   "Sábado às 15h ainda encontro a loja aberta?",
+   "Meu celular caiu na água, fica pronto em 1 dia?",
+   "Consigo trocar a tela por R$ 180?",
+   "Se o celular cair de novo um mês depois do conserto, a garantia cobre?",
+   "Esqueci de buscar e já se passaram 100 dias desde o aviso; o aparelho ainda está aí?"
+  ],
+  "none": [
+   "Vocês usam peças originais?",
+   "Tem desconto para estudante?",
+   "Vocês buscam o aparelho em casa?",
+   "Dá para parcelar no cartão?"
+  ]
+ },
+ "autoescola-rota-segura": {
+  "lang": "pt",
+  "text": "A Autoescola Rota Segura prepara alunos para a primeira habilitação nas categorias A (moto) e B (carro). A secretaria funciona de segunda a sexta, das 8h às 18h, e aos sábados das 8h às 12h. O pacote da categoria B custa R$ 2.350 e inclui 45 horas de aula teórica e 20 aulas práticas de 50 minutos. Cada aula prática extra custa R$ 95. Para se matricular, é preciso ter 18 anos completos, saber ler e escrever e apresentar documento com foto e CPF. O pagamento pode ser dividido em até 6 vezes sem juros. Faltas em aula prática sem aviso de pelo menos 12 horas de antecedência são cobradas como aula dada. As aulas práticas acontecem de segunda a sábado, das 6h às 21h.",
+  "facts": [
+   [
+    "Quanto custa o pacote da categoria B?",
+    "(?<![\\d.,])2\\.350(?!\\d|[.,]\\d)|(?<![\\d.,])2350(?!\\d|[.,]\\d)|(?<![\\d.,])2\\ 350(?!\\d|[.,]\\d)"
+   ],
+   [
+    "Quantas aulas práticas vêm no pacote?",
+    "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte"
+   ],
+   [
+    "Quanto tempo dura cada aula prática?",
+    "(?<![\\d.,])50(?!\\d|[.,]\\d)|cinquenta"
+   ],
+   [
+    "Quantas horas de aula teórica são?",
+    "(?<![\\d.,])45(?!\\d|[.,]\\d)|quarenta\\ e\\ cinco"
+   ],
+   [
+    "Quanto custa uma aula prática a mais?",
+    "(?<![\\d.,])95(?!\\d|[.,]\\d)|noventa\\ e\\ cinco"
+   ]
+  ],
+  "yes": [
+   "Acabei de fazer 18 anos, já posso me matricular?",
+   "Posso parcelar em 5 vezes sem juros?",
+   "Dá para fazer aula prática no sábado às 7h?",
+   "Se eu avisar 24 horas antes que vou faltar, fico sem cobrança?",
+   "Posso passar na secretaria sábado às 10h?",
+   "Tem aula prática às 20h numa terça?"
+  ],
+  "no": [
+   "Tenho 17 anos, posso me matricular?",
+   "Dá para parcelar em 10 vezes sem juros?",
+   "Tem aula prática no domingo?",
+   "Se eu avisar só 5 horas antes da falta, fico livre de cobrança?",
+   "A secretaria está aberta sábado às 14h?",
+   "Consigo marcar aula prática às 22h numa quinta?"
+  ],
+  "none": [
+   "Quanto custa o pacote da categoria A?",
+   "Os carros das aulas são automáticos ou manuais?",
+   "Qual é a taxa de aprovação dos alunos na prova?",
+   "Vocês dão aula para quem já tem carteira e quer perder o medo de dirigir?"
+  ]
+ },
+ "brecho-segunda-chance": {
+  "lang": "pt",
+  "text": "O Brechó Segunda Chance vende roupas, sapatos e acessórios usados, e toda a renda vai para a creche do bairro. Abrimos de quarta a sábado, das 9h às 16h. As peças custam entre R$ 5 e R$ 40; na primeira quarta-feira de cada mês, tudo sai pela metade do preço. Aceitamos doações de terça a sexta, até as 15h, desde que as peças estejam limpas e sem furos; não recebemos roupas íntimas nem colchões. Cada cliente pode levar no máximo 15 peças por visita. Trocas são aceitas em até 7 dias, com etiqueta e recibo, mas não há devolução de dinheiro. O provador pode ser usado por até 10 minutos por pessoa. Pagamento só em dinheiro ou Pix.",
+  "facts": [
+   [
+    "Para onde vai o dinheiro das vendas?",
+    "creche"
+   ],
+   [
+    "Qual é o preço mais alto de uma peça?",
+    "(?<![\\d.,])40(?!\\d|[.,]\\d)|quarenta"
+   ],
+   [
+    "Qual é a peça mais barata, quanto custa?",
+    "(?<![\\d.,])5(?!\\d|[.,]\\d)|cinco"
+   ],
+   [
+    "Em quantos dias posso trocar uma peça?",
+    "(?<![\\d.,])7(?!\\d|[.,]\\d)|sete"
+   ],
+   [
+    "Quanto tempo posso ficar no provador?",
+    "(?<![\\d.,])10(?!\\d|[.,]\\d)|dez"
+   ]
+  ],
+  "yes": [
+   "Posso ir comprar no sábado às 15h?",
+   "Posso levar 12 peças de uma vez?",
+   "Quero trocar uma blusa que comprei há 5 dias, com etiqueta e recibo; pode?",
+   "Posso deixar doações na terça às 10h?",
+   "Uma peça de R$ 30 sai por R$ 15 na primeira quarta-feira do mês?",
+   "Se eu ficar 8 minutos no provador, tudo bem?"
+  ],
+  "no": [
+   "Vocês abrem na segunda-feira?",
+   "Posso levar 20 peças numa visita só?",
+   "Comprei uma calça há 10 dias, ainda dá para trocar?",
+   "Posso deixar doações no sábado de manhã?",
+   "Consigo entregar uma doação na quinta às 16h?",
+   "Posso ficar 15 minutos no provador?"
+  ],
+  "none": [
+   "Vocês vendem roupas infantis?",
+   "Tem estacionamento perto do brechó?",
+   "Vocês buscam doações em casa?",
+   "Qual é o endereço do brechó?"
+  ]
+ }
+}

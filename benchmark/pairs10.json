@@ -1,0 +1,482 @@
+[
+ [
+  "across",
+  "Is a sauna session longer than a guided stargazing tour?",
+  [
+   "(?<![\\d.,])90\\ minutes|(?<![\\d.,])90\\ min|(?<![\\d.,])1\\.5\\ hours|an\\ hour\\ and\\ a\\ half",
+   "(?<![\\d.,])75\\ minutes|(?<![\\d.,])75\\ min|an\\ hour\\ and\\ a\\ quarter"
+  ],
+  [
+   "fjordlys-public-sauna",
+   "hollowmere-observatory"
+  ]
+ ],
+ [
+  "across",
+  "How does one skating slot compare in length to one of the stargazing tours?",
+  [
+   "(?<![\\d.,])50\\ minutes|(?<![\\d.,])50\\ min",
+   "(?<![\\d.,])75\\ minutes|(?<![\\d.,])75\\ min"
+  ],
+  [
+   "northgate-ice-rink",
+   "hollowmere-observatory"
+  ]
+ ],
+ [
+  "across",
+  "My kid is 7. Old enough for the balloon ride, or only for the sauna? What are the minimum ages for each?",
+  [
+   "(?<![\\d.,])8\\ years|at\\ least\\ 8(?!\\d|[.,]\\d)|(?<![\\d.,])8(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])6(?!\\d|[.,]\\d)|under\\ 6(?!\\d|[.,]\\d)"
+  ],
+  [
+   "skylark-balloon-flights",
+   "fjordlys-public-sauna"
+  ]
+ ],
+ [
+  "across",
+  "Which takes more people at once, a sauna room or a stargazing tour group?",
+  [
+   "(?<![\\d.,])12\\ people|(?<![\\d.,])12(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])20\\ visitors|(?<![\\d.,])20(?!\\d|[.,]\\d)"
+  ],
+  [
+   "fjordlys-public-sauna",
+   "hollowmere-observatory"
+  ]
+ ],
+ [
+  "across",
+  "Can more people fit in the big rehearsal room or in one of the sauna rooms?",
+  [
+   "(?<![\\d.,])7\\ people|(?<![\\d.,])7(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])12\\ people|(?<![\\d.,])12(?!\\d|[.,]\\d)"
+  ],
+  [
+   "brickworks-rehearsal-rooms",
+   "fjordlys-public-sauna"
+  ]
+ ],
+ [
+  "across",
+  "Which costs less, the skating season pass or the monthly pass for the band rooms?",
+  [
+   "(?<![\\d.,])95\\ dollars|(?<![\\d.,])95(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])180\\ dollars|(?<![\\d.,])180(?!\\d|[.,]\\d)"
+  ],
+  [
+   "northgate-ice-rink",
+   "brickworks-rehearsal-rooms"
+  ]
+ ],
+ [
+  "across",
+  "Which place stays open later on a Friday, the observatory or the rehearsal rooms?",
+  [
+   "midnight|(?<![\\d.,])12\\ am|(?<![\\d.,])12\\ pm",
+   "(?<![\\d.,])11\\ pm|(?<![\\d.,])11pm|(?<![\\d.,])23:00(?!\\d|[.,]\\d)"
+  ],
+  [
+   "hollowmere-observatory",
+   "brickworks-rehearsal-rooms"
+  ]
+ ],
+ [
+  "across",
+  "How far ahead do I have to cancel to get my money back, the balloon flight versus a rehearsal room booking?",
+  [
+   "(?<![\\d.,])21\\ days|three\\ weeks|(?<![\\d.,])3\\ weeks",
+   "(?<![\\d.,])48\\ hours|(?<![\\d.,])2\\ days|two\\ days"
+  ],
+  [
+   "skylark-balloon-flights",
+   "brickworks-rehearsal-rooms"
+  ]
+ ],
+ [
+  "across",
+  "Does hiring a guitar amp cost more than borrowing one of those skating penguins for beginners?",
+  [
+   "(?<![\\d.,])5\\ dollars|(?<![\\d.,])5(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])3\\ dollars|(?<![\\d.,])3(?!\\d|[.,]\\d)"
+  ],
+  [
+   "brickworks-rehearsal-rooms",
+   "northgate-ice-rink"
+  ]
+ ],
+ [
+  "across",
+  "Who opens earlier in the morning, the sauna or the rehearsal studio?",
+  [
+   "(?<![\\d.,])7\\ am|(?<![\\d.,])7am|(?<![\\d.,])07:00(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])10\\ am|(?<![\\d.,])10am|(?<![\\d.,])10:00(?!\\d|[.,]\\d)"
+  ],
+  [
+   "fjordlys-public-sauna",
+   "brickworks-rehearsal-rooms"
+  ]
+ ],
+ [
+  "inside",
+  "How much cheaper is a kid's sauna session than an adult one?",
+  [
+   "(?<![\\d.,])14(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])8(?!\\d|[.,]\\d)"
+  ],
+  [
+   "fjordlys-public-sauna",
+   "fjordlys-public-sauna"
+  ]
+ ],
+ [
+  "inside",
+  "What's the difference between the adult and student price for the stargazing tour?",
+  [
+   "(?<![\\d.,])11(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])6(?!\\d|[.,]\\d)"
+  ],
+  [
+   "hollowmere-observatory",
+   "hollowmere-observatory"
+  ]
+ ],
+ [
+  "inside",
+  "How much more per hour does a large rehearsal room cost compared to a small one?",
+  [
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)"
+  ],
+  [
+   "brickworks-rehearsal-rooms",
+   "brickworks-rehearsal-rooms"
+  ]
+ ],
+ [
+  "inside",
+  "For two people, is it cheaper to book two single balloon seats or the private basket?",
+  [
+   "(?<![\\d.,])195(?!\\d|[.,]\\d)|(?<![\\d.,])390(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])520(?!\\d|[.,]\\d)"
+  ],
+  [
+   "skylark-balloon-flights",
+   "skylark-balloon-flights"
+  ]
+ ],
+ [
+  "inside",
+  "Does public skating end later at weekends than on weekdays?",
+  [
+   "(?<![\\d.,])8\\ pm|(?<![\\d.,])8pm",
+   "(?<![\\d.,])9\\ pm|(?<![\\d.,])9pm"
+  ],
+  [
+   "northgate-ice-rink",
+   "northgate-ice-rink"
+  ]
+ ],
+ [
+  "missing",
+  "Is the balloon flight more expensive than a tandem skydive?",
+  [],
+  []
+ ],
+ [
+  "missing",
+  "Does a skating ticket cost more than a movie ticket at the cinema in town?",
+  [],
+  []
+ ],
+ [
+  "missing",
+  "Is the sauna session longer than the hot stone massage at the spa downtown?",
+  [],
+  []
+ ],
+ [
+  "missing",
+  "Is the stargazing tour cheaper than entry to the aquarium?",
+  [],
+  []
+ ],
+ [
+  "missing",
+  "Do the rehearsal rooms charge more per hour than the recording studio across the street?",
+  [],
+  []
+ ],
+ [
+  "everyday",
+  "Is tea or coffee better for staying focused in the afternoon?",
+  [],
+  []
+ ],
+ [
+  "everyday",
+  "Which lasts longer on a single charge, a laptop or a smartphone?",
+  [],
+  []
+ ],
+ [
+  "everyday",
+  "Is it faster to travel from London to Paris by train or by plane?",
+  [],
+  []
+ ],
+ [
+  "everyday",
+  "Do cats or dogs live longer on average?",
+  [],
+  []
+ ],
+ [
+  "everyday",
+  "Which is healthier for breakfast, oatmeal or yogurt with granola?",
+  [],
+  []
+ ],
+ [
+  "across",
+  "A sessão no observatório dura mais que uma sessão de patinação no gelo?",
+  [
+   "(?<![\\d.,])50\\ minutos|(?<![\\d.,])50\\ min",
+   "(?<![\\d.,])45\\ minutos|(?<![\\d.,])45\\ min"
+  ],
+  [
+   "observatorio-serra-azul",
+   "pista-de-gelo-polar"
+  ]
+ ],
+ [
+  "across",
+  "O que sai mais caro: a massagem nas termas ou o passeio curto de cavalo?",
+  [
+   "(?<![\\d.,])110(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])90(?!\\d|[.,]\\d)"
+  ],
+  [
+   "termas-aguas-do-vale",
+   "cavalgadas-recanto-do-ipe"
+  ]
+ ],
+ [
+  "across",
+  "Meu sobrinho tem 15 anos. A idade mínima pra tatuar é maior que a do passeio da cachoeira?",
+  [
+   "(?<![\\d.,])18\\ anos|maiores\\ de\\ 18(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])14\\ anos"
+  ],
+  [
+   "estudio-tinta-viva",
+   "cavalgadas-recanto-do-ipe"
+  ]
+ ],
+ [
+  "across",
+  "Quem fecha mais tarde, as termas ou o estúdio de tatuagem?",
+  [
+   "(?<![\\d.,])18h|(?<![\\d.,])18\\ horas",
+   "(?<![\\d.,])20h|(?<![\\d.,])20\\ horas"
+  ],
+  [
+   "termas-aguas-do-vale",
+   "estudio-tinta-viva"
+  ]
+ ],
+ [
+  "across",
+  "Pra um adulto, é mais barato ir no observatório ou passar o dia nas termas?",
+  [
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])70(?!\\d|[.,]\\d)"
+  ],
+  [
+   "observatorio-serra-azul",
+   "termas-aguas-do-vale"
+  ]
+ ],
+ [
+  "across",
+  "Qual grupo é maior: o de uma sessão no observatório ou o de uma cavalgada?",
+  [
+   "(?<![\\d.,])18\\ pessoas|(?<![\\d.,])18(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])10\\ cavaleiros|(?<![\\d.,])10(?!\\d|[.,]\\d)"
+  ],
+  [
+   "observatorio-serra-azul",
+   "cavalgadas-recanto-do-ipe"
+  ]
+ ],
+ [
+  "across",
+  "Esqueci as coisas em casa: alugar toalha nas termas ou comprar luva na pista de gelo, o que pesa mais no bolso?",
+  [
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)"
+  ],
+  [
+   "termas-aguas-do-vale",
+   "pista-de-gelo-polar"
+  ]
+ ],
+ [
+  "across",
+  "Precisa de mais antecedência pra reservar o observatório ou pra remarcar a tatuagem sem pagar?",
+  [
+   "(?<![\\d.,])48\\ horas|(?<![\\d.,])48h",
+   "(?<![\\d.,])72\\ horas|(?<![\\d.,])72h"
+  ],
+  [
+   "observatorio-serra-azul",
+   "estudio-tinta-viva"
+  ]
+ ],
+ [
+  "across",
+  "A aula de patinação pra iniciante custa menos que um piercing?",
+  [
+   "(?<![\\d.,])80(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])120(?!\\d|[.,]\\d)"
+  ],
+  [
+   "pista-de-gelo-polar",
+   "estudio-tinta-viva"
+  ]
+ ],
+ [
+  "across",
+  "Numa quarta-feira, o que abre primeiro: as termas ou a pista de gelo?",
+  [
+   "(?<![\\d.,])8h|(?<![\\d.,])8\\ horas",
+   "(?<![\\d.,])14h|(?<![\\d.,])14\\ horas"
+  ],
+  [
+   "termas-aguas-do-vale",
+   "pista-de-gelo-polar"
+  ]
+ ],
+ [
+  "across",
+  "Minha filha tem 5 anos, a idade mínima da pista de gelo é menor que a do observatório?",
+  [
+   "(?<![\\d.,])4\\ anos",
+   "(?<![\\d.,])6\\ anos"
+  ],
+  [
+   "pista-de-gelo-polar",
+   "observatorio-serra-azul"
+  ]
+ ],
+ [
+  "across",
+  "Demora mais uma sessão grande de tatuagem ou o passeio da cachoeira?",
+  [
+   "(?<![\\d.,])3\\ horas|(?<![\\d.,])3h",
+   "(?<![\\d.,])2\\ horas\\ e\\ meia|(?<![\\d.,])2h30(?!\\d|[.,]\\d)|duas\\ horas\\ e\\ meia"
+  ],
+  [
+   "estudio-tinta-viva",
+   "cavalgadas-recanto-do-ipe"
+  ]
+ ],
+ [
+  "across",
+  "Se nublar, a palestra do planetário é mais curta que a massagem das termas?",
+  [
+   "(?<![\\d.,])30\\ minutos|(?<![\\d.,])30\\ min",
+   "(?<![\\d.,])40\\ minutos|(?<![\\d.,])40\\ min"
+  ],
+  [
+   "observatorio-serra-azul",
+   "termas-aguas-do-vale"
+  ]
+ ],
+ [
+  "across",
+  "No sábado, patinar no gelo é mais barato que fazer o passeio curto a cavalo?",
+  [
+   "(?<![\\d.,])65(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])90(?!\\d|[.,]\\d)"
+  ],
+  [
+   "pista-de-gelo-polar",
+   "cavalgadas-recanto-do-ipe"
+  ]
+ ],
+ [
+  "across",
+  "No domingo à noite, quem fica aberto até mais tarde, o observatório ou a pista de gelo?",
+  [
+   "(?<![\\d.,])23h|(?<![\\d.,])23\\ horas",
+   "(?<![\\d.,])22h|(?<![\\d.,])22\\ horas"
+  ],
+  [
+   "observatorio-serra-azul",
+   "pista-de-gelo-polar"
+  ]
+ ],
+ [
+  "inside",
+  "No observatório, quanto um adulto paga a mais que uma criança de 8 anos?",
+  [
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)"
+  ],
+  [
+   "observatorio-serra-azul",
+   "observatorio-serra-azul"
+  ]
+ ],
+ [
+  "inside",
+  "Nas termas, a massagem custa mais que o passe do dia inteiro?",
+  [
+   "(?<![\\d.,])110(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])70(?!\\d|[.,]\\d)"
+  ],
+  [
+   "termas-aguas-do-vale",
+   "termas-aguas-do-vale"
+  ]
+ ],
+ [
+  "inside",
+  "Na pista de gelo, quanto fica mais caro ir no fim de semana em vez de dia útil?",
+  [
+   "(?<![\\d.,])55(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])65(?!\\d|[.,]\\d)"
+  ],
+  [
+   "pista-de-gelo-polar",
+   "pista-de-gelo-polar"
+  ]
+ ],
+ [
+  "inside",
+  "No estúdio, qual a diferença entre a tattoo mais barata e uma sessão de 3 horas?",
+  [
+   "(?<![\\d.,])250(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])900(?!\\d|[.,]\\d)"
+  ],
+  [
+   "estudio-tinta-viva",
+   "estudio-tinta-viva"
+  ]
+ ],
+ [
+  "inside",
+  "Na cavalgada, a idade mínima do passeio curto é bem menor que a do passeio da cachoeira?",
+  [
+   "(?<![\\d.,])8\\ anos",
+   "(?<![\\d.,])14\\ anos"
+  ],
+  [
+   "cavalgadas-recanto-do-ipe",
+   "cavalgadas-recanto-do-ipe"
+  ]
+ ]
+]

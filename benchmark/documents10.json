@@ -1,0 +1,422 @@
+{
+ "fjordlys-public-sauna": {
+  "lang": "en",
+  "text": "Fjordlys Public Sauna sits on the harbour pier and is open Tuesday to Sunday, 7 am to 9 pm; it is closed on Mondays for cleaning. A single session lasts 90 minutes and costs 14 euros for adults and 8 euros for children aged 6 to 15. Children under 6 are not allowed in the sauna rooms. A ten-session card costs 120 euros and is valid for one year. Towels can be rented for 3 euros, or you can bring your own. Swimwear is required at all times except on Thursday evenings after 6 pm, which are adults-only and textile-free. Each sauna room holds up to 12 people, and groups larger than 8 must book at least two days ahead. Glass bottles, phones and alcohol are not allowed inside.",
+  "facts": [
+   [
+    "How long does one sauna session last?",
+    "(?<![\\d.,])90(?!\\d|[.,]\\d)|ninety"
+   ],
+   [
+    "What does a session cost for an adult?",
+    "(?<![\\d.,])14(?!\\d|[.,]\\d)|fourteen"
+   ],
+   [
+    "How much is the ten-session card?",
+    "(?<![\\d.,])120(?!\\d|[.,]\\d)"
+   ],
+   [
+    "How much does it cost to rent a towel?",
+    "(?<![\\d.,])3(?!\\d|[.,]\\d)|three"
+   ],
+   [
+    "How many people fit in one sauna room?",
+    "(?<![\\d.,])12(?!\\d|[.,]\\d)|twelve"
+   ]
+  ],
+  "yes": [
+   "Can I bring my 7-year-old daughter into the sauna?",
+   "Can I come in on a Saturday at 8 pm?",
+   "We're a group of 6 friends, can we come without booking ahead?"
+  ],
+  "no": [
+   "Can my 4-year-old come into the sauna rooms with me?",
+   "Can I drop by on a Monday at 10 am?",
+   "We're a group of 10, can we book on the same morning we want to come?"
+  ],
+  "none": [
+   "Is there parking near the pier?",
+   "Is the sauna wheelchair accessible?",
+   "Do you have lockers for my bag?",
+   "Is there a cafe where I can get a drink afterwards?"
+  ]
+ },
+ "hollowmere-observatory": {
+  "lang": "en",
+  "text": "Hollowmere Observatory opens to the public on Wednesday, Friday and Saturday nights from 8 pm to midnight. Guided stargazing tours last 75 minutes and start every hour on the hour, with the last tour at 11 pm. Tickets cost 11 pounds for adults and 6 pounds for students with a valid card, and children under 10 go free with a paying adult. Each tour takes a maximum of 20 visitors, so booking online is recommended. On cloudy nights the telescopes are replaced by a planetarium show; there are no refunds, but tickets can be moved to another night within 30 days. Torches must have a red filter, and flash photography is forbidden on the dome floor. Daytime solar viewing runs on Sundays from 1 pm to 4 pm for 4 pounds.",
+  "facts": [
+   [
+    "How long is a stargazing tour?",
+    "(?<![\\d.,])75(?!\\d|[.,]\\d)|seventy\\-five"
+   ],
+   [
+    "How much is a ticket for a student?",
+    "(?<![\\d.,])6(?!\\d|[.,]\\d)|six"
+   ],
+   [
+    "How many people can go on one tour?",
+    "(?<![\\d.,])20(?!\\d|[.,]\\d)|twenty"
+   ],
+   [
+    "What time does the last tour start?",
+    "(?<![\\d.,])11(?!\\d|[.,]\\d)"
+   ],
+   [
+    "How much does the Sunday solar viewing cost?",
+    "(?<![\\d.,])4(?!\\d|[.,]\\d)|four"
+   ]
+  ],
+  "yes": [
+   "Can we visit on a Friday night?",
+   "My son is 8, does he get in free if I buy an adult ticket?",
+   "If it's cloudy on my night, can I move my ticket to a date 3 weeks later?"
+  ],
+  "no": [
+   "Is the observatory open to visitors on a Tuesday night?",
+   "Can we join a tour starting at 11:30 pm?",
+   "If my night is cloudy, can I move my ticket to a date 6 weeks later?"
+  ],
+  "none": [
+   "Is there a car park at the observatory?",
+   "Can I buy snacks or hot drinks there?",
+   "Is the dome accessible for wheelchair users?",
+   "How far is the observatory from the town centre?"
+  ]
+ },
+ "brickworks-rehearsal-rooms": {
+  "lang": "en",
+  "text": "Brickworks Rehearsal Rooms offers five soundproofed rooms for bands and solo musicians. We are open every day from 10 am to 11 pm, except Sundays, when we close at 6 pm. Small rooms cost 12 dollars per hour and large rooms 20 dollars per hour, with a minimum booking of 2 hours. A drum kit and PA are included; guitar amps can be hired for 5 dollars per session. Bookings can be cancelled free of charge up to 48 hours before; later cancellations are charged in full. Large rooms fit up to 7 people, small rooms up to 4. Players under 16 must be accompanied by an adult. Food is not allowed in the rooms, and anyone smoking on the premises will be banned. A monthly pass with 20 hours costs 180 dollars.",
+  "facts": [
+   [
+    "How much is a small room per hour?",
+    "(?<![\\d.,])12(?!\\d|[.,]\\d)|twelve"
+   ],
+   [
+    "What does it cost to hire a guitar amp?",
+    "(?<![\\d.,])5(?!\\d|[.,]\\d)|five"
+   ],
+   [
+    "What time do you close on Sundays?",
+    "(?<![\\d.,])6(?!\\d|[.,]\\d)|six"
+   ],
+   [
+    "How much is the monthly pass?",
+    "(?<![\\d.,])180(?!\\d|[.,]\\d)"
+   ],
+   [
+    "What's the shortest booking I can make?",
+    "(?<![\\d.,])2(?!\\d|[.,]\\d)|two"
+   ]
+  ],
+  "yes": [
+   "There are 6 of us in the band, can we all fit in a large room?",
+   "Can we book a room for 3 hours?",
+   "If I cancel 3 days before my booking, is it free?"
+  ],
+  "no": [
+   "Can our 5-piece band rehearse in a small room?",
+   "Can I book a room for just 1 hour?",
+   "Can we rehearse on a Sunday at 8 pm?"
+  ],
+  "none": [
+   "Is there somewhere to load gear in from a van?",
+   "Can we record our rehearsal in the room?",
+   "Can I store my equipment there between sessions?",
+   "Which bus stops closest to you?"
+  ]
+ },
+ "skylark-balloon-flights": {
+  "lang": "en",
+  "text": "Skylark Balloon Flights takes off from Meadow Field at sunrise between April and October, weather permitting. Plan for about 4 hours in total, of which 1 hour is in the air. A seat costs 195 euros per person, and a private basket for two costs 520 euros. Passengers must be at least 8 years old and at least 1.2 metres tall; anyone under 14 flies with an adult. The maximum weight per passenger is 120 kilograms. If we cancel because of wind or rain, your booking is moved to a new date at no cost; if you cancel, you get a full refund only up to 21 days before the flight. Our office answers phone calls Monday to Friday, 9 am to 5 pm.",
+  "facts": [
+   [
+    "How long are we actually up in the air?",
+    "(?<![\\d.,])1\\ hour|one\\ hour|an\\ hour|(?<![\\d.,])60(?!\\d|[.,]\\d)"
+   ],
+   [
+    "How much does one seat cost?",
+    "(?<![\\d.,])195(?!\\d|[.,]\\d)"
+   ],
+   [
+    "What's the price of a private basket for two?",
+    "(?<![\\d.,])520(?!\\d|[.,]\\d)"
+   ],
+   [
+    "What's the weight limit per passenger?",
+    "(?<![\\d.,])120(?!\\d|[.,]\\d)"
+   ],
+   [
+    "Where do the flights take off from?",
+    "Meadow\\ Field"
+   ]
+  ],
+  "yes": [
+   "Can I book a flight for June?",
+   "My daughter is 10 and 1.4 metres tall, can she fly with me?",
+   "If I cancel 30 days before the flight, do I get all my money back?"
+  ],
+  "no": [
+   "Can we go up in a balloon in December?",
+   "Can my 6-year-old son come on the flight?",
+   "I weigh 130 kilos, can I fly?"
+  ],
+  "none": [
+   "Do you sell gift vouchers?",
+   "Is there parking at Meadow Field?",
+   "How many passengers go in one basket?",
+   "Do we get a drink or certificate after landing?"
+  ]
+ },
+ "northgate-ice-rink": {
+  "lang": "en",
+  "text": "Northgate Ice Rink is open from November to March. Public skating runs Monday to Friday from 3 pm to 8 pm and at weekends from 10 am to 9 pm. Each skating slot lasts 50 minutes, followed by a 10-minute ice resurfacing break. Entry is 9 dollars for adults and 6 dollars for children aged 4 to 12; children under 4 skate free but must hold an adult's hand. Skate hire costs 4 dollars, and sizes range from child 8 to adult 13. Helmets are free and compulsory for everyone under 12. Skating penguins for beginners can be borrowed for 3 dollars per slot. A season pass costs 95 dollars. Hockey sticks, pucks and food on the ice are not allowed. Lost tickets cannot be replaced.",
+  "facts": [
+   [
+    "How long is one skating slot?",
+    "(?<![\\d.,])50(?!\\d|[.,]\\d)|fifty"
+   ],
+   [
+    "How much is entry for an adult?",
+    "(?<![\\d.,])9(?!\\d|[.,]\\d)|nine"
+   ],
+   [
+    "How much does it cost to hire skates?",
+    "(?<![\\d.,])4(?!\\d|[.,]\\d)|four"
+   ],
+   [
+    "What does the season pass cost?",
+    "(?<![\\d.,])95(?!\\d|[.,]\\d)"
+   ],
+   [
+    "How much is it to borrow a penguin for my kid?",
+    "(?<![\\d.,])3(?!\\d|[.,]\\d)|three"
+   ]
+  ],
+  "yes": [
+   "Can I go skating on a Saturday at 11 am?",
+   "Is the rink open if I come in February?",
+   "Does my 10-year-old have to wear a helmet?"
+  ],
+  "no": [
+   "Can I skate on a Tuesday at 1 pm?",
+   "Can we go skating in April?",
+   "Do I have to pay entry for my 3-year-old?"
+  ],
+  "none": [
+   "Do you offer skating lessons?",
+   "Are there lockers for our shoes and bags?",
+   "Is there a cafe at the rink?",
+   "Where can I park when I visit?"
+  ]
+ },
+ "observatorio-serra-azul": {
+  "lang": "pt",
+  "text": "O Observatório Serra Azul abre de quinta a domingo, das 19h às 23h. A sessão de observação dura 50 minutos e custa R$ 45 por adulto; crianças de 6 a 12 anos pagam R$ 20, e menores de 6 anos não podem participar. Cada sessão recebe no máximo 18 pessoas, por isso a reserva deve ser feita pelo site com pelo menos 48 horas de antecedência. Em noites nubladas, a sessão é trocada por uma palestra de 30 minutos no planetário, sem reembolso. O estacionamento é gratuito. É proibido usar flash ou lanterna branca na área dos telescópios; distribuímos lanternas vermelhas na entrada. Grupos escolares a partir de 15 alunos têm 25% de desconto às quintas-feiras. Recomendamos levar agasalho, porque a temperatura no topo pode cair a 8 graus.",
+  "facts": [
+   [
+    "Que horas o observatório abre e fecha?",
+    "(?<![\\d.,])19h|(?<![\\d.,])19\\ horas|sete\\ da\\ noite"
+   ],
+   [
+    "Quanto tempo dura a sessão de observação?",
+    "(?<![\\d.,])50(?!\\d|[.,]\\d)|cinquenta"
+   ],
+   [
+    "Quanto custa a entrada de um adulto?",
+    "(?<![\\d.,])45(?!\\d|[.,]\\d)|quarenta\\ e\\ cinco"
+   ],
+   [
+    "Quantas pessoas cabem em cada sessão?",
+    "(?<![\\d.,])18(?!\\d|[.,]\\d)|dezoito"
+   ],
+   [
+    "Qual é o desconto para grupo de escola?",
+    "(?<![\\d.,])25%|(?<![\\d.,])25\\ por\\ cento|vinte\\ e\\ cinco"
+   ]
+  ],
+  "yes": [
+   "Meu filho tem 7 anos, ele pode participar da sessão?",
+   "Dá pra ir num sábado às 21h?",
+   "Somos uma turma de 16 alunos e queremos ir numa quinta, a gente ganha desconto?"
+  ],
+  "no": [
+   "Minha filha tem 4 anos, ela pode entrar na sessão?",
+   "Quero reservar para amanhã, faltando só 24 horas, ainda dá?",
+   "Posso ir numa terça às 20h?"
+  ],
+  "none": [
+   "Tem lanchonete ou café no observatório?",
+   "O lugar é acessível para cadeira de rodas?",
+   "Posso levar meu cachorro?",
+   "Vocês aceitam pagamento com cartão na hora?"
+  ]
+ },
+ "termas-aguas-do-vale": {
+  "lang": "pt",
+  "text": "As Termas Águas do Vale funcionam todos os dias, exceto segunda-feira, das 8h às 18h. O passe diário custa R$ 70 e dá acesso às seis piscinas de água natural, que variam de 32 a 39 graus. Idosos acima de 65 anos pagam meia. Crianças de até 3 anos entram de graça, mas só podem usar a piscina infantil. A massagem relaxante dura 40 minutos e custa R$ 110, com agendamento na recepção. Gestantes e pessoas com pressão alta devem evitar as piscinas acima de 36 graus. É obrigatório tomar ducha antes de entrar na água, e não é permitido entrar com comida ou garrafas de vidro. Toalhas podem ser alugadas por R$ 12. A última entrada é às 16h30, e quem sair não pode voltar no mesmo dia com o mesmo passe.",
+  "facts": [
+   [
+    "Quanto custa o passe de um dia?",
+    "(?<![\\d.,])70(?!\\d|[.,]\\d)|setenta"
+   ],
+   [
+    "Quantas piscinas vocês têm?",
+    "(?<![\\d.,])6(?!\\d|[.,]\\d)|seis"
+   ],
+   [
+    "Quanto tempo dura a massagem?",
+    "(?<![\\d.,])40(?!\\d|[.,]\\d)|quarenta"
+   ],
+   [
+    "Quanto sai para alugar uma toalha?",
+    "(?<![\\d.,])12(?!\\d|[.,]\\d)|doze"
+   ],
+   [
+    "Até que horas eu posso entrar?",
+    "(?<![\\d.,])16h30(?!\\d|[.,]\\d)|(?<![\\d.,])16:30(?!\\d|[.,]\\d)|quatro\\ e\\ meia"
+   ]
+  ],
+  "yes": [
+   "Tenho 70 anos, eu pago meia?",
+   "Posso chegar numa quarta às 15h?",
+   "Meu filho tem 2 anos, ele entra de graça?"
+  ],
+  "no": [
+   "Dá pra ir numa segunda às 10h?",
+   "Se eu chegar às 17h numa sexta, ainda consigo entrar?",
+   "Saí às 13h para almoçar fora, posso voltar às 14h com o mesmo passe?"
+  ],
+  "none": [
+   "Tem algum hotel perto das termas?",
+   "Tem restaurante lá dentro?",
+   "Vocês aceitam Pix?",
+   "O estacionamento é pago?"
+  ]
+ },
+ "pista-de-gelo-polar": {
+  "lang": "pt",
+  "text": "A Pista de Gelo Polar fica no 3º piso do Shopping Horizonte e abre de terça a sexta, das 14h às 22h, e aos sábados, domingos e feriados, das 10h às 22h. A sessão dura 45 minutos e custa R$ 55, já com aluguel de patins; nos fins de semana o valor sobe para R$ 65. O uso de luvas é obrigatório, e quem não tiver pode comprar um par na bilheteria por R$ 15. Crianças de 4 a 9 anos só patinam acompanhadas de um adulto pagante, e menores de 4 anos não entram na pista. Para iniciantes, há aulas de 30 minutos às terças e quintas, às 16h, por R$ 80, com até 6 alunos por turma. Não é permitido comer, filmar com tripé ou apostar corrida sobre o gelo. A pista fecha por 20 minutos a cada duas horas para manutenção.",
+  "facts": [
+   [
+    "Quanto tempo dura uma sessão na pista?",
+    "(?<![\\d.,])45(?!\\d|[.,]\\d)|quarenta\\ e\\ cinco"
+   ],
+   [
+    "Quanto custa patinar no fim de semana?",
+    "(?<![\\d.,])65(?!\\d|[.,]\\d)|sessenta\\ e\\ cinco"
+   ],
+   [
+    "Quanto custa um par de luvas aí?",
+    "(?<![\\d.,])15(?!\\d|[.,]\\d)|quinze"
+   ],
+   [
+    "Qual o preço da aula para iniciante?",
+    "(?<![\\d.,])80(?!\\d|[.,]\\d)|oitenta"
+   ],
+   [
+    "Por quanto tempo a pista fecha para manutenção?",
+    "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte"
+   ]
+  ],
+  "yes": [
+   "Meu sobrinho tem 6 anos e eu vou patinar junto pagando a minha entrada, ele pode ir?",
+   "Posso ir numa quarta às 15h?",
+   "A pista está aberta num domingo às 11h?"
+  ],
+  "no": [
+   "Posso patinar numa segunda às 18h?",
+   "Minha filha tem 3 anos, ela pode patinar?",
+   "Quero fazer a aula de iniciante numa quarta às 16h, tem turma?"
+  ],
+  "none": [
+   "Se eu levar meus próprios patins, pago menos?",
+   "Qual é a temperatura dentro da pista?",
+   "Quanto custa o estacionamento do shopping?",
+   "Vocês fazem festa de aniversário na pista?"
+  ]
+ },
+ "estudio-tinta-viva": {
+  "lang": "pt",
+  "text": "O Estúdio Tinta Viva atende de quarta a sábado, das 11h às 20h, somente com hora marcada. O valor mínimo de qualquer tatuagem é R$ 250, e trabalhos maiores são cobrados por sessão de 3 horas, a R$ 900. Para reservar, pedimos um sinal de R$ 100, que é descontado do valor final e não é devolvido em caso de falta. Remarcações são gratuitas se feitas com pelo menos 72 horas de antecedência. Só tatuamos maiores de 18 anos, com documento com foto, e não aceitamos autorização dos pais. Não atendemos quem consumiu bebida alcoólica nas 24 horas anteriores à sessão. O retoque é gratuito em até 60 dias após a sessão. Piercings custam a partir de R$ 120 e são feitos por ordem de chegada, sem agendamento, às quartas e quintas.",
+  "facts": [
+   [
+    "Qual o preço mínimo de uma tatuagem?",
+    "(?<![\\d.,])250(?!\\d|[.,]\\d)|duzentos\\ e\\ cinquenta"
+   ],
+   [
+    "Quanto custa uma sessão de 3 horas?",
+    "(?<![\\d.,])900(?!\\d|[.,]\\d)|novecentos"
+   ],
+   [
+    "De quanto é o sinal para reservar?",
+    "(?<![\\d.,])100(?!\\d|[.,]\\d)|cem"
+   ],
+   [
+    "Até quantos dias depois o retoque é grátis?",
+    "(?<![\\d.,])60(?!\\d|[.,]\\d)|sessenta"
+   ],
+   [
+    "A partir de quanto sai um piercing?",
+    "(?<![\\d.,])120(?!\\d|[.,]\\d)|cento\\ e\\ vinte"
+   ]
+  ],
+  "yes": [
+   "Tenho 19 anos, posso fazer uma tatuagem com vocês?",
+   "Se eu remarcar avisando 4 dias antes, sai de graça?",
+   "Fiz minha tatuagem faz 45 dias e quero retocar, é gratuito?"
+  ],
+  "no": [
+   "Tenho 17 anos e minha mãe assina a autorização, posso tatuar?",
+   "Dá pra marcar uma tatuagem numa terça às 14h?",
+   "Tomei uma cerveja ontem à noite e minha sessão é hoje à tarde, posso fazer?"
+  ],
+  "none": [
+   "Algum tatuador de vocês faz realismo?",
+   "A tinta que vocês usam é vegana?",
+   "Dá pra parcelar no cartão?",
+   "Vocês fazem cobertura de tatuagem antiga?"
+  ]
+ },
+ "cavalgadas-recanto-do-ipe": {
+  "lang": "pt",
+  "text": "O Recanto do Ipê oferece cavalgadas guiadas aos sábados, domingos e feriados, com saídas às 8h, 10h30 e 14h. O passeio curto dura 1 hora e custa R$ 90; o passeio da cachoeira dura 2 horas e meia e custa R$ 170, com lanche incluído. O peso máximo do cavaleiro é de 100 kg, e a idade mínima é de 8 anos no passeio curto e de 14 anos no passeio da cachoeira. É obrigatório usar calça comprida e sapato fechado; o capacete é fornecido sem custo. Cada grupo tem no máximo 10 cavaleiros e sempre dois guias. Em caso de chuva forte, o passeio é cancelado e o valor é devolvido integralmente. Pedimos que todos cheguem com 20 minutos de antecedência para o briefing de segurança. Quem se atrasar perde a vaga.",
+  "facts": [
+   [
+    "Quanto tempo leva o passeio da cachoeira?",
+    "(?<![\\d.,])2\\ horas\\ e\\ meia|duas\\ horas\\ e\\ meia|(?<![\\d.,])2h30(?!\\d|[.,]\\d)|duas\\ horas\\ e\\ trinta"
+   ],
+   [
+    "Quanto custa o passeio curto?",
+    "(?<![\\d.,])90(?!\\d|[.,]\\d)|noventa"
+   ],
+   [
+    "Qual o peso máximo para montar?",
+    "(?<![\\d.,])100(?!\\d|[.,]\\d)|cem"
+   ],
+   [
+    "Quantas pessoas vão em cada grupo no máximo?",
+    "(?<![\\d.,])10(?!\\d|[.,]\\d)|dez"
+   ],
+   [
+    "Com quanto tempo de antecedência preciso chegar?",
+    "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte"
+   ]
+  ],
+  "yes": [
+   "Eu peso 85 kg, posso fazer a cavalgada?",
+   "Meu filho tem 10 anos, ele pode fazer o passeio curto?",
+   "Paguei R$ 170 e o passeio foi cancelado por chuva forte, recebo os 170 de volta?"
+  ],
+  "no": [
+   "Meu filho tem 12 anos, ele pode ir no passeio da cachoeira?",
+   "Eu peso 110 kg, posso montar?",
+   "Tem cavalgada numa quarta-feira comum às 10h30?"
+  ],
+  "none": [
+   "Os cavalos são mansos para quem nunca montou?",
+   "As fotos do passeio estão incluídas no preço?",
+   "O lanche tem opção vegetariana?",
+   "Tem transporte saindo da cidade até o Recanto?"
+  ]
+ }
+}

@@ -1,0 +1,470 @@
+[
+ [
+  "across",
+  "Which lasts longer, the beginner archery session or the lighthouse guided tour?",
+  [
+   "(?<![\\d.,])90(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])45(?!\\d|[.,]\\d)"
+  ],
+  [
+   "oakshot-archery-range",
+   "saltcliff-lighthouse-tours"
+  ]
+ ],
+ [
+  "across",
+  "How old do you have to be for the archery compared to the glassblowing?",
+  [
+   "(?<![\\d.,])8(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])16(?!\\d|[.,]\\d)"
+  ],
+  [
+   "oakshot-archery-range",
+   "emberline-glass-studio"
+  ]
+ ],
+ [
+  "across",
+  "Is the beginner archery session pricier than walking an alpaca?",
+  [
+   "(?<![\\d.,])28(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])22(?!\\d|[.,]\\d)"
+  ],
+  [
+   "oakshot-archery-range",
+   "bramblecote-alpaca-walks"
+  ]
+ ],
+ [
+  "across",
+  "Which takes bigger groups, the archery range or the glass studio?",
+  [
+   "(?<![\\d.,])10(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])6(?!\\d|[.,]\\d)"
+  ],
+  [
+   "oakshot-archery-range",
+   "emberline-glass-studio"
+  ]
+ ],
+ [
+  "across",
+  "How many visitors fit on one lighthouse tour versus how many alpacas go out on a single walk?",
+  [
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])8(?!\\d|[.,]\\d)"
+  ],
+  [
+   "saltcliff-lighthouse-tours",
+   "bramblecote-alpaca-walks"
+  ]
+ ],
+ [
+  "across",
+  "How much notice do I need to give to cancel archery versus moving a glassblowing booking?",
+  [
+   "(?<![\\d.,])48(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])72(?!\\d|[.,]\\d)"
+  ],
+  [
+   "oakshot-archery-range",
+   "emberline-glass-studio"
+  ]
+ ],
+ [
+  "across",
+  "Where do I need to give more notice to change plans, the alpaca walk or the archery place?",
+  [
+   "(?<![\\d.,])24(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])48(?!\\d|[.,]\\d)"
+  ],
+  [
+   "bramblecote-alpaca-walks",
+   "oakshot-archery-range"
+  ]
+ ],
+ [
+  "across",
+  "Is the glassblowing taster longer than a round of mini golf on one course?",
+  [
+   "two\\ hours|(?<![\\d.,])2\\ hours",
+   "(?<![\\d.,])40(?!\\d|[.,]\\d)"
+  ],
+  [
+   "emberline-glass-studio",
+   "pebblewick-adventure-golf"
+  ]
+ ],
+ [
+  "across",
+  "What's the adult price for the lighthouse compared to one round of adventure golf?",
+  [
+   "(?<![\\d.,])9(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])7\\.50(?!\\d|[.,]\\d)|(?<![\\d.,])7\\.5(?!\\d|[.,]\\d)"
+  ],
+  [
+   "saltcliff-lighthouse-tours",
+   "pebblewick-adventure-golf"
+  ]
+ ],
+ [
+  "across",
+  "In summer, which closes later, the archery range or the mini golf?",
+  [
+   "(?<![\\d.,])6pm|(?<![\\d.,])6\\ pm|(?<![\\d.,])18:00(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])9pm|(?<![\\d.,])9\\ pm|(?<![\\d.,])21:00(?!\\d|[.,]\\d)"
+  ],
+  [
+   "oakshot-archery-range",
+   "pebblewick-adventure-golf"
+  ]
+ ],
+ [
+  "across",
+  "Which shop shuts first, the one at the glass studio or the alpaca farm shop?",
+  [
+   "(?<![\\d.,])5:30(?!\\d|[.,]\\d)|(?<![\\d.,])17:30(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])5pm|(?<![\\d.,])5\\ pm|(?<![\\d.,])17:00(?!\\d|[.,]\\d)"
+  ],
+  [
+   "emberline-glass-studio",
+   "bramblecote-alpaca-walks"
+  ]
+ ],
+ [
+  "across",
+  "Up to what age do kids need an adult with them at the alpaca walks compared with the archery?",
+  [
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])14(?!\\d|[.,]\\d)"
+  ],
+  [
+   "bramblecote-alpaca-walks",
+   "oakshot-archery-range"
+  ]
+ ],
+ [
+  "across",
+  "What time does the first lighthouse tour start compared to the first alpaca walk of the day?",
+  [
+   "(?<![\\d.,])10:30(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])9:30(?!\\d|[.,]\\d)"
+  ],
+  [
+   "saltcliff-lighthouse-tours",
+   "bramblecote-alpaca-walks"
+  ]
+ ],
+ [
+  "across",
+  "What would hurt more, paying postage for my glass piece or replacing a lost putter at mini golf?",
+  [
+   "(?<![\\d.,])8(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)"
+  ],
+  [
+   "emberline-glass-studio",
+   "pebblewick-adventure-golf"
+  ]
+ ],
+ [
+  "inside",
+  "How much more is an adult lighthouse ticket than a child's one?",
+  [
+   "(?<![\\d.,])9(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])5(?!\\d|[.,]\\d)"
+  ],
+  [
+   "saltcliff-lighthouse-tours",
+   "saltcliff-lighthouse-tours"
+  ]
+ ],
+ [
+  "inside",
+  "For an adult, how does playing one mini golf course compare in price to playing both?",
+  [
+   "(?<![\\d.,])7\\.50(?!\\d|[.,]\\d)|(?<![\\d.,])7\\.5(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])11(?!\\d|[.,]\\d)"
+  ],
+  [
+   "pebblewick-adventure-golf",
+   "pebblewick-adventure-golf"
+  ]
+ ],
+ [
+  "inside",
+  "On the alpaca outing, is the walk itself longer than the feeding time afterwards?",
+  [
+   "one\\ hour|(?<![\\d.,])1\\ hour|(?<![\\d.,])60(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)"
+  ],
+  [
+   "bramblecote-alpaca-walks",
+   "bramblecote-alpaca-walks"
+  ]
+ ],
+ [
+  "inside",
+  "At the archery place, is the beginner session more expensive than an hour of lane hire?",
+  [
+   "(?<![\\d.,])28(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])12(?!\\d|[.,]\\d)"
+  ],
+  [
+   "oakshot-archery-range",
+   "oakshot-archery-range"
+  ]
+ ],
+ [
+  "inside",
+  "How long is the glassblowing taster compared to how early I should arrive for the briefing?",
+  [
+   "two\\ hours|(?<![\\d.,])2\\ hours",
+   "(?<![\\d.,])15(?!\\d|[.,]\\d)"
+  ],
+  [
+   "emberline-glass-studio",
+   "emberline-glass-studio"
+  ]
+ ],
+ [
+  "across",
+  "Pra jogar paintball e pra entrar na autoescola, qual das duas exige mais idade?",
+  [
+   "(?<![\\d.,])14(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])18(?!\\d|[.,]\\d)"
+  ],
+  [
+   "paintball-mata-fechada",
+   "autoescola-rota-segura"
+  ]
+ ],
+ [
+  "across",
+  "O que sai mais caro: subir e descer de teleférico ou o pacote básico do paintball?",
+  [
+   "(?<![\\d.,])48(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])75(?!\\d|[.,]\\d)"
+  ],
+  [
+   "teleferico-pedra-alta",
+   "paintball-mata-fechada"
+  ]
+ ],
+ [
+  "across",
+  "Trocar a bateria do celular custa mais que uma aula prática extra de direção?",
+  [
+   "(?<![\\d.,])140(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])95(?!\\d|[.,]\\d)"
+  ],
+  [
+   "conserta-ja-celulares",
+   "autoescola-rota-segura"
+  ]
+ ],
+ [
+  "across",
+  "Tenho mais tempo de garantia no conserto do celular ou de prazo pra trocar uma roupa no brechó?",
+  [
+   "(?<![\\d.,])120(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])7\\ dias|sete\\ dias"
+  ],
+  [
+   "conserta-ja-celulares",
+   "brecho-segunda-chance"
+  ]
+ ],
+ [
+  "across",
+  "Durante a semana, quem fecha mais tarde: a loja de conserto de celular ou a secretaria da autoescola?",
+  [
+   "(?<![\\d.,])19h|(?<![\\d.,])19:00(?!\\d|[.,]\\d)|(?<![\\d.,])19\\ h|(?<![\\d.,])7\\ da\\ noite",
+   "(?<![\\d.,])18h|(?<![\\d.,])18:00(?!\\d|[.,]\\d)|(?<![\\d.,])18\\ h|(?<![\\d.,])6\\ da\\ tarde"
+  ],
+  [
+   "conserta-ja-celulares",
+   "autoescola-rota-segura"
+  ]
+ ],
+ [
+  "across",
+  "Uma partida de paintball demora muito mais que a subida do teleférico?",
+  [
+   "(?<![\\d.,])2\\ horas|duas\\ horas|(?<![\\d.,])120\\ minutos",
+   "(?<![\\d.,])7\\ minutos|sete\\ minutos"
+  ],
+  [
+   "paintball-mata-fechada",
+   "teleferico-pedra-alta"
+  ]
+ ],
+ [
+  "across",
+  "O que leva mais tempo, trocar a tela do celular ou fazer uma aula prática na autoescola?",
+  [
+   "(?<![\\d.,])90\\ minutos|(?<![\\d.,])1h30(?!\\d|[.,]\\d)|uma\\ hora\\ e\\ meia|(?<![\\d.,])1\\ hora\\ e\\ meia",
+   "(?<![\\d.,])50\\ minutos|cinquenta\\ minutos"
+  ],
+  [
+   "conserta-ja-celulares",
+   "autoescola-rota-segura"
+  ]
+ ],
+ [
+  "across",
+  "No máximo, cabe mais gente numa cabine do teleférico ou num grupo de paintball?",
+  [
+   "(?<![\\d.,])6(?!\\d|[.,]\\d)|seis",
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)|vinte"
+  ],
+  [
+   "teleferico-pedra-alta",
+   "paintball-mata-fechada"
+  ]
+ ],
+ [
+  "across",
+  "Preciso avisar com mais antecedência pra reservar o paintball ou pra desmarcar uma aula de direção sem pagar?",
+  [
+   "(?<![\\d.,])48\\ horas|(?<![\\d.,])48h|quarenta\\ e\\ oito",
+   "(?<![\\d.,])12\\ horas|(?<![\\d.,])12h|doze\\ horas"
+  ],
+  [
+   "paintball-mata-fechada",
+   "autoescola-rota-segura"
+  ]
+ ],
+ [
+  "across",
+  "A taxa de análise de celular molhado é mais cara que a peça mais cara do brechó?",
+  [
+   "(?<![\\d.,])60(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])40(?!\\d|[.,]\\d)"
+  ],
+  [
+   "conserta-ja-celulares",
+   "brecho-segunda-chance"
+  ]
+ ],
+ [
+  "across",
+  "Uma recarga extra de bolinhas de paintball custa menos que só a ida do teleférico?",
+  [
+   "(?<![\\d.,])20(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])30(?!\\d|[.,]\\d)"
+  ],
+  [
+   "paintball-mata-fechada",
+   "teleferico-pedra-alta"
+  ]
+ ],
+ [
+  "across",
+  "Quanto tempo eu tenho pra usar o bilhete do teleférico se ventar demais, comparado com o prazo pra buscar o celular consertado antes de ir pra reciclagem?",
+  [
+   "(?<![\\d.,])30\\ dias|trinta\\ dias",
+   "(?<![\\d.,])90\\ dias|noventa\\ dias"
+  ],
+  [
+   "teleferico-pedra-alta",
+   "conserta-ja-celulares"
+  ]
+ ],
+ [
+  "across",
+  "O desconto de morador no teleférico é maior que o desconto da primeira quarta do mês no brechó?",
+  [
+   "(?<![\\d.,])20%|(?<![\\d.,])20\\ por\\ cento|vinte\\ por\\ cento",
+   "metade|(?<![\\d.,])50%|(?<![\\d.,])50\\ por\\ cento"
+  ],
+  [
+   "teleferico-pedra-alta",
+   "brecho-segunda-chance"
+  ]
+ ],
+ [
+  "across",
+  "Até que horas dá pra descer do teleférico e até que horas tem aula prática de direção? Qual vai mais longe?",
+  [
+   "(?<![\\d.,])18h|(?<![\\d.,])18:00(?!\\d|[.,]\\d)|(?<![\\d.,])6\\ da\\ tarde",
+   "(?<![\\d.,])21h|(?<![\\d.,])21:00(?!\\d|[.,]\\d)|(?<![\\d.,])9\\ da\\ noite"
+  ],
+  [
+   "teleferico-pedra-alta",
+   "autoescola-rota-segura"
+  ]
+ ],
+ [
+  "across",
+  "No sábado, o conserto de celular fecha antes do brechó?",
+  [
+   "(?<![\\d.,])14h|(?<![\\d.,])14:00(?!\\d|[.,]\\d)|(?<![\\d.,])14\\ h|duas\\ da\\ tarde",
+   "(?<![\\d.,])16h|(?<![\\d.,])16:00(?!\\d|[.,]\\d)|(?<![\\d.,])16\\ h|quatro\\ da\\ tarde"
+  ],
+  [
+   "conserta-ja-celulares",
+   "brecho-segunda-chance"
+  ]
+ ],
+ [
+  "inside",
+  "Quanto a mais eu pago no teleférico se quiser ida e volta em vez de só a ida?",
+  [
+   "(?<![\\d.,])48(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])30(?!\\d|[.,]\\d)"
+  ],
+  [
+   "teleferico-pedra-alta",
+   "teleferico-pedra-alta"
+  ]
+ ],
+ [
+  "inside",
+  "Demora mais trocar a tela ou a bateria do celular?",
+  [
+   "(?<![\\d.,])90\\ minutos|(?<![\\d.,])1h30(?!\\d|[.,]\\d)|uma\\ hora\\ e\\ meia",
+   "(?<![\\d.,])40\\ minutos|quarenta\\ minutos"
+  ],
+  [
+   "conserta-ja-celulares",
+   "conserta-ja-celulares"
+  ]
+ ],
+ [
+  "inside",
+  "No pacote do carro, tem mais tempo de aula teórica ou de aula prática?",
+  [
+   "(?<![\\d.,])45\\ horas|(?<![\\d.,])45h",
+   "(?<![\\d.,])1000\\ minutos|(?<![\\d.,])16\\ horas\\ e\\ 40(?!\\d|[.,]\\d)|(?<![\\d.,])16h40(?!\\d|[.,]\\d)"
+  ],
+  [
+   "autoescola-rota-segura",
+   "autoescola-rota-segura"
+  ]
+ ],
+ [
+  "inside",
+  "O paintball fica aberto até mais tarde na sexta ou no sábado?",
+  [
+   "(?<![\\d.,])22h|(?<![\\d.,])22:00(?!\\d|[.,]\\d)|(?<![\\d.,])10\\ da\\ noite",
+   "(?<![\\d.,])20h|(?<![\\d.,])20:00(?!\\d|[.,]\\d)|(?<![\\d.,])8\\ da\\ noite"
+  ],
+  [
+   "paintball-mata-fechada",
+   "paintball-mata-fechada"
+  ]
+ ],
+ [
+  "inside",
+  "No brechó, dá pra deixar doação no mesmo horário em que eles fecham a loja?",
+  [
+   "(?<![\\d.,])16h|(?<![\\d.,])16:00(?!\\d|[.,]\\d)",
+   "(?<![\\d.,])15h|(?<![\\d.,])15:00(?!\\d|[.,]\\d)"
+  ],
+  [
+   "brecho-segunda-chance",
+   "brecho-segunda-chance"
+  ]
+ ]
+]
