@@ -86,45 +86,50 @@ def question_language(q):
     return "pt" if pt > en else "en" if en > pt else None
 
 
-_THAN = {"en": r"\bthan\b", "pt": r"\b(?:do )?que\b"}
+_THAN = {"en": r"\b(?:than|as)\b", "pt": r"\b(?:(?:do )?que|quanto)\b"}
 _OR = {"en": r"\s+or\s+", "pt": r"\s+ou\s+"}
 _COMPARED = {  # (what the comparison is about, the plain question about one thing); {0} is the thing, {1} a noun of the message
-    "en": [(r"(?:(?:costs?|pay) (?:more|less)\b|(?:more|less) (?:expensive|costly)|cheaper|dearer|pricier)", "How much does {0} cost?"),
-           (r"(?:closes?|shuts?|(?:stays? )?open(?: until)?) (?:later|earlier|sooner|longer)", "What time does {0} close?"), (r"opens (?:later|earlier|sooner)", "What time does {0} open?"),
+    "en": [(r"(?:(?:costs?|pay|spend) (?:more|less)\b|set me back (?:more|less)|(?:more|less|as) (?:expensive|costly)|cheaper|dearer|pricier)", "How much does {0} cost?"),
+           (r"(?:closes?|shuts?|(?:stays? )?open(?: until)?) (?:later|earlier|sooner|longer|first|last)", "What time does {0} close?"), (r"opens (?:later|earlier|sooner|first|last)", "What time does {0} open?"),
            (r"(?:has|have|with) (?:the |a )?(?:higher|lower|bigger|larger|smaller|greater|longer|shorter) (?P<n>[a-z]+(?: [a-z]+)?)", "What is the {1} of {0}?"),
            (r"(?:(?:takes?|lasts?|runs?) )?(?:(?:for )?(?:longer|shorter)|quicker|faster|(?:more|less) time)", "How long does {0} take?"),
            (r"(?:higher|lower|bigger|larger|smaller)", "What is {0}?"), (r"(?:more|fewer) (?P<n>[a-z]+)", "How many {1} for {0}?")],
-    "pt": [(r"(?:(?:é|são|sai|saem|fica|ficam) )?(?:mais|menos) (?:car[oa]s?|barat[oa]s?|em conta)|(?:cust(?:a|am|ar)|pag(?:o|a|ar)) (?:mais|menos)\b", "Quanto custa {0}?"),
-           (r"fecham? (?:mais )?(?:tarde|cedo|depois|antes)", "A que horas fecha {0}?"), (r"abrem? (?:mais )?(?:tarde|cedo|depois|antes)", "A que horas abre {0}?"),
-           (r"(?:tem|têm) (?:o |a |um |uma )?(?P<n>[a-zà-ÿ]+(?: [a-zà-ÿ]+)?) (?:maior|menor|mais (?:alt|baix|long|curt)[oa])", "Qual é {1} de {0}?"),
+    "pt": [(r"(?:(?:é|são|sai|saem|fica|ficam) )?(?:mais|menos|tão) (?:car[oa]s?|barat[oa]s?|em conta)|(?:cust(?:a|am|ar)|pag(?:o|a|ar)|gast(?:o|a|ar)) (?:mais|menos)\b", "Quanto custa {0}?"),
+           (r"fecham? (?:mais (?:tarde|cedo)|depois|antes|primeiro|por último)", "A que horas fecha {0}?"), (r"abrem? (?:mais (?:tarde|cedo)|depois|antes|primeiro|por último)", "A que horas abre {0}?"),
+           (r"(?:tem|têm) (?P<n>(?:[oa] )?[a-zà-ÿ]{3,}(?: [a-zà-ÿ]+)?) (?:maior|menor|mais (?:alt|baix|long|curt)[oa])", "Qual é {1} de {0}?"),
            (r"(?:(?:demora|leva|dura)m? (?:mais|menos)(?: tempo)?|(?:(?:é|são) )?mais (?:rápid|demorad|long|curt)[oa]s?|(?:mais|menos) tempo)", "Quanto tempo leva {0}?"),
            (r"(?:(?:é|são) )?(?:maior|menor|mais (?:alt|baix)[oa])(?:es)?", "Qual é {0}?"), (r"(?:mais|menos) (?P<n>[a-zà-ÿ]+)", "Quantos {1} para {0}?")]}
-_LEAD = re.compile(r"^(?:(?:and|so|e|então|is it true that|é verdade que|será que|between|entre|is|are|does|do|did|will|would|é|são|sai|fica|it|for|to have)\b[\s,]*)+|\s+(?:usually|normally|really|actually|geralmente|normalmente|realmente|is|are)$", re.I)
+_LEAD = re.compile(r"^(?:(?:and|so|e|então|is it true that|é verdade que|será que|between|entre|out of|of|is|are|does|do|did|will|would|é|são|sai|fica|it|for|on|com|pel[oa]|to have)\b[\s,]*)+|\s+(?:usually|normally|really|actually|geralmente|normalmente|realmente|is|are)$", re.I)
 
 
 def compared(q):
     """"Which is cheaper, A or B?", "Is A cheaper than B?" -> ("How much does A cost?", "How much does B cost?"); None when the message does not compare two named things.
     shortcut: the forms of _COMPARED only, by rule; other comparisons stay whole and are refused as before."""
     lang, t = question_language(q) or "en", q.strip().rstrip("? .")
+    t = re.sub(r"^how much (?:more(?: expensive)?|less|cheaper) (?:does|do|is|are) (.+?)(?: costs?)? than ", r"\1 cheaper than ", t, flags=re.I)
+    t = re.sub(r"^.*\b(?:difference in (?:price|cost)|(?:price|cost) difference) between (.+)", r"between \1, cheaper", t, flags=re.I)
+    t = re.sub(r"^.*\bdiferença de (?:preço|valor) entre (.+)", r"entre \1, mais caro", t, flags=re.I)
     for about, plain in _COMPARED[lang]:
         if m := re.search(rf"\b{about}", t, re.I):
             break
     else:
         return None
-    before, after = t[:m.start()], t[m.end():]
+    before, after, when = t[:m.start()], t[m.end():], ""
     if len(x := re.split(_THAN[lang], after, flags=re.I)) == 2:
         two = [_LEAD.sub("", before.strip()) or x[0], x[1]]
     elif re.search(_OR[lang], after, re.I):
-        two = re.split(_OR[lang], re.split(r"[,:]\s", after, maxsplit=1)[-1], flags=re.I)
-    elif c := re.match(r"(.+)[,:]\s", before):
-        two = re.split(_OR[lang] + ("|\\s+(?:and|e)\\s+" if re.match(r"\W*(?:between|entre)\b", before, re.I) else ""), c[1], flags=re.I)
+        *head, tail = re.split(r"[,:]\s", after, maxsplit=1)
+        two = re.split(_OR[lang], tail, flags=re.I)
+        when = head[0].rstrip() if head and re.match(r"\s(?:on|in|for|at|n?[oa]s?|aos?|em|para|de|d[ao])\s", head[0], re.I) else ""  # "open later on Fridays, A or B": the day belongs to both halves
+    elif c := re.match(r"(.+)[,:]\s", before) or re.match(rf"(?:does|do|is|are|will)\s(.+{_OR['en']}.+)", before, re.I):
+        two = re.split(_OR[lang] + ("|\\s+(?:and|e)\\s+" if re.match(r"\W*(?:between|entre|of|out of)\b", before, re.I) else ""), c[1], flags=re.I)
     else:
         return None
     two = [_LEAD.sub("", x.strip(" ,:")) for x in two]
     if len(two) != 2 or any(not re.search(r"[a-zà-ÿ]{3}", x, re.I) or len(x.split()) > 14 or _BACK.search(x) or re.match(r"\d", x) for x in two):
         return None
     two = [re.sub(r"^(?:A|An|The|O|Os|As|Um|Uma)\b", lambda a: a[0].lower(), x) for x in two]
-    return tuple(f"How much does it cost {x}?" if plain == "How much does {0} cost?" and x.startswith("to ") else plain.format(x, m.groupdict().get("n")) for x in two)
+    return tuple(f"How much does it cost {x}{when}?" if plain == "How much does {0} cost?" and x.startswith("to ") else plain.format(x, m.groupdict().get("n"))[:-1] + when + "?" for x in two)
 
 
 def _word(t, q):

@@ -194,6 +194,13 @@ def test_a_comparison_becomes_two_plain_questions():
     assert c("O que demora mais, a aula ou o conserto?") == ("Quanto tempo leva a aula?", "Quanto tempo leva o conserto?")
     assert c("Is the deposit for the hall higher than the price of a harness?") == ("What is the deposit for the hall?", "What is the price of a harness?")
     assert c("A mensalidade é maior que a regulagem?") == ("Qual é a mensalidade?", "Qual é a regulagem?")
+    assert c("Which one is open later on Fridays, the gym or the pool?") == ("What time does the gym close on Fridays?", "What time does the pool close on Fridays?")  # the day must not get lost
+    assert c("Quem abre mais cedo no sábado, a academia ou a piscina?") == ("A que horas abre a academia no sábado?", "A que horas abre a piscina no sábado?")
+    assert c("Does the gym or the pool close later?") == c("Which closes first, the gym or the pool?") == ("What time does the gym close?", "What time does the pool close?")
+    for x in ("How much more does a massage cost than a haircut?", "What is the difference in price between a massage and a haircut?", "Is a massage as expensive as a haircut?", "Would I spend more on a massage or on a haircut?"):
+        assert c(x) == ("How much does a massage cost?", "How much does a haircut cost?"), x
+    for x in ("Gasto mais com a massagem ou com o corte?", "Qual é a diferença de preço entre a massagem e o corte?", "A massagem é tão cara quanto o corte?"):
+        assert c(x) == ("Quanto custa a massagem?", "Quanto custa o corte?"), x
     assert c("Quem fecha mais tarde, o clube ou o sapateiro?") == ("A que horas fecha o clube?", "A que horas fecha o sapateiro?")
 
 
