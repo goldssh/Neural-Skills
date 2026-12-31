@@ -292,7 +292,8 @@ def compile_txt(path, out_path, name, base="qwen3b", seed=0, steps=200, version=
     embed = embed or selector.Embedder()
     index = runtime.SemanticIndex(embed, sents)
     # The model that writes the questions also checks them, so it misses its own mistakes: 18 of 181 "not in the text" were in the text. The detector throws out 12 of these 18, and 39 of the 163 good ones.
-    det, text = detector.load(model, tok, runtime.BASES[base]), "\n".join(" ".join(p) for p in paras)
+    # Only where they train an adapter: a compiled document uses them for its self-check alone, which must also hold the questions that this same detector gets wrong.
+    det, text = detector.load(model, tok, runtime.BASES[base]) if plane == "weights" else None, "\n".join(" ".join(p) for p in paras)
     docs = {"statements": sents, "passages": [len(p) for p in paras], "text": text, "tokens": len(tok(text, add_special_tokens=False)["input_ids"])}
     qa, counts = synthesize(tok, model, title, paras, lang, index, told=det and (lambda q: not det(name, *context.parts(tok, docs, index, q))), **({} if plane == "weights" else {"rounds": 1, "fill": False}))
     random.Random(seed).shuffle(qa)

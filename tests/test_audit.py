@@ -82,6 +82,30 @@ def test_a_bare_question_word_is_not_a_question_of_its_own():
     assert len(selector.questions("What does it cost, and when do you open?")) == 2
 
 
+@pytest.mark.parametrize("q", ["What do swimming lessons cost and when are they?", "What does a check-up cost and how long does it take?", "How much is a full plot and when is it free?", "What is the capital of Spain, and what is its population?",
+                               "Quanto custa a lavagem completa e quanto tempo ela demora?", "Quanto custa a troca de sola e quanto tempo leva?", "Quanto custa o buquê pequeno e quando fica pronto?"])
+def test_a_half_that_leans_on_the_first_is_not_cut_off(q):
+    assert selector.questions(q) == [q]
+
+
+def test_the_detector_does_not_choose_the_questions_of_its_own_self_check(monkeypatch, tmp_path):
+    seen = {}
+
+    def stop(*a, told=None, **k):
+        seen["told"] = told
+        raise RuntimeError("stop")
+    monkeypatch.setattr(compiler, "synthesize", stop)
+    monkeypatch.setattr(compiler, "trainable", lambda m: None)
+    monkeypatch.setattr(compiler.detector, "load", lambda *a: (lambda *b: True))
+    monkeypatch.setattr(compiler.runtime, "SemanticIndex", lambda *a: None)
+    src = tmp_path / "s.txt"
+    src.write_text("Zorblat\n\nZorblat weighs 14 kilos. Its keeper is Mirna.", encoding="utf-8")
+    for plane, used in (("context", False), ("weights", True)):
+        with pytest.raises(RuntimeError, match="stop"):
+            compiler.compile_txt(str(src), str(tmp_path / plane), "z", tok=lambda *a, **k: {"input_ids": []}, model=object(), embed=object(), plane=plane)
+        assert bool(seen["told"]) is used
+
+
 # ---- packages
 @pytest.mark.parametrize("over, man", [({}, {"language": ["en"]}), ({"title": 5}, {}), ({"title": ["t"]}, {}), ({"statements": [" "]}, {}), ({}, {"base_model": {"id": "tiny", "revision": [1]}})])
 def test_fields_of_a_wrong_type_are_refused_before_anything_is_installed(tmp_path, over, man):

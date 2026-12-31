@@ -18,13 +18,15 @@ MARGIN = 0.06
 _ASKS = r"(?:what|when|where|who|how|which|why|is|are|do|does|did|can|could|may|will|would|should|o que|que|qual|quais|quando|quanto|quanta|quantos|quantas|onde|como|quem|posso|pode|podem|podemos|vocês|tem|há|é|dá|preciso|(?:a|até|em|de|com|para|por) (?:que|qual|quem|quando|quanto|onde))\b"
 _JOINED = re.compile(rf",?\s+(?:and|e)\s+(?={_ASKS})", re.I)
 
+_BACK = re.compile(r"\b(?:it|its|they|them|their|he|him|his|she|her|this|that|these|those|el[ea]s?|del[ea]s?|nel[ea]s?|iss?o|ess[ea]s?|est[ea]s?|aquel[ea]s?|lá)\b|^(?:a |até |em |de )?(?:quando|quanto|quantos|quantas|que|qual|onde|como)(?: (?:tempo|horas?|dias?))? (?:custa|leva|demora|dura|fica|abre|fecha|começa|termina|acaba|vale|vence|funciona|é|são)m?(?: pront[oa]s?)?\?*$", re.I)  # Portuguese may leave the subject out: "e quanto tempo leva?"
+
 
 def questions(q):
     """The questions of a message, one by one: "What does it cost? And when do you open?", and also "What does it cost, and when do you open?"."""
     out = []
     for t in (t.strip() for t in re.findall(r"[^?]*\?+|[^?]+$", q) if t.strip()):
         cut = _JOINED.split(t) if t.endswith("?") and re.match(rf"\W*{_ASKS}", t, re.I) else [t]
-        if min(len(c.split()) for c in cut) < 3:  # "What comes next and why?" is one question
+        if len(cut[0].split()) < 3 or any(len(c.split()) < 3 or _BACK.search(c) for c in cut[1:]):  # "and why?", "and how long does it take?", "e quanto tempo leva?" mean nothing without the first half
             cut = [t]
         out += [c.rstrip(" ,") + "?" for c in cut[:-1]] + cut[-1:]
     return out
