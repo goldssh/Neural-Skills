@@ -176,3 +176,56 @@ def test_two_questions_with_one_question_mark_are_told_apart():
     assert s.plan("Quanto custa o lake e que horas começa a class?") == [("Quanto custa o lake?", "boat"), ("que horas começa a class?", "clay")]
     for q in ("How deep is the lake, and what does the boat cost?", "Can I bring my dog and my cat on the boat?", "I have a boat and can I use it?"):
         assert s.plan(q) == [(q, "boat")]
+
+
+def test_a_comparison_becomes_two_plain_questions():
+    c = selector.compared
+    cost = ("How much does a cleaning cost?", "How much does a day with the van cost?")
+    for q in ("Which is more expensive, a cleaning or a day with the van?", "Is a cleaning cheaper than a day with the van?", "Does a cleaning cost more than a day with the van?", "What costs less: a cleaning or a day with the van?",
+              "A cleaning or a day with the van, which is cheaper?", "Between a cleaning and a day with the van, which costs more?"):
+        assert c(q) == cost, q
+    assert c("Is it cheaper to rent a bike or to rent a boat?") == ("How much does it cost to rent a bike?", "How much does it cost to rent a boat?")
+    assert c("Which takes longer, a lesson or a portrait session?") == ("How long does a lesson take?", "How long does a portrait session take?")
+    assert c("Who closes later, the club or the cobbler?") == ("What time does the club close?", "What time does the cobbler close?")
+    assert c("Which has the higher minimum age, the climbing wall or the ferry?") == ("What is the minimum age of the climbing wall?", "What is the minimum age of the ferry?")
+    assert c("O que é mais caro, o polimento ou a coroa de flores?") == ("Quanto custa o polimento?", "Quanto custa a coroa de flores?")
+    assert c("A troca de sola custa mais do que a lavagem completa?") == ("Quanto custa a troca de sola?", "Quanto custa a lavagem completa?")
+    assert c("Sai mais barato alugar uma raquete do que comprar duas bolas?") == ("Quanto custa alugar uma raquete?", "Quanto custa comprar duas bolas?")
+    assert c("O que demora mais, a aula ou o conserto?") == ("Quanto tempo leva a aula?", "Quanto tempo leva o conserto?")
+    assert c("Is the deposit for the hall higher than the price of a harness?") == ("What is the deposit for the hall?", "What is the price of a harness?")
+    assert c("A mensalidade é maior que a regulagem?") == ("Qual é a mensalidade?", "Qual é a regulagem?")
+    assert c("Quem fecha mais tarde, o clube ou o sapateiro?") == ("A que horas fecha o clube?", "A que horas fecha o sapateiro?")
+
+
+def test_what_is_no_comparison_of_two_things_stays_whole():
+    for q in ("What does a cleaning cost?", "Can I stay longer than 3 days?", "Is it cheaper than that?", "Do you have anything cheaper?", "Which is cheaper, A or B or C?", "Is there more than one car park?", "Quanto custa a aula?", "Posso ficar mais de 3 dias?",
+              "É mais caro que isso?", "Can I pay cash or by card?", "Does it cost more than 20 dollars?", "Custa mais do que 20 reais?"):
+        assert selector.compared(q) is None, q
+
+
+def test_a_refused_comparison_is_asked_of_two_texts():
+    from types import SimpleNamespace
+    from nskills import context
+    q, a, b = "Which is cheaper, a cleaning or a van?", "How much does a cleaning cost?", "How much does a van cost?"
+    def ask(scores, says=lambda q, n: True, skill=None):
+        """scores: {(skill, half): detector score of the texts that accept it}"""
+        def one(p, n, *_):
+            ok = p != q and says(p, n)
+            return {"q": p, "skill": n, "why": None if ok else context.NO_ANSWER, "out": f"<{n}>" if ok else "The source does not say."}
+        def route(h):
+            hits = {k: v for k, v in scores.items() if k[1] == h}
+            rt.accepted.update(hits)
+            return [n for n, _ in hits] or ["nearest"]
+        class Pick:
+            plan = staticmethod(lambda q: [(q, "dentist")])
+            __call__ = staticmethod(route)
+        rt = SimpleNamespace(answer_one=one, detector=True, selector=Pick(), accepted={})
+        rt._two_texts = lambda q: runtime.Runtime._two_texts(rt, q)
+        return runtime.Runtime._answer(rt, q, True, 9, skill)["out"]
+    no = "The source does not say."
+    assert ask({("dentist", a): -2, ("vans", b): -3}) == "dentist: <dentist>\nvans: <vans>"
+    assert ask({("dentist", a): -2, ("spa", a): -1, ("vans", b): -3}) == "dentist: <dentist>\nvans: <vans>"  # the surest text only, no third one
+    assert ask({("dentist", a): -2}) == no  # nobody holds the other half: the nearest text is no answer
+    assert ask({("dentist", a): -2, ("dentist", b): -3}) == no
+    assert ask({("dentist", a): -2, ("vans", b): -3}, says=lambda q, n: n != "vans") == no
+    assert ask({("dentist", a): -2, ("vans", b): -3}, skill="dentist") == no  # the user named the skill

@@ -376,6 +376,19 @@ class Runtime:
         with self.lock:
             return self._answer(q, use_precise, max_new, skill, only_skills)
 
+    def _two_texts(self, q):
+        """"Which is cheaper, A or B?" when no text answers the whole: each half from the one text that surely holds it, or None. Gives the two facts; which is more is left to the reader."""
+        if not self.detector:
+            return None
+        self.accepted, parts = {}, []
+        for half in selector.compared(q):
+            self.selector(half)
+            held = [(score, n) for (n, p), score in self.accepted.items() if p == half]
+            if not held:
+                return None
+            parts.append(self.answer_one(half, min(held)[1]))
+        return parts if parts[0]["skill"] != parts[1]["skill"] and all(p.get("why") != context.NO_ANSWER for p in parts) else None
+
     def _answer(self, q, use_precise, max_new, skill, only_skills=False):
         self.accepted = {}
         plan = [(q, skill)] if skill else self.selector.plan(q)
@@ -383,6 +396,8 @@ class Runtime:
         if len(several) > 1:
             plan = [(q, n) for n in several]
         parts = [{"q": p, "skill": None, "plane": "none", "why": "no skill", "out": NO_SKILL[selector.question_language(p) or "en"], "s": 0.0, "tokens": 0, "passes": 0} if only_skills and n is None else self.answer_one(p, n, use_precise, max_new) for p, n in plan]
+        both = None if skill or any(p.get("why") != context.NO_ANSWER for p in parts) else self._two_texts(q) if selector.compared(q) else None
+        parts = both or parts
         self.accepted = {}
         # several skills may be asked the same thing, strongest first: those whose document does not answer are silent when another one does, and one denial is enough
         answered, kept = {p["q"] for p in parts if p.get("why") != context.NO_ANSWER}, []
@@ -390,5 +405,5 @@ class Runtime:
             if p.get("why") != context.NO_ANSWER or not (p["q"] in answered or any(k["q"] == p["q"] for k in kept)):
                 kept.append(p)
         parts = kept
-        named = len(several) > 1 and len(parts) > 1  # one question, several documents: the reader must see whose answer is whose
+        named = both or len(several) > 1 and len(parts) > 1  # one question, several documents: the reader must see whose answer is whose
         return {"out": "\n".join((f"{p['skill']}: " if named else "") + p["out"].strip() for p in parts), "parts": parts}
