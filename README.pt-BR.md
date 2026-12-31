@@ -113,8 +113,9 @@ Este gráfico foi feito antes do jeito atual de escolher a skill sozinho; sobre 
 O que esta versão acrescenta:
 
 - **Um detector novo**, que decide se o texto responde à pergunta: na enciclopédia, 71,9% de acertos contra 63,5% antes.
-- **Muito menos intromissão** quando você não diz a skill: 2 de 200 perguntas do dia a dia ativam uma skill, em vez de 20, com [tantos acertos quanto antes](#perguntar-sem-dizer-qual-skill-experimental).
+- **Muito menos intromissão** quando você não diz a skill: 2 de 200 perguntas do dia a dia ativam uma skill, em vez de 20 (medições seguintes: 4 de 200 e 2 de 60), com [tantos acertos quanto antes](#perguntar-sem-dizer-qual-skill-experimental).
 - **Mais regras comparadas por código**: garantias, "a cada 60 dias", "menores de 7 não podem", exceções e horários de funcionamento.
+- **Comparação entre dois textos** ("qual é mais barato, A ou B?", modelo local, sem dizer a skill): cada metade é perguntada ao seu próprio texto, e a resposta traz os dois fatos, sem dizer qual é maior. Em perguntas inéditas, os dois fatos vieram certos em 15 de 25, contra 1 de 25 antes; uma vez trocou o horário de fechar pelo da última entrada.
 - **O compilador** aceita textos curtos que antes recusava.
 - **O plugin do Claude Code** acha os dois trechos quando a pergunta precisa de dois.
 

@@ -236,3 +236,15 @@ def test_a_refused_comparison_is_asked_of_two_texts():
     assert ask({("dentist", a): -2, ("dentist", b): -3}) == no
     assert ask({("dentist", a): -2, ("vans", b): -3}, says=lambda q, n: n != "vans") == no
     assert ask({("dentist", a): -2, ("vans", b): -3}, skill="dentist") == no  # the user named the skill
+
+
+def test_a_list_of_days_with_commas_has_hours_of_its_own():
+    assert limits.compare("A pista está aberta num domingo às 11h?", "A pista fica no 3º piso e abre de terça a sexta, das 14h às 22h, e aos sábados, domingos e feriados, das 10h às 22h.", "pt")[1] is True
+    pt = "A pista abre de terça a sexta, das 14h às 22h, e aos sábados, domingos e feriados, das 10h às 22h."
+    en = "The rink is open Tuesday to Friday from 2 pm to 10 pm, and on Saturdays, Sundays and holidays, from 10 am to 10 pm."
+    for q, yes in (("A pista está aberta num domingo às 11h?", True), ("Abrem no sábado às 11h?", True), ("Abrem na quarta às 11h?", False), ("Abrem no domingo às 9h?", False), ("Abrem na quarta às 15h?", True)):
+        assert limits.compare(q, pt, "pt")[1] is yes, q
+    for q, yes in (("Are you open on Sunday at 11 am?", True), ("Are you open on Saturday at 11 am?", True), ("Are you open on Wednesday at 11 am?", False), ("Are you open on Wednesday at 3 pm?", True)):
+        assert limits.compare(q, en, "en")[1] is yes, q
+    after = "Open 9 am to 5 pm, Monday to Friday, and 10 am to 2 pm on Saturdays."  # the hours before their days: not cut between them
+    assert limits._clauses(after, "en")[0].startswith("Open 9 am to 5 pm, Monday to Friday")

@@ -113,8 +113,9 @@ This chart was made before the present way of choosing a skill by itself; for th
 What this version adds:
 
 - **A new detector** that decides whether the text answers the question: on the encyclopedia, 71.9% right against 63.5% before.
-- **Far fewer interruptions** when no skill is named: 2 of 200 everyday questions wake a skill, instead of 20, with [as many right answers as before](#asking-without-naming-the-skill-experimental).
+- **Far fewer interruptions** when no skill is named: 2 of 200 everyday questions wake a skill, instead of 20 (later checks: 4 of 200 and 2 of 60), with [as many right answers as before](#asking-without-naming-the-skill-experimental).
 - **More rules compared by code**: guarantees, "every 60 days", "under 7 may not", exceptions, and opening hours.
+- **Comparisons of two texts** ("which is cheaper, A or B?", local model, no skill named): each half is asked of its own text, and the reply gives both facts, without saying which is more. On unread questions both facts were right in 15 of 25, against 1 of 25 before; once it took the last entry for the closing time.
 - **The compiler** accepts short texts that it used to refuse.
 - **The Claude Code plugin** finds both passages when a question needs two.
 

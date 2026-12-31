@@ -133,7 +133,7 @@ def _spans(t, lang):
 
 def _clauses(rule, lang):
     """The sentences of the rule, cut again where the hours of other days begin: "Monday to Friday from 8 am to 7 pm | and on Saturdays from 9 am to 1 pm"."""
-    out, day = [], rf"(?:(?:and|but|e|mas)\s+)?(?:(?:on|at|from|aos?|às?|nos?|nas?|de|da)\s+)?(?:(?:the|os|as)\s+)?(?:{'|'.join(DAYS[lang])}|weekend|fi(?:m|ns) de semana)[^,;]*\d"
+    out, day = [], rf"(?:(?:and|but|e|mas)\s+)?(?:(?:on|at|from|aos?|às?|nos?|nas?|de|da)\s+)?(?:(?:the|os|as)\s+)?(?:{'|'.join(DAYS[lang])}|weekend|fi(?:m|ns) de semana)(?:[^,;]|,(?=\s*(?:(?:and|e|on|aos?|nos?|nas?)\s+)*(?:{'|'.join(DAYS[lang])}|holiday|feriad|(?:from|between|das?|entre)\s+\d)))*\d"  # commas only within "Saturdays, Sundays and holidays, from 10 am"
     for t in re.split(r"(?<=[.!?])\s+", rule):
         at = 0
         for m in re.finditer(rf"[,;]?\s+(?={day})", t, re.I):
